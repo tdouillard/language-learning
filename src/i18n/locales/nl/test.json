@@ -2,7 +2,10 @@
   "loading": "Laden…",
   "error": "De test kon niet worden voorbereid. Probeer het opnieuw.",
   "noCourse": "Voeg in de instellingen een taal toe om een niveautest te doen.",
-  "progress": { "label": "Voortgang van de test", "text": "Vraag {n} van {total}" },
+  "progress": {
+    "label": "Voortgang van de test",
+    "text": "Vraag {n} van {total}"
+  },
   "q": {
     "word-to-meaning": "Wat betekent dit woord?",
     "meaning-to-word": "Welk woord hoort bij deze betekenis?",
@@ -24,12 +27,22 @@
     "forms": "woordvormen (zoals meervouden)",
     "sentence": "correcte zinnen"
   },
-  "skill": { "vocab": "Woordenschat", "grammar": "Grammatica", "listening": "Luisteren", "reading": "Lezen" },
-  "audio": { "play": "Audio afspelen", "none": "Audio is niet beschikbaar op dit apparaat. De tekst is: “{text}”." },
+  "skill": {
+    "vocab": "Woordenschat",
+    "grammar": "Grammatica",
+    "listening": "Luisteren",
+    "reading": "Lezen"
+  },
+  "audio": {
+    "play": "Audio afspelen",
+    "none": "Audio is niet beschikbaar op dit apparaat. De tekst is: “{text}”."
+  },
   "next": "Volgende",
   "finish": "Test afronden",
   "quit": "Opslaan en nu stoppen",
-  "keys": { "hint": "Tip: kies met 1–4, ga verder met Enter." },
+  "keys": {
+    "hint": "Tip: kies met 1–4, ga verder met Enter."
+  },
   "start": {
     "title": "Check je niveau",
     "explain": "Een korte test laat zien hoe goed je deze taal kent. Hij duurt ongeveer {min}–{max} minuten.",
@@ -51,7 +64,9 @@
     "up": "+{n} sinds de vorige test",
     "down": "−{n} sinds de vorige test"
   },
-  "score": { "of": "{score}/100" },
+  "score": {
+    "of": "{score}/100"
+  },
   "result": {
     "title": "Je resultaat",
     "cefr": "Geschat niveau {cefr} (totaalscore {score}/100)",
@@ -61,7 +76,10 @@
     "retrySave": "Opnieuw proberen op te slaan",
     "back": "Terug naar de testpagina"
   },
-  "focus": { "title": "Waar je je op moet richten", "practise": "Nu oefenen" },
+  "focus": {
+    "title": "Waar je je op moet richten",
+    "practise": "Nu oefenen"
+  },
   "why": {
     "skill": {
       "vocab": "Je kende minder woorden dan in andere onderdelen. Korte woordspellen helpen het meest.",
@@ -70,5 +88,14 @@
       "reading": "Woorden in zinnen begrijpen was lastig. Oefen met zinsspellen."
     },
     "feature": "Je maakte meerdere fouten bij {name}. Een paar rondes hierop betalen zich snel uit."
+  },
+  "placement": {
+    "title": "Overslaan wat je al kent?",
+    "text": "Je niveau lijkt {cefr} te zijn. {lessons} lessen ({words} woorden) liggen daaronder. Je kunt ze als beheerst markeren en hoger beginnen.",
+    "note": "De woorden komen later nog terug voor herhaling, er gaat niets verloren.",
+    "apply": "Markeer als beheerst",
+    "skip": "Nee, alle lessen houden",
+    "done": "{n} lessen als beheerst gemarkeerd. Je pad begint nu hoger.",
+    "failed": "Opslaan mislukt. Probeer het opnieuw."
   }
 }

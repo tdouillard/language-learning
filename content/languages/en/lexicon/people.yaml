@@ -1,0 +1,9 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: person.man, lemma: "man", features: { countable: true }, forms: { pl: "men" }, audio: auto, examples: [{ text: "Here is the man.", concepts: [person.man] }] }
+- { concept: person.woman, lemma: "woman", features: { countable: true }, forms: { pl: "women" }, audio: auto, examples: [{ text: "Here is the woman.", concepts: [person.woman] }] }
+- { concept: person.boy, lemma: "boy", features: { countable: true }, forms: { pl: "boys" }, audio: auto, examples: [{ text: "Here is the boy.", concepts: [person.boy] }] }
+- { concept: person.girl, lemma: "girl", features: { countable: true }, forms: { pl: "girls" }, audio: auto, examples: [{ text: "Here is the girl.", concepts: [person.girl] }] }
+- { concept: person.teacher, lemma: "teacher", features: { countable: true }, forms: { pl: "teachers" }, audio: auto, examples: [{ text: "Here is the teacher.", concepts: [person.teacher] }] }
+- { concept: person.doctor, lemma: "doctor", features: { countable: true }, forms: { pl: "doctors" }, audio: auto, examples: [{ text: "Here is the doctor.", concepts: [person.doctor] }] }
+- { concept: person.student, lemma: "student", features: { countable: true }, forms: { pl: "students" }, audio: auto, examples: [{ text: "Here is the student.", concepts: [person.student] }] }
+- { concept: person.person, lemma: "person", features: { countable: true }, forms: { pl: "people" }, audio: auto, examples: [{ text: "Here is the person.", concepts: [person.person] }] }

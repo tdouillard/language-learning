@@ -1,0 +1,31 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: adj.big, pos: adjective, tags: [adj, size], cefr: A1 }
+- { id: adj.small, pos: adjective, tags: [adj, size], cefr: A1 }
+- { id: adj.long, pos: adjective, tags: [adj, size], cefr: A1 }
+- { id: adj.short, pos: adjective, tags: [adj, size], cefr: A1 }
+- { id: adj.new, pos: adjective, tags: [adj, age], cefr: A1 }
+- { id: adj.old, pos: adjective, tags: [adj, age], cefr: A1 }
+- { id: adj.young, pos: adjective, tags: [adj, age], cefr: A1 }
+- { id: adj.good, pos: adjective, tags: [adj, quality], cefr: A1 }
+- { id: adj.bad, pos: adjective, tags: [adj, quality], cefr: A1 }
+- { id: adj.hot, pos: adjective, tags: [adj, temperature], cefr: A1 }
+- { id: adj.cold, pos: adjective, tags: [adj, temperature], cefr: A1 }
+- { id: adj.warm, pos: adjective, tags: [adj, temperature], cefr: A1 }
+- { id: adj.fast, pos: adjective, tags: [adj, speed], cefr: A1 }
+- { id: adj.slow, pos: adjective, tags: [adj, speed], cefr: A1 }
+- { id: adj.happy, pos: adjective, tags: [adj, feeling, person], cefr: A1 }
+- { id: adj.sad, pos: adjective, tags: [adj, feeling, person], cefr: A1 }
+- { id: adj.tired, pos: adjective, tags: [adj, feeling, person], cefr: A1 }
+- { id: adj.hungry, pos: adjective, tags: [adj, feeling, person], cefr: A1 }
+- { id: adj.beautiful, pos: adjective, tags: [adj, quality], cefr: A1 }
+- { id: adj.ugly, pos: adjective, tags: [adj, quality], cefr: A1 }
+- { id: adj.easy, pos: adjective, tags: [adj, quality], cefr: A1 }
+- { id: adj.difficult, pos: adjective, tags: [adj, quality], cefr: A1 }
+- { id: adj.cheap, pos: adjective, tags: [adj, price], cefr: A1 }
+- { id: adj.expensive, pos: adjective, tags: [adj, price], cefr: A1 }
+- { id: adj.full, pos: adjective, tags: [adj, state], cefr: A1 }
+- { id: adj.empty, pos: adjective, tags: [adj, state], cefr: A1 }
+- { id: adj.clean, pos: adjective, tags: [adj, state], cefr: A1 }
+- { id: adj.dirty, pos: adjective, tags: [adj, state], cefr: A1 }
+- { id: adj.strong, pos: adjective, tags: [adj, quality], cefr: A1 }
+- { id: adj.heavy, pos: adjective, tags: [adj, quality], cefr: A1 }

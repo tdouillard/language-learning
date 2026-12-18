@@ -28,6 +28,7 @@ Generated audio is covered by the licence of the voice that produced it.
 | Package | Licence | Use |
 |---|---|---|
 | pngjs, @types/pngjs | MIT | PNG decode/encode in `tools/art` |
+| @axe-core/playwright (axe-core) | MPL-2.0 | Accessibility checks in `tests/e2e`. Test-only, not bundled or shipped; unmodified, so the file-level copyleft has no effect on this repo. |
 | Vite, Vitest, TypeScript, ESLint, Prettier, tsx, Playwright | MIT / Apache-2.0 | Build and test tooling |
 
 OKLab conversion follows Bjorn Ottosson's public-domain reference. Palettes in `tools/art/palettes` are original.

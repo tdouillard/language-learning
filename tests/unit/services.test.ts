@@ -168,12 +168,12 @@ describe("supabase repo (mocked client)", () => {
   const course = { id: "c1", user_id: "u", target_lang: "de", source_lang: "en", current_lesson: null, started_at: "t", active: true };
 
   it("upserts a course on the unique pair and validates the row", async () => {
-    const { client, calls } = mock({ "/courses?on_conflict": [course] });
+    const { client, calls } = mock({ "/learnings_courses?on_conflict": [course] });
     const repo = createSupabaseRepo(client);
     expect((await repo.addCourse({ target_lang: "de", source_lang: "en" })).id).toBe("c1");
-    expect(calls[0]?.path).toBe("/courses?on_conflict=user_id,target_lang,source_lang");
+    expect(calls[0]?.path).toBe("/learnings_courses?on_conflict=user_id,target_lang,source_lang");
     expect(calls[0]?.init).toMatchObject({ method: "POST", body: { target_lang: "de", active: true } });
-    const bad = createSupabaseRepo(mock({ "/courses?select": [{ id: 3 }] }).client);
+    const bad = createSupabaseRepo(mock({ "/learnings_courses?select": [{ id: 3 }] }).client);
     await expect(bad.listCourses()).rejects.toThrow();
   });
   it("sends session, results and cards as batched upserts without user_id", async () => {
@@ -183,7 +183,7 @@ describe("supabase repo (mocked client)", () => {
     await repo.saveSession(save.record);
     await repo.upsertItemStates("c1", save.itemStates);
     expect(calls.map((c) => c.path)).toEqual([
-      "/sessions?on_conflict=id", "/game_results?on_conflict=id", "/item_states?on_conflict=user_id,course_id,item_id",
+      "/learnings_sessions?on_conflict=id", "/learnings_game_results?on_conflict=id", "/learnings_item_states?on_conflict=user_id,course_id,item_id",
     ]);
     expect(calls[1]?.init?.body).toMatchObject([{ session_id: "s1", game_id: "pixel-blaster" }]);
     expect(JSON.stringify(calls)).not.toContain("user_id\":");
@@ -191,9 +191,9 @@ describe("supabase repo (mocked client)", () => {
   it("reads prefs, flags and community stats", async () => {
     const stats = { players: 2, sessions_total: "5", sessions_week: 1, words_learned_week: 0, languages: [], cards: [] };
     const { client } = mock({
-      "/user_settings": [{ prefs: { audioOn: false } }],
-      "/app_flags": [{ key: "features", value: { translator: false } }],
-      "/rpc/community_stats": stats,
+      "/learnings_user_settings": [{ prefs: { audioOn: false } }],
+      "/learnings_app_flags": [{ key: "features", value: { translator: false } }],
+      "/rpc/learnings_community_stats": stats,
     });
     const repo = createSupabaseRepo(client);
     expect((await repo.getSettings()).audioOn).toBe(false);
@@ -202,14 +202,14 @@ describe("supabase repo (mocked client)", () => {
   });
   it("reads who last changed each flag, ignoring unknown keys", async () => {
     const { client, calls } = mock({
-      "/app_flags": [
+      "/learnings_app_flags": [
         { key: "features", updated_by: "u1", updated_at: "2026-01-01T00:00:00Z" },
         { key: "games", updated_by: null, updated_at: "2026-01-02T00:00:00Z" },
         { key: "bogus", updated_by: "u2", updated_at: "2026-01-03T00:00:00Z" },
       ],
     });
     const meta = await createSupabaseRepo(client).getFlagMeta();
-    expect(calls[0]?.path).toBe("/app_flags?select=key,updated_by,updated_at");
+    expect(calls[0]?.path).toBe("/learnings_app_flags?select=key,updated_by,updated_at");
     expect(meta).toEqual({
       features: { updated_by: "u1", updated_at: "2026-01-01T00:00:00Z" },
       games: { updated_by: null, updated_at: "2026-01-02T00:00:00Z" },
@@ -230,7 +230,7 @@ describe("supabase repo (mocked client)", () => {
     expect(calls).toHaveLength(1);
   });
   it("treats an already-unlocked achievement as not new", async () => {
-    const repo = createSupabaseRepo(mock({ "/achievements": [] }).client);
+    const repo = createSupabaseRepo(mock({ "/learnings_achievements": [] }).client);
     expect(await repo.unlockAchievement("first", null)).toBe(false);
   });
 });

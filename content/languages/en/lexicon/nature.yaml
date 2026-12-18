@@ -1,0 +1,15 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: nature.sun, lemma: "sun", features: { countable: true }, forms: { pl: "suns" }, audio: auto, examples: [{ text: "Here is the sun.", concepts: [nature.sun] }] }
+- { concept: nature.moon, lemma: "moon", features: { countable: true }, forms: { pl: "moons" }, audio: auto, examples: [{ text: "Here is the moon.", concepts: [nature.moon] }] }
+- { concept: nature.star, lemma: "star", features: { countable: true }, forms: { pl: "stars" }, audio: auto, examples: [{ text: "Here is the star.", concepts: [nature.star] }] }
+- { concept: nature.rain, lemma: "rain", features: { countable: false }, audio: auto, examples: [{ text: "Here is the rain.", concepts: [nature.rain] }] }
+- { concept: nature.snow, lemma: "snow", features: { countable: false }, audio: auto, examples: [{ text: "Here is the snow.", concepts: [nature.snow] }] }
+- { concept: nature.wind, lemma: "wind", features: { countable: true }, forms: { pl: "winds" }, audio: auto, examples: [{ text: "Here is the wind.", concepts: [nature.wind] }] }
+- { concept: nature.cloud, lemma: "cloud", features: { countable: true }, forms: { pl: "clouds" }, audio: auto, examples: [{ text: "Here is the cloud.", concepts: [nature.cloud] }] }
+- { concept: nature.tree, lemma: "tree", features: { countable: true }, forms: { pl: "trees" }, audio: auto, examples: [{ text: "Here is the tree.", concepts: [nature.tree] }] }
+- { concept: nature.flower, lemma: "flower", features: { countable: true }, forms: { pl: "flowers" }, audio: auto, examples: [{ text: "Here is the flower.", concepts: [nature.flower] }] }
+- { concept: nature.river, lemma: "river", features: { countable: true }, forms: { pl: "rivers" }, audio: auto, examples: [{ text: "Here is the river.", concepts: [nature.river] }] }
+- { concept: nature.sea, lemma: "sea", features: { countable: true }, forms: { pl: "seas" }, audio: auto, examples: [{ text: "Here is the sea.", concepts: [nature.sea] }] }
+- { concept: nature.mountain, lemma: "mountain", features: { countable: true }, forms: { pl: "mountains" }, audio: auto, examples: [{ text: "Here is the mountain.", concepts: [nature.mountain] }] }
+- { concept: nature.forest, lemma: "forest", features: { countable: true }, forms: { pl: "forests" }, audio: auto, examples: [{ text: "Here is the forest.", concepts: [nature.forest] }] }
+- { concept: nature.sky, lemma: "sky", features: { countable: true }, forms: { pl: "skies" }, audio: auto, examples: [{ text: "Here is the sky.", concepts: [nature.sky] }] }

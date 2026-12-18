@@ -5,16 +5,48 @@
   "empty": "Für diesen Kurs ist gerade kein Spiel verfügbar. Prüfe deine Spieleinstellungen.",
   "pause": "Pause",
   "resume": "Fortsetzen",
-  "path": { "title": "Dein Weg" },
-  "status": { "done": "Erledigt", "current": "Als Nächstes", "locked": "Gesperrt", "open": "Offen" },
+  "path": {
+    "title": "Dein Weg"
+  },
+  "status": {
+    "done": "Erledigt",
+    "current": "Als Nächstes",
+    "locked": "Gesperrt",
+    "open": "Offen"
+  },
   "mastery": "{pct} % gemeistert",
-  "free": { "title": "Freies Spiel", "empty": "Für diesen Kurs ist kein Spiel aktiviert." },
-  "theme": { "video-games": "Videospiele", "comics": "Comics", "thriller": "Thriller", "kitchen": "Küche" },
-  "intro": { "step": "Spiel {n} von {total}", "go": "Los geht's" },
-  "result": { "score": "Punkte", "correct": "Richtig", "next": "Nächstes Spiel", "finish": "Zusammenfassung" },
+  "free": {
+    "title": "Freies Spiel",
+    "empty": "Für diesen Kurs ist kein Spiel aktiviert."
+  },
+  "theme": {
+    "video-games": "Videospiele",
+    "comics": "Comics",
+    "thriller": "Thriller",
+    "kitchen": "Küche"
+  },
+  "intro": {
+    "step": "Spiel {n} von {total}",
+    "go": "Los geht's",
+    "demo": "Demo: Eine Wortkachel gleitet ins richtige Feld und ein Häkchen erscheint."
+  },
+  "result": {
+    "score": "Punkte",
+    "correct": "Richtig",
+    "next": "Nächstes Spiel",
+    "finish": "Zusammenfassung"
+  },
   "summary": {
-    "title": "Sitzung beendet", "xp": "XP", "newWords": "Neue Wörter", "accuracy": "Genauigkeit",
-    "again": "Nochmal spielen", "home": "Zurück zum Weg",
+    "title": "Sitzung beendet",
+    "xp": "XP",
+    "newWords": "Neue Wörter",
+    "accuracy": "Genauigkeit",
+    "again": "Nochmal spielen",
+    "home": "Zurück zum Weg",
     "saveFailed": "Dein Fortschritt konnte nicht gespeichert werden. Beim nächsten Mal wird es erneut versucht."
+  },
+  "announce": {
+    "result": "{title}: Punktzahl {score}, {right} von {total} richtig.",
+    "summary": "Sitzung beendet. {xp} XP, {newWords} neue Wörter, {accuracy} % Genauigkeit."
   }
 }

@@ -2,7 +2,10 @@
   "loading": "Chargement…",
   "error": "Le test n'a pas pu être préparé. Réessayez.",
   "noCourse": "Ajoutez une langue dans les réglages pour passer un test de niveau.",
-  "progress": { "label": "Progression du test", "text": "Question {n} sur {total}" },
+  "progress": {
+    "label": "Progression du test",
+    "text": "Question {n} sur {total}"
+  },
   "q": {
     "word-to-meaning": "Que signifie ce mot ?",
     "meaning-to-word": "Quel mot correspond à ce sens ?",
@@ -24,12 +27,22 @@
     "forms": "formes des mots (pluriels…)",
     "sentence": "phrases correctes"
   },
-  "skill": { "vocab": "Vocabulaire", "grammar": "Grammaire", "listening": "Écoute", "reading": "Lecture" },
-  "audio": { "play": "Écouter", "none": "L'audio n'est pas disponible sur cet appareil. Le texte est : « {text} »." },
+  "skill": {
+    "vocab": "Vocabulaire",
+    "grammar": "Grammaire",
+    "listening": "Écoute",
+    "reading": "Lecture"
+  },
+  "audio": {
+    "play": "Écouter",
+    "none": "L'audio n'est pas disponible sur cet appareil. Le texte est : « {text} »."
+  },
   "next": "Suivant",
   "finish": "Terminer le test",
   "quit": "Enregistrer et quitter pour l'instant",
-  "keys": { "hint": "Astuce : touches 1–4 pour choisir, Entrée pour continuer." },
+  "keys": {
+    "hint": "Astuce : touches 1–4 pour choisir, Entrée pour continuer."
+  },
   "start": {
     "title": "Testez votre niveau",
     "explain": "Un court test mesure votre niveau dans cette langue. Il dure environ {min} à {max} minutes.",
@@ -51,7 +64,9 @@
     "up": "+{n} depuis le dernier test",
     "down": "−{n} depuis le dernier test"
   },
-  "score": { "of": "{score}/100" },
+  "score": {
+    "of": "{score}/100"
+  },
   "result": {
     "title": "Votre résultat",
     "cefr": "Niveau estimé {cefr} (score global {score}/100)",
@@ -61,7 +76,10 @@
     "retrySave": "Réessayer l'enregistrement",
     "back": "Retour à la page du test"
   },
-  "focus": { "title": "Sur quoi se concentrer", "practise": "S'entraîner maintenant" },
+  "focus": {
+    "title": "Sur quoi se concentrer",
+    "practise": "S'entraîner maintenant"
+  },
   "why": {
     "skill": {
       "vocab": "Vous connaissiez moins de mots que dans les autres domaines. De courts jeux de vocabulaire aideront le plus.",
@@ -70,5 +88,14 @@
       "reading": "Comprendre les mots dans une phrase était difficile. Entraînez-vous avec les jeux de phrases."
     },
     "feature": "Vous avez fait plusieurs erreurs sur : {name}. Quelques parties dessus porteront vite leurs fruits."
+  },
+  "placement": {
+    "title": "Passer ce que vous savez déjà ?",
+    "text": "Votre niveau semble être {cefr}. {lessons} leçons ({words} mots) sont en dessous. Vous pouvez les marquer comme maîtrisées et commencer plus haut.",
+    "note": "Les mots reviendront en révision plus tard : rien n'est perdu.",
+    "apply": "Les marquer comme maîtrisées",
+    "skip": "Non, garder toutes les leçons",
+    "done": "{n} leçons marquées comme maîtrisées. Votre parcours commence plus haut.",
+    "failed": "Enregistrement impossible. Réessayez."
   }
 }

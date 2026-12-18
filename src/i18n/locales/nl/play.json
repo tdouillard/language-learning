@@ -5,16 +5,48 @@
   "empty": "Er is nu geen spel beschikbaar voor deze cursus. Controleer je spelinstellingen.",
   "pause": "Pauze",
   "resume": "Hervatten",
-  "path": { "title": "Jouw pad" },
-  "status": { "done": "Klaar", "current": "Volgende", "locked": "Vergrendeld", "open": "Open" },
+  "path": {
+    "title": "Jouw pad"
+  },
+  "status": {
+    "done": "Klaar",
+    "current": "Volgende",
+    "locked": "Vergrendeld",
+    "open": "Open"
+  },
   "mastery": "{pct}% beheerst",
-  "free": { "title": "Vrij spelen", "empty": "Er is geen spel ingeschakeld voor deze cursus." },
-  "theme": { "video-games": "Videogames", "comics": "Strips", "thriller": "Thriller", "kitchen": "Keuken" },
-  "intro": { "step": "Spel {n} van {total}", "go": "Daar gaan we" },
-  "result": { "score": "Score", "correct": "Goed", "next": "Volgend spel", "finish": "Samenvatting bekijken" },
+  "free": {
+    "title": "Vrij spelen",
+    "empty": "Er is geen spel ingeschakeld voor deze cursus."
+  },
+  "theme": {
+    "video-games": "Videogames",
+    "comics": "Strips",
+    "thriller": "Thriller",
+    "kitchen": "Keuken"
+  },
+  "intro": {
+    "step": "Spel {n} van {total}",
+    "go": "Daar gaan we",
+    "demo": "Demo: een woordtegel schuift in het juiste vak en er verschijnt een vinkje."
+  },
+  "result": {
+    "score": "Score",
+    "correct": "Goed",
+    "next": "Volgend spel",
+    "finish": "Samenvatting bekijken"
+  },
   "summary": {
-    "title": "Sessie voltooid", "xp": "XP", "newWords": "Nieuwe woorden", "accuracy": "Nauwkeurigheid",
-    "again": "Opnieuw spelen", "home": "Terug naar het pad",
+    "title": "Sessie voltooid",
+    "xp": "XP",
+    "newWords": "Nieuwe woorden",
+    "accuracy": "Nauwkeurigheid",
+    "again": "Opnieuw spelen",
+    "home": "Terug naar het pad",
     "saveFailed": "Je voortgang kon niet worden opgeslagen. Volgende keer proberen we het opnieuw."
+  },
+  "announce": {
+    "result": "{title}: score {score}, {right} van {total} goed.",
+    "summary": "Sessie voltooid. {xp} XP, {newWords} nieuwe woorden, {accuracy}% nauwkeurigheid."
   }
 }

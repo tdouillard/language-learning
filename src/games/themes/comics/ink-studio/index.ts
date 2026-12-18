@@ -6,7 +6,7 @@ import { Pen } from "../../../engine/pixel";
 import { SortBinsLogic } from "../../../mechanics/sort-bins/choose-bin";
 import type { CategorizeItem, GameContext, GameInstance } from "../../../types";
 import { boxFor, buildSky } from "../_shared/art-world";
-import { C, MOOD_RAMP } from "../_shared/palette";
+import { C, RAMP } from "../_shared/palette";
 import { Fx, SPARKS_BAD, SPARKS_OK } from "../../video-games/_shared/fx";
 import { drawBar, drawMark, Hud } from "../../video-games/_shared/hud";
 import { Scene } from "../../video-games/_shared/scene";
@@ -42,7 +42,7 @@ export function create(ctx: GameContext): GameInstance {
   const dyn = new Graphics();
   const pen = new Pen(dyn);
 
-  scene.sprite(scene.tex(buildSky(ctx.width, ctx.height, hud, { ramp: MOOD_RAMP.idle, dot: C.white })));
+  scene.sprite(scene.tex(buildSky(ctx.width, ctx.height, hud, { ramp: RAMP.backdrop, dot: C.sky })));
   const wordTex = scene.tex(boxFor(word.w, word.h, "idle"));
   scene.sprite(wordTex, word.x, word.y);
   const wordText: Text = scene.text(t.textSize + 2, "#160c10");

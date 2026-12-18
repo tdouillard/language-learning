@@ -1,0 +1,29 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: food.potato, pos: noun, tags: [food, vegetable, kitchen], cefr: A1 }
+- { id: food.tomato, pos: noun, tags: [food, vegetable, kitchen], cefr: A1 }
+- { id: food.carrot, pos: noun, tags: [food, vegetable, kitchen], cefr: A1 }
+- { id: food.onion, pos: noun, tags: [food, vegetable, kitchen], cefr: A1 }
+- { id: food.banana, pos: noun, tags: [food, fruit, sweet], cefr: A1 }
+- { id: food.orange, pos: noun, tags: [food, fruit], cefr: A1 }
+- { id: food.lemon, pos: noun, tags: [food, fruit], cefr: A1 }
+- { id: food.strawberry, pos: noun, tags: [food, fruit, sweet], cefr: A1 }
+- { id: food.pear, pos: noun, tags: [food, fruit], cefr: A1 }
+- { id: food.meat, pos: noun, tags: [food, kitchen], cefr: A1 }
+- { id: food.chicken, pos: noun, tags: [food, kitchen], cefr: A1 }
+- { id: food.sausage, pos: noun, tags: [food, kitchen], cefr: A1 }
+- { id: food.pasta, pos: noun, tags: [food, kitchen, grain], cefr: A1 }
+- { id: food.pizza, pos: noun, tags: [food, kitchen, bakery], cefr: A1 }
+- { id: food.sandwich, pos: noun, tags: [food, kitchen, bakery], cefr: A1 }
+- { id: food.sugar, pos: noun, tags: [food, sweet, kitchen], cefr: A1 }
+- { id: food.salt, pos: noun, tags: [food, kitchen], cefr: A1 }
+- { id: food.honey, pos: noun, tags: [food, sweet], cefr: A1 }
+- { id: food.icecream, pos: noun, tags: [food, sweet, dairy], cefr: A1 }
+- { id: food.chocolate, pos: noun, tags: [food, sweet], cefr: A1 }
+- { id: food.cookie, pos: noun, tags: [food, sweet, bakery], cefr: A1 }
+- { id: food.coffee, pos: noun, tags: [food, drink], cefr: A1 }
+- { id: food.tea, pos: noun, tags: [food, drink], cefr: A1 }
+- { id: food.juice, pos: noun, tags: [food, drink], cefr: A1 }
+- { id: food.beer, pos: noun, tags: [food, drink], cefr: A1 }
+- { id: food.breakfast, pos: noun, tags: [food, meal], cefr: A1 }
+- { id: food.lunch, pos: noun, tags: [food, meal], cefr: A1 }
+- { id: food.dinner, pos: noun, tags: [food, meal], cefr: A1 }

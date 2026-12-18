@@ -16,6 +16,7 @@ export const RAMP = {
   green: ["#16501f", "#1f6d2c", C.green, "#7ddc8c"],
   purple: ["#4a2a6e", "#6a3a96", C.purple, "#c79be6"],
   orange: ["#a0500c", C.orange, "#ffb050", "#ffd890"],
+  backdrop: ["#1c3fb0", "#2f5fe0", C.blue, "#5b8cff"],
   paper: ["#cfc2a0", C.cream, "#fff8e4", C.white],
   skin: ["#b8704c", "#e09a70", "#f2b58a", "#ffd2b0"],
   steel: ["#5a5a5a", C.grey, C.lgrey, C.white],

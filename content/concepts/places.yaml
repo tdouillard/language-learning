@@ -1,0 +1,20 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: place.school, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.shop, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.supermarket, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.market, pos: noun, tags: [place], cefr: A1 }
+- { id: place.bakery, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.restaurant, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.hotel, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.hospital, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.bank, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.library, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.museum, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.cinema, pos: noun, tags: [place, building], cefr: A1 }
+- { id: place.park, pos: noun, tags: [place, outdoor], cefr: A1 }
+- { id: place.street, pos: noun, tags: [place, outdoor], cefr: A1 }
+- { id: place.city, pos: noun, tags: [place], cefr: A1 }
+- { id: place.village, pos: noun, tags: [place], cefr: A1 }
+- { id: place.station, pos: noun, tags: [place, transport], cefr: A1 }
+- { id: place.airport, pos: noun, tags: [place, transport], cefr: A1 }
+- { id: place.church, pos: noun, tags: [place, building], cefr: A1 }

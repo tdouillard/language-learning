@@ -48,8 +48,9 @@ export function PlayEnvBridge({ children }: { children: ReactNode }) {
       gameCount: SESSION_LENGTH_GAMES[settings.sessionLength],
       weakness,
       reducedMotion: settings.reducedMotion || undefined,
+      userKey: userId,
     }),
-    [course, store, settings, flags, weakness],
+    [course, store, settings, flags, weakness, userId],
   );
   return <PlayEnvProvider value={value}>{children}</PlayEnvProvider>;
 }

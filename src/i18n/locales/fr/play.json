@@ -5,16 +5,48 @@
   "empty": "Aucun jeu n'est disponible pour ce cours. Vérifiez vos réglages de jeux.",
   "pause": "Pause",
   "resume": "Reprendre",
-  "path": { "title": "Votre parcours" },
-  "status": { "done": "Terminé", "current": "À suivre", "locked": "Verrouillé", "open": "Ouvert" },
+  "path": {
+    "title": "Votre parcours"
+  },
+  "status": {
+    "done": "Terminé",
+    "current": "À suivre",
+    "locked": "Verrouillé",
+    "open": "Ouvert"
+  },
   "mastery": "{pct} % maîtrisé",
-  "free": { "title": "Jeu libre", "empty": "Aucun jeu n'est activé pour ce cours." },
-  "theme": { "video-games": "Jeux vidéo", "comics": "BD", "thriller": "Thriller", "kitchen": "Cuisine" },
-  "intro": { "step": "Jeu {n} sur {total}", "go": "C'est parti" },
-  "result": { "score": "Score", "correct": "Correct", "next": "Jeu suivant", "finish": "Voir le bilan" },
+  "free": {
+    "title": "Jeu libre",
+    "empty": "Aucun jeu n'est activé pour ce cours."
+  },
+  "theme": {
+    "video-games": "Jeux vidéo",
+    "comics": "BD",
+    "thriller": "Thriller",
+    "kitchen": "Cuisine"
+  },
+  "intro": {
+    "step": "Jeu {n} sur {total}",
+    "go": "C'est parti",
+    "demo": "Démo : une tuile de mot glisse dans la bonne case et une coche apparaît."
+  },
+  "result": {
+    "score": "Score",
+    "correct": "Correct",
+    "next": "Jeu suivant",
+    "finish": "Voir le bilan"
+  },
   "summary": {
-    "title": "Session terminée", "xp": "XP", "newWords": "Nouveaux mots", "accuracy": "Précision",
-    "again": "Rejouer", "home": "Retour au parcours",
+    "title": "Session terminée",
+    "xp": "XP",
+    "newWords": "Nouveaux mots",
+    "accuracy": "Précision",
+    "again": "Rejouer",
+    "home": "Retour au parcours",
     "saveFailed": "Votre progression n'a pas pu être enregistrée. Nouvel essai la prochaine fois."
+  },
+  "announce": {
+    "result": "{title} : score {score}, {right} sur {total} correct.",
+    "summary": "Session terminée. {xp} XP, {newWords} nouveaux mots, {accuracy} % de précision."
   }
 }

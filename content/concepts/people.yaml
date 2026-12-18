@@ -1,0 +1,9 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: person.man, pos: noun, tags: [person], cefr: A1 }
+- { id: person.woman, pos: noun, tags: [person], cefr: A1 }
+- { id: person.boy, pos: noun, tags: [person], cefr: A1 }
+- { id: person.girl, pos: noun, tags: [person], cefr: A1 }
+- { id: person.teacher, pos: noun, tags: [person, job], cefr: A1 }
+- { id: person.doctor, pos: noun, tags: [person, job], cefr: A1 }
+- { id: person.student, pos: noun, tags: [person, job], cefr: A1 }
+- { id: person.person, pos: noun, tags: [person], cefr: A1 }

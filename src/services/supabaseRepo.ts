@@ -36,85 +36,85 @@ export function createSupabaseRepo(client: RestClient): Repo {
 
   return {
     async getProfile() {
-      return (await get(profileRow, "/profiles?select=*&limit=1"))[0] ?? null;
+      return (await get(profileRow, "/learnings_profiles?select=*&limit=1"))[0] ?? null;
     },
     async upsertProfile(input) {
-      const rows = await write(profileRow, "/profiles?on_conflict=user_id", "POST", input, MERGE);
+      const rows = await write(profileRow, "/learnings_profiles?on_conflict=user_id", "POST", input, MERGE);
       return one(rows, "profile");
     },
 
-    listCourses: () => get(courseRow, "/courses?select=*&order=started_at.asc"),
+    listCourses: () => get(courseRow, "/learnings_courses?select=*&order=started_at.asc"),
     async addCourse(input) {
       const body = { ...input, active: true };
-      const rows = await write(courseRow, "/courses?on_conflict=user_id,target_lang,source_lang", "POST", body, MERGE);
+      const rows = await write(courseRow, "/learnings_courses?on_conflict=user_id,target_lang,source_lang", "POST", body, MERGE);
       return one(rows, "course");
     },
     async archiveCourse(id) {
-      await client.rest(`/courses?id=eq.${enc(id)}`, { method: "PATCH", body: { active: false } });
+      await client.rest(`/learnings_courses?id=eq.${enc(id)}`, { method: "PATCH", body: { active: false } });
     },
     async setCurrentLesson(courseId, lessonId) {
-      await client.rest(`/courses?id=eq.${enc(courseId)}`, { method: "PATCH", body: { current_lesson: lessonId } });
+      await client.rest(`/learnings_courses?id=eq.${enc(courseId)}`, { method: "PATCH", body: { current_lesson: lessonId } });
     },
 
-    loadItemStates: (courseId) => get(itemStateRow, `/item_states?select=*&course_id=eq.${enc(courseId)}`),
+    loadItemStates: (courseId) => get(itemStateRow, `/learnings_item_states?select=*&course_id=eq.${enc(courseId)}`),
     async upsertItemStates(courseId, items: ItemStateInput[]) {
       if (!items.length) return;
       const body = items.map((i) => ({ ...i, course_id: courseId }));
-      await client.rest("/item_states?on_conflict=user_id,course_id,item_id", {
+      await client.rest("/learnings_item_states?on_conflict=user_id,course_id,item_id", {
         method: "POST", body, headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
       });
     },
 
     async saveSession(record) {
       const { games, ...session } = record;
-      await client.rest("/sessions?on_conflict=id", {
+      await client.rest("/learnings_sessions?on_conflict=id", {
         method: "POST", body: session, headers: { Prefer: "resolution=ignore-duplicates,return=minimal" },
       });
       if (!games.length) return;
       const body = games.map((g) => ({ ...g, session_id: record.id }));
-      await client.rest("/game_results?on_conflict=id", {
+      await client.rest("/learnings_game_results?on_conflict=id", {
         method: "POST", body, headers: { Prefer: "resolution=ignore-duplicates,return=minimal" },
       });
     },
     listSessions(courseId, limit = 50) {
       const filter = courseId ? `&course_id=eq.${enc(courseId)}` : "";
-      return get(sessionRow, `/sessions?select=*${filter}&order=started_at.desc&limit=${limit}`);
+      return get(sessionRow, `/learnings_sessions?select=*${filter}&order=started_at.desc&limit=${limit}`);
     },
-    listGameResults: (limit = 500) => get(gameResultRow, `/game_results?select=*&order=created_at.desc&limit=${limit}`),
+    listGameResults: (limit = 500) => get(gameResultRow, `/learnings_game_results?select=*&order=created_at.desc&limit=${limit}`),
 
-    listLessonProgress: (courseId) => get(lessonProgressRow, `/lesson_progress?select=*&course_id=eq.${enc(courseId)}`),
+    listLessonProgress: (courseId) => get(lessonProgressRow, `/learnings_lesson_progress?select=*&course_id=eq.${enc(courseId)}`),
     async upsertLessonProgress(courseId, row) {
-      await client.rest("/lesson_progress?on_conflict=user_id,course_id,lesson_id", {
+      await client.rest("/learnings_lesson_progress?on_conflict=user_id,course_id,lesson_id", {
         method: "POST", body: { ...row, course_id: courseId }, headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
       });
     },
 
-    listAchievements: () => get(achievementRow, "/achievements?select=*&order=unlocked_at.desc"),
+    listAchievements: () => get(achievementRow, "/learnings_achievements?select=*&order=unlocked_at.desc"),
     async unlockAchievement(achievementId, courseId) {
       // The unique index is on an expression, so no on_conflict target: a plain ON CONFLICT DO NOTHING.
       const rows = await write(
-        achievementRow, "/achievements", "POST", { achievement_id: achievementId, course_id: courseId }, IGNORE,
+        achievementRow, "/learnings_achievements", "POST", { achievement_id: achievementId, course_id: courseId }, IGNORE,
       );
       return rows.length > 0;
     },
 
     async insertTestResult(input) {
-      return one(await write(testResultRow, "/test_results", "POST", input, "return=representation"), "test result");
+      return one(await write(testResultRow, "/learnings_test_results", "POST", input, "return=representation"), "test result");
     },
     listTestResults: (courseId) =>
-      get(testResultRow, `/test_results?select=*&course_id=eq.${enc(courseId)}&order=taken_at.desc`),
+      get(testResultRow, `/learnings_test_results?select=*&course_id=eq.${enc(courseId)}&order=taken_at.desc`),
 
     async addCustomItem(input) {
-      return one(await write(customItemRow, "/custom_items", "POST", input, "return=representation"), "custom item");
+      return one(await write(customItemRow, "/learnings_custom_items", "POST", input, "return=representation"), "custom item");
     },
-    listCustomItems: (courseId) => get(customItemRow, `/custom_items?select=*&course_id=eq.${enc(courseId)}`),
+    listCustomItems: (courseId) => get(customItemRow, `/learnings_custom_items?select=*&course_id=eq.${enc(courseId)}`),
 
     async getSettings() {
-      const rows = (await client.rest("/user_settings?select=prefs&limit=1")) as { prefs?: unknown }[] | null;
+      const rows = (await client.rest("/learnings_user_settings?select=prefs&limit=1")) as { prefs?: unknown }[] | null;
       return parsePrefs(rows?.[0]?.prefs);
     },
     async saveSettings(prefs) {
-      await client.rest("/user_settings?on_conflict=user_id", {
+      await client.rest("/learnings_user_settings?on_conflict=user_id", {
         method: "POST",
         body: { prefs, updated_at: new Date().toISOString() },
         headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
@@ -122,11 +122,11 @@ export function createSupabaseRepo(client: RestClient): Repo {
     },
 
     async getFlags() {
-      const rows = (await client.rest("/app_flags?select=key,value")) as { key: string; value: unknown }[] | null;
+      const rows = (await client.rest("/learnings_app_flags?select=key,value")) as { key: string; value: unknown }[] | null;
       return resolveFlags(Object.fromEntries((rows ?? []).map((r) => [r.key, r.value])));
     },
     async getFlagMeta() {
-      const rows = (await client.rest("/app_flags?select=key,updated_by,updated_at")) as
+      const rows = (await client.rest("/learnings_app_flags?select=key,updated_by,updated_at")) as
         { key: string; updated_by?: string | null; updated_at?: string | null }[] | null;
       const meta: FlagMeta = {};
       for (const r of rows ?? []) {
@@ -139,7 +139,7 @@ export function createSupabaseRepo(client: RestClient): Repo {
     async setFlag(key, value) {
       if (!FLAG_KEYS.includes(key)) throw new Error(`unknown flag: ${key}`);
       const checked = validateFlag(key, value);
-      await client.rest("/app_flags?on_conflict=key", {
+      await client.rest("/learnings_app_flags?on_conflict=key", {
         method: "POST",
         body: { key, value: checked, updated_at: new Date().toISOString() },
         headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
@@ -147,7 +147,7 @@ export function createSupabaseRepo(client: RestClient): Repo {
     },
 
     async communityStats() {
-      const data = await client.rest("/rpc/community_stats", { method: "POST", body: {} });
+      const data = await client.rest("/rpc/learnings_community_stats", { method: "POST", body: {} });
       return communityStatsSchema.parse(data);
     },
   };

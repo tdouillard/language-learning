@@ -1,0 +1,17 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: body.head, lemma: "Kopf", features: { gender: m }, forms: { pl: "Köpfe" }, audio: auto, examples: [{ text: "Hier ist der Kopf.", concepts: [body.head] }] }
+- { concept: body.face, lemma: "Gesicht", features: { gender: n }, forms: { pl: "Gesichter" }, audio: auto, examples: [{ text: "Hier ist das Gesicht.", concepts: [body.face] }] }
+- { concept: body.eye, lemma: "Auge", features: { gender: n }, forms: { pl: "Augen" }, audio: auto, examples: [{ text: "Hier ist das Auge.", concepts: [body.eye] }] }
+- { concept: body.ear, lemma: "Ohr", features: { gender: n }, forms: { pl: "Ohren" }, audio: auto, examples: [{ text: "Hier ist das Ohr.", concepts: [body.ear] }] }
+- { concept: body.nose, lemma: "Nase", features: { gender: f }, forms: { pl: "Nasen" }, audio: auto, examples: [{ text: "Hier ist die Nase.", concepts: [body.nose] }] }
+- { concept: body.mouth, lemma: "Mund", features: { gender: m }, forms: { pl: "Münder" }, audio: auto, examples: [{ text: "Hier ist der Mund.", concepts: [body.mouth] }] }
+- { concept: body.tooth, lemma: "Zahn", features: { gender: m }, forms: { pl: "Zähne" }, audio: auto, examples: [{ text: "Hier ist der Zahn.", concepts: [body.tooth] }] }
+- { concept: body.hair, lemma: "Haar", features: { gender: n }, forms: { pl: "Haare" }, audio: auto, examples: [{ text: "Hier ist das Haar.", concepts: [body.hair] }] }
+- { concept: body.arm, lemma: "Arm", features: { gender: m }, forms: { pl: "Arme" }, audio: auto, examples: [{ text: "Hier ist der Arm.", concepts: [body.arm] }] }
+- { concept: body.hand, lemma: "Hand", features: { gender: f }, forms: { pl: "Hände" }, audio: auto, examples: [{ text: "Hier ist die Hand.", concepts: [body.hand] }] }
+- { concept: body.finger, lemma: "Finger", features: { gender: m }, forms: { pl: "Finger" }, audio: auto, examples: [{ text: "Hier ist der Finger.", concepts: [body.finger] }] }
+- { concept: body.leg, lemma: "Bein", features: { gender: n }, forms: { pl: "Beine" }, audio: auto, examples: [{ text: "Hier ist das Bein.", concepts: [body.leg] }] }
+- { concept: body.foot, lemma: "Fuß", features: { gender: m }, forms: { pl: "Füße" }, audio: auto, examples: [{ text: "Hier ist der Fuß.", concepts: [body.foot] }] }
+- { concept: body.back, lemma: "Rücken", features: { gender: m }, forms: { pl: "Rücken" }, audio: auto, examples: [{ text: "Hier ist der Rücken.", concepts: [body.back] }] }
+- { concept: body.stomach, lemma: "Bauch", features: { gender: m }, forms: { pl: "Bäuche" }, audio: auto, examples: [{ text: "Hier ist der Bauch.", concepts: [body.stomach] }] }
+- { concept: body.heart, lemma: "Herz", features: { gender: n }, forms: { pl: "Herzen" }, audio: auto, examples: [{ text: "Hier ist das Herz.", concepts: [body.heart] }] }

@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { FluencyBank } from "../../content/generators/fluency-bank";
 import type { FluencyResult, FocusEntry } from "../../learning/fluency";
 import { featureName } from "./summary";
@@ -12,6 +13,8 @@ interface ResultProps {
   onRetrySave: () => void;
   onPractise: () => void;
   onAgain: () => void;
+  /** Extra card shown between the scores and the focus list (e.g. the placement offer). */
+  offer?: ReactNode;
 }
 
 function FocusItem({ entry }: { entry: FocusEntry }) {
@@ -27,7 +30,7 @@ function FocusItem({ entry }: { entry: FocusEntry }) {
 }
 
 /** Score per skill (bar + number), CEFR estimate, and the top weak spots with one button to practise them. */
-export function Result({ bank, result, previous, saveFailed, onRetrySave, onPractise, onAgain }: ResultProps) {
+export function Result({ bank, result, previous, saveFailed, onRetrySave, onPractise, onAgain, offer }: ResultProps) {
   const t = useT();
   const change = previous === null ? null : result.overall - previous;
   const noted = bank.thin.length > 0 || bank.degraded.length > 0;
@@ -65,6 +68,8 @@ export function Result({ bank, result, previous, saveFailed, onRetrySave, onPrac
           </div>
         )}
       </section>
+
+      {offer}
 
       <section className="pb-card pb-card--pad" aria-labelledby="test-focus">
         <h2 className="pb-card__title" id="test-focus">{t("test.focus.title")}</h2>

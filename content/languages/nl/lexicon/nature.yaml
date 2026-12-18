@@ -1,0 +1,15 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: nature.sun, lemma: "zon", features: { gender: common }, forms: { pl: "zonnen" }, audio: auto, examples: [{ text: "Hier is de zon.", concepts: [nature.sun] }] }
+- { concept: nature.moon, lemma: "maan", features: { gender: common }, forms: { pl: "manen" }, audio: auto, examples: [{ text: "Hier is de maan.", concepts: [nature.moon] }] }
+- { concept: nature.star, lemma: "ster", features: { gender: common }, forms: { pl: "sterren" }, audio: auto, examples: [{ text: "Hier is de ster.", concepts: [nature.star] }] }
+- { concept: nature.rain, lemma: "regen", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de regen.", concepts: [nature.rain] }] }
+- { concept: nature.snow, lemma: "sneeuw", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de sneeuw.", concepts: [nature.snow] }] }
+- { concept: nature.wind, lemma: "wind", features: { gender: common }, forms: { pl: "winden" }, audio: auto, examples: [{ text: "Hier is de wind.", concepts: [nature.wind] }] }
+- { concept: nature.cloud, lemma: "wolk", features: { gender: common }, forms: { pl: "wolken" }, audio: auto, examples: [{ text: "Hier is de wolk.", concepts: [nature.cloud] }] }
+- { concept: nature.tree, lemma: "boom", features: { gender: common }, forms: { pl: "bomen" }, audio: auto, examples: [{ text: "Hier is de boom.", concepts: [nature.tree] }] }
+- { concept: nature.flower, lemma: "bloem", features: { gender: common }, forms: { pl: "bloemen" }, audio: auto, examples: [{ text: "Hier is de bloem.", concepts: [nature.flower] }] }
+- { concept: nature.river, lemma: "rivier", features: { gender: common }, forms: { pl: "rivieren" }, audio: auto, examples: [{ text: "Hier is de rivier.", concepts: [nature.river] }] }
+- { concept: nature.sea, lemma: "zee", features: { gender: common }, forms: { pl: "zeeën" }, audio: auto, examples: [{ text: "Hier is de zee.", concepts: [nature.sea] }] }
+- { concept: nature.mountain, lemma: "berg", features: { gender: common }, forms: { pl: "bergen" }, audio: auto, examples: [{ text: "Hier is de berg.", concepts: [nature.mountain] }] }
+- { concept: nature.forest, lemma: "bos", features: { gender: neuter }, forms: { pl: "bossen" }, audio: auto, examples: [{ text: "Hier is het bos.", concepts: [nature.forest] }] }
+- { concept: nature.sky, lemma: "lucht", features: { gender: common }, forms: { pl: "luchten" }, audio: auto, examples: [{ text: "Hier is de lucht.", concepts: [nature.sky] }] }

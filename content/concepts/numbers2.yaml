@@ -1,0 +1,9 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: number.eleven, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.thirteen, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.fifteen, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.twenty, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.thirty, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.fifty, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.hundred, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.thousand, pos: numeral, tags: [number], cefr: A1 }

@@ -1,0 +1,22 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: time.minute, pos: noun, tags: [time, unit], cefr: A1 }
+- { id: time.hour, pos: noun, tags: [time, unit], cefr: A1 }
+- { id: time.day, pos: noun, tags: [time, unit], cefr: A1 }
+- { id: time.week, pos: noun, tags: [time, unit], cefr: A1 }
+- { id: time.month, pos: noun, tags: [time, unit], cefr: A1 }
+- { id: time.year, pos: noun, tags: [time, unit], cefr: A1 }
+- { id: time.morning, pos: noun, tags: [time, daypart], cefr: A1 }
+- { id: time.afternoon, pos: noun, tags: [time, daypart], cefr: A1 }
+- { id: time.evening, pos: noun, tags: [time, daypart], cefr: A1 }
+- { id: time.night, pos: noun, tags: [time, daypart], cefr: A1 }
+- { id: time.monday, pos: noun, tags: [time, weekday], cefr: A1 }
+- { id: time.tuesday, pos: noun, tags: [time, weekday], cefr: A1 }
+- { id: time.wednesday, pos: noun, tags: [time, weekday], cefr: A1 }
+- { id: time.thursday, pos: noun, tags: [time, weekday], cefr: A1 }
+- { id: time.friday, pos: noun, tags: [time, weekday], cefr: A1 }
+- { id: time.saturday, pos: noun, tags: [time, weekday], cefr: A1 }
+- { id: time.sunday, pos: noun, tags: [time, weekday], cefr: A1 }
+- { id: time.spring, pos: noun, tags: [time, season], cefr: A1 }
+- { id: time.summer, pos: noun, tags: [time, season], cefr: A1 }
+- { id: time.autumn, pos: noun, tags: [time, season], cefr: A1 }
+- { id: time.winter, pos: noun, tags: [time, season], cefr: A1 }

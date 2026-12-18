@@ -1,0 +1,49 @@
+/* "How to play" demo: one 3 s run, then it rests on the final frame. Honours the app setting and the OS preference. */
+.intro-demo { margin: 0; display: grid; gap: var(--pb-s2); }
+.intro-demo__stage {
+  position: relative;
+  height: 6rem;
+  border: 2px solid var(--pb-border, currentColor);
+  border-radius: var(--pb-r2, 8px);
+  overflow: hidden;
+  image-rendering: pixelated;
+}
+.intro-demo__slot, .intro-demo__tile {
+  position: absolute;
+  top: 50%;
+  width: 3rem;
+  height: 3rem;
+  margin-top: -1.5rem;
+}
+.intro-demo__slot { right: 18%; border: 3px dashed var(--pb-accent); }
+.intro-demo__tile {
+  left: 12%;
+  background: var(--pb-accent);
+  box-shadow: inset -4px -4px 0 rgb(0 0 0 / 0.25);
+  animation: intro-slide 3s steps(12, end) 1 forwards;
+}
+.intro-demo__check {
+  position: absolute;
+  right: calc(18% + 0.6rem);
+  top: 50%;
+  margin-top: -1rem;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--pb-on-accent, #fff);
+  opacity: 0;
+  animation: intro-check 3s steps(1, end) 1 forwards;
+}
+@keyframes intro-slide {
+  0%, 15% { left: 12%; }
+  75%, 100% { left: calc(82% - 3rem); }
+}
+@keyframes intro-check {
+  0%, 75% { opacity: 0; }
+  100% { opacity: 1; }
+}
+.intro-demo--still .intro-demo__tile { animation: none; left: calc(82% - 3rem); }
+.intro-demo--still .intro-demo__check { animation: none; opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .intro-demo__tile { animation: none; left: calc(82% - 3rem); }
+  .intro-demo__check { animation: none; opacity: 1; }
+}

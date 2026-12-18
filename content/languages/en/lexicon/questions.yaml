@@ -1,0 +1,7 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: question.what, lemma: "what", audio: auto }
+- { concept: question.who, lemma: "who", audio: auto }
+- { concept: question.where, lemma: "where", audio: auto }
+- { concept: question.when, lemma: "when", audio: auto }
+- { concept: question.why, lemma: "why", audio: auto }
+- { concept: question.how, lemma: "how", audio: auto }

@@ -17,6 +17,11 @@
     "stabilityDays": 7,
     "unlockThreshold": 0.8
   },
+  "placement": {
+    "cefrOrder": ["A0", "A1", "A2", "B1", "B2", "C1", "C2"],
+    "difficulty": 5,
+    "reps": 1
+  },
   "recommender": {
     "baseWeight": 0.1,
     "weaknessWeight": 1,

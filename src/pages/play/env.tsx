@@ -15,6 +15,8 @@ export interface PlayEnv {
   /** Per-skill weakness 0..1, e.g. from fluency tests and recent accuracy. */
   weakness?: Record<string, number>;
   reducedMotion?: boolean;
+  /** Signed-in user id: keys per-user UI memory such as which game intros were seen. */
+  userKey?: string;
 }
 
 export const DEFAULT_PREFS: GamePrefs = { mode: "recommended", preferredMechanics: [], preferredSkills: [], disabledThemes: [], disabledGames: [] };

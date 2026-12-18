@@ -1,0 +1,5 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: time.today, lemma: "today", audio: auto }
+- { concept: time.tomorrow, lemma: "tomorrow", audio: auto }
+- { concept: time.yesterday, lemma: "yesterday", audio: auto }
+- { concept: time.now, lemma: "now", audio: auto }

@@ -1,0 +1,9 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: adj.independent, pos: adjective, tags: [adj, character], cefr: B1 }
+- { id: adj.responsible, pos: adjective, tags: [adj, character], cefr: B1 }
+- { id: adj.necessary, pos: adjective, tags: [adj, quality], cefr: B1 }
+- { id: adj.successful, pos: adjective, tags: [adj, quality], cefr: B1 }
+- { id: adj.flexible, pos: adjective, tags: [adj, character], cefr: B1 }
+- { id: adj.modern, pos: adjective, tags: [adj, quality], cefr: B1 }
+- { id: adj.typical, pos: adjective, tags: [adj, quality], cefr: B1 }
+- { id: adj.popular, pos: adjective, tags: [adj, quality], cefr: B1 }

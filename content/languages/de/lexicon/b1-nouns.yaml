@@ -1,0 +1,24 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: idea.experience, lemma: "Erfahrung", features: { gender: f }, forms: { pl: "Erfahrungen" }, audio: auto, examples: [{ text: "Hier ist die Erfahrung.", concepts: [idea.experience] }] }
+- { concept: idea.opinion, lemma: "Meinung", features: { gender: f }, forms: { pl: "Meinungen" }, audio: auto, examples: [{ text: "Hier ist die Meinung.", concepts: [idea.opinion] }] }
+- { concept: idea.decision, lemma: "Entscheidung", features: { gender: f }, forms: { pl: "Entscheidungen" }, audio: auto, examples: [{ text: "Hier ist die Entscheidung.", concepts: [idea.decision] }] }
+- { concept: idea.environment, lemma: "Umwelt", features: { gender: f }, audio: auto, examples: [{ text: "Hier ist die Umwelt.", concepts: [idea.environment] }] }
+- { concept: idea.society, lemma: "Gesellschaft", features: { gender: f }, forms: { pl: "Gesellschaften" }, audio: auto, examples: [{ text: "Hier ist die Gesellschaft.", concepts: [idea.society] }] }
+- { concept: idea.government, lemma: "Regierung", features: { gender: f }, forms: { pl: "Regierungen" }, audio: auto, examples: [{ text: "Hier ist die Regierung.", concepts: [idea.government] }] }
+- { concept: idea.education, lemma: "Bildung", features: { gender: f }, audio: auto, examples: [{ text: "Hier ist die Bildung.", concepts: [idea.education] }] }
+- { concept: idea.knowledge, lemma: "Wissen", features: { gender: n }, audio: auto, examples: [{ text: "Hier ist das Wissen.", concepts: [idea.knowledge] }] }
+- { concept: idea.relationship, lemma: "Beziehung", features: { gender: f }, forms: { pl: "Beziehungen" }, audio: auto, examples: [{ text: "Hier ist die Beziehung.", concepts: [idea.relationship] }] }
+- { concept: idea.advantage, lemma: "Vorteil", features: { gender: m }, forms: { pl: "Vorteile" }, audio: auto, examples: [{ text: "Hier ist der Vorteil.", concepts: [idea.advantage] }] }
+- { concept: idea.disadvantage, lemma: "Nachteil", features: { gender: m }, forms: { pl: "Nachteile" }, audio: auto, examples: [{ text: "Hier ist der Nachteil.", concepts: [idea.disadvantage] }] }
+- { concept: idea.solution, lemma: "Lösung", features: { gender: f }, forms: { pl: "Lösungen" }, audio: auto, examples: [{ text: "Hier ist die Lösung.", concepts: [idea.solution] }] }
+- { concept: idea.opportunity, lemma: "Chance", features: { gender: f }, forms: { pl: "Chancen" }, audio: auto, examples: [{ text: "Hier ist die Chance.", concepts: [idea.opportunity] }] }
+- { concept: idea.development, lemma: "Entwicklung", features: { gender: f }, forms: { pl: "Entwicklungen" }, audio: auto, examples: [{ text: "Hier ist die Entwicklung.", concepts: [idea.development] }] }
+- { concept: idea.economy, lemma: "Wirtschaft", features: { gender: f }, audio: auto, examples: [{ text: "Hier ist die Wirtschaft.", concepts: [idea.economy] }] }
+- { concept: idea.research, lemma: "Forschung", features: { gender: f }, audio: auto, examples: [{ text: "Hier ist die Forschung.", concepts: [idea.research] }] }
+- { concept: idea.culture, lemma: "Kultur", features: { gender: f }, forms: { pl: "Kulturen" }, audio: auto, examples: [{ text: "Hier ist die Kultur.", concepts: [idea.culture] }] }
+- { concept: idea.tradition, lemma: "Tradition", features: { gender: f }, forms: { pl: "Traditionen" }, audio: auto, examples: [{ text: "Hier ist die Tradition.", concepts: [idea.tradition] }] }
+- { concept: idea.risk, lemma: "Risiko", features: { gender: n }, forms: { pl: "Risiken" }, audio: auto, examples: [{ text: "Hier ist das Risiko.", concepts: [idea.risk] }] }
+- { concept: idea.goal, lemma: "Ziel", features: { gender: n }, forms: { pl: "Ziele" }, audio: auto, examples: [{ text: "Hier ist das Ziel.", concepts: [idea.goal] }] }
+- { concept: idea.habit, lemma: "Gewohnheit", features: { gender: f }, forms: { pl: "Gewohnheiten" }, audio: auto, examples: [{ text: "Hier ist die Gewohnheit.", concepts: [idea.habit] }] }
+- { concept: idea.plan, lemma: "Plan", features: { gender: m }, forms: { pl: "Pläne" }, audio: auto, examples: [{ text: "Hier ist der Plan.", concepts: [idea.plan] }] }
+- { concept: idea.result, lemma: "Ergebnis", features: { gender: n }, forms: { pl: "Ergebnisse" }, audio: auto, examples: [{ text: "Hier ist das Ergebnis.", concepts: [idea.result] }] }

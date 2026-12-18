@@ -1,0 +1,10 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: transport.car, lemma: "auto", features: { gender: common }, forms: { pl: "auto's" }, audio: auto, examples: [{ text: "Hier is de auto.", concepts: [transport.car] }] }
+- { concept: transport.bus, lemma: "bus", features: { gender: common }, forms: { pl: "bussen" }, audio: auto, examples: [{ text: "Hier is de bus.", concepts: [transport.bus] }] }
+- { concept: transport.train, lemma: "trein", features: { gender: common }, forms: { pl: "treinen" }, audio: auto, examples: [{ text: "Hier is de trein.", concepts: [transport.train] }] }
+- { concept: transport.bicycle, lemma: "fiets", features: { gender: common }, forms: { pl: "fietsen" }, audio: auto, examples: [{ text: "Hier is de fiets.", concepts: [transport.bicycle] }] }
+- { concept: transport.tram, lemma: "tram", features: { gender: common }, forms: { pl: "trams" }, audio: auto, examples: [{ text: "Hier is de tram.", concepts: [transport.tram] }] }
+- { concept: transport.plane, lemma: "vliegtuig", features: { gender: neuter }, forms: { pl: "vliegtuigen" }, audio: auto, examples: [{ text: "Hier is het vliegtuig.", concepts: [transport.plane] }] }
+- { concept: transport.ship, lemma: "schip", features: { gender: neuter }, forms: { pl: "schepen" }, audio: auto, examples: [{ text: "Hier is het schip.", concepts: [transport.ship] }] }
+- { concept: transport.ticket, lemma: "kaartje", features: { gender: neuter }, forms: { pl: "kaartjes" }, audio: auto, examples: [{ text: "Hier is het kaartje.", concepts: [transport.ticket] }] }
+- { concept: transport.taxi, lemma: "taxi", features: { gender: common }, forms: { pl: "taxi's" }, audio: auto, examples: [{ text: "Hier is de taxi.", concepts: [transport.taxi] }] }

@@ -1,0 +1,14 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: little.and, lemma: "en", audio: auto }
+- { concept: little.but, lemma: "maar", audio: auto }
+- { concept: little.or, lemma: "of", audio: auto }
+- { concept: little.very, lemma: "heel", audio: auto }
+- { concept: little.also, lemma: "ook", audio: auto }
+- { concept: little.not, lemma: "niet", audio: auto }
+- { concept: little.here, lemma: "hier", audio: auto }
+- { concept: little.there, lemma: "daar", audio: auto }
+- { concept: little.with, lemma: "met", audio: auto }
+- { concept: little.without, lemma: "zonder", audio: auto }
+- { concept: little.in, lemma: "in", audio: auto }
+- { concept: little.on, lemma: "op", audio: auto }
+- { concept: little.under, lemma: "onder", audio: auto }

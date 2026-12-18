@@ -1,0 +1,10 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: transport.car, lemma: "Auto", features: { gender: n }, forms: { pl: "Autos" }, audio: auto, examples: [{ text: "Hier ist das Auto.", concepts: [transport.car] }] }
+- { concept: transport.bus, lemma: "Bus", features: { gender: m }, forms: { pl: "Busse" }, audio: auto, examples: [{ text: "Hier ist der Bus.", concepts: [transport.bus] }] }
+- { concept: transport.train, lemma: "Zug", features: { gender: m }, forms: { pl: "Züge" }, audio: auto, examples: [{ text: "Hier ist der Zug.", concepts: [transport.train] }] }
+- { concept: transport.bicycle, lemma: "Fahrrad", features: { gender: n }, forms: { pl: "Fahrräder" }, audio: auto, examples: [{ text: "Hier ist das Fahrrad.", concepts: [transport.bicycle] }] }
+- { concept: transport.tram, lemma: "Straßenbahn", features: { gender: f }, forms: { pl: "Straßenbahnen" }, audio: auto, examples: [{ text: "Hier ist die Straßenbahn.", concepts: [transport.tram] }] }
+- { concept: transport.plane, lemma: "Flugzeug", features: { gender: n }, forms: { pl: "Flugzeuge" }, audio: auto, examples: [{ text: "Hier ist das Flugzeug.", concepts: [transport.plane] }] }
+- { concept: transport.ship, lemma: "Schiff", features: { gender: n }, forms: { pl: "Schiffe" }, audio: auto, examples: [{ text: "Hier ist das Schiff.", concepts: [transport.ship] }] }
+- { concept: transport.ticket, lemma: "Fahrkarte", features: { gender: f }, forms: { pl: "Fahrkarten" }, audio: auto, examples: [{ text: "Hier ist die Fahrkarte.", concepts: [transport.ticket] }] }
+- { concept: transport.taxi, lemma: "Taxi", features: { gender: n }, forms: { pl: "Taxis" }, audio: auto, examples: [{ text: "Hier ist das Taxi.", concepts: [transport.taxi] }] }

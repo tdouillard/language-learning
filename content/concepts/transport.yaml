@@ -1,0 +1,10 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: transport.car, pos: noun, tags: [transport], cefr: A1 }
+- { id: transport.bus, pos: noun, tags: [transport], cefr: A1 }
+- { id: transport.train, pos: noun, tags: [transport], cefr: A1 }
+- { id: transport.bicycle, pos: noun, tags: [transport], cefr: A1 }
+- { id: transport.tram, pos: noun, tags: [transport], cefr: A1 }
+- { id: transport.plane, pos: noun, tags: [transport], cefr: A1 }
+- { id: transport.ship, pos: noun, tags: [transport], cefr: A1 }
+- { id: transport.ticket, pos: noun, tags: [transport], cefr: A1 }
+- { id: transport.taxi, pos: noun, tags: [transport], cefr: A1 }

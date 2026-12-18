@@ -1,0 +1,15 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: nature.sun, pos: noun, tags: [nature, weather], cefr: A1 }
+- { id: nature.moon, pos: noun, tags: [nature, sky], cefr: A1 }
+- { id: nature.star, pos: noun, tags: [nature, sky], cefr: A1 }
+- { id: nature.rain, pos: noun, tags: [nature, weather], cefr: A1 }
+- { id: nature.snow, pos: noun, tags: [nature, weather], cefr: A1 }
+- { id: nature.wind, pos: noun, tags: [nature, weather], cefr: A1 }
+- { id: nature.cloud, pos: noun, tags: [nature, weather, sky], cefr: A1 }
+- { id: nature.tree, pos: noun, tags: [nature, plant], cefr: A1 }
+- { id: nature.flower, pos: noun, tags: [nature, plant], cefr: A1 }
+- { id: nature.river, pos: noun, tags: [nature, landscape], cefr: A1 }
+- { id: nature.sea, pos: noun, tags: [nature, landscape], cefr: A1 }
+- { id: nature.mountain, pos: noun, tags: [nature, landscape], cefr: A1 }
+- { id: nature.forest, pos: noun, tags: [nature, landscape], cefr: A1 }
+- { id: nature.sky, pos: noun, tags: [nature, sky], cefr: A1 }

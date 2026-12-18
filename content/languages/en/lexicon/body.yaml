@@ -1,0 +1,17 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: body.head, lemma: "head", features: { countable: true }, forms: { pl: "heads" }, audio: auto, examples: [{ text: "Here is the head.", concepts: [body.head] }] }
+- { concept: body.face, lemma: "face", features: { countable: true }, forms: { pl: "faces" }, audio: auto, examples: [{ text: "Here is the face.", concepts: [body.face] }] }
+- { concept: body.eye, lemma: "eye", features: { countable: true }, forms: { pl: "eyes" }, audio: auto, examples: [{ text: "Here is the eye.", concepts: [body.eye] }] }
+- { concept: body.ear, lemma: "ear", features: { countable: true }, forms: { pl: "ears" }, audio: auto, examples: [{ text: "Here is the ear.", concepts: [body.ear] }] }
+- { concept: body.nose, lemma: "nose", features: { countable: true }, forms: { pl: "noses" }, audio: auto, examples: [{ text: "Here is the nose.", concepts: [body.nose] }] }
+- { concept: body.mouth, lemma: "mouth", features: { countable: true }, forms: { pl: "mouths" }, audio: auto, examples: [{ text: "Here is the mouth.", concepts: [body.mouth] }] }
+- { concept: body.tooth, lemma: "tooth", features: { countable: true }, forms: { pl: "teeth" }, audio: auto, examples: [{ text: "Here is the tooth.", concepts: [body.tooth] }] }
+- { concept: body.hair, lemma: "hair", features: { countable: false }, audio: auto, examples: [{ text: "Here is the hair.", concepts: [body.hair] }] }
+- { concept: body.arm, lemma: "arm", features: { countable: true }, forms: { pl: "arms" }, audio: auto, examples: [{ text: "Here is the arm.", concepts: [body.arm] }] }
+- { concept: body.hand, lemma: "hand", features: { countable: true }, forms: { pl: "hands" }, audio: auto, examples: [{ text: "Here is the hand.", concepts: [body.hand] }] }
+- { concept: body.finger, lemma: "finger", features: { countable: true }, forms: { pl: "fingers" }, audio: auto, examples: [{ text: "Here is the finger.", concepts: [body.finger] }] }
+- { concept: body.leg, lemma: "leg", features: { countable: true }, forms: { pl: "legs" }, audio: auto, examples: [{ text: "Here is the leg.", concepts: [body.leg] }] }
+- { concept: body.foot, lemma: "foot", features: { countable: true }, forms: { pl: "feet" }, audio: auto, examples: [{ text: "Here is the foot.", concepts: [body.foot] }] }
+- { concept: body.back, lemma: "back", features: { countable: true }, forms: { pl: "backs" }, audio: auto, examples: [{ text: "Here is the back.", concepts: [body.back] }] }
+- { concept: body.stomach, lemma: "stomach", features: { countable: true }, forms: { pl: "stomaches" }, audio: auto, examples: [{ text: "Here is the stomach.", concepts: [body.stomach] }] }
+- { concept: body.heart, lemma: "heart", features: { countable: true }, forms: { pl: "hearts" }, audio: auto, examples: [{ text: "Here is the heart.", concepts: [body.heart] }] }

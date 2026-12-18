@@ -5,16 +5,48 @@
   "empty": "No game is available for this course right now. Check your game settings.",
   "pause": "Pause",
   "resume": "Resume",
-  "path": { "title": "Your path" },
-  "status": { "done": "Done", "current": "Up next", "locked": "Locked", "open": "Open" },
+  "path": {
+    "title": "Your path"
+  },
+  "status": {
+    "done": "Done",
+    "current": "Up next",
+    "locked": "Locked",
+    "open": "Open"
+  },
   "mastery": "{pct}% mastered",
-  "free": { "title": "Free play", "empty": "No games are enabled for this course." },
-  "theme": { "video-games": "Video games", "comics": "Comics", "thriller": "Thriller", "kitchen": "Kitchen" },
-  "intro": { "step": "Game {n} of {total}", "go": "Let's go" },
-  "result": { "score": "Score", "correct": "Correct", "next": "Next game", "finish": "See summary" },
+  "free": {
+    "title": "Free play",
+    "empty": "No games are enabled for this course."
+  },
+  "theme": {
+    "video-games": "Video games",
+    "comics": "Comics",
+    "thriller": "Thriller",
+    "kitchen": "Kitchen"
+  },
+  "intro": {
+    "step": "Game {n} of {total}",
+    "go": "Let's go",
+    "demo": "Demo: a word tile slides into the right slot and a check mark appears."
+  },
+  "result": {
+    "score": "Score",
+    "correct": "Correct",
+    "next": "Next game",
+    "finish": "See summary"
+  },
   "summary": {
-    "title": "Session complete", "xp": "XP", "newWords": "New words", "accuracy": "Accuracy",
-    "again": "Play again", "home": "Back to path",
+    "title": "Session complete",
+    "xp": "XP",
+    "newWords": "New words",
+    "accuracy": "Accuracy",
+    "again": "Play again",
+    "home": "Back to path",
     "saveFailed": "Your progress could not be saved. It will be retried next time."
+  },
+  "announce": {
+    "result": "{title}: score {score}, {right} of {total} correct.",
+    "summary": "Session complete. {xp} XP, {newWords} new words, {accuracy}% accuracy."
   }
 }

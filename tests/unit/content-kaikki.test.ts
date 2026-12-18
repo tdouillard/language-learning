@@ -14,7 +14,7 @@ const DE = { features: { gender: { values: ["m", "f", "n"], appliesTo: ["noun"] 
 const JSONL = [
   { word: "Hund", pos: "noun", lang_code: "de", tags: ["masculine"], senses: [{ glosses: ["dog (animal)"] }], forms: [{ form: "Hunde", tags: ["plural"] }] },
   { word: "Katze", pos: "noun", lang_code: "de", senses: [{ glosses: ["cat"], tags: ["feminine"] }], forms: [{ form: "Katzen", tags: ["plural"] }] },
-  { word: "laufen", pos: "verb", lang_code: "de", senses: [{ glosses: ["to run"] }] },
+  { word: "laufen", pos: "verb", lang_code: "de", senses: [{ glosses: ["to stroll"] }] },
   { word: "Hund", pos: "verb", lang_code: "de", senses: [{ glosses: ["to hound"] }] },
   { word: "und", pos: "conj", lang_code: "de", senses: [{ glosses: ["and"] }] },
   { word: "Haus", pos: "noun", lang_code: "en", senses: [{ glosses: ["house"] }] },
@@ -34,7 +34,7 @@ describe("kaikki helpers", () => {
     expect(cefrForRank(99999)).toBe("C2");
   });
   it("makes short English concept slugs and skips long glosses", () => {
-    expect(glossSlug({ senses: [{ glosses: ["to run"] }] })).toBe("run");
+    expect(glossSlug({ senses: [{ glosses: ["to stroll"] }] })).toBe("stroll");
     expect(glossSlug({ senses: [{ glosses: ["dog (animal)"] }] })).toBe("dog");
     expect(glossSlug({ senses: [{ glosses: ["inflection of x"] }, { glosses: ["a b c d e"] }] })).toBeNull();
   });
@@ -43,9 +43,9 @@ describe("kaikki helpers", () => {
     expect(r.lexemes.map((l) => [l.concept, l.lemma, l.features.gender, l.forms.pl])).toEqual([
       ["noun.dog", "Hund", "m", "Hunde"],
       ["noun.cat", "Katze", "f", "Katzen"],
-      ["verb.run", "laufen", undefined, undefined],
+      ["verb.stroll", "laufen", undefined, undefined],
     ]);
-    expect(r.concepts.map((c) => c.id)).toEqual(["noun.dog", "verb.run"]);
+    expect(r.concepts.map((c) => c.id)).toEqual(["noun.dog", "verb.stroll"]);
     expect(r.skipped).toBe(3);
   });
 });

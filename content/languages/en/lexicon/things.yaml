@@ -1,0 +1,16 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: thing.book, lemma: "book", features: { countable: true }, forms: { pl: "books" }, audio: auto, examples: [{ text: "Here is the book.", concepts: [thing.book] }] }
+- { concept: thing.pen, lemma: "pen", features: { countable: true }, forms: { pl: "pens" }, audio: auto, examples: [{ text: "Here is the pen.", concepts: [thing.pen] }] }
+- { concept: thing.pencil, lemma: "pencil", features: { countable: true }, forms: { pl: "pencils" }, audio: auto, examples: [{ text: "Here is the pencil.", concepts: [thing.pencil] }] }
+- { concept: thing.paper, lemma: "paper", features: { countable: false }, audio: auto, examples: [{ text: "Here is the paper.", concepts: [thing.paper] }] }
+- { concept: thing.computer, lemma: "computer", features: { countable: true }, forms: { pl: "computers" }, audio: auto, examples: [{ text: "Here is the computer.", concepts: [thing.computer] }] }
+- { concept: thing.phone, lemma: "phone", features: { countable: true }, forms: { pl: "phones" }, audio: auto, examples: [{ text: "Here is the phone.", concepts: [thing.phone] }] }
+- { concept: thing.television, lemma: "television", features: { countable: true }, forms: { pl: "televisions" }, audio: auto, examples: [{ text: "Here is the television.", concepts: [thing.television] }] }
+- { concept: thing.clock, lemma: "clock", features: { countable: true }, forms: { pl: "clocks" }, audio: auto, examples: [{ text: "Here is the clock.", concepts: [thing.clock] }] }
+- { concept: thing.photo, lemma: "photo", features: { countable: true }, forms: { pl: "photos" }, audio: auto, examples: [{ text: "Here is the photo.", concepts: [thing.photo] }] }
+- { concept: thing.music, lemma: "music", features: { countable: false }, audio: auto, examples: [{ text: "Here is the music.", concepts: [thing.music] }] }
+- { concept: thing.game, lemma: "game", features: { countable: true }, forms: { pl: "games" }, audio: auto, examples: [{ text: "Here is the game.", concepts: [thing.game] }] }
+- { concept: thing.ball, lemma: "ball", features: { countable: true }, forms: { pl: "balls" }, audio: auto, examples: [{ text: "Here is the ball.", concepts: [thing.ball] }] }
+- { concept: thing.name, lemma: "name", features: { countable: true }, forms: { pl: "names" }, audio: auto, examples: [{ text: "Here is the name.", concepts: [thing.name] }] }
+- { concept: thing.money, lemma: "money", features: { countable: false }, audio: auto, examples: [{ text: "Here is the money.", concepts: [thing.money] }] }
+- { concept: thing.present, lemma: "present", features: { countable: true }, forms: { pl: "presents" }, audio: auto, examples: [{ text: "Here is the present.", concepts: [thing.present] }] }

@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
 import { goTo, navButton, openDemo } from "./helpers";
 
 test.describe("navigation", () => {
@@ -84,5 +85,51 @@ test.describe("translator", () => {
     await expect(page.getByRole("heading", { name: "Translator" })).toBeVisible();
     await expect(page.getByLabel("Text to translate")).toBeVisible();
     await expect(page.getByRole("button", { name: "Translate" })).toBeVisible();
+  });
+});
+
+test.describe("accessibility", () => {
+  const PAGES: [string, RegExp][] = [["play", /play/i], ["progress", /progress/i], ["settings", /settings/i], ["test", /^test$/i], ["translator", /translator/i]];
+
+  for (const [name, label] of PAGES) {
+    test(`${name}: no axe violations (serious or critical)`, async ({ page }) => {
+      await openDemo(page);
+      if (name !== "play") await goTo(page, label);
+      await expect(page.locator("main h1")).toBeVisible();
+      const { violations } = await new AxeBuilder({ page }).include("main").analyze();
+      const bad = violations.filter((v) => v.impact === "serious" || v.impact === "critical");
+      expect(bad.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(" | ")}`)).toEqual([]);
+    });
+
+    test(`${name}: keyboard reaches the page content`, async ({ page }) => {
+      await openDemo(page);
+      if (name !== "play") await goTo(page, label);
+      await expect(page.locator("main h1")).toBeVisible();
+      const MAX_TABS = 40;
+      let inMain = false;
+      for (let i = 0; i < MAX_TABS && !inMain; i++) {
+        await page.keyboard.press("Tab");
+        inMain = await page.evaluate(() => !!document.activeElement?.closest("main") && document.activeElement !== document.querySelector("main"));
+      }
+      expect(inMain).toBe(true);
+    });
+  }
+
+  test("keyboard focus is visible and the skip link jumps to the content", async ({ page }) => {
+    await openDemo(page);
+    await page.keyboard.press("Tab");
+    const skip = page.getByRole("link", { name: "Skip to content" });
+    await expect(skip).toBeFocused();
+    expect(await skip.evaluate((el) => getComputedStyle(el).outlineStyle)).toBe("solid");
+    await page.keyboard.press("Enter");
+    await expect(page.locator("main")).toBeFocused();
+  });
+
+  test("buttons in the page content are at least 44 px tall", async ({ page }) => {
+    await openDemo(page);
+    const MIN = 44;
+    for (const button of await page.locator("main button:visible").all()) {
+      expect((await button.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(MIN);
+    }
   });
 });

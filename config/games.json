@@ -227,7 +227,7 @@
         60,
         120
       ],
-      "minItems": 5,
+      "minItems": 8,
       "maxItems": 30,
       "requires": [],
       "titleKey": "games.speech-bubble.title"
@@ -369,7 +369,7 @@
         60,
         120
       ],
-      "minItems": 6,
+      "minItems": 8,
       "maxItems": 30,
       "requires": [
         {
@@ -483,7 +483,7 @@
         90,
         150
       ],
-      "minItems": 3,
+      "minItems": 6,
       "maxItems": 20,
       "requires": [],
       "titleKey": "games.word-kitchen.title"

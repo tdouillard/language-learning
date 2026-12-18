@@ -20,6 +20,7 @@ export function Shell({ role, lang }: { role: string; lang: UiLang }) {
 
   return (
     <div className="pb-app">
+      <a className="skip-link" href="#main">{t("nav.skip", lang)}</a>
       <header className="pb-top">
         <div className="shell-top">
           <span className="shell-brand">{t("app.name", lang)}</span>
@@ -42,7 +43,7 @@ export function Shell({ role, lang }: { role: string; lang: UiLang }) {
           </button>
         ))}
       </nav>
-      <main className="pb-main">
+      <main className="pb-main" id="main" tabIndex={-1}>
         <div className="pb-view">
           <Outlet context={{ lang, role }} />
         </div>

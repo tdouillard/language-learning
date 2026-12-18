@@ -1,0 +1,9 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: number.eleven, lemma: "elf", audio: auto }
+- { concept: number.thirteen, lemma: "dreizehn", audio: auto }
+- { concept: number.fifteen, lemma: "fünfzehn", audio: auto }
+- { concept: number.twenty, lemma: "zwanzig", audio: auto }
+- { concept: number.thirty, lemma: "dreißig", audio: auto }
+- { concept: number.fifty, lemma: "fünfzig", audio: auto }
+- { concept: number.hundred, lemma: "hundert", audio: auto }
+- { concept: number.thousand, lemma: "tausend", audio: auto }

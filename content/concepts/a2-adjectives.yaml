@@ -1,0 +1,11 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: adj.busy, pos: adjective, tags: [adj, state], cefr: A2 }
+- { id: adj.free, pos: adjective, tags: [adj, state], cefr: A2 }
+- { id: adj.ready, pos: adjective, tags: [adj, state], cefr: A2 }
+- { id: adj.friendly, pos: adjective, tags: [adj, character], cefr: A2 }
+- { id: adj.interesting, pos: adjective, tags: [adj, quality], cefr: A2 }
+- { id: adj.boring, pos: adjective, tags: [adj, quality], cefr: A2 }
+- { id: adj.dangerous, pos: adjective, tags: [adj, quality], cefr: A2 }
+- { id: adj.important, pos: adjective, tags: [adj, quality], cefr: A2 }
+- { id: adj.possible, pos: adjective, tags: [adj, quality], cefr: A2 }
+- { id: adj.different, pos: adjective, tags: [adj, quality], cefr: A2 }

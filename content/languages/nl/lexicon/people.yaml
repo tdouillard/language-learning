@@ -1,0 +1,9 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: person.man, lemma: "man", features: { gender: common }, forms: { pl: "mannen" }, audio: auto, examples: [{ text: "Hier is de man.", concepts: [person.man] }] }
+- { concept: person.woman, lemma: "vrouw", features: { gender: common }, forms: { pl: "vrouwen" }, audio: auto, examples: [{ text: "Hier is de vrouw.", concepts: [person.woman] }] }
+- { concept: person.boy, lemma: "jongen", features: { gender: common }, forms: { pl: "jongens" }, audio: auto, examples: [{ text: "Hier is de jongen.", concepts: [person.boy] }] }
+- { concept: person.girl, lemma: "meisje", features: { gender: neuter }, forms: { pl: "meisjes" }, audio: auto, examples: [{ text: "Hier is het meisje.", concepts: [person.girl] }] }
+- { concept: person.teacher, lemma: "leraar", features: { gender: common }, forms: { pl: "leraren" }, audio: auto, examples: [{ text: "Hier is de leraar.", concepts: [person.teacher] }] }
+- { concept: person.doctor, lemma: "dokter", features: { gender: common }, forms: { pl: "dokters" }, audio: auto, examples: [{ text: "Hier is de dokter.", concepts: [person.doctor] }] }
+- { concept: person.student, lemma: "student", features: { gender: common }, forms: { pl: "studenten" }, audio: auto, examples: [{ text: "Hier is de student.", concepts: [person.student] }] }
+- { concept: person.person, lemma: "persoon", features: { gender: common }, forms: { pl: "personen" }, audio: auto, examples: [{ text: "Hier is de persoon.", concepts: [person.person] }] }

@@ -1,0 +1,22 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: time.minute, lemma: "minute", features: { countable: true }, forms: { pl: "minutes" }, audio: auto, examples: [{ text: "Here is the minute.", concepts: [time.minute] }] }
+- { concept: time.hour, lemma: "hour", features: { countable: true }, forms: { pl: "hours" }, audio: auto, examples: [{ text: "Here is the hour.", concepts: [time.hour] }] }
+- { concept: time.day, lemma: "day", features: { countable: true }, forms: { pl: "days" }, audio: auto, examples: [{ text: "Here is the day.", concepts: [time.day] }] }
+- { concept: time.week, lemma: "week", features: { countable: true }, forms: { pl: "weeks" }, audio: auto, examples: [{ text: "Here is the week.", concepts: [time.week] }] }
+- { concept: time.month, lemma: "month", features: { countable: true }, forms: { pl: "months" }, audio: auto, examples: [{ text: "Here is the month.", concepts: [time.month] }] }
+- { concept: time.year, lemma: "year", features: { countable: true }, forms: { pl: "years" }, audio: auto, examples: [{ text: "Here is the year.", concepts: [time.year] }] }
+- { concept: time.morning, lemma: "morning", features: { countable: true }, forms: { pl: "mornings" }, audio: auto, examples: [{ text: "Here is the morning.", concepts: [time.morning] }] }
+- { concept: time.afternoon, lemma: "afternoon", features: { countable: true }, forms: { pl: "afternoons" }, audio: auto, examples: [{ text: "Here is the afternoon.", concepts: [time.afternoon] }] }
+- { concept: time.evening, lemma: "evening", features: { countable: true }, forms: { pl: "evenings" }, audio: auto, examples: [{ text: "Here is the evening.", concepts: [time.evening] }] }
+- { concept: time.night, lemma: "night", features: { countable: true }, forms: { pl: "nights" }, audio: auto, examples: [{ text: "Here is the night.", concepts: [time.night] }] }
+- { concept: time.monday, lemma: "Monday", features: { countable: true }, forms: { pl: "Mondays" }, audio: auto, examples: [{ text: "Today is Monday.", concepts: [time.monday] }] }
+- { concept: time.tuesday, lemma: "Tuesday", features: { countable: true }, forms: { pl: "Tuesdays" }, audio: auto, examples: [{ text: "Today is Tuesday.", concepts: [time.tuesday] }] }
+- { concept: time.wednesday, lemma: "Wednesday", features: { countable: true }, forms: { pl: "Wednesdays" }, audio: auto, examples: [{ text: "Today is Wednesday.", concepts: [time.wednesday] }] }
+- { concept: time.thursday, lemma: "Thursday", features: { countable: true }, forms: { pl: "Thursdays" }, audio: auto, examples: [{ text: "Today is Thursday.", concepts: [time.thursday] }] }
+- { concept: time.friday, lemma: "Friday", features: { countable: true }, forms: { pl: "Fridays" }, audio: auto, examples: [{ text: "Today is Friday.", concepts: [time.friday] }] }
+- { concept: time.saturday, lemma: "Saturday", features: { countable: true }, forms: { pl: "Saturdays" }, audio: auto, examples: [{ text: "Today is Saturday.", concepts: [time.saturday] }] }
+- { concept: time.sunday, lemma: "Sunday", features: { countable: true }, forms: { pl: "Sundays" }, audio: auto, examples: [{ text: "Today is Sunday.", concepts: [time.sunday] }] }
+- { concept: time.spring, lemma: "spring", features: { countable: true }, forms: { pl: "springs" }, audio: auto, examples: [{ text: "Here is the spring.", concepts: [time.spring] }] }
+- { concept: time.summer, lemma: "summer", features: { countable: true }, forms: { pl: "summers" }, audio: auto, examples: [{ text: "Here is the summer.", concepts: [time.summer] }] }
+- { concept: time.autumn, lemma: "autumn", features: { countable: true }, forms: { pl: "autumns" }, audio: auto, examples: [{ text: "Here is the autumn.", concepts: [time.autumn] }] }
+- { concept: time.winter, lemma: "winter", features: { countable: true }, forms: { pl: "winters" }, audio: auto, examples: [{ text: "Here is the winter.", concepts: [time.winter] }] }

@@ -1,0 +1,12 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: verb.recommend, lemma: "recommend", features: { irregular: false }, forms: { sg.1: "recommend", sg.2: "recommend", sg.3: "recommends", pl.1: "recommend", pl.2: "recommend", pl.3: "recommend" }, audio: auto }
+- { concept: verb.decide, lemma: "decide", features: { irregular: false }, forms: { sg.1: "decide", sg.2: "decide", sg.3: "decides", pl.1: "decide", pl.2: "decide", pl.3: "decide" }, audio: auto }
+- { concept: verb.improve, lemma: "improve", features: { irregular: false }, forms: { sg.1: "improve", sg.2: "improve", sg.3: "improves", pl.1: "improve", pl.2: "improve", pl.3: "improve" }, audio: auto }
+- { concept: verb.develop, lemma: "develop", features: { irregular: false }, forms: { sg.1: "develop", sg.2: "develop", sg.3: "develops", pl.1: "develop", pl.2: "develop", pl.3: "develop" }, audio: auto }
+- { concept: verb.discuss, lemma: "discuss", features: { irregular: false }, forms: { sg.1: "discuss", sg.2: "discuss", sg.3: "discusses", pl.1: "discuss", pl.2: "discuss", pl.3: "discuss" }, audio: auto }
+- { concept: verb.avoid, lemma: "avoid", features: { irregular: false }, forms: { sg.1: "avoid", sg.2: "avoid", sg.3: "avoids", pl.1: "avoid", pl.2: "avoid", pl.3: "avoid" }, audio: auto }
+- { concept: verb.expect, lemma: "expect", features: { irregular: false }, forms: { sg.1: "expect", sg.2: "expect", sg.3: "expects", pl.1: "expect", pl.2: "expect", pl.3: "expect" }, audio: auto }
+- { concept: verb.support, lemma: "support", features: { irregular: false }, forms: { sg.1: "support", sg.2: "support", sg.3: "supports", pl.1: "support", pl.2: "support", pl.3: "support" }, audio: auto }
+- { concept: verb.compare, lemma: "compare", features: { irregular: false }, forms: { sg.1: "compare", sg.2: "compare", sg.3: "compares", pl.1: "compare", pl.2: "compare", pl.3: "compare" }, audio: auto }
+- { concept: verb.organise, lemma: "organise", features: { irregular: false }, forms: { sg.1: "organise", sg.2: "organise", sg.3: "organises", pl.1: "organise", pl.2: "organise", pl.3: "organise" }, audio: auto }
+- { concept: verb.achieve, lemma: "achieve", features: { irregular: false }, forms: { sg.1: "achieve", sg.2: "achieve", sg.3: "achieves", pl.1: "achieve", pl.2: "achieve", pl.3: "achieve" }, audio: auto }

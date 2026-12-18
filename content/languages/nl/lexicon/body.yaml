@@ -1,0 +1,17 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: body.head, lemma: "hoofd", features: { gender: neuter }, forms: { pl: "hoofden" }, audio: auto, examples: [{ text: "Hier is het hoofd.", concepts: [body.head] }] }
+- { concept: body.face, lemma: "gezicht", features: { gender: neuter }, forms: { pl: "gezichten" }, audio: auto, examples: [{ text: "Hier is het gezicht.", concepts: [body.face] }] }
+- { concept: body.eye, lemma: "oog", features: { gender: neuter }, forms: { pl: "ogen" }, audio: auto, examples: [{ text: "Hier is het oog.", concepts: [body.eye] }] }
+- { concept: body.ear, lemma: "oor", features: { gender: neuter }, forms: { pl: "oren" }, audio: auto, examples: [{ text: "Hier is het oor.", concepts: [body.ear] }] }
+- { concept: body.nose, lemma: "neus", features: { gender: common }, forms: { pl: "neuzen" }, audio: auto, examples: [{ text: "Hier is de neus.", concepts: [body.nose] }] }
+- { concept: body.mouth, lemma: "mond", features: { gender: common }, forms: { pl: "monden" }, audio: auto, examples: [{ text: "Hier is de mond.", concepts: [body.mouth] }] }
+- { concept: body.tooth, lemma: "tand", features: { gender: common }, forms: { pl: "tanden" }, audio: auto, examples: [{ text: "Hier is de tand.", concepts: [body.tooth] }] }
+- { concept: body.hair, lemma: "haar", features: { gender: neuter }, forms: { pl: "haren" }, audio: auto, examples: [{ text: "Hier is het haar.", concepts: [body.hair] }] }
+- { concept: body.arm, lemma: "arm", features: { gender: common }, forms: { pl: "armen" }, audio: auto, examples: [{ text: "Hier is de arm.", concepts: [body.arm] }] }
+- { concept: body.hand, lemma: "hand", features: { gender: common }, forms: { pl: "handen" }, audio: auto, examples: [{ text: "Hier is de hand.", concepts: [body.hand] }] }
+- { concept: body.finger, lemma: "vinger", features: { gender: common }, forms: { pl: "vingers" }, audio: auto, examples: [{ text: "Hier is de vinger.", concepts: [body.finger] }] }
+- { concept: body.leg, lemma: "been", features: { gender: neuter }, forms: { pl: "benen" }, audio: auto, examples: [{ text: "Hier is het been.", concepts: [body.leg] }] }
+- { concept: body.foot, lemma: "voet", features: { gender: common }, forms: { pl: "voeten" }, audio: auto, examples: [{ text: "Hier is de voet.", concepts: [body.foot] }] }
+- { concept: body.back, lemma: "rug", features: { gender: common }, forms: { pl: "ruggen" }, audio: auto, examples: [{ text: "Hier is de rug.", concepts: [body.back] }] }
+- { concept: body.stomach, lemma: "buik", features: { gender: common }, forms: { pl: "buiken" }, audio: auto, examples: [{ text: "Hier is de buik.", concepts: [body.stomach] }] }
+- { concept: body.heart, lemma: "hart", features: { gender: neuter }, forms: { pl: "harten" }, audio: auto, examples: [{ text: "Hier is het hart.", concepts: [body.heart] }] }

@@ -1,0 +1,14 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: clothes.shirt, lemma: "overhemd", features: { gender: neuter }, forms: { pl: "overhemden" }, audio: auto, examples: [{ text: "Hier is het overhemd.", concepts: [clothes.shirt] }] }
+- { concept: clothes.trousers, lemma: "broek", features: { gender: common }, forms: { pl: "broeken" }, audio: auto, examples: [{ text: "Hier is de broek.", concepts: [clothes.trousers] }] }
+- { concept: clothes.dress, lemma: "jurk", features: { gender: common }, forms: { pl: "jurken" }, audio: auto, examples: [{ text: "Hier is de jurk.", concepts: [clothes.dress] }] }
+- { concept: clothes.skirt, lemma: "rok", features: { gender: common }, forms: { pl: "rokken" }, audio: auto, examples: [{ text: "Hier is de rok.", concepts: [clothes.skirt] }] }
+- { concept: clothes.jacket, lemma: "jasje", features: { gender: neuter }, forms: { pl: "jasjes" }, audio: auto, examples: [{ text: "Hier is het jasje.", concepts: [clothes.jacket] }] }
+- { concept: clothes.coat, lemma: "jas", features: { gender: common }, forms: { pl: "jassen" }, audio: auto, examples: [{ text: "Hier is de jas.", concepts: [clothes.coat] }] }
+- { concept: clothes.shoe, lemma: "schoen", features: { gender: common }, forms: { pl: "schoenen" }, audio: auto, examples: [{ text: "Hier is de schoen.", concepts: [clothes.shoe] }] }
+- { concept: clothes.sock, lemma: "sok", features: { gender: common }, forms: { pl: "sokken" }, audio: auto, examples: [{ text: "Hier is de sok.", concepts: [clothes.sock] }] }
+- { concept: clothes.hat, lemma: "hoed", features: { gender: common }, forms: { pl: "hoeden" }, audio: auto, examples: [{ text: "Hier is de hoed.", concepts: [clothes.hat] }] }
+- { concept: clothes.scarf, lemma: "sjaal", features: { gender: common }, forms: { pl: "sjaals" }, audio: auto, examples: [{ text: "Hier is de sjaal.", concepts: [clothes.scarf] }] }
+- { concept: clothes.bag, lemma: "tas", features: { gender: common }, forms: { pl: "tassen" }, audio: auto, examples: [{ text: "Hier is de tas.", concepts: [clothes.bag] }] }
+- { concept: clothes.glasses, lemma: "bril", features: { gender: common }, forms: { pl: "brillen" }, audio: auto, examples: [{ text: "Hier is de bril.", concepts: [clothes.glasses] }] }
+- { concept: clothes.umbrella, lemma: "paraplu", features: { gender: common }, forms: { pl: "paraplu's" }, audio: auto, examples: [{ text: "Hier is de paraplu.", concepts: [clothes.umbrella] }] }

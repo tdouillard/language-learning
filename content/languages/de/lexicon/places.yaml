@@ -1,0 +1,20 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: place.school, lemma: "Schule", features: { gender: f }, forms: { pl: "Schulen" }, audio: auto, examples: [{ text: "Hier ist die Schule.", concepts: [place.school] }] }
+- { concept: place.shop, lemma: "Geschäft", features: { gender: n }, forms: { pl: "Geschäfte" }, audio: auto, examples: [{ text: "Hier ist das Geschäft.", concepts: [place.shop] }] }
+- { concept: place.supermarket, lemma: "Supermarkt", features: { gender: m }, forms: { pl: "Supermärkte" }, audio: auto, examples: [{ text: "Hier ist der Supermarkt.", concepts: [place.supermarket] }] }
+- { concept: place.market, lemma: "Markt", features: { gender: m }, forms: { pl: "Märkte" }, audio: auto, examples: [{ text: "Hier ist der Markt.", concepts: [place.market] }] }
+- { concept: place.bakery, lemma: "Bäckerei", features: { gender: f }, forms: { pl: "Bäckereien" }, audio: auto, examples: [{ text: "Hier ist die Bäckerei.", concepts: [place.bakery] }] }
+- { concept: place.restaurant, lemma: "Restaurant", features: { gender: n }, forms: { pl: "Restaurants" }, audio: auto, examples: [{ text: "Hier ist das Restaurant.", concepts: [place.restaurant] }] }
+- { concept: place.hotel, lemma: "Hotel", features: { gender: n }, forms: { pl: "Hotels" }, audio: auto, examples: [{ text: "Hier ist das Hotel.", concepts: [place.hotel] }] }
+- { concept: place.hospital, lemma: "Krankenhaus", features: { gender: n }, forms: { pl: "Krankenhäuser" }, audio: auto, examples: [{ text: "Hier ist das Krankenhaus.", concepts: [place.hospital] }] }
+- { concept: place.bank, lemma: "Bank", features: { gender: f }, forms: { pl: "Banken" }, audio: auto, examples: [{ text: "Hier ist die Bank.", concepts: [place.bank] }] }
+- { concept: place.library, lemma: "Bibliothek", features: { gender: f }, forms: { pl: "Bibliotheken" }, audio: auto, examples: [{ text: "Hier ist die Bibliothek.", concepts: [place.library] }] }
+- { concept: place.museum, lemma: "Museum", features: { gender: n }, forms: { pl: "Museen" }, audio: auto, examples: [{ text: "Hier ist das Museum.", concepts: [place.museum] }] }
+- { concept: place.cinema, lemma: "Kino", features: { gender: n }, forms: { pl: "Kinos" }, audio: auto, examples: [{ text: "Hier ist das Kino.", concepts: [place.cinema] }] }
+- { concept: place.park, lemma: "Park", features: { gender: m }, forms: { pl: "Parks" }, audio: auto, examples: [{ text: "Hier ist der Park.", concepts: [place.park] }] }
+- { concept: place.street, lemma: "Straße", features: { gender: f }, forms: { pl: "Straßen" }, audio: auto, examples: [{ text: "Hier ist die Straße.", concepts: [place.street] }] }
+- { concept: place.city, lemma: "Stadt", features: { gender: f }, forms: { pl: "Städte" }, audio: auto, examples: [{ text: "Hier ist die Stadt.", concepts: [place.city] }] }
+- { concept: place.village, lemma: "Dorf", features: { gender: n }, forms: { pl: "Dörfer" }, audio: auto, examples: [{ text: "Hier ist das Dorf.", concepts: [place.village] }] }
+- { concept: place.station, lemma: "Bahnhof", features: { gender: m }, forms: { pl: "Bahnhöfe" }, audio: auto, examples: [{ text: "Hier ist der Bahnhof.", concepts: [place.station] }] }
+- { concept: place.airport, lemma: "Flughafen", features: { gender: m }, forms: { pl: "Flughäfen" }, audio: auto, examples: [{ text: "Hier ist der Flughafen.", concepts: [place.airport] }] }
+- { concept: place.church, lemma: "Kirche", features: { gender: f }, forms: { pl: "Kirchen" }, audio: auto, examples: [{ text: "Hier ist die Kirche.", concepts: [place.church] }] }

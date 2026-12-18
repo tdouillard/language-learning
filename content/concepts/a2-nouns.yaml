@@ -1,0 +1,25 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: travel.holiday, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.trip, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.luggage, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.passport, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.map, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.tourist, pos: noun, tags: [travel, person], cefr: A2 }
+- { id: travel.beach, pos: noun, tags: [travel, outdoor], cefr: A2 }
+- { id: travel.apartment, pos: noun, tags: [travel, home], cefr: A2 }
+- { id: life.weekend, pos: noun, tags: [life, time], cefr: A2 }
+- { id: life.birthday, pos: noun, tags: [life, celebration], cefr: A2 }
+- { id: life.party, pos: noun, tags: [life, celebration], cefr: A2 }
+- { id: life.neighbour, pos: noun, tags: [life, person], cefr: A2 }
+- { id: life.job, pos: noun, tags: [life, work], cefr: A2 }
+- { id: life.office, pos: noun, tags: [life, work], cefr: A2 }
+- { id: life.customer, pos: noun, tags: [life, work, person], cefr: A2 }
+- { id: life.price, pos: noun, tags: [life, shopping], cefr: A2 }
+- { id: life.health, pos: noun, tags: [life, health], cefr: A2 }
+- { id: life.medicine, pos: noun, tags: [life, health], cefr: A2 }
+- { id: life.problem, pos: noun, tags: [life, talk], cefr: A2 }
+- { id: life.question, pos: noun, tags: [life, talk], cefr: A2 }
+- { id: life.answer, pos: noun, tags: [life, talk], cefr: A2 }
+- { id: life.story, pos: noun, tags: [life, talk], cefr: A2 }
+- { id: life.news, pos: noun, tags: [life, talk], cefr: A2 }
+- { id: life.letter, pos: noun, tags: [life, talk], cefr: A2 }

@@ -1,0 +1,9 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: person.man, lemma: "Mann", features: { gender: m }, forms: { pl: "Männer" }, audio: auto, examples: [{ text: "Hier ist der Mann.", concepts: [person.man] }] }
+- { concept: person.woman, lemma: "Frau", features: { gender: f }, forms: { pl: "Frauen" }, audio: auto, examples: [{ text: "Hier ist die Frau.", concepts: [person.woman] }] }
+- { concept: person.boy, lemma: "Junge", features: { gender: m }, forms: { pl: "Jungen" }, audio: auto, examples: [{ text: "Hier ist der Junge.", concepts: [person.boy] }] }
+- { concept: person.girl, lemma: "Mädchen", features: { gender: n }, forms: { pl: "Mädchen" }, audio: auto, examples: [{ text: "Hier ist das Mädchen.", concepts: [person.girl] }] }
+- { concept: person.teacher, lemma: "Lehrer", features: { gender: m }, forms: { pl: "Lehrer" }, audio: auto, examples: [{ text: "Hier ist der Lehrer.", concepts: [person.teacher] }] }
+- { concept: person.doctor, lemma: "Arzt", features: { gender: m }, forms: { pl: "Ärzte" }, audio: auto, examples: [{ text: "Hier ist der Arzt.", concepts: [person.doctor] }] }
+- { concept: person.student, lemma: "Student", features: { gender: m }, forms: { pl: "Studenten" }, audio: auto, examples: [{ text: "Hier ist der Student.", concepts: [person.student] }] }
+- { concept: person.person, lemma: "Person", features: { gender: f }, forms: { pl: "Personen" }, audio: auto, examples: [{ text: "Hier ist die Person.", concepts: [person.person] }] }

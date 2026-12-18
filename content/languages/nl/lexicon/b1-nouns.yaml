@@ -1,0 +1,24 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: idea.experience, lemma: "ervaring", features: { gender: common }, forms: { pl: "ervaringen" }, audio: auto, examples: [{ text: "Hier is de ervaring.", concepts: [idea.experience] }] }
+- { concept: idea.opinion, lemma: "mening", features: { gender: common }, forms: { pl: "meningen" }, audio: auto, examples: [{ text: "Hier is de mening.", concepts: [idea.opinion] }] }
+- { concept: idea.decision, lemma: "beslissing", features: { gender: common }, forms: { pl: "beslissingen" }, audio: auto, examples: [{ text: "Hier is de beslissing.", concepts: [idea.decision] }] }
+- { concept: idea.environment, lemma: "milieu", features: { gender: neuter }, audio: auto, examples: [{ text: "Hier is het milieu.", concepts: [idea.environment] }] }
+- { concept: idea.society, lemma: "maatschappij", features: { gender: common }, forms: { pl: "maatschappijen" }, audio: auto, examples: [{ text: "Hier is de maatschappij.", concepts: [idea.society] }] }
+- { concept: idea.government, lemma: "regering", features: { gender: common }, forms: { pl: "regeringen" }, audio: auto, examples: [{ text: "Hier is de regering.", concepts: [idea.government] }] }
+- { concept: idea.education, lemma: "onderwijs", features: { gender: neuter }, audio: auto, examples: [{ text: "Hier is het onderwijs.", concepts: [idea.education] }] }
+- { concept: idea.knowledge, lemma: "kennis", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de kennis.", concepts: [idea.knowledge] }] }
+- { concept: idea.relationship, lemma: "relatie", features: { gender: common }, forms: { pl: "relaties" }, audio: auto, examples: [{ text: "Hier is de relatie.", concepts: [idea.relationship] }] }
+- { concept: idea.advantage, lemma: "voordeel", features: { gender: neuter }, forms: { pl: "voordelen" }, audio: auto, examples: [{ text: "Hier is het voordeel.", concepts: [idea.advantage] }] }
+- { concept: idea.disadvantage, lemma: "nadeel", features: { gender: neuter }, forms: { pl: "nadelen" }, audio: auto, examples: [{ text: "Hier is het nadeel.", concepts: [idea.disadvantage] }] }
+- { concept: idea.solution, lemma: "oplossing", features: { gender: common }, forms: { pl: "oplossingen" }, audio: auto, examples: [{ text: "Hier is de oplossing.", concepts: [idea.solution] }] }
+- { concept: idea.opportunity, lemma: "kans", features: { gender: common }, forms: { pl: "kansen" }, audio: auto, examples: [{ text: "Hier is de kans.", concepts: [idea.opportunity] }] }
+- { concept: idea.development, lemma: "ontwikkeling", features: { gender: common }, forms: { pl: "ontwikkelingen" }, audio: auto, examples: [{ text: "Hier is de ontwikkeling.", concepts: [idea.development] }] }
+- { concept: idea.economy, lemma: "economie", features: { gender: common }, forms: { pl: "economieën" }, audio: auto, examples: [{ text: "Hier is de economie.", concepts: [idea.economy] }] }
+- { concept: idea.research, lemma: "onderzoek", features: { gender: neuter }, forms: { pl: "onderzoeken" }, audio: auto, examples: [{ text: "Hier is het onderzoek.", concepts: [idea.research] }] }
+- { concept: idea.culture, lemma: "cultuur", features: { gender: common }, forms: { pl: "culturen" }, audio: auto, examples: [{ text: "Hier is de cultuur.", concepts: [idea.culture] }] }
+- { concept: idea.tradition, lemma: "traditie", features: { gender: common }, forms: { pl: "tradities" }, audio: auto, examples: [{ text: "Hier is de traditie.", concepts: [idea.tradition] }] }
+- { concept: idea.risk, lemma: "risico", features: { gender: neuter }, forms: { pl: "risico's" }, audio: auto, examples: [{ text: "Hier is het risico.", concepts: [idea.risk] }] }
+- { concept: idea.goal, lemma: "doel", features: { gender: neuter }, forms: { pl: "doelen" }, audio: auto, examples: [{ text: "Hier is het doel.", concepts: [idea.goal] }] }
+- { concept: idea.habit, lemma: "gewoonte", features: { gender: common }, forms: { pl: "gewoonten" }, audio: auto, examples: [{ text: "Hier is de gewoonte.", concepts: [idea.habit] }] }
+- { concept: idea.plan, lemma: "plan", features: { gender: neuter }, forms: { pl: "plannen" }, audio: auto, examples: [{ text: "Hier is het plan.", concepts: [idea.plan] }] }
+- { concept: idea.result, lemma: "resultaat", features: { gender: neuter }, forms: { pl: "resultaten" }, audio: auto, examples: [{ text: "Hier is het resultaat.", concepts: [idea.result] }] }

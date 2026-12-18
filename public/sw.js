@@ -1,9 +1,9 @@
 /* Service worker: caches the app shell only (the page, built assets, kit scripts, icons).
    Never touches cross-origin requests (Supabase, Hub, model downloads), non-GET requests, /config.js or /auth/. */
-const CACHE = "learnings-shell-v1";
-const SHELL = ["/", "/manifest.webmanifest", "/icon.svg"];
+const CACHE = "learnings-shell-v2";
+const SHELL = ["/", "/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/icon-512.png"];
 const CACHEABLE_PREFIXES = ["/assets/", "/vendor/"];
-const CACHEABLE_FILES = ["/manifest.webmanifest", "/icon.svg"];
+const CACHEABLE_FILES = ["/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/icon-512.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

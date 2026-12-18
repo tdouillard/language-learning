@@ -3,17 +3,18 @@
 `schema.sql` is the whole database of the app: schema `learnings` in the shared Supabase project.
 
 ## What it holds
-Tables `profiles`, `courses`, `item_states` (FSRS cards), `custom_items`, `sessions`, `game_results`, `lesson_progress`,
-`achievements`, `test_results`, `user_settings`, `app_flags`. RPCs `learnings.community_stats()` and
-`learnings.delete_account_data(uuid)`. Helper `learnings.is_admin()`.
+Tables `learnings_profiles`, `learnings_courses`, `learnings_item_states` (FSRS cards), `learnings_custom_items`, `learnings_sessions`, `learnings_game_results`, `learnings_lesson_progress`,
+`learnings_achievements`, `learnings_test_results`, `learnings_user_settings`, `learnings_app_flags`. RPCs `learnings.learnings_community_stats()` and
+`learnings.delete_account_data(uuid)`. Helper `learnings.learnings_is_admin()`.
 
 ## Rules
 - RLS on every table. Own rows: `public.has_app('learnings') and user_id = (select auth.uid())`. Rows that point at a
   course or session must point at one the caller owns.
-- `app_flags`: any user of the app reads; only `public.app_role('learnings') = 'admin'` writes.
-- `community_stats()`: security definer; aggregates plus cards of profiles with `dashboard_opt_in = true`. No emails, no
+- `learnings_app_flags`: any user of the app reads; only `public.app_role('learnings') = 'admin'` writes.
+- `learnings_community_stats()`: security definer; aggregates plus cards of profiles with `dashboard_opt_in = true`. No emails, no
   user ids, no ranking (cards sorted by name).
 - `delete_account_data(uuid)`: called by the platform's `public.delete_my_account()`; nobody else may execute it.
+- Additive only: nothing outside our own `learnings_*` objects is ever dropped, altered or deleted (enforced by tests/unit/schema.test.ts). Tables and functions carry the `learnings_` prefix because the database is shared with other projects.
 - Idempotent: safe to run any number of times. No `begin`/`commit` (the workflow wraps it in one transaction).
 - Changing a table later: add `alter table ... add column if not exists` lines to this file; keep it re-runnable.
 

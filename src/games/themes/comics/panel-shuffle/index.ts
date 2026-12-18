@@ -6,7 +6,7 @@ import { Pen } from "../../../engine/pixel";
 import { ArrangeLogic } from "../../../mechanics/shuffle/arrange";
 import type { GameContext, GameInstance, SequenceItem } from "../../../types";
 import { boxFor, buildBadge, buildBox, buildSky } from "../_shared/art-world";
-import { C, MOOD_RAMP, RAMP } from "../_shared/palette";
+import { C, RAMP } from "../_shared/palette";
 import { drawBar, Hud } from "../../video-games/_shared/hud";
 import { Scene, setFitted } from "../../video-games/_shared/scene";
 import { buildArt, buildCursor, buildEmptySlot, buildMark, buildPanel } from "./art";
@@ -36,7 +36,7 @@ export function create(ctx: GameContext): GameInstance {
   const ph = L.panels[0].h;
   const cw = L.chips[0].w;
 
-  scene.sprite(scene.tex(buildSky(ctx.width, ctx.height, L.hud, { ramp: MOOD_RAMP.idle, dot: C.white })));
+  scene.sprite(scene.tex(buildSky(ctx.width, ctx.height, L.hud, { ramp: RAMP.backdrop, dot: C.sky })));
   const tex = {
     idle: scene.tex(buildPanel(pw, ph, "idle")), good: scene.tex(buildPanel(pw, ph, "good")), bad: scene.tex(buildPanel(pw, ph, "bad")),
     empty: scene.tex(buildEmptySlot(pw, ph)), chip: scene.tex(boxFor(cw, t.chipH, "idle")),

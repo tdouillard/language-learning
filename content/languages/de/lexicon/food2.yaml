@@ -1,0 +1,29 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: food.potato, lemma: "Kartoffel", features: { gender: f }, forms: { pl: "Kartoffeln" }, audio: auto, examples: [{ text: "Hier ist die Kartoffel.", concepts: [food.potato] }] }
+- { concept: food.tomato, lemma: "Tomate", features: { gender: f }, forms: { pl: "Tomaten" }, audio: auto, examples: [{ text: "Hier ist die Tomate.", concepts: [food.tomato] }] }
+- { concept: food.carrot, lemma: "Karotte", features: { gender: f }, forms: { pl: "Karotten" }, audio: auto, examples: [{ text: "Hier ist die Karotte.", concepts: [food.carrot] }] }
+- { concept: food.onion, lemma: "Zwiebel", features: { gender: f }, forms: { pl: "Zwiebeln" }, audio: auto, examples: [{ text: "Hier ist die Zwiebel.", concepts: [food.onion] }] }
+- { concept: food.banana, lemma: "Banane", features: { gender: f }, forms: { pl: "Bananen" }, audio: auto, examples: [{ text: "Hier ist die Banane.", concepts: [food.banana] }] }
+- { concept: food.orange, lemma: "Orange", features: { gender: f }, forms: { pl: "Orangen" }, audio: auto, examples: [{ text: "Hier ist die Orange.", concepts: [food.orange] }] }
+- { concept: food.lemon, lemma: "Zitrone", features: { gender: f }, forms: { pl: "Zitronen" }, audio: auto, examples: [{ text: "Hier ist die Zitrone.", concepts: [food.lemon] }] }
+- { concept: food.strawberry, lemma: "Erdbeere", features: { gender: f }, forms: { pl: "Erdbeeren" }, audio: auto, examples: [{ text: "Hier ist die Erdbeere.", concepts: [food.strawberry] }] }
+- { concept: food.pear, lemma: "Birne", features: { gender: f }, forms: { pl: "Birnen" }, audio: auto, examples: [{ text: "Hier ist die Birne.", concepts: [food.pear] }] }
+- { concept: food.meat, lemma: "Fleisch", features: { gender: n }, audio: auto, examples: [{ text: "Hier ist das Fleisch.", concepts: [food.meat] }] }
+- { concept: food.chicken, lemma: "Hähnchen", features: { gender: n }, forms: { pl: "Hähnchen" }, audio: auto, examples: [{ text: "Hier ist das Hähnchen.", concepts: [food.chicken] }] }
+- { concept: food.sausage, lemma: "Wurst", features: { gender: f }, forms: { pl: "Würste" }, audio: auto, examples: [{ text: "Hier ist die Wurst.", concepts: [food.sausage] }] }
+- { concept: food.pasta, lemma: "Pasta", features: { gender: f }, audio: auto, examples: [{ text: "Hier ist die Pasta.", concepts: [food.pasta] }] }
+- { concept: food.pizza, lemma: "Pizza", features: { gender: f }, forms: { pl: "Pizzen" }, audio: auto, examples: [{ text: "Hier ist die Pizza.", concepts: [food.pizza] }] }
+- { concept: food.sandwich, lemma: "Sandwich", features: { gender: n }, forms: { pl: "Sandwiches" }, audio: auto, examples: [{ text: "Hier ist das Sandwich.", concepts: [food.sandwich] }] }
+- { concept: food.sugar, lemma: "Zucker", features: { gender: m }, audio: auto, examples: [{ text: "Hier ist der Zucker.", concepts: [food.sugar] }] }
+- { concept: food.salt, lemma: "Salz", features: { gender: n }, audio: auto, examples: [{ text: "Hier ist das Salz.", concepts: [food.salt] }] }
+- { concept: food.honey, lemma: "Honig", features: { gender: m }, audio: auto, examples: [{ text: "Hier ist der Honig.", concepts: [food.honey] }] }
+- { concept: food.icecream, lemma: "Eis", features: { gender: n }, audio: auto, examples: [{ text: "Hier ist das Eis.", concepts: [food.icecream] }] }
+- { concept: food.chocolate, lemma: "Schokolade", features: { gender: f }, audio: auto, examples: [{ text: "Hier ist die Schokolade.", concepts: [food.chocolate] }] }
+- { concept: food.cookie, lemma: "Keks", features: { gender: m }, forms: { pl: "Kekse" }, audio: auto, examples: [{ text: "Hier ist der Keks.", concepts: [food.cookie] }] }
+- { concept: food.coffee, lemma: "Kaffee", features: { gender: m }, audio: auto, examples: [{ text: "Hier ist der Kaffee.", concepts: [food.coffee] }] }
+- { concept: food.tea, lemma: "Tee", features: { gender: m }, forms: { pl: "Tees" }, audio: auto, examples: [{ text: "Hier ist der Tee.", concepts: [food.tea] }] }
+- { concept: food.juice, lemma: "Saft", features: { gender: m }, forms: { pl: "Säfte" }, audio: auto, examples: [{ text: "Hier ist der Saft.", concepts: [food.juice] }] }
+- { concept: food.beer, lemma: "Bier", features: { gender: n }, forms: { pl: "Biere" }, audio: auto, examples: [{ text: "Hier ist das Bier.", concepts: [food.beer] }] }
+- { concept: food.breakfast, lemma: "Frühstück", features: { gender: n }, forms: { pl: "Frühstücke" }, audio: auto, examples: [{ text: "Hier ist das Frühstück.", concepts: [food.breakfast] }] }
+- { concept: food.lunch, lemma: "Mittagessen", features: { gender: n }, forms: { pl: "Mittagessen" }, audio: auto, examples: [{ text: "Hier ist das Mittagessen.", concepts: [food.lunch] }] }
+- { concept: food.dinner, lemma: "Abendessen", features: { gender: n }, forms: { pl: "Abendessen" }, audio: auto, examples: [{ text: "Hier ist das Abendessen.", concepts: [food.dinner] }] }

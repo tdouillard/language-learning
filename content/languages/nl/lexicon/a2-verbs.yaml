@@ -1,0 +1,12 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: verb.travel, lemma: "reizen", forms: { sg.1: "reis", sg.2: "reist", sg.3: "reist", pl.1: "reizen", pl.2: "reizen", pl.3: "reizen" }, audio: auto }
+- { concept: verb.visit, lemma: "bezoeken", forms: { sg.1: "bezoek", sg.2: "bezoekt", sg.3: "bezoekt", pl.1: "bezoeken", pl.2: "bezoeken", pl.3: "bezoeken" }, audio: auto }
+- { concept: verb.meet, lemma: "ontmoeten", forms: { sg.1: "ontmoet", sg.2: "ontmoet", sg.3: "ontmoet", pl.1: "ontmoeten", pl.2: "ontmoeten", pl.3: "ontmoeten" }, audio: auto }
+- { concept: verb.forget, lemma: "vergeten", forms: { sg.1: "vergeet", sg.2: "vergeet", sg.3: "vergeet", pl.1: "vergeten", pl.2: "vergeten", pl.3: "vergeten" }, audio: auto }
+- { concept: verb.pay, lemma: "betalen", forms: { sg.1: "betaal", sg.2: "betaalt", sg.3: "betaalt", pl.1: "betalen", pl.2: "betalen", pl.3: "betalen" }, audio: auto }
+- { concept: verb.send, lemma: "sturen", forms: { sg.1: "stuur", sg.2: "stuurt", sg.3: "stuurt", pl.1: "sturen", pl.2: "sturen", pl.3: "sturen" }, audio: auto }
+- { concept: verb.bring, lemma: "brengen", forms: { sg.1: "breng", sg.2: "brengt", sg.3: "brengt", pl.1: "brengen", pl.2: "brengen", pl.3: "brengen" }, audio: auto }
+- { concept: verb.try, lemma: "proberen", forms: { sg.1: "probeer", sg.2: "probeert", sg.3: "probeert", pl.1: "proberen", pl.2: "proberen", pl.3: "proberen" }, audio: auto }
+- { concept: verb.use, lemma: "gebruiken", forms: { sg.1: "gebruik", sg.2: "gebruikt", sg.3: "gebruikt", pl.1: "gebruiken", pl.2: "gebruiken", pl.3: "gebruiken" }, audio: auto }
+- { concept: verb.change, lemma: "veranderen", forms: { sg.1: "verander", sg.2: "verandert", sg.3: "verandert", pl.1: "veranderen", pl.2: "veranderen", pl.3: "veranderen" }, audio: auto }
+- { concept: verb.carry, lemma: "dragen", forms: { sg.1: "draag", sg.2: "draagt", sg.3: "draagt", pl.1: "dragen", pl.2: "dragen", pl.3: "dragen" }, audio: auto }

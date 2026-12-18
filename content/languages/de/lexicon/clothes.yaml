@@ -1,0 +1,14 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: clothes.shirt, lemma: "Hemd", features: { gender: n }, forms: { pl: "Hemden" }, audio: auto, examples: [{ text: "Hier ist das Hemd.", concepts: [clothes.shirt] }] }
+- { concept: clothes.trousers, lemma: "Hose", features: { gender: f }, forms: { pl: "Hosen" }, audio: auto, examples: [{ text: "Hier ist die Hose.", concepts: [clothes.trousers] }] }
+- { concept: clothes.dress, lemma: "Kleid", features: { gender: n }, forms: { pl: "Kleider" }, audio: auto, examples: [{ text: "Hier ist das Kleid.", concepts: [clothes.dress] }] }
+- { concept: clothes.skirt, lemma: "Rock", features: { gender: m }, forms: { pl: "Röcke" }, audio: auto, examples: [{ text: "Hier ist der Rock.", concepts: [clothes.skirt] }] }
+- { concept: clothes.jacket, lemma: "Jacke", features: { gender: f }, forms: { pl: "Jacken" }, audio: auto, examples: [{ text: "Hier ist die Jacke.", concepts: [clothes.jacket] }] }
+- { concept: clothes.coat, lemma: "Mantel", features: { gender: m }, forms: { pl: "Mäntel" }, audio: auto, examples: [{ text: "Hier ist der Mantel.", concepts: [clothes.coat] }] }
+- { concept: clothes.shoe, lemma: "Schuh", features: { gender: m }, forms: { pl: "Schuhe" }, audio: auto, examples: [{ text: "Hier ist der Schuh.", concepts: [clothes.shoe] }] }
+- { concept: clothes.sock, lemma: "Socke", features: { gender: f }, forms: { pl: "Socken" }, audio: auto, examples: [{ text: "Hier ist die Socke.", concepts: [clothes.sock] }] }
+- { concept: clothes.hat, lemma: "Hut", features: { gender: m }, forms: { pl: "Hüte" }, audio: auto, examples: [{ text: "Hier ist der Hut.", concepts: [clothes.hat] }] }
+- { concept: clothes.scarf, lemma: "Schal", features: { gender: m }, forms: { pl: "Schals" }, audio: auto, examples: [{ text: "Hier ist der Schal.", concepts: [clothes.scarf] }] }
+- { concept: clothes.bag, lemma: "Tasche", features: { gender: f }, forms: { pl: "Taschen" }, audio: auto, examples: [{ text: "Hier ist die Tasche.", concepts: [clothes.bag] }] }
+- { concept: clothes.glasses, lemma: "Brille", features: { gender: f }, forms: { pl: "Brillen" }, audio: auto, examples: [{ text: "Hier ist die Brille.", concepts: [clothes.glasses] }] }
+- { concept: clothes.umbrella, lemma: "Regenschirm", features: { gender: m }, forms: { pl: "Regenschirme" }, audio: auto, examples: [{ text: "Hier ist der Regenschirm.", concepts: [clothes.umbrella] }] }

@@ -9,7 +9,9 @@ import { usePlayEnv } from "./play/env";
 import { tr } from "./play/tr";
 import { useCourseContent, usePlayHome } from "./play/useCourseContent";
 import { useAchievementSync } from "./play/useAchievementSync";
+import { hasSeenIntro, markIntroSeen } from "./play/introSeen";
 import "./play/play.css";
+import "./play/intro.css";
 
 const prefersReducedMotion = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 /** Weakness given to skills named in `?focus=` (1 = weakest), so the planner favours them. */
@@ -51,6 +53,25 @@ export function Play() {
     syncAchievements().catch(() => { /* offline: the Progress page re-checks on its next visit */ });
   }, [state.phase, syncAchievements]);
 
+  // The "how to play" card shows on the first play of each game only (per user); later plays go straight in.
+  const userKey = env.userKey ?? "local";
+  const introGameId = state.phase === "intro" && game ? game.meta.id : null;
+  const showIntro = introGameId !== null && !hasSeenIntro(userKey, introGameId);
+  const { play } = runner;
+  useEffect(() => {
+    if (introGameId !== null && !showIntro) play();
+  }, [introGameId, showIntro, play]);
+  const startGame = () => { if (introGameId) markIntroSeen(userKey, introGameId); play(); };
+
+  // One persistent polite live region announces what each result / summary card shows (cards alone mount silently).
+  const last = state.results[state.results.length - 1];
+  const announce =
+    state.phase === "result" && game && last
+      ? tr("play.announce.result", lang, { title: tr(game.meta.titleKey, lang), score: last.score, right: last.itemResults.filter((i) => i.correct).length, total: last.itemResults.length })
+      : state.phase === "summary" && state.summary
+        ? tr("play.announce.summary", lang, { xp: state.summary.xp, newWords: state.summary.newWords, accuracy: Math.round(state.summary.accuracy * 100) })
+        : "";
+
   const head = <h1 className="pb-view__title">{tr("nav.play", lang)}</h1>;
   if (content.error) return <section>{head}<p className="pb-alert pb-alert--bad" role="alert">{tr("play.error", lang)}</p></section>;
   if (content.loading || state.phase === "loading") return <section>{head}<p className="pb-muted" role="status">{tr("play.loading", lang)}</p></section>;
@@ -58,6 +79,7 @@ export function Play() {
   return (
     <section className="pb-stack">
       {head}
+      <p className="sr-only" role="status" aria-live="polite">{announce}</p>
       {state.phase === "idle" && (home ? (
         <Home lang={lang} path={home.path} free={home.free} onStart={() => void runner.begin()} onFree={(id) => void runner.begin(id)} />
       ) : <p className="pb-muted" role="status">{tr("play.loading", lang)}</p>)}
@@ -69,8 +91,8 @@ export function Play() {
         </div>
       )}
 
-      {state.phase === "intro" && game && state.plan && (
-        <IntroCard lang={lang} meta={game.meta} index={state.index} total={state.plan.games.length} onGo={runner.play} />
+      {showIntro && game && state.plan && (
+        <IntroCard lang={lang} meta={game.meta} index={state.index} total={state.plan.games.length} reducedMotion={reduced} onGo={startGame} />
       )}
       {state.phase === "playing" && game && content.course && (
         <GameStage key={`${state.index}-${game.meta.id}`} planned={game} targetLang={content.course.target} lang={lang} reducedMotion={reduced} onResult={runner.gameDone} />

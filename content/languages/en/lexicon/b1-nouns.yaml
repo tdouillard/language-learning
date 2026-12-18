@@ -1,0 +1,24 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: idea.experience, lemma: "experience", features: { countable: true }, forms: { pl: "experiences" }, audio: auto, examples: [{ text: "Here is the experience.", concepts: [idea.experience] }] }
+- { concept: idea.opinion, lemma: "opinion", features: { countable: true }, forms: { pl: "opinions" }, audio: auto, examples: [{ text: "Here is the opinion.", concepts: [idea.opinion] }] }
+- { concept: idea.decision, lemma: "decision", features: { countable: true }, forms: { pl: "decisions" }, audio: auto, examples: [{ text: "Here is the decision.", concepts: [idea.decision] }] }
+- { concept: idea.environment, lemma: "environment", features: { countable: true }, forms: { pl: "environments" }, audio: auto, examples: [{ text: "Here is the environment.", concepts: [idea.environment] }] }
+- { concept: idea.society, lemma: "society", features: { countable: true }, forms: { pl: "societies" }, audio: auto, examples: [{ text: "Here is the society.", concepts: [idea.society] }] }
+- { concept: idea.government, lemma: "government", features: { countable: true }, forms: { pl: "governments" }, audio: auto, examples: [{ text: "Here is the government.", concepts: [idea.government] }] }
+- { concept: idea.education, lemma: "education", features: { countable: false }, audio: auto, examples: [{ text: "Here is the education.", concepts: [idea.education] }] }
+- { concept: idea.knowledge, lemma: "knowledge", features: { countable: false }, audio: auto, examples: [{ text: "Here is the knowledge.", concepts: [idea.knowledge] }] }
+- { concept: idea.relationship, lemma: "relationship", features: { countable: true }, forms: { pl: "relationships" }, audio: auto, examples: [{ text: "Here is the relationship.", concepts: [idea.relationship] }] }
+- { concept: idea.advantage, lemma: "advantage", features: { countable: true }, forms: { pl: "advantages" }, audio: auto, examples: [{ text: "Here is the advantage.", concepts: [idea.advantage] }] }
+- { concept: idea.disadvantage, lemma: "disadvantage", features: { countable: true }, forms: { pl: "disadvantages" }, audio: auto, examples: [{ text: "Here is the disadvantage.", concepts: [idea.disadvantage] }] }
+- { concept: idea.solution, lemma: "solution", features: { countable: true }, forms: { pl: "solutions" }, audio: auto, examples: [{ text: "Here is the solution.", concepts: [idea.solution] }] }
+- { concept: idea.opportunity, lemma: "opportunity", features: { countable: true }, forms: { pl: "opportunities" }, audio: auto, examples: [{ text: "Here is the opportunity.", concepts: [idea.opportunity] }] }
+- { concept: idea.development, lemma: "development", features: { countable: true }, forms: { pl: "developments" }, audio: auto, examples: [{ text: "Here is the development.", concepts: [idea.development] }] }
+- { concept: idea.economy, lemma: "economy", features: { countable: true }, forms: { pl: "economies" }, audio: auto, examples: [{ text: "Here is the economy.", concepts: [idea.economy] }] }
+- { concept: idea.research, lemma: "research", features: { countable: false }, audio: auto, examples: [{ text: "Here is the research.", concepts: [idea.research] }] }
+- { concept: idea.culture, lemma: "culture", features: { countable: true }, forms: { pl: "cultures" }, audio: auto, examples: [{ text: "Here is the culture.", concepts: [idea.culture] }] }
+- { concept: idea.tradition, lemma: "tradition", features: { countable: true }, forms: { pl: "traditions" }, audio: auto, examples: [{ text: "Here is the tradition.", concepts: [idea.tradition] }] }
+- { concept: idea.risk, lemma: "risk", features: { countable: true }, forms: { pl: "risks" }, audio: auto, examples: [{ text: "Here is the risk.", concepts: [idea.risk] }] }
+- { concept: idea.goal, lemma: "goal", features: { countable: true }, forms: { pl: "goals" }, audio: auto, examples: [{ text: "Here is the goal.", concepts: [idea.goal] }] }
+- { concept: idea.habit, lemma: "habit", features: { countable: true }, forms: { pl: "habits" }, audio: auto, examples: [{ text: "Here is the habit.", concepts: [idea.habit] }] }
+- { concept: idea.plan, lemma: "plan", features: { countable: true }, forms: { pl: "plans" }, audio: auto, examples: [{ text: "Here is the plan.", concepts: [idea.plan] }] }
+- { concept: idea.result, lemma: "result", features: { countable: true }, forms: { pl: "results" }, audio: auto, examples: [{ text: "Here is the result.", concepts: [idea.result] }] }

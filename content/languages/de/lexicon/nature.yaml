@@ -1,0 +1,15 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: nature.sun, lemma: "Sonne", features: { gender: f }, forms: { pl: "Sonnen" }, audio: auto, examples: [{ text: "Hier ist die Sonne.", concepts: [nature.sun] }] }
+- { concept: nature.moon, lemma: "Mond", features: { gender: m }, forms: { pl: "Monde" }, audio: auto, examples: [{ text: "Hier ist der Mond.", concepts: [nature.moon] }] }
+- { concept: nature.star, lemma: "Stern", features: { gender: m }, forms: { pl: "Sterne" }, audio: auto, examples: [{ text: "Hier ist der Stern.", concepts: [nature.star] }] }
+- { concept: nature.rain, lemma: "Regen", features: { gender: m }, audio: auto, examples: [{ text: "Hier ist der Regen.", concepts: [nature.rain] }] }
+- { concept: nature.snow, lemma: "Schnee", features: { gender: m }, audio: auto, examples: [{ text: "Hier ist der Schnee.", concepts: [nature.snow] }] }
+- { concept: nature.wind, lemma: "Wind", features: { gender: m }, forms: { pl: "Winde" }, audio: auto, examples: [{ text: "Hier ist der Wind.", concepts: [nature.wind] }] }
+- { concept: nature.cloud, lemma: "Wolke", features: { gender: f }, forms: { pl: "Wolken" }, audio: auto, examples: [{ text: "Hier ist die Wolke.", concepts: [nature.cloud] }] }
+- { concept: nature.tree, lemma: "Baum", features: { gender: m }, forms: { pl: "Bäume" }, audio: auto, examples: [{ text: "Hier ist der Baum.", concepts: [nature.tree] }] }
+- { concept: nature.flower, lemma: "Blume", features: { gender: f }, forms: { pl: "Blumen" }, audio: auto, examples: [{ text: "Hier ist die Blume.", concepts: [nature.flower] }] }
+- { concept: nature.river, lemma: "Fluss", features: { gender: m }, forms: { pl: "Flüsse" }, audio: auto, examples: [{ text: "Hier ist der Fluss.", concepts: [nature.river] }] }
+- { concept: nature.sea, lemma: "Meer", features: { gender: n }, forms: { pl: "Meere" }, audio: auto, examples: [{ text: "Hier ist das Meer.", concepts: [nature.sea] }] }
+- { concept: nature.mountain, lemma: "Berg", features: { gender: m }, forms: { pl: "Berge" }, audio: auto, examples: [{ text: "Hier ist der Berg.", concepts: [nature.mountain] }] }
+- { concept: nature.forest, lemma: "Wald", features: { gender: m }, forms: { pl: "Wälder" }, audio: auto, examples: [{ text: "Hier ist der Wald.", concepts: [nature.forest] }] }
+- { concept: nature.sky, lemma: "Himmel", features: { gender: m }, forms: { pl: "Himmel" }, audio: auto, examples: [{ text: "Hier ist der Himmel.", concepts: [nature.sky] }] }

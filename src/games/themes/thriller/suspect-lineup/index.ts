@@ -39,7 +39,9 @@ export function create(ctx: GameContext): GameInstance {
     label.position.set(cap.x + t.captionPad, Math.round(cap.y + cap.h / 2));
     const num = s.text(t.cardNumberSize, TEXT_LIGHT);
     num.text = String(i + 1);
-    num.position.set(slot.x + t.cardInset, slot.y + t.cardInset);
+    /* Clear of the 1-px focus ring that is drawn `cardInset` inside the slot edge. */
+    const numInset = t.cardInset * 2;
+    num.position.set(slot.x + numInset, slot.y + numInset);
     s.add(bust, sheet, label, num);
     return { bust, sheet, label, num };
   });

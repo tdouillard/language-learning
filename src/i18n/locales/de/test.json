@@ -2,7 +2,10 @@
   "loading": "Wird geladen…",
   "error": "Der Test konnte nicht vorbereitet werden. Bitte versuche es erneut.",
   "noCourse": "Füge in den Einstellungen eine Sprache hinzu, um einen Sprachtest zu machen.",
-  "progress": { "label": "Testfortschritt", "text": "Frage {n} von {total}" },
+  "progress": {
+    "label": "Testfortschritt",
+    "text": "Frage {n} von {total}"
+  },
   "q": {
     "word-to-meaning": "Was bedeutet dieses Wort?",
     "meaning-to-word": "Welches Wort passt zu dieser Bedeutung?",
@@ -24,12 +27,22 @@
     "forms": "Wortformen (z. B. Plural)",
     "sentence": "richtige Sätze"
   },
-  "skill": { "vocab": "Wortschatz", "grammar": "Grammatik", "listening": "Hören", "reading": "Lesen" },
-  "audio": { "play": "Audio abspielen", "none": "Audio ist auf diesem Gerät nicht verfügbar. Der Text lautet: „{text}“." },
+  "skill": {
+    "vocab": "Wortschatz",
+    "grammar": "Grammatik",
+    "listening": "Hören",
+    "reading": "Lesen"
+  },
+  "audio": {
+    "play": "Audio abspielen",
+    "none": "Audio ist auf diesem Gerät nicht verfügbar. Der Text lautet: „{text}“."
+  },
   "next": "Weiter",
   "finish": "Test beenden",
   "quit": "Speichern und jetzt beenden",
-  "keys": { "hint": "Tipp: Mit 1–4 wählen, mit Enter weiter." },
+  "keys": {
+    "hint": "Tipp: Mit 1–4 wählen, mit Enter weiter."
+  },
   "start": {
     "title": "Prüfe dein Niveau",
     "explain": "Ein kurzer Test zeigt, wie gut du diese Sprache kannst. Er dauert etwa {min}–{max} Minuten.",
@@ -51,7 +64,9 @@
     "up": "+{n} seit dem letzten Test",
     "down": "−{n} seit dem letzten Test"
   },
-  "score": { "of": "{score}/100" },
+  "score": {
+    "of": "{score}/100"
+  },
   "result": {
     "title": "Dein Ergebnis",
     "cefr": "Geschätztes Niveau {cefr} (Gesamtergebnis {score}/100)",
@@ -61,7 +76,10 @@
     "retrySave": "Erneut speichern",
     "back": "Zurück zur Testseite"
   },
-  "focus": { "title": "Darauf solltest du dich konzentrieren", "practise": "Jetzt üben" },
+  "focus": {
+    "title": "Darauf solltest du dich konzentrieren",
+    "practise": "Jetzt üben"
+  },
   "why": {
     "skill": {
       "vocab": "Du kanntest weniger Wörter als in anderen Bereichen. Kurze Wortspiele helfen am meisten.",
@@ -70,5 +88,14 @@
       "reading": "Wörter im Satz zu verstehen war schwierig. Übe mit Satzspielen."
     },
     "feature": "Du hast mehrere Fehler bei {name} gemacht. Ein paar Runden dazu bringen schnell etwas."
+  },
+  "placement": {
+    "title": "Bekanntes überspringen?",
+    "text": "Dein Niveau scheint {cefr} zu sein. {lessons} Lektionen ({words} Wörter) liegen darunter. Du kannst sie als gemeistert markieren und höher starten.",
+    "note": "Die Wörter kommen später trotzdem zur Wiederholung zurück, es geht nichts verloren.",
+    "apply": "Als gemeistert markieren",
+    "skip": "Nein, alle Lektionen behalten",
+    "done": "{n} Lektionen als gemeistert markiert. Dein Weg beginnt jetzt höher.",
+    "failed": "Speichern nicht möglich. Bitte erneut versuchen."
   }
 }

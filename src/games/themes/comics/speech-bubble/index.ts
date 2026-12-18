@@ -6,7 +6,7 @@ import { Pen } from "../../../engine/pixel";
 import { ClozePanelLogic } from "../../../mechanics/cloze-panel/logic";
 import type { ClozeItem, GameContext, GameInstance } from "../../../types";
 import { boxFor, buildBubble, buildHudStrip, buildSky } from "../_shared/art-world";
-import { C, MOOD_RAMP } from "../_shared/palette";
+import { C, RAMP } from "../_shared/palette";
 import { Fx, SPARKS_BAD, SPARKS_OK } from "../../video-games/_shared/fx";
 import { drawBar, drawMark, Hud } from "../../video-games/_shared/hud";
 import { Scene } from "../../video-games/_shared/scene";
@@ -27,7 +27,7 @@ export function create(ctx: GameContext): GameInstance {
   const dyn = new Graphics();
   const pen = new Pen(dyn);
 
-  scene.sprite(scene.tex(buildSky(ctx.width, ctx.height, L.hud, { ramp: MOOD_RAMP.idle, dot: C.white })));
+  scene.sprite(scene.tex(buildSky(ctx.width, ctx.height, L.hud, { ramp: RAMP.backdrop, dot: C.sky })));
   scene.sprite(scene.tex(buildHudStrip(ctx.width, L.hud)));
   scene.sprite(scene.tex(buildBubble({ w: L.bubble.w, h: L.bubble.h, mood: "idle", tailX: t.bubbleTailX, tail: "down" })), L.bubble.x, L.bubble.y);
   const text: Text = scene.text(t.textSize, "#160c10");

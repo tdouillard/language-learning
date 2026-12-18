@@ -10,7 +10,9 @@ import { loadContent } from "../../tools/content/load";
 
 const content = loadContent(path.resolve(__dirname, "../../content"));
 const concepts = content.concepts.map((c) => c.value);
-const conceptIds = concepts.map((c) => c.id);
+/* Learning order: the German curriculum's lessons first (like a real session), then any concept it does not list. */
+const lessonIds = (content.languages.de.curriculum?.units ?? []).flatMap((u) => u.lessons.flatMap((l) => l.concepts ?? []));
+const conceptIds = [...new Set([...lessonIds, ...concepts.map((c) => c.id)])];
 
 function bundle(code: string): LanguageBundle {
   const l = content.languages[code];
@@ -99,4 +101,17 @@ describe("invariants", () => {
     expect(corrupt("Das Brot ist warm.", de, () => 0)).not.toBe("Das Brot ist warm.");
     expect(corrupt("Hi", de, () => 0)).toBeNull();
   });
+});
+
+describe("games with restored minimums still generate from the A1 content", () => {
+  for (const [target, source] of [["de", "en"], ["nl", "en"], ["en", "de"]] as const) {
+    for (const id of ["wire-defuse", "word-kitchen", "speech-bubble"]) {
+      if (id === "wire-defuse" && target !== "de") continue; // needs the `case` feature, which only German declares
+      it(`${target}/${id} yields at least minItems`, () => {
+        const meta = game(id);
+        const a1 = concepts.filter((c) => c.cefr === "A1").map((c) => c.id);
+        expect(generateItems(meta, ctx(target, source), a1, meta.minItems).length).toBeGreaterThanOrEqual(meta.minItems);
+      });
+    }
+  }
 });

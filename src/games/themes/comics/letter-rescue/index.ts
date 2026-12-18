@@ -6,7 +6,7 @@ import { CatcherLogic } from "../../../mechanics/catcher/logic";
 import type { GameContext, GameInstance, SpellItem } from "../../../types";
 import { buildHeroBust } from "../_shared/art-actors";
 import { boxFor, buildSky } from "../_shared/art-world";
-import { C, MOOD_RAMP } from "../_shared/palette";
+import { C, RAMP } from "../_shared/palette";
 import { Fx, SPARKS_BAD, SPARKS_OK } from "../../video-games/_shared/fx";
 import { drawBar, Hud } from "../../video-games/_shared/hud";
 import { Scene } from "../../video-games/_shared/scene";
@@ -30,7 +30,7 @@ export function create(ctx: GameContext): GameInstance {
   const dyn = new Graphics();
   const pen = new Pen(dyn);
 
-  scene.sprite(scene.tex(buildSky(ctx.width, ctx.height, L.hud, { ramp: MOOD_RAMP.idle, dot: C.white })));
+  scene.sprite(scene.tex(buildSky(ctx.width, ctx.height, L.hud, { ramp: RAMP.backdrop, dot: C.sky })));
   const tileTex = scene.tex(boxFor(L.tile, L.tile, "idle"));
   const slotTex = { idle: scene.tex(boxFor(L.progress[0].w, L.progress[0].h, "idle")), good: scene.tex(boxFor(L.progress[0].w, L.progress[0].h, "good")) };
   const slots = L.progress.map((r) => {

@@ -1,0 +1,16 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: thing.book, lemma: "Buch", features: { gender: n }, forms: { pl: "Bücher" }, audio: auto, examples: [{ text: "Hier ist das Buch.", concepts: [thing.book] }] }
+- { concept: thing.pen, lemma: "Stift", features: { gender: m }, forms: { pl: "Stifte" }, audio: auto, examples: [{ text: "Hier ist der Stift.", concepts: [thing.pen] }] }
+- { concept: thing.pencil, lemma: "Bleistift", features: { gender: m }, forms: { pl: "Bleistifte" }, audio: auto, examples: [{ text: "Hier ist der Bleistift.", concepts: [thing.pencil] }] }
+- { concept: thing.paper, lemma: "Papier", features: { gender: n }, forms: { pl: "Papiere" }, audio: auto, examples: [{ text: "Hier ist das Papier.", concepts: [thing.paper] }] }
+- { concept: thing.computer, lemma: "Computer", features: { gender: m }, forms: { pl: "Computer" }, audio: auto, examples: [{ text: "Hier ist der Computer.", concepts: [thing.computer] }] }
+- { concept: thing.phone, lemma: "Telefon", features: { gender: n }, forms: { pl: "Telefone" }, audio: auto, examples: [{ text: "Hier ist das Telefon.", concepts: [thing.phone] }] }
+- { concept: thing.television, lemma: "Fernseher", features: { gender: m }, forms: { pl: "Fernseher" }, audio: auto, examples: [{ text: "Hier ist der Fernseher.", concepts: [thing.television] }] }
+- { concept: thing.clock, lemma: "Uhr", features: { gender: f }, forms: { pl: "Uhren" }, audio: auto, examples: [{ text: "Hier ist die Uhr.", concepts: [thing.clock] }] }
+- { concept: thing.photo, lemma: "Foto", features: { gender: n }, forms: { pl: "Fotos" }, audio: auto, examples: [{ text: "Hier ist das Foto.", concepts: [thing.photo] }] }
+- { concept: thing.music, lemma: "Musik", features: { gender: f }, audio: auto, examples: [{ text: "Hier ist die Musik.", concepts: [thing.music] }] }
+- { concept: thing.game, lemma: "Spiel", features: { gender: n }, forms: { pl: "Spiele" }, audio: auto, examples: [{ text: "Hier ist das Spiel.", concepts: [thing.game] }] }
+- { concept: thing.ball, lemma: "Ball", features: { gender: m }, forms: { pl: "Bälle" }, audio: auto, examples: [{ text: "Hier ist der Ball.", concepts: [thing.ball] }] }
+- { concept: thing.name, lemma: "Name", features: { gender: m }, forms: { pl: "Namen" }, audio: auto, examples: [{ text: "Hier ist der Name.", concepts: [thing.name] }] }
+- { concept: thing.money, lemma: "Geld", features: { gender: n }, audio: auto, examples: [{ text: "Hier ist das Geld.", concepts: [thing.money] }] }
+- { concept: thing.present, lemma: "Geschenk", features: { gender: n }, forms: { pl: "Geschenke" }, audio: auto, examples: [{ text: "Hier ist das Geschenk.", concepts: [thing.present] }] }

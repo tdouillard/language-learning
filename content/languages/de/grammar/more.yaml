@@ -1,0 +1,47 @@
+- id: de.negation
+  cefr: A1
+  skill: grammar
+  explain:
+    en: "Use 'nicht' to negate verbs and adjectives (Ich komme nicht) and 'kein' to negate nouns that take 'ein' or no article (Ich habe keinen Hund). 'Kein' takes the endings of 'ein'."
+    fr: "Utilisez « nicht » pour nier un verbe ou un adjectif (Ich komme nicht) et « kein » pour nier un nom précédé de « ein » ou sans article (Ich habe keinen Hund). « Kein » prend les terminaisons de « ein »."
+    de: "Mit „nicht“ verneint man Verben und Adjektive (Ich komme nicht), mit „kein“ Nomen mit „ein“ oder ohne Artikel (Ich habe keinen Hund). „Kein“ hat die Endungen von „ein“."
+    nl: "Gebruik 'nicht' om werkwoorden en bijvoeglijke naamwoorden te ontkennen (Ich komme nicht) en 'kein' bij zelfstandige naamwoorden met 'ein' of zonder lidwoord (Ich habe keinen Hund). 'Kein' krijgt de uitgangen van 'ein'."
+  generators: []
+- id: de.modal
+  cefr: A1
+  skill: grammar
+  explain:
+    en: "Modal verbs such as können, müssen and wollen are conjugated in second position. The main verb goes to the end as an infinitive: Ich kann schwimmen. Ich muss arbeiten."
+    fr: "Les verbes modaux comme können, müssen et wollen sont conjugués en deuxième position. Le verbe principal part à la fin, à l'infinitif : Ich kann schwimmen. Ich muss arbeiten."
+    de: "Modalverben wie können, müssen und wollen stehen konjugiert an zweiter Stelle. Das Vollverb steht am Ende im Infinitiv: Ich kann schwimmen. Ich muss arbeiten."
+    nl: "Modale werkwoorden zoals können, müssen en wollen staan vervoegd op de tweede plaats. Het hoofdwerkwoord staat aan het einde in de infinitief: Ich kann schwimmen. Ich muss arbeiten."
+  generators:
+    - shape: choice
+- id: de.question
+  cefr: A1
+  skill: grammar
+  explain:
+    en: "Yes/no questions start with the verb: Isst du Brot? Question words (was, wer, wo, wann, warum, wie) come first and the verb stays second: Wo wohnst du?"
+    fr: "Les questions fermées commencent par le verbe : Isst du Brot ? Les mots interrogatifs (was, wer, wo, wann, warum, wie) viennent en premier et le verbe reste en deuxième position : Wo wohnst du ?"
+    de: "Ja/Nein-Fragen beginnen mit dem Verb: Isst du Brot? Fragewörter (was, wer, wo, wann, warum, wie) stehen vorn, das Verb bleibt an zweiter Stelle: Wo wohnst du?"
+    nl: "Ja/nee-vragen beginnen met het werkwoord: Isst du Brot? Vraagwoorden (was, wer, wo, wann, warum, wie) staan vooraan en het werkwoord blijft op de tweede plaats: Wo wohnst du?"
+  generators:
+    - shape: sequence
+- id: de.perfect
+  cefr: A2
+  skill: grammar
+  explain:
+    en: "The perfect tense uses haben (or sein for movement and change) plus a past participle at the end of the clause: Ich habe Brot gegessen. Ich bin nach Hause gegangen."
+    fr: "Le parfait utilise haben (ou sein pour le mouvement et le changement) et un participe passé à la fin de la phrase : Ich habe Brot gegessen. Ich bin nach Hause gegangen."
+    de: "Das Perfekt wird mit haben (oder sein bei Bewegung und Veränderung) und einem Partizip II am Satzende gebildet: Ich habe Brot gegessen. Ich bin nach Hause gegangen."
+    nl: "Het perfectum gebruikt haben (of sein bij beweging en verandering) plus een voltooid deelwoord aan het einde van de zin: Ich habe Brot gegessen. Ich bin nach Hause gegangen."
+  generators: []
+- id: de.subordinate
+  cefr: B1
+  skill: grammar
+  explain:
+    en: "In subordinate clauses introduced by weil, dass, wenn or ob, the conjugated verb goes to the end: Ich bleibe zu Hause, weil ich müde bin."
+    fr: "Dans les subordonnées introduites par weil, dass, wenn ou ob, le verbe conjugué part à la fin : Ich bleibe zu Hause, weil ich müde bin."
+    de: "In Nebensätzen mit weil, dass, wenn oder ob steht das konjugierte Verb am Ende: Ich bleibe zu Hause, weil ich müde bin."
+    nl: "In bijzinnen met weil, dass, wenn of ob gaat de persoonsvorm naar het einde: Ich bleibe zu Hause, weil ich müde bin."
+  generators: []

@@ -111,7 +111,7 @@ export function create(ctx: GameContext): GameInstance {
   const draw = () => {
     const fb = logic.feedback;
     const bob = Math.trunc(Math.sin(clock / t.bossBobMs) * t.bossIdleBobPx) * motion;
-    const shake = shakeMs > 0 ? Math.round(Math.sin((shakeMs / t.hitShakeMs) * Math.PI * SHAKE_CYCLES) * t.hitShakePx) : 0;
+    const shake = shakeMs > 0 ? Math.round(Math.sin((shakeMs / t.hitShakeMs) * Math.PI * SHAKE_CYCLES) * t.hitShakePx * motion) : 0;
     boss.position.set(L.boss.x + shake, L.boss.y + bob);
     const typed = logic.typed;
     const hints = hintCount();

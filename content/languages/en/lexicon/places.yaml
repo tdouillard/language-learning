@@ -1,0 +1,20 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: place.school, lemma: "school", features: { countable: true }, forms: { pl: "schools" }, audio: auto, examples: [{ text: "Here is the school.", concepts: [place.school] }] }
+- { concept: place.shop, lemma: "shop", features: { countable: true }, forms: { pl: "shops" }, audio: auto, examples: [{ text: "Here is the shop.", concepts: [place.shop] }] }
+- { concept: place.supermarket, lemma: "supermarket", features: { countable: true }, forms: { pl: "supermarkets" }, audio: auto, examples: [{ text: "Here is the supermarket.", concepts: [place.supermarket] }] }
+- { concept: place.market, lemma: "market", features: { countable: true }, forms: { pl: "markets" }, audio: auto, examples: [{ text: "Here is the market.", concepts: [place.market] }] }
+- { concept: place.bakery, lemma: "bakery", features: { countable: true }, forms: { pl: "bakeries" }, audio: auto, examples: [{ text: "Here is the bakery.", concepts: [place.bakery] }] }
+- { concept: place.restaurant, lemma: "restaurant", features: { countable: true }, forms: { pl: "restaurants" }, audio: auto, examples: [{ text: "Here is the restaurant.", concepts: [place.restaurant] }] }
+- { concept: place.hotel, lemma: "hotel", features: { countable: true }, forms: { pl: "hotels" }, audio: auto, examples: [{ text: "Here is the hotel.", concepts: [place.hotel] }] }
+- { concept: place.hospital, lemma: "hospital", features: { countable: true }, forms: { pl: "hospitals" }, audio: auto, examples: [{ text: "Here is the hospital.", concepts: [place.hospital] }] }
+- { concept: place.bank, lemma: "bank", features: { countable: true }, forms: { pl: "banks" }, audio: auto, examples: [{ text: "Here is the bank.", concepts: [place.bank] }] }
+- { concept: place.library, lemma: "library", features: { countable: true }, forms: { pl: "libraries" }, audio: auto, examples: [{ text: "Here is the library.", concepts: [place.library] }] }
+- { concept: place.museum, lemma: "museum", features: { countable: true }, forms: { pl: "museums" }, audio: auto, examples: [{ text: "Here is the museum.", concepts: [place.museum] }] }
+- { concept: place.cinema, lemma: "cinema", features: { countable: true }, forms: { pl: "cinemas" }, audio: auto, examples: [{ text: "Here is the cinema.", concepts: [place.cinema] }] }
+- { concept: place.park, lemma: "park", features: { countable: true }, forms: { pl: "parks" }, audio: auto, examples: [{ text: "Here is the park.", concepts: [place.park] }] }
+- { concept: place.street, lemma: "street", features: { countable: true }, forms: { pl: "streets" }, audio: auto, examples: [{ text: "Here is the street.", concepts: [place.street] }] }
+- { concept: place.city, lemma: "city", features: { countable: true }, forms: { pl: "cities" }, audio: auto, examples: [{ text: "Here is the city.", concepts: [place.city] }] }
+- { concept: place.village, lemma: "village", features: { countable: true }, forms: { pl: "villages" }, audio: auto, examples: [{ text: "Here is the village.", concepts: [place.village] }] }
+- { concept: place.station, lemma: "station", features: { countable: true }, forms: { pl: "stations" }, audio: auto, examples: [{ text: "Here is the station.", concepts: [place.station] }] }
+- { concept: place.airport, lemma: "airport", features: { countable: true }, forms: { pl: "airports" }, audio: auto, examples: [{ text: "Here is the airport.", concepts: [place.airport] }] }
+- { concept: place.church, lemma: "church", features: { countable: true }, forms: { pl: "churches" }, audio: auto, examples: [{ text: "Here is the church.", concepts: [place.church] }] }

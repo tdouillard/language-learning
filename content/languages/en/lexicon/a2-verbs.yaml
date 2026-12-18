@@ -1,0 +1,12 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: verb.travel, lemma: "travel", features: { irregular: false }, forms: { sg.1: "travel", sg.2: "travel", sg.3: "travels", pl.1: "travel", pl.2: "travel", pl.3: "travel" }, audio: auto }
+- { concept: verb.visit, lemma: "visit", features: { irregular: false }, forms: { sg.1: "visit", sg.2: "visit", sg.3: "visits", pl.1: "visit", pl.2: "visit", pl.3: "visit" }, audio: auto }
+- { concept: verb.meet, lemma: "meet", features: { irregular: false }, forms: { sg.1: "meet", sg.2: "meet", sg.3: "meets", pl.1: "meet", pl.2: "meet", pl.3: "meet" }, audio: auto }
+- { concept: verb.forget, lemma: "forget", features: { irregular: false }, forms: { sg.1: "forget", sg.2: "forget", sg.3: "forgets", pl.1: "forget", pl.2: "forget", pl.3: "forget" }, audio: auto }
+- { concept: verb.pay, lemma: "pay", features: { irregular: false }, forms: { sg.1: "pay", sg.2: "pay", sg.3: "pays", pl.1: "pay", pl.2: "pay", pl.3: "pay" }, audio: auto }
+- { concept: verb.send, lemma: "send", features: { irregular: false }, forms: { sg.1: "send", sg.2: "send", sg.3: "sends", pl.1: "send", pl.2: "send", pl.3: "send" }, audio: auto }
+- { concept: verb.bring, lemma: "bring", features: { irregular: false }, forms: { sg.1: "bring", sg.2: "bring", sg.3: "brings", pl.1: "bring", pl.2: "bring", pl.3: "bring" }, audio: auto }
+- { concept: verb.try, lemma: "try", features: { irregular: false }, forms: { sg.1: "try", sg.2: "try", sg.3: "tries", pl.1: "try", pl.2: "try", pl.3: "try" }, audio: auto }
+- { concept: verb.use, lemma: "use", features: { irregular: false }, forms: { sg.1: "use", sg.2: "use", sg.3: "uses", pl.1: "use", pl.2: "use", pl.3: "use" }, audio: auto }
+- { concept: verb.change, lemma: "change", features: { irregular: false }, forms: { sg.1: "change", sg.2: "change", sg.3: "changes", pl.1: "change", pl.2: "change", pl.3: "change" }, audio: auto }
+- { concept: verb.carry, lemma: "carry", features: { irregular: false }, forms: { sg.1: "carry", sg.2: "carry", sg.3: "carries", pl.1: "carry", pl.2: "carry", pl.3: "carry" }, audio: auto }

@@ -12,6 +12,7 @@ import { useSettings, useTestResults } from "../../state";
 import type { CourseContent } from "../play/useCourseContent";
 import { advance, answeredCount, plannedTotal, questionById, startRun, submit } from "./flow";
 import type { TestRun } from "./flow";
+import { PlacementOffer } from "./PlacementCard";
 import { Question } from "./Question";
 import { Result } from "./Result";
 import { Start } from "./Start";
@@ -112,6 +113,7 @@ export function TestScreen({ content, course }: Props) {
       <Result
         bank={bank} result={phase.result} previous={phase.previous} saveFailed={!phase.saved}
         onRetrySave={() => void save(phase.result).then((ok) => setPhase((p) => (p.name === "result" ? { ...p, saved: ok } : p)))}
+        offer={phase.previous === null && phase.saved ? <PlacementOffer course={course} content={content} cefr={phase.result.cefr} /> : undefined}
         onPractise={() => navigate(focusRoute(phase.result.focus))} onAgain={() => setPhase({ name: "start" })}
       />
     );

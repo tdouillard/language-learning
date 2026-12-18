@@ -1,0 +1,12 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: verb.travel, lemma: "reisen", forms: { sg.1: "reise", sg.2: "reist", sg.3: "reist", pl.1: "reisen", pl.2: "reist", pl.3: "reisen" }, audio: auto }
+- { concept: verb.visit, lemma: "besuchen", forms: { sg.1: "besuche", sg.2: "besuchst", sg.3: "besucht", pl.1: "besuchen", pl.2: "besucht", pl.3: "besuchen" }, audio: auto }
+- { concept: verb.meet, lemma: "treffen", forms: { sg.1: "treffe", sg.2: "triffst", sg.3: "trifft", pl.1: "treffen", pl.2: "trefft", pl.3: "treffen" }, audio: auto }
+- { concept: verb.forget, lemma: "vergessen", forms: { sg.1: "vergesse", sg.2: "vergisst", sg.3: "vergisst", pl.1: "vergessen", pl.2: "vergesst", pl.3: "vergessen" }, audio: auto }
+- { concept: verb.pay, lemma: "bezahlen", forms: { sg.1: "bezahle", sg.2: "bezahlst", sg.3: "bezahlt", pl.1: "bezahlen", pl.2: "bezahlt", pl.3: "bezahlen" }, audio: auto }
+- { concept: verb.send, lemma: "schicken", forms: { sg.1: "schicke", sg.2: "schickst", sg.3: "schickt", pl.1: "schicken", pl.2: "schickt", pl.3: "schicken" }, audio: auto }
+- { concept: verb.bring, lemma: "bringen", forms: { sg.1: "bringe", sg.2: "bringst", sg.3: "bringt", pl.1: "bringen", pl.2: "bringt", pl.3: "bringen" }, audio: auto }
+- { concept: verb.try, lemma: "versuchen", forms: { sg.1: "versuche", sg.2: "versuchst", sg.3: "versucht", pl.1: "versuchen", pl.2: "versucht", pl.3: "versuchen" }, audio: auto }
+- { concept: verb.use, lemma: "benutzen", forms: { sg.1: "benutze", sg.2: "benutzt", sg.3: "benutzt", pl.1: "benutzen", pl.2: "benutzt", pl.3: "benutzen" }, audio: auto }
+- { concept: verb.change, lemma: "ändern", forms: { sg.1: "ändere", sg.2: "änderst", sg.3: "ändert", pl.1: "ändern", pl.2: "ändert", pl.3: "ändern" }, audio: auto }
+- { concept: verb.carry, lemma: "tragen", forms: { sg.1: "trage", sg.2: "trägst", sg.3: "trägt", pl.1: "tragen", pl.2: "tragt", pl.3: "tragen" }, audio: auto }

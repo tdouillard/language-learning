@@ -1,0 +1,25 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: travel.holiday, lemma: "vakantie", features: { gender: common }, forms: { pl: "vakanties" }, audio: auto, examples: [{ text: "Hier is de vakantie.", concepts: [travel.holiday] }] }
+- { concept: travel.trip, lemma: "reis", features: { gender: common }, forms: { pl: "reizen" }, audio: auto, examples: [{ text: "Hier is de reis.", concepts: [travel.trip] }] }
+- { concept: travel.luggage, lemma: "bagage", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de bagage.", concepts: [travel.luggage] }] }
+- { concept: travel.passport, lemma: "paspoort", features: { gender: neuter }, forms: { pl: "paspoorten" }, audio: auto, examples: [{ text: "Hier is het paspoort.", concepts: [travel.passport] }] }
+- { concept: travel.map, lemma: "kaart", features: { gender: common }, forms: { pl: "kaarten" }, audio: auto, examples: [{ text: "Hier is de kaart.", concepts: [travel.map] }] }
+- { concept: travel.tourist, lemma: "toerist", features: { gender: common }, forms: { pl: "toeristen" }, audio: auto, examples: [{ text: "Hier is de toerist.", concepts: [travel.tourist] }] }
+- { concept: travel.beach, lemma: "strand", features: { gender: neuter }, forms: { pl: "stranden" }, audio: auto, examples: [{ text: "Hier is het strand.", concepts: [travel.beach] }] }
+- { concept: travel.apartment, lemma: "appartement", features: { gender: neuter }, forms: { pl: "appartementen" }, audio: auto, examples: [{ text: "Hier is het appartement.", concepts: [travel.apartment] }] }
+- { concept: life.weekend, lemma: "weekend", features: { gender: neuter }, forms: { pl: "weekenden" }, audio: auto, examples: [{ text: "Hier is het weekend.", concepts: [life.weekend] }] }
+- { concept: life.birthday, lemma: "verjaardag", features: { gender: common }, forms: { pl: "verjaardagen" }, audio: auto, examples: [{ text: "Hier is de verjaardag.", concepts: [life.birthday] }] }
+- { concept: life.party, lemma: "feest", features: { gender: neuter }, forms: { pl: "feesten" }, audio: auto, examples: [{ text: "Hier is het feest.", concepts: [life.party] }] }
+- { concept: life.neighbour, lemma: "buur", features: { gender: common }, forms: { pl: "buren" }, audio: auto, examples: [{ text: "Hier is de buur.", concepts: [life.neighbour] }] }
+- { concept: life.job, lemma: "beroep", features: { gender: neuter }, forms: { pl: "beroepen" }, audio: auto, examples: [{ text: "Hier is het beroep.", concepts: [life.job] }] }
+- { concept: life.office, lemma: "kantoor", features: { gender: neuter }, forms: { pl: "kantoren" }, audio: auto, examples: [{ text: "Hier is het kantoor.", concepts: [life.office] }] }
+- { concept: life.customer, lemma: "klant", features: { gender: common }, forms: { pl: "klanten" }, audio: auto, examples: [{ text: "Hier is de klant.", concepts: [life.customer] }] }
+- { concept: life.price, lemma: "prijs", features: { gender: common }, forms: { pl: "prijzen" }, audio: auto, examples: [{ text: "Hier is de prijs.", concepts: [life.price] }] }
+- { concept: life.health, lemma: "gezondheid", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de gezondheid.", concepts: [life.health] }] }
+- { concept: life.medicine, lemma: "medicijn", features: { gender: neuter }, forms: { pl: "medicijnen" }, audio: auto, examples: [{ text: "Hier is het medicijn.", concepts: [life.medicine] }] }
+- { concept: life.problem, lemma: "probleem", features: { gender: neuter }, forms: { pl: "problemen" }, audio: auto, examples: [{ text: "Hier is het probleem.", concepts: [life.problem] }] }
+- { concept: life.question, lemma: "vraag", features: { gender: common }, forms: { pl: "vragen" }, audio: auto, examples: [{ text: "Hier is de vraag.", concepts: [life.question] }] }
+- { concept: life.answer, lemma: "antwoord", features: { gender: neuter }, forms: { pl: "antwoorden" }, audio: auto, examples: [{ text: "Hier is het antwoord.", concepts: [life.answer] }] }
+- { concept: life.story, lemma: "verhaal", features: { gender: neuter }, forms: { pl: "verhalen" }, audio: auto, examples: [{ text: "Hier is het verhaal.", concepts: [life.story] }] }
+- { concept: life.news, lemma: "bericht", features: { gender: neuter }, forms: { pl: "berichten" }, audio: auto, examples: [{ text: "Hier is het bericht.", concepts: [life.news] }] }
+- { concept: life.letter, lemma: "brief", features: { gender: common }, forms: { pl: "brieven" }, audio: auto, examples: [{ text: "Hier is de brief.", concepts: [life.letter] }] }

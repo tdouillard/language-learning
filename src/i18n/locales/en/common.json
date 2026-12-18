@@ -1,5 +1,6 @@
 {
   "app.name": "Learnings",
+  "nav.skip": "Skip to content",
   "nav.label": "Main sections",
   "nav.play": "Play",
   "nav.progress": "Progress",

@@ -2,7 +2,10 @@
   "loading": "Loading…",
   "error": "The test could not be prepared. Please try again.",
   "noCourse": "Add a language in Settings to take a fluency test.",
-  "progress": { "label": "Test progress", "text": "Question {n} of {total}" },
+  "progress": {
+    "label": "Test progress",
+    "text": "Question {n} of {total}"
+  },
   "q": {
     "word-to-meaning": "What does this word mean?",
     "meaning-to-word": "Which word matches this meaning?",
@@ -24,12 +27,22 @@
     "forms": "word forms (like plurals)",
     "sentence": "correct sentences"
   },
-  "skill": { "vocab": "Vocabulary", "grammar": "Grammar", "listening": "Listening", "reading": "Reading" },
-  "audio": { "play": "Play audio", "none": "Audio is not available on this device. The text is: “{text}”." },
+  "skill": {
+    "vocab": "Vocabulary",
+    "grammar": "Grammar",
+    "listening": "Listening",
+    "reading": "Reading"
+  },
+  "audio": {
+    "play": "Play audio",
+    "none": "Audio is not available on this device. The text is: “{text}”."
+  },
   "next": "Next",
   "finish": "Finish test",
   "quit": "Save and quit for now",
-  "keys": { "hint": "Tip: press 1–4 to choose, Enter to continue." },
+  "keys": {
+    "hint": "Tip: press 1–4 to choose, Enter to continue."
+  },
   "start": {
     "title": "Check your level",
     "explain": "A short test finds out how well you know this language. It takes about {min}–{max} minutes.",
@@ -51,7 +64,9 @@
     "up": "Up {n} since the last test",
     "down": "Down {n} since the last test"
   },
-  "score": { "of": "{score}/100" },
+  "score": {
+    "of": "{score}/100"
+  },
   "result": {
     "title": "Your result",
     "cefr": "Estimated level {cefr} (overall score {score}/100)",
@@ -61,7 +76,10 @@
     "retrySave": "Try saving again",
     "back": "Back to the test page"
   },
-  "focus": { "title": "What to concentrate on", "practise": "Practise these now" },
+  "focus": {
+    "title": "What to concentrate on",
+    "practise": "Practise these now"
+  },
   "why": {
     "skill": {
       "vocab": "You knew fewer words than other areas. Short word games will help most.",
@@ -70,5 +88,14 @@
       "reading": "Understanding words inside sentences was tricky. Practise with sentence games."
     },
     "feature": "You made several mistakes on {name}. A few rounds on this will pay off quickly."
+  },
+  "placement": {
+    "title": "Skip what you already know?",
+    "text": "Your level looks like {cefr}. {lessons} lessons ({words} words) are below it. You can mark them as mastered and start higher.",
+    "note": "The words still come back for review later, so nothing is lost.",
+    "apply": "Mark them as mastered",
+    "skip": "No, keep all lessons",
+    "done": "{n} lessons marked as mastered. Your path now starts higher.",
+    "failed": "Could not save this. Please try again."
   }
 }

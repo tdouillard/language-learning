@@ -1,0 +1,16 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: thing.book, lemma: "boek", features: { gender: neuter }, forms: { pl: "boeken" }, audio: auto, examples: [{ text: "Hier is het boek.", concepts: [thing.book] }] }
+- { concept: thing.pen, lemma: "pen", features: { gender: common }, forms: { pl: "pennen" }, audio: auto, examples: [{ text: "Hier is de pen.", concepts: [thing.pen] }] }
+- { concept: thing.pencil, lemma: "potlood", features: { gender: neuter }, forms: { pl: "potloden" }, audio: auto, examples: [{ text: "Hier is het potlood.", concepts: [thing.pencil] }] }
+- { concept: thing.paper, lemma: "papier", features: { gender: neuter }, audio: auto, examples: [{ text: "Hier is het papier.", concepts: [thing.paper] }] }
+- { concept: thing.computer, lemma: "computer", features: { gender: common }, forms: { pl: "computers" }, audio: auto, examples: [{ text: "Hier is de computer.", concepts: [thing.computer] }] }
+- { concept: thing.phone, lemma: "telefoon", features: { gender: common }, forms: { pl: "telefoons" }, audio: auto, examples: [{ text: "Hier is de telefoon.", concepts: [thing.phone] }] }
+- { concept: thing.television, lemma: "televisie", features: { gender: common }, forms: { pl: "televisies" }, audio: auto, examples: [{ text: "Hier is de televisie.", concepts: [thing.television] }] }
+- { concept: thing.clock, lemma: "klok", features: { gender: common }, forms: { pl: "klokken" }, audio: auto, examples: [{ text: "Hier is de klok.", concepts: [thing.clock] }] }
+- { concept: thing.photo, lemma: "foto", features: { gender: common }, forms: { pl: "foto's" }, audio: auto, examples: [{ text: "Hier is de foto.", concepts: [thing.photo] }] }
+- { concept: thing.music, lemma: "muziek", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de muziek.", concepts: [thing.music] }] }
+- { concept: thing.game, lemma: "spel", features: { gender: neuter }, forms: { pl: "spellen" }, audio: auto, examples: [{ text: "Hier is het spel.", concepts: [thing.game] }] }
+- { concept: thing.ball, lemma: "bal", features: { gender: common }, forms: { pl: "ballen" }, audio: auto, examples: [{ text: "Hier is de bal.", concepts: [thing.ball] }] }
+- { concept: thing.name, lemma: "naam", features: { gender: common }, forms: { pl: "namen" }, audio: auto, examples: [{ text: "Hier is de naam.", concepts: [thing.name] }] }
+- { concept: thing.money, lemma: "geld", features: { gender: neuter }, audio: auto, examples: [{ text: "Hier is het geld.", concepts: [thing.money] }] }
+- { concept: thing.present, lemma: "cadeau", features: { gender: neuter }, forms: { pl: "cadeaus" }, audio: auto, examples: [{ text: "Hier is het cadeau.", concepts: [thing.present] }] }

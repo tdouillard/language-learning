@@ -1,0 +1,33 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: verb.make, pos: verb, tags: [verb, basic], cefr: A1 }
+- { id: verb.say, pos: verb, tags: [verb, speech], cefr: A1 }
+- { id: verb.speak, pos: verb, tags: [verb, speech], cefr: A1 }
+- { id: verb.know, pos: verb, tags: [verb, mind], cefr: A1 }
+- { id: verb.think, pos: verb, tags: [verb, mind], cefr: A1 }
+- { id: verb.take, pos: verb, tags: [verb, basic], cefr: A1 }
+- { id: verb.give, pos: verb, tags: [verb, basic], cefr: A1 }
+- { id: verb.buy, pos: verb, tags: [verb, shopping], cefr: A1 }
+- { id: verb.open, pos: verb, tags: [verb, home], cefr: A1 }
+- { id: verb.close, pos: verb, tags: [verb, home], cefr: A1 }
+- { id: verb.work, pos: verb, tags: [verb, daily], cefr: A1 }
+- { id: verb.learn, pos: verb, tags: [verb, daily], cefr: A1 }
+- { id: verb.write, pos: verb, tags: [verb, daily], cefr: A1 }
+- { id: verb.run, pos: verb, tags: [verb, motion], cefr: A1 }
+- { id: verb.swim, pos: verb, tags: [verb, motion, leisure], cefr: A1 }
+- { id: verb.sing, pos: verb, tags: [verb, leisure], cefr: A1 }
+- { id: verb.dance, pos: verb, tags: [verb, leisure], cefr: A1 }
+- { id: verb.cook, pos: verb, tags: [verb, food], cefr: A1 }
+- { id: verb.wash, pos: verb, tags: [verb, home], cefr: A1 }
+- { id: verb.help, pos: verb, tags: [verb, daily], cefr: A1 }
+- { id: verb.ask, pos: verb, tags: [verb, speech], cefr: A1 }
+- { id: verb.wait, pos: verb, tags: [verb, daily], cefr: A1 }
+- { id: verb.find, pos: verb, tags: [verb, daily], cefr: A1 }
+- { id: verb.look, pos: verb, tags: [verb, senses], cefr: A1 }
+- { id: verb.listen, pos: verb, tags: [verb, senses], cefr: A1 }
+- { id: verb.sit, pos: verb, tags: [verb, motion], cefr: A1 }
+- { id: verb.stand, pos: verb, tags: [verb, motion], cefr: A1 }
+- { id: verb.stay, pos: verb, tags: [verb, motion], cefr: A1 }
+- { id: verb.begin, pos: verb, tags: [verb, basic], cefr: A1 }
+- { id: verb.can, pos: verb, tags: [verb, modal], cefr: A1 }
+- { id: verb.must, pos: verb, tags: [verb, modal], cefr: A1 }
+- { id: verb.drive, pos: verb, tags: [verb, motion], cefr: A1 }

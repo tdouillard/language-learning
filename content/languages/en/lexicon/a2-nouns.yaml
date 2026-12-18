@@ -1,0 +1,25 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: travel.holiday, lemma: "holiday", features: { countable: true }, forms: { pl: "holidays" }, audio: auto, examples: [{ text: "Here is the holiday.", concepts: [travel.holiday] }] }
+- { concept: travel.trip, lemma: "trip", features: { countable: true }, forms: { pl: "trips" }, audio: auto, examples: [{ text: "Here is the trip.", concepts: [travel.trip] }] }
+- { concept: travel.luggage, lemma: "luggage", features: { countable: false }, audio: auto, examples: [{ text: "Here is the luggage.", concepts: [travel.luggage] }] }
+- { concept: travel.passport, lemma: "passport", features: { countable: true }, forms: { pl: "passports" }, audio: auto, examples: [{ text: "Here is the passport.", concepts: [travel.passport] }] }
+- { concept: travel.map, lemma: "map", features: { countable: true }, forms: { pl: "maps" }, audio: auto, examples: [{ text: "Here is the map.", concepts: [travel.map] }] }
+- { concept: travel.tourist, lemma: "tourist", features: { countable: true }, forms: { pl: "tourists" }, audio: auto, examples: [{ text: "Here is the tourist.", concepts: [travel.tourist] }] }
+- { concept: travel.beach, lemma: "beach", features: { countable: true }, forms: { pl: "beaches" }, audio: auto, examples: [{ text: "Here is the beach.", concepts: [travel.beach] }] }
+- { concept: travel.apartment, lemma: "apartment", features: { countable: true }, forms: { pl: "apartments" }, audio: auto, examples: [{ text: "Here is the apartment.", concepts: [travel.apartment] }] }
+- { concept: life.weekend, lemma: "weekend", features: { countable: true }, forms: { pl: "weekends" }, audio: auto, examples: [{ text: "Here is the weekend.", concepts: [life.weekend] }] }
+- { concept: life.birthday, lemma: "birthday", features: { countable: true }, forms: { pl: "birthdays" }, audio: auto, examples: [{ text: "Here is the birthday.", concepts: [life.birthday] }] }
+- { concept: life.party, lemma: "party", features: { countable: true }, forms: { pl: "parties" }, audio: auto, examples: [{ text: "Here is the party.", concepts: [life.party] }] }
+- { concept: life.neighbour, lemma: "neighbour", features: { countable: true }, forms: { pl: "neighbours" }, audio: auto, examples: [{ text: "Here is the neighbour.", concepts: [life.neighbour] }] }
+- { concept: life.job, lemma: "job", features: { countable: true }, forms: { pl: "jobs" }, audio: auto, examples: [{ text: "Here is the job.", concepts: [life.job] }] }
+- { concept: life.office, lemma: "office", features: { countable: true }, forms: { pl: "offices" }, audio: auto, examples: [{ text: "Here is the office.", concepts: [life.office] }] }
+- { concept: life.customer, lemma: "customer", features: { countable: true }, forms: { pl: "customers" }, audio: auto, examples: [{ text: "Here is the customer.", concepts: [life.customer] }] }
+- { concept: life.price, lemma: "price", features: { countable: true }, forms: { pl: "prices" }, audio: auto, examples: [{ text: "Here is the price.", concepts: [life.price] }] }
+- { concept: life.health, lemma: "health", features: { countable: false }, audio: auto, examples: [{ text: "Here is the health.", concepts: [life.health] }] }
+- { concept: life.medicine, lemma: "medicine", features: { countable: true }, forms: { pl: "medicines" }, audio: auto, examples: [{ text: "Here is the medicine.", concepts: [life.medicine] }] }
+- { concept: life.problem, lemma: "problem", features: { countable: true }, forms: { pl: "problems" }, audio: auto, examples: [{ text: "Here is the problem.", concepts: [life.problem] }] }
+- { concept: life.question, lemma: "question", features: { countable: true }, forms: { pl: "questions" }, audio: auto, examples: [{ text: "Here is the question.", concepts: [life.question] }] }
+- { concept: life.answer, lemma: "answer", features: { countable: true }, forms: { pl: "answers" }, audio: auto, examples: [{ text: "Here is the answer.", concepts: [life.answer] }] }
+- { concept: life.story, lemma: "story", features: { countable: true }, forms: { pl: "stories" }, audio: auto, examples: [{ text: "Here is the story.", concepts: [life.story] }] }
+- { concept: life.news, lemma: "news", features: { countable: true }, forms: { pl: "newses" }, audio: auto, examples: [{ text: "Here is the news.", concepts: [life.news] }] }
+- { concept: life.letter, lemma: "letter", features: { countable: true }, forms: { pl: "letters" }, audio: auto, examples: [{ text: "Here is the letter.", concepts: [life.letter] }] }

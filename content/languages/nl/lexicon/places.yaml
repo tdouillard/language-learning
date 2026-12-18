@@ -1,0 +1,20 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: place.school, lemma: "school", features: { gender: common }, forms: { pl: "scholen" }, audio: auto, examples: [{ text: "Hier is de school.", concepts: [place.school] }] }
+- { concept: place.shop, lemma: "winkel", features: { gender: common }, forms: { pl: "winkels" }, audio: auto, examples: [{ text: "Hier is de winkel.", concepts: [place.shop] }] }
+- { concept: place.supermarket, lemma: "supermarkt", features: { gender: common }, forms: { pl: "supermarkten" }, audio: auto, examples: [{ text: "Hier is de supermarkt.", concepts: [place.supermarket] }] }
+- { concept: place.market, lemma: "markt", features: { gender: common }, forms: { pl: "markten" }, audio: auto, examples: [{ text: "Hier is de markt.", concepts: [place.market] }] }
+- { concept: place.bakery, lemma: "bakkerij", features: { gender: common }, forms: { pl: "bakkerijen" }, audio: auto, examples: [{ text: "Hier is de bakkerij.", concepts: [place.bakery] }] }
+- { concept: place.restaurant, lemma: "restaurant", features: { gender: neuter }, forms: { pl: "restaurants" }, audio: auto, examples: [{ text: "Hier is het restaurant.", concepts: [place.restaurant] }] }
+- { concept: place.hotel, lemma: "hotel", features: { gender: neuter }, forms: { pl: "hotels" }, audio: auto, examples: [{ text: "Hier is het hotel.", concepts: [place.hotel] }] }
+- { concept: place.hospital, lemma: "ziekenhuis", features: { gender: neuter }, forms: { pl: "ziekenhuizen" }, audio: auto, examples: [{ text: "Hier is het ziekenhuis.", concepts: [place.hospital] }] }
+- { concept: place.bank, lemma: "bank", features: { gender: common }, forms: { pl: "banken" }, audio: auto, examples: [{ text: "Hier is de bank.", concepts: [place.bank] }] }
+- { concept: place.library, lemma: "bibliotheek", features: { gender: common }, forms: { pl: "bibliotheken" }, audio: auto, examples: [{ text: "Hier is de bibliotheek.", concepts: [place.library] }] }
+- { concept: place.museum, lemma: "museum", features: { gender: neuter }, forms: { pl: "musea" }, audio: auto, examples: [{ text: "Hier is het museum.", concepts: [place.museum] }] }
+- { concept: place.cinema, lemma: "bioscoop", features: { gender: common }, forms: { pl: "bioscopen" }, audio: auto, examples: [{ text: "Hier is de bioscoop.", concepts: [place.cinema] }] }
+- { concept: place.park, lemma: "park", features: { gender: neuter }, forms: { pl: "parken" }, audio: auto, examples: [{ text: "Hier is het park.", concepts: [place.park] }] }
+- { concept: place.street, lemma: "straat", features: { gender: common }, forms: { pl: "straten" }, audio: auto, examples: [{ text: "Hier is de straat.", concepts: [place.street] }] }
+- { concept: place.city, lemma: "stad", features: { gender: common }, forms: { pl: "steden" }, audio: auto, examples: [{ text: "Hier is de stad.", concepts: [place.city] }] }
+- { concept: place.village, lemma: "dorp", features: { gender: neuter }, forms: { pl: "dorpen" }, audio: auto, examples: [{ text: "Hier is het dorp.", concepts: [place.village] }] }
+- { concept: place.station, lemma: "station", features: { gender: neuter }, forms: { pl: "stations" }, audio: auto, examples: [{ text: "Hier is het station.", concepts: [place.station] }] }
+- { concept: place.airport, lemma: "luchthaven", features: { gender: common }, forms: { pl: "luchthavens" }, audio: auto, examples: [{ text: "Hier is de luchthaven.", concepts: [place.airport] }] }
+- { concept: place.church, lemma: "kerk", features: { gender: common }, forms: { pl: "kerken" }, audio: auto, examples: [{ text: "Hier is de kerk.", concepts: [place.church] }] }

@@ -1,0 +1,25 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: travel.holiday, lemma: "Urlaub", features: { gender: m }, forms: { pl: "Urlaube" }, audio: auto, examples: [{ text: "Hier ist der Urlaub.", concepts: [travel.holiday] }] }
+- { concept: travel.trip, lemma: "Reise", features: { gender: f }, forms: { pl: "Reisen" }, audio: auto, examples: [{ text: "Hier ist die Reise.", concepts: [travel.trip] }] }
+- { concept: travel.luggage, lemma: "Gepäck", features: { gender: n }, audio: auto, examples: [{ text: "Hier ist das Gepäck.", concepts: [travel.luggage] }] }
+- { concept: travel.passport, lemma: "Reisepass", features: { gender: m }, forms: { pl: "Reisepässe" }, audio: auto, examples: [{ text: "Hier ist der Reisepass.", concepts: [travel.passport] }] }
+- { concept: travel.map, lemma: "Karte", features: { gender: f }, forms: { pl: "Karten" }, audio: auto, examples: [{ text: "Hier ist die Karte.", concepts: [travel.map] }] }
+- { concept: travel.tourist, lemma: "Tourist", features: { gender: m }, forms: { pl: "Touristen" }, audio: auto, examples: [{ text: "Hier ist der Tourist.", concepts: [travel.tourist] }] }
+- { concept: travel.beach, lemma: "Strand", features: { gender: m }, forms: { pl: "Strände" }, audio: auto, examples: [{ text: "Hier ist der Strand.", concepts: [travel.beach] }] }
+- { concept: travel.apartment, lemma: "Wohnung", features: { gender: f }, forms: { pl: "Wohnungen" }, audio: auto, examples: [{ text: "Hier ist die Wohnung.", concepts: [travel.apartment] }] }
+- { concept: life.weekend, lemma: "Wochenende", features: { gender: n }, forms: { pl: "Wochenenden" }, audio: auto, examples: [{ text: "Hier ist das Wochenende.", concepts: [life.weekend] }] }
+- { concept: life.birthday, lemma: "Geburtstag", features: { gender: m }, forms: { pl: "Geburtstage" }, audio: auto, examples: [{ text: "Hier ist der Geburtstag.", concepts: [life.birthday] }] }
+- { concept: life.party, lemma: "Party", features: { gender: f }, forms: { pl: "Partys" }, audio: auto, examples: [{ text: "Hier ist die Party.", concepts: [life.party] }] }
+- { concept: life.neighbour, lemma: "Nachbar", features: { gender: m }, forms: { pl: "Nachbarn" }, audio: auto, examples: [{ text: "Hier ist der Nachbar.", concepts: [life.neighbour] }] }
+- { concept: life.job, lemma: "Beruf", features: { gender: m }, forms: { pl: "Berufe" }, audio: auto, examples: [{ text: "Hier ist der Beruf.", concepts: [life.job] }] }
+- { concept: life.office, lemma: "Büro", features: { gender: n }, forms: { pl: "Büros" }, audio: auto, examples: [{ text: "Hier ist das Büro.", concepts: [life.office] }] }
+- { concept: life.customer, lemma: "Kunde", features: { gender: m }, forms: { pl: "Kunden" }, audio: auto, examples: [{ text: "Hier ist der Kunde.", concepts: [life.customer] }] }
+- { concept: life.price, lemma: "Preis", features: { gender: m }, forms: { pl: "Preise" }, audio: auto, examples: [{ text: "Hier ist der Preis.", concepts: [life.price] }] }
+- { concept: life.health, lemma: "Gesundheit", features: { gender: f }, audio: auto, examples: [{ text: "Hier ist die Gesundheit.", concepts: [life.health] }] }
+- { concept: life.medicine, lemma: "Medikament", features: { gender: n }, forms: { pl: "Medikamente" }, audio: auto, examples: [{ text: "Hier ist das Medikament.", concepts: [life.medicine] }] }
+- { concept: life.problem, lemma: "Problem", features: { gender: n }, forms: { pl: "Probleme" }, audio: auto, examples: [{ text: "Hier ist das Problem.", concepts: [life.problem] }] }
+- { concept: life.question, lemma: "Frage", features: { gender: f }, forms: { pl: "Fragen" }, audio: auto, examples: [{ text: "Hier ist die Frage.", concepts: [life.question] }] }
+- { concept: life.answer, lemma: "Antwort", features: { gender: f }, forms: { pl: "Antworten" }, audio: auto, examples: [{ text: "Hier ist die Antwort.", concepts: [life.answer] }] }
+- { concept: life.story, lemma: "Geschichte", features: { gender: f }, forms: { pl: "Geschichten" }, audio: auto, examples: [{ text: "Hier ist die Geschichte.", concepts: [life.story] }] }
+- { concept: life.news, lemma: "Nachricht", features: { gender: f }, forms: { pl: "Nachrichten" }, audio: auto, examples: [{ text: "Hier ist die Nachricht.", concepts: [life.news] }] }
+- { concept: life.letter, lemma: "Brief", features: { gender: m }, forms: { pl: "Briefe" }, audio: auto, examples: [{ text: "Hier ist der Brief.", concepts: [life.letter] }] }

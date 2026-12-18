@@ -4,7 +4,7 @@ import { pointInRect } from "../../../engine/input";
 import { MemoryLogic } from "../../../mechanics/memory/logic";
 import type { GameContext, GameInstance, PairItem } from "../../../types";
 import { boxFor, buildSky } from "../_shared/art-world";
-import { C, MOOD_RAMP } from "../_shared/palette";
+import { C, RAMP } from "../_shared/palette";
 import { Fx, SPARKS_OK } from "../../video-games/_shared/fx";
 import { Hud } from "../../video-games/_shared/hud";
 import { Scene, setFitted } from "../../video-games/_shared/scene";
@@ -24,7 +24,7 @@ export function create(ctx: GameContext): GameInstance {
   const cw = L.cells[0].w;
   const ch = L.cells[0].h;
 
-  scene.sprite(scene.tex(buildSky(ctx.width, ctx.height, L.hud, { ramp: MOOD_RAMP.idle, dot: C.white })));
+  scene.sprite(scene.tex(buildSky(ctx.width, ctx.height, L.hud, { ramp: RAMP.backdrop, dot: C.sky })));
   const tex = { down: scene.tex(boxFor(cw, ch, "bad")), up: scene.tex(boxFor(cw, ch, "idle")), matched: scene.tex(boxFor(cw, ch, "good")) };
   const cells = L.cells.map((r) => {
     const sp = scene.sprite(tex.down, r.x, r.y);

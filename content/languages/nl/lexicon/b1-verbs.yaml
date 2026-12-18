@@ -1,0 +1,12 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: verb.recommend, lemma: "adviseren", forms: { sg.1: "adviseer", sg.2: "adviseert", sg.3: "adviseert", pl.1: "adviseren", pl.2: "adviseren", pl.3: "adviseren" }, audio: auto }
+- { concept: verb.decide, lemma: "beslissen", forms: { sg.1: "beslis", sg.2: "beslist", sg.3: "beslist", pl.1: "beslissen", pl.2: "beslissen", pl.3: "beslissen" }, audio: auto }
+- { concept: verb.improve, lemma: "verbeteren", forms: { sg.1: "verbeter", sg.2: "verbetert", sg.3: "verbetert", pl.1: "verbeteren", pl.2: "verbeteren", pl.3: "verbeteren" }, audio: auto }
+- { concept: verb.develop, lemma: "ontwikkelen", forms: { sg.1: "ontwikkel", sg.2: "ontwikkelt", sg.3: "ontwikkelt", pl.1: "ontwikkelen", pl.2: "ontwikkelen", pl.3: "ontwikkelen" }, audio: auto }
+- { concept: verb.discuss, lemma: "bespreken", forms: { sg.1: "bespreek", sg.2: "bespreekt", sg.3: "bespreekt", pl.1: "bespreken", pl.2: "bespreken", pl.3: "bespreken" }, audio: auto }
+- { concept: verb.avoid, lemma: "vermijden", forms: { sg.1: "vermijd", sg.2: "vermijdt", sg.3: "vermijdt", pl.1: "vermijden", pl.2: "vermijden", pl.3: "vermijden" }, audio: auto }
+- { concept: verb.expect, lemma: "verwachten", forms: { sg.1: "verwacht", sg.2: "verwacht", sg.3: "verwacht", pl.1: "verwachten", pl.2: "verwachten", pl.3: "verwachten" }, audio: auto }
+- { concept: verb.support, lemma: "steunen", forms: { sg.1: "steun", sg.2: "steunt", sg.3: "steunt", pl.1: "steunen", pl.2: "steunen", pl.3: "steunen" }, audio: auto }
+- { concept: verb.compare, lemma: "vergelijken", forms: { sg.1: "vergelijk", sg.2: "vergelijkt", sg.3: "vergelijkt", pl.1: "vergelijken", pl.2: "vergelijken", pl.3: "vergelijken" }, audio: auto }
+- { concept: verb.organise, lemma: "organiseren", forms: { sg.1: "organiseer", sg.2: "organiseert", sg.3: "organiseert", pl.1: "organiseren", pl.2: "organiseren", pl.3: "organiseren" }, audio: auto }
+- { concept: verb.achieve, lemma: "bereiken", forms: { sg.1: "bereik", sg.2: "bereikt", sg.3: "bereikt", pl.1: "bereiken", pl.2: "bereiken", pl.3: "bereiken" }, audio: auto }

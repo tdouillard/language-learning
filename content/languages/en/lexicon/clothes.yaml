@@ -1,0 +1,14 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: clothes.shirt, lemma: "shirt", features: { countable: true }, forms: { pl: "shirts" }, audio: auto, examples: [{ text: "Here is the shirt.", concepts: [clothes.shirt] }] }
+- { concept: clothes.trousers, lemma: "trousers", features: { countable: true }, forms: { pl: "trouserses" }, audio: auto, examples: [{ text: "Here are the trousers.", concepts: [clothes.trousers] }] }
+- { concept: clothes.dress, lemma: "dress", features: { countable: true }, forms: { pl: "dresses" }, audio: auto, examples: [{ text: "Here is the dress.", concepts: [clothes.dress] }] }
+- { concept: clothes.skirt, lemma: "skirt", features: { countable: true }, forms: { pl: "skirts" }, audio: auto, examples: [{ text: "Here is the skirt.", concepts: [clothes.skirt] }] }
+- { concept: clothes.jacket, lemma: "jacket", features: { countable: true }, forms: { pl: "jackets" }, audio: auto, examples: [{ text: "Here is the jacket.", concepts: [clothes.jacket] }] }
+- { concept: clothes.coat, lemma: "coat", features: { countable: true }, forms: { pl: "coats" }, audio: auto, examples: [{ text: "Here is the coat.", concepts: [clothes.coat] }] }
+- { concept: clothes.shoe, lemma: "shoe", features: { countable: true }, forms: { pl: "shoes" }, audio: auto, examples: [{ text: "Here is the shoe.", concepts: [clothes.shoe] }] }
+- { concept: clothes.sock, lemma: "sock", features: { countable: true }, forms: { pl: "socks" }, audio: auto, examples: [{ text: "Here is the sock.", concepts: [clothes.sock] }] }
+- { concept: clothes.hat, lemma: "hat", features: { countable: true }, forms: { pl: "hats" }, audio: auto, examples: [{ text: "Here is the hat.", concepts: [clothes.hat] }] }
+- { concept: clothes.scarf, lemma: "scarf", features: { countable: true }, forms: { pl: "scarves" }, audio: auto, examples: [{ text: "Here is the scarf.", concepts: [clothes.scarf] }] }
+- { concept: clothes.bag, lemma: "bag", features: { countable: true }, forms: { pl: "bags" }, audio: auto, examples: [{ text: "Here is the bag.", concepts: [clothes.bag] }] }
+- { concept: clothes.glasses, lemma: "glasses", features: { countable: true }, forms: { pl: "glasseses" }, audio: auto, examples: [{ text: "Here are the glasses.", concepts: [clothes.glasses] }] }
+- { concept: clothes.umbrella, lemma: "umbrella", features: { countable: true }, forms: { pl: "umbrellas" }, audio: auto, examples: [{ text: "Here is the umbrella.", concepts: [clothes.umbrella] }] }

@@ -1,0 +1,9 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: adj.independent, lemma: "unabhängig", audio: auto, examples: [{ text: "Das ist unabhängig.", concepts: [adj.independent] }] }
+- { concept: adj.responsible, lemma: "verantwortlich", audio: auto, examples: [{ text: "Das ist verantwortlich.", concepts: [adj.responsible] }] }
+- { concept: adj.necessary, lemma: "notwendig", audio: auto, examples: [{ text: "Das ist notwendig.", concepts: [adj.necessary] }] }
+- { concept: adj.successful, lemma: "erfolgreich", audio: auto, examples: [{ text: "Das ist erfolgreich.", concepts: [adj.successful] }] }
+- { concept: adj.flexible, lemma: "flexibel", audio: auto, examples: [{ text: "Das ist flexibel.", concepts: [adj.flexible] }] }
+- { concept: adj.modern, lemma: "modern", audio: auto, examples: [{ text: "Das ist modern.", concepts: [adj.modern] }] }
+- { concept: adj.typical, lemma: "typisch", audio: auto, examples: [{ text: "Das ist typisch.", concepts: [adj.typical] }] }
+- { concept: adj.popular, lemma: "beliebt", audio: auto, examples: [{ text: "Das ist beliebt.", concepts: [adj.popular] }] }

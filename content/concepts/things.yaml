@@ -1,0 +1,16 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: thing.book, pos: noun, tags: [thing, school], cefr: A1 }
+- { id: thing.pen, pos: noun, tags: [thing, school], cefr: A1 }
+- { id: thing.pencil, pos: noun, tags: [thing, school], cefr: A1 }
+- { id: thing.paper, pos: noun, tags: [thing, school], cefr: A1 }
+- { id: thing.computer, pos: noun, tags: [thing, device], cefr: A1 }
+- { id: thing.phone, pos: noun, tags: [thing, device], cefr: A1 }
+- { id: thing.television, pos: noun, tags: [thing, device], cefr: A1 }
+- { id: thing.clock, pos: noun, tags: [thing, device], cefr: A1 }
+- { id: thing.photo, pos: noun, tags: [thing], cefr: A1 }
+- { id: thing.music, pos: noun, tags: [thing], cefr: A1 }
+- { id: thing.game, pos: noun, tags: [thing, leisure], cefr: A1 }
+- { id: thing.ball, pos: noun, tags: [thing, leisure], cefr: A1 }
+- { id: thing.name, pos: noun, tags: [thing], cefr: A1 }
+- { id: thing.money, pos: noun, tags: [thing], cefr: A1 }
+- { id: thing.present, pos: noun, tags: [thing], cefr: A1 }

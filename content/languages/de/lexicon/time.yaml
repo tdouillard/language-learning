@@ -1,0 +1,22 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: time.minute, lemma: "Minute", features: { gender: f }, forms: { pl: "Minuten" }, audio: auto, examples: [{ text: "Hier ist die Minute.", concepts: [time.minute] }] }
+- { concept: time.hour, lemma: "Stunde", features: { gender: f }, forms: { pl: "Stunden" }, audio: auto, examples: [{ text: "Hier ist die Stunde.", concepts: [time.hour] }] }
+- { concept: time.day, lemma: "Tag", features: { gender: m }, forms: { pl: "Tage" }, audio: auto, examples: [{ text: "Hier ist der Tag.", concepts: [time.day] }] }
+- { concept: time.week, lemma: "Woche", features: { gender: f }, forms: { pl: "Wochen" }, audio: auto, examples: [{ text: "Hier ist die Woche.", concepts: [time.week] }] }
+- { concept: time.month, lemma: "Monat", features: { gender: m }, forms: { pl: "Monate" }, audio: auto, examples: [{ text: "Hier ist der Monat.", concepts: [time.month] }] }
+- { concept: time.year, lemma: "Jahr", features: { gender: n }, forms: { pl: "Jahre" }, audio: auto, examples: [{ text: "Hier ist das Jahr.", concepts: [time.year] }] }
+- { concept: time.morning, lemma: "Morgen", features: { gender: m }, forms: { pl: "Morgen" }, audio: auto, examples: [{ text: "Hier ist der Morgen.", concepts: [time.morning] }] }
+- { concept: time.afternoon, lemma: "Nachmittag", features: { gender: m }, forms: { pl: "Nachmittage" }, audio: auto, examples: [{ text: "Hier ist der Nachmittag.", concepts: [time.afternoon] }] }
+- { concept: time.evening, lemma: "Abend", features: { gender: m }, forms: { pl: "Abende" }, audio: auto, examples: [{ text: "Hier ist der Abend.", concepts: [time.evening] }] }
+- { concept: time.night, lemma: "Nacht", features: { gender: f }, forms: { pl: "Nächte" }, audio: auto, examples: [{ text: "Hier ist die Nacht.", concepts: [time.night] }] }
+- { concept: time.monday, lemma: "Montag", features: { gender: m }, forms: { pl: "Montage" }, audio: auto, examples: [{ text: "Heute ist Montag.", concepts: [time.monday] }] }
+- { concept: time.tuesday, lemma: "Dienstag", features: { gender: m }, forms: { pl: "Dienstage" }, audio: auto, examples: [{ text: "Heute ist Dienstag.", concepts: [time.tuesday] }] }
+- { concept: time.wednesday, lemma: "Mittwoch", features: { gender: m }, forms: { pl: "Mittwoche" }, audio: auto, examples: [{ text: "Heute ist Mittwoch.", concepts: [time.wednesday] }] }
+- { concept: time.thursday, lemma: "Donnerstag", features: { gender: m }, forms: { pl: "Donnerstage" }, audio: auto, examples: [{ text: "Heute ist Donnerstag.", concepts: [time.thursday] }] }
+- { concept: time.friday, lemma: "Freitag", features: { gender: m }, forms: { pl: "Freitage" }, audio: auto, examples: [{ text: "Heute ist Freitag.", concepts: [time.friday] }] }
+- { concept: time.saturday, lemma: "Samstag", features: { gender: m }, forms: { pl: "Samstage" }, audio: auto, examples: [{ text: "Heute ist Samstag.", concepts: [time.saturday] }] }
+- { concept: time.sunday, lemma: "Sonntag", features: { gender: m }, forms: { pl: "Sonntage" }, audio: auto, examples: [{ text: "Heute ist Sonntag.", concepts: [time.sunday] }] }
+- { concept: time.spring, lemma: "Frühling", features: { gender: m }, forms: { pl: "Frühlinge" }, audio: auto, examples: [{ text: "Hier ist der Frühling.", concepts: [time.spring] }] }
+- { concept: time.summer, lemma: "Sommer", features: { gender: m }, forms: { pl: "Sommer" }, audio: auto, examples: [{ text: "Hier ist der Sommer.", concepts: [time.summer] }] }
+- { concept: time.autumn, lemma: "Herbst", features: { gender: m }, forms: { pl: "Herbste" }, audio: auto, examples: [{ text: "Hier ist der Herbst.", concepts: [time.autumn] }] }
+- { concept: time.winter, lemma: "Winter", features: { gender: m }, forms: { pl: "Winter" }, audio: auto, examples: [{ text: "Hier ist der Winter.", concepts: [time.winter] }] }

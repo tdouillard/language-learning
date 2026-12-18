@@ -1,0 +1,10 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: transport.car, lemma: "car", features: { countable: true }, forms: { pl: "cars" }, audio: auto, examples: [{ text: "Here is the car.", concepts: [transport.car] }] }
+- { concept: transport.bus, lemma: "bus", features: { countable: true }, forms: { pl: "buses" }, audio: auto, examples: [{ text: "Here is the bus.", concepts: [transport.bus] }] }
+- { concept: transport.train, lemma: "train", features: { countable: true }, forms: { pl: "trains" }, audio: auto, examples: [{ text: "Here is the train.", concepts: [transport.train] }] }
+- { concept: transport.bicycle, lemma: "bicycle", features: { countable: true }, forms: { pl: "bicycles" }, audio: auto, examples: [{ text: "Here is the bicycle.", concepts: [transport.bicycle] }] }
+- { concept: transport.tram, lemma: "tram", features: { countable: true }, forms: { pl: "trams" }, audio: auto, examples: [{ text: "Here is the tram.", concepts: [transport.tram] }] }
+- { concept: transport.plane, lemma: "plane", features: { countable: true }, forms: { pl: "planes" }, audio: auto, examples: [{ text: "Here is the plane.", concepts: [transport.plane] }] }
+- { concept: transport.ship, lemma: "ship", features: { countable: true }, forms: { pl: "ships" }, audio: auto, examples: [{ text: "Here is the ship.", concepts: [transport.ship] }] }
+- { concept: transport.ticket, lemma: "ticket", features: { countable: true }, forms: { pl: "tickets" }, audio: auto, examples: [{ text: "Here is the ticket.", concepts: [transport.ticket] }] }
+- { concept: transport.taxi, lemma: "taxi", features: { countable: true }, forms: { pl: "taxis" }, audio: auto, examples: [{ text: "Here is the taxi.", concepts: [transport.taxi] }] }

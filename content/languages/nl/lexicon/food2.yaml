@@ -1,0 +1,29 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: food.potato, lemma: "aardappel", features: { gender: common }, forms: { pl: "aardappels" }, audio: auto, examples: [{ text: "Hier is de aardappel.", concepts: [food.potato] }] }
+- { concept: food.tomato, lemma: "tomaat", features: { gender: common }, forms: { pl: "tomaten" }, audio: auto, examples: [{ text: "Hier is de tomaat.", concepts: [food.tomato] }] }
+- { concept: food.carrot, lemma: "wortel", features: { gender: common }, forms: { pl: "wortels" }, audio: auto, examples: [{ text: "Hier is de wortel.", concepts: [food.carrot] }] }
+- { concept: food.onion, lemma: "ui", features: { gender: common }, forms: { pl: "uien" }, audio: auto, examples: [{ text: "Hier is de ui.", concepts: [food.onion] }] }
+- { concept: food.banana, lemma: "banaan", features: { gender: common }, forms: { pl: "bananen" }, audio: auto, examples: [{ text: "Hier is de banaan.", concepts: [food.banana] }] }
+- { concept: food.orange, lemma: "sinaasappel", features: { gender: common }, forms: { pl: "sinaasappels" }, audio: auto, examples: [{ text: "Hier is de sinaasappel.", concepts: [food.orange] }] }
+- { concept: food.lemon, lemma: "citroen", features: { gender: common }, forms: { pl: "citroenen" }, audio: auto, examples: [{ text: "Hier is de citroen.", concepts: [food.lemon] }] }
+- { concept: food.strawberry, lemma: "aardbei", features: { gender: common }, forms: { pl: "aardbeien" }, audio: auto, examples: [{ text: "Hier is de aardbei.", concepts: [food.strawberry] }] }
+- { concept: food.pear, lemma: "peer", features: { gender: common }, forms: { pl: "peren" }, audio: auto, examples: [{ text: "Hier is de peer.", concepts: [food.pear] }] }
+- { concept: food.meat, lemma: "vlees", features: { gender: neuter }, audio: auto, examples: [{ text: "Hier is het vlees.", concepts: [food.meat] }] }
+- { concept: food.chicken, lemma: "kip", features: { gender: common }, forms: { pl: "kippen" }, audio: auto, examples: [{ text: "Hier is de kip.", concepts: [food.chicken] }] }
+- { concept: food.sausage, lemma: "worst", features: { gender: common }, forms: { pl: "worsten" }, audio: auto, examples: [{ text: "Hier is de worst.", concepts: [food.sausage] }] }
+- { concept: food.pasta, lemma: "pasta", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de pasta.", concepts: [food.pasta] }] }
+- { concept: food.pizza, lemma: "pizza", features: { gender: common }, forms: { pl: "pizza's" }, audio: auto, examples: [{ text: "Hier is de pizza.", concepts: [food.pizza] }] }
+- { concept: food.sandwich, lemma: "broodje", features: { gender: neuter }, forms: { pl: "broodjes" }, audio: auto, examples: [{ text: "Hier is het broodje.", concepts: [food.sandwich] }] }
+- { concept: food.sugar, lemma: "suiker", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de suiker.", concepts: [food.sugar] }] }
+- { concept: food.salt, lemma: "zout", features: { gender: neuter }, audio: auto, examples: [{ text: "Hier is het zout.", concepts: [food.salt] }] }
+- { concept: food.honey, lemma: "honing", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de honing.", concepts: [food.honey] }] }
+- { concept: food.icecream, lemma: "ijs", features: { gender: neuter }, audio: auto, examples: [{ text: "Hier is het ijs.", concepts: [food.icecream] }] }
+- { concept: food.chocolate, lemma: "chocolade", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de chocolade.", concepts: [food.chocolate] }] }
+- { concept: food.cookie, lemma: "koekje", features: { gender: neuter }, forms: { pl: "koekjes" }, audio: auto, examples: [{ text: "Hier is het koekje.", concepts: [food.cookie] }] }
+- { concept: food.coffee, lemma: "koffie", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de koffie.", concepts: [food.coffee] }] }
+- { concept: food.tea, lemma: "thee", features: { gender: common }, audio: auto, examples: [{ text: "Hier is de thee.", concepts: [food.tea] }] }
+- { concept: food.juice, lemma: "sap", features: { gender: neuter }, forms: { pl: "sappen" }, audio: auto, examples: [{ text: "Hier is het sap.", concepts: [food.juice] }] }
+- { concept: food.beer, lemma: "bier", features: { gender: neuter }, forms: { pl: "bieren" }, audio: auto, examples: [{ text: "Hier is het bier.", concepts: [food.beer] }] }
+- { concept: food.breakfast, lemma: "ontbijt", features: { gender: neuter }, forms: { pl: "ontbijten" }, audio: auto, examples: [{ text: "Hier is het ontbijt.", concepts: [food.breakfast] }] }
+- { concept: food.lunch, lemma: "lunch", features: { gender: common }, forms: { pl: "lunches" }, audio: auto, examples: [{ text: "Hier is de lunch.", concepts: [food.lunch] }] }
+- { concept: food.dinner, lemma: "avondeten", features: { gender: neuter }, audio: auto, examples: [{ text: "Hier is het avondeten.", concepts: [food.dinner] }] }

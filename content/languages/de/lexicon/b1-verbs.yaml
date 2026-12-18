@@ -1,0 +1,12 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: verb.recommend, lemma: "empfehlen", forms: { sg.1: "empfehle", sg.2: "empfiehlst", sg.3: "empfiehlt", pl.1: "empfehlen", pl.2: "empfehlt", pl.3: "empfehlen" }, audio: auto }
+- { concept: verb.decide, lemma: "entscheiden", forms: { sg.1: "entscheide", sg.2: "entscheidest", sg.3: "entscheidet", pl.1: "entscheiden", pl.2: "entscheidet", pl.3: "entscheiden" }, audio: auto }
+- { concept: verb.improve, lemma: "verbessern", forms: { sg.1: "verbessere", sg.2: "verbesserst", sg.3: "verbessert", pl.1: "verbessern", pl.2: "verbessert", pl.3: "verbessern" }, audio: auto }
+- { concept: verb.develop, lemma: "entwickeln", forms: { sg.1: "entwickle", sg.2: "entwickelst", sg.3: "entwickelt", pl.1: "entwickeln", pl.2: "entwickelt", pl.3: "entwickeln" }, audio: auto }
+- { concept: verb.discuss, lemma: "besprechen", forms: { sg.1: "bespreche", sg.2: "besprichst", sg.3: "bespricht", pl.1: "besprechen", pl.2: "besprecht", pl.3: "besprechen" }, audio: auto }
+- { concept: verb.avoid, lemma: "vermeiden", forms: { sg.1: "vermeide", sg.2: "vermeidest", sg.3: "vermeidet", pl.1: "vermeiden", pl.2: "vermeidet", pl.3: "vermeiden" }, audio: auto }
+- { concept: verb.expect, lemma: "erwarten", forms: { sg.1: "erwarte", sg.2: "erwartest", sg.3: "erwartet", pl.1: "erwarten", pl.2: "erwartet", pl.3: "erwarten" }, audio: auto }
+- { concept: verb.support, lemma: "unterstützen", forms: { sg.1: "unterstütze", sg.2: "unterstützt", sg.3: "unterstützt", pl.1: "unterstützen", pl.2: "unterstützt", pl.3: "unterstützen" }, audio: auto }
+- { concept: verb.compare, lemma: "vergleichen", forms: { sg.1: "vergleiche", sg.2: "vergleichst", sg.3: "vergleicht", pl.1: "vergleichen", pl.2: "vergleicht", pl.3: "vergleichen" }, audio: auto }
+- { concept: verb.organise, lemma: "organisieren", forms: { sg.1: "organisiere", sg.2: "organisierst", sg.3: "organisiert", pl.1: "organisieren", pl.2: "organisiert", pl.3: "organisieren" }, audio: auto }
+- { concept: verb.achieve, lemma: "erreichen", forms: { sg.1: "erreiche", sg.2: "erreichst", sg.3: "erreicht", pl.1: "erreichen", pl.2: "erreicht", pl.3: "erreichen" }, audio: auto }

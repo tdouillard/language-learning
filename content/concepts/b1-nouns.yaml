@@ -1,0 +1,24 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: idea.experience, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.opinion, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.decision, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.environment, pos: noun, tags: [idea, society], cefr: B1 }
+- { id: idea.society, pos: noun, tags: [idea, society], cefr: B1 }
+- { id: idea.government, pos: noun, tags: [idea, society], cefr: B1 }
+- { id: idea.education, pos: noun, tags: [idea, society], cefr: B1 }
+- { id: idea.knowledge, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.relationship, pos: noun, tags: [idea, abstract, person], cefr: B1 }
+- { id: idea.advantage, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.disadvantage, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.solution, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.opportunity, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.development, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.economy, pos: noun, tags: [idea, society], cefr: B1 }
+- { id: idea.research, pos: noun, tags: [idea, society], cefr: B1 }
+- { id: idea.culture, pos: noun, tags: [idea, society], cefr: B1 }
+- { id: idea.tradition, pos: noun, tags: [idea, society], cefr: B1 }
+- { id: idea.risk, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.goal, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.habit, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.plan, pos: noun, tags: [idea, abstract], cefr: B1 }
+- { id: idea.result, pos: noun, tags: [idea, abstract], cefr: B1 }

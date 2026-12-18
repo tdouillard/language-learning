@@ -149,7 +149,12 @@ describe("csv import and stats", () => {
   it("computes coverage", () => {
     const s = computeStats(loadContent(dir));
     const real = loadContent(dir).languages.de!.lexicon.length;
-    expect(s.de).toMatchObject({ lexemes: real, byCefr: { A1: real } });
+    expect(s.de).toMatchObject({ lexemes: real });
+    const byCefr = s.de!.byCefr as Record<string, number>;
+    expect(byCefr.A1).toBeGreaterThanOrEqual(300);
+    expect(byCefr.A2).toBeGreaterThanOrEqual(40);
+    expect(byCefr.B1).toBeGreaterThanOrEqual(40);
+    expect(Object.values(byCefr).reduce((a, b) => a + b, 0)).toBe(real);
     expect(s.de!.byFeature.gender).toMatchObject({ m: expect.any(Number), f: expect.any(Number), n: expect.any(Number) });
   });
 });

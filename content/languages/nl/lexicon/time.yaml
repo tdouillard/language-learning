@@ -1,0 +1,22 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { concept: time.minute, lemma: "minuut", features: { gender: common }, forms: { pl: "minuten" }, audio: auto, examples: [{ text: "Hier is de minuut.", concepts: [time.minute] }] }
+- { concept: time.hour, lemma: "uur", features: { gender: neuter }, forms: { pl: "uren" }, audio: auto, examples: [{ text: "Hier is het uur.", concepts: [time.hour] }] }
+- { concept: time.day, lemma: "dag", features: { gender: common }, forms: { pl: "dagen" }, audio: auto, examples: [{ text: "Hier is de dag.", concepts: [time.day] }] }
+- { concept: time.week, lemma: "week", features: { gender: common }, forms: { pl: "weken" }, audio: auto, examples: [{ text: "Hier is de week.", concepts: [time.week] }] }
+- { concept: time.month, lemma: "maand", features: { gender: common }, forms: { pl: "maanden" }, audio: auto, examples: [{ text: "Hier is de maand.", concepts: [time.month] }] }
+- { concept: time.year, lemma: "jaar", features: { gender: neuter }, forms: { pl: "jaren" }, audio: auto, examples: [{ text: "Hier is het jaar.", concepts: [time.year] }] }
+- { concept: time.morning, lemma: "ochtend", features: { gender: common }, forms: { pl: "ochtenden" }, audio: auto, examples: [{ text: "Hier is de ochtend.", concepts: [time.morning] }] }
+- { concept: time.afternoon, lemma: "middag", features: { gender: common }, forms: { pl: "middagen" }, audio: auto, examples: [{ text: "Hier is de middag.", concepts: [time.afternoon] }] }
+- { concept: time.evening, lemma: "avond", features: { gender: common }, forms: { pl: "avonden" }, audio: auto, examples: [{ text: "Hier is de avond.", concepts: [time.evening] }] }
+- { concept: time.night, lemma: "nacht", features: { gender: common }, forms: { pl: "nachten" }, audio: auto, examples: [{ text: "Hier is de nacht.", concepts: [time.night] }] }
+- { concept: time.monday, lemma: "maandag", features: { gender: common }, forms: { pl: "maandagen" }, audio: auto, examples: [{ text: "Vandaag is het maandag.", concepts: [time.monday] }] }
+- { concept: time.tuesday, lemma: "dinsdag", features: { gender: common }, forms: { pl: "dinsdagen" }, audio: auto, examples: [{ text: "Vandaag is het dinsdag.", concepts: [time.tuesday] }] }
+- { concept: time.wednesday, lemma: "woensdag", features: { gender: common }, forms: { pl: "woensdagen" }, audio: auto, examples: [{ text: "Vandaag is het woensdag.", concepts: [time.wednesday] }] }
+- { concept: time.thursday, lemma: "donderdag", features: { gender: common }, forms: { pl: "donderdagen" }, audio: auto, examples: [{ text: "Vandaag is het donderdag.", concepts: [time.thursday] }] }
+- { concept: time.friday, lemma: "vrijdag", features: { gender: common }, forms: { pl: "vrijdagen" }, audio: auto, examples: [{ text: "Vandaag is het vrijdag.", concepts: [time.friday] }] }
+- { concept: time.saturday, lemma: "zaterdag", features: { gender: common }, forms: { pl: "zaterdagen" }, audio: auto, examples: [{ text: "Vandaag is het zaterdag.", concepts: [time.saturday] }] }
+- { concept: time.sunday, lemma: "zondag", features: { gender: common }, forms: { pl: "zondagen" }, audio: auto, examples: [{ text: "Vandaag is het zondag.", concepts: [time.sunday] }] }
+- { concept: time.spring, lemma: "lente", features: { gender: common }, forms: { pl: "lentes" }, audio: auto, examples: [{ text: "Hier is de lente.", concepts: [time.spring] }] }
+- { concept: time.summer, lemma: "zomer", features: { gender: common }, forms: { pl: "zomers" }, audio: auto, examples: [{ text: "Hier is de zomer.", concepts: [time.summer] }] }
+- { concept: time.autumn, lemma: "herfst", features: { gender: common }, forms: { pl: "herfsten" }, audio: auto, examples: [{ text: "Hier is de herfst.", concepts: [time.autumn] }] }
+- { concept: time.winter, lemma: "winter", features: { gender: common }, forms: { pl: "winters" }, audio: auto, examples: [{ text: "Hier is de winter.", concepts: [time.winter] }] }

@@ -1,0 +1,12 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: verb.recommend, pos: verb, tags: [verb, talk], cefr: B1 }
+- { id: verb.decide, pos: verb, tags: [verb, mind], cefr: B1 }
+- { id: verb.improve, pos: verb, tags: [verb, change], cefr: B1 }
+- { id: verb.develop, pos: verb, tags: [verb, change], cefr: B1 }
+- { id: verb.discuss, pos: verb, tags: [verb, talk], cefr: B1 }
+- { id: verb.avoid, pos: verb, tags: [verb, mind], cefr: B1 }
+- { id: verb.expect, pos: verb, tags: [verb, mind], cefr: B1 }
+- { id: verb.support, pos: verb, tags: [verb, social], cefr: B1 }
+- { id: verb.compare, pos: verb, tags: [verb, mind], cefr: B1 }
+- { id: verb.organise, pos: verb, tags: [verb, daily], cefr: B1 }
+- { id: verb.achieve, pos: verb, tags: [verb, change], cefr: B1 }

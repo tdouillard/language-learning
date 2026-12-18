@@ -1,0 +1,9 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: word.hello, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.goodbye, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.please, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.thanks, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.yes, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.no, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.sorry, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.goodmorning, pos: interjection, tags: [word, greeting], cefr: A1 }

@@ -34,7 +34,7 @@ Add after the `library` entry. Modelled on it; `oauth.clientId`/`devClientId` ar
     "devRedirectUris": ["http://localhost:5173/auth/callback", "http://localhost:5173/auth/callback.html"],
     "repoVariable": "LEARNINGS_OAUTH_CLIENT_ID"
   },
-  "rlsProbe": { "schema": "learnings", "path": "/rest/v1/app_flags?select=key&limit=1" },
+  "rlsProbe": { "schema": "learnings", "path": "/rest/v1/learnings_app_flags?select=key&limit=1" },
   "smoke": []
 }
 ```

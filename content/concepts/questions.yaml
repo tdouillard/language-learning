@@ -1,0 +1,7 @@
+# Generated once from a compact table; edit freely (this YAML is the source of truth).
+- { id: question.what, pos: adverb, tags: [question], cefr: A1 }
+- { id: question.who, pos: adverb, tags: [question], cefr: A1 }
+- { id: question.where, pos: adverb, tags: [question], cefr: A1 }
+- { id: question.when, pos: adverb, tags: [question], cefr: A1 }
+- { id: question.why, pos: adverb, tags: [question], cefr: A1 }
+- { id: question.how, pos: adverb, tags: [question], cefr: A1 }
