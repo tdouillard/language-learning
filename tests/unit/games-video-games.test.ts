@@ -11,7 +11,7 @@ import { ShooterLogic } from "../../src/games/mechanics/shooter/logic";
 import type { ShooterConfig } from "../../src/games/mechanics/shooter/logic";
 import { TyperLogic, extraKeys, keyboardRows } from "../../src/games/mechanics/typer/logic";
 import type { TyperConfig } from "../../src/games/mechanics/typer/logic";
-import { buildLayout, laneAt } from "../../src/games/themes/video-games/pixel-blaster/layout";
+import { buildLayout, bulletY, enemyTop, laneAt, laneCenter } from "../../src/games/themes/video-games/pixel-blaster/layout";
 import type { BlasterTuning } from "../../src/games/themes/video-games/pixel-blaster/layout";
 import { buildBackdrop, buildEnemy, buildShip } from "../../src/games/themes/video-games/pixel-blaster/art";
 import { NEON_ACCENTS } from "../../src/games/themes/video-games/_shared/art";
@@ -143,9 +143,31 @@ describe("pixel-blaster layout and art", () => {
     for (const r of [ENGINE_CONFIG.landscape, ENGINE_CONFIG.portrait]) {
       const L = buildLayout(r.width, r.height, T, 4);
       expect(L.travel).toBeGreaterThan(30);
-      expect(laneAt(L, r.width + 50)).toBe(3);
+      expect(laneAt(L, r.width + 50, r.height)).toBe(3);
       expect(L.labelW).toBeGreaterThan(20);
     }
+  });
+  it("landscape keeps one row of lanes; portrait packs them into a wider 2x2 grid", () => {
+    const land = buildLayout(ENGINE_CONFIG.landscape.width, ENGINE_CONFIG.landscape.height, T, 4);
+    const port = buildLayout(ENGINE_CONFIG.portrait.width, ENGINE_CONFIG.portrait.height, T, 4);
+    expect([land.columns, land.rows]).toEqual([4, 1]);
+    expect([port.columns, port.rows]).toEqual([T.portraitColumns, 2]);
+    expect(port.labelW).toBeGreaterThan(Math.floor(port.width / 4) * 2 - 10); // twice a 4-lane label, roughly
+    expect(port.labelW).toBeGreaterThanOrEqual(land.labelW);
+    expect(port.labelFont).toBeGreaterThan(land.labelFont);
+    const centers = [0, 1, 2, 3].map((n) => laneCenter(port, n));
+    expect(centers[0]).toBe(centers[2]);
+    expect(enemyTop(port, 0, 2) - enemyTop(port, 0, 0)).toBe(port.rowStride);
+    expect(laneAt(port, 10, port.fieldTop + 1)).toBe(0);
+    expect(laneAt(port, port.width - 10, port.shipY - 1)).toBe(3);
+    expect(laneAt(port, 10, port.shipY - 1)).toBe(2);
+    // with 3 options the missing bottom-right cell falls back to the lane above it
+    expect(laneAt(buildLayout(180, 320, T, 3), port.width - 10, port.shipY - 1)).toBe(1);
+    // the lowest block still clears the ship
+    expect(enemyTop(port, 1, 3) + port.blockH).toBeLessThan(port.shipY);
+    // the bullet leaves the ship and meets its own block
+    expect(bulletY(port, 1, 3, 0.4)).toBeGreaterThan(bulletY(port, 0.5, 3, 0.4));
+    expect(bulletY(port, 0.4, 3, 0.4)).toBe(enemyTop(port, 0.4, 3) + port.blockH);
   });
   it("renders shaded, outlined, non-empty sprites", () => {
     const L = buildLayout(320, 180, T, 3);

@@ -41,7 +41,7 @@ export function create(ctx: GameContext): GameInstance {
   const dyn = new Graphics();
   const pen = new Pen(dyn);
 
-  const plates = { idle: scene.tex(buildPlate(L.labelW, t.labelHeight, "idle")), good: scene.tex(buildPlate(L.labelW, t.labelHeight, "good")), bad: scene.tex(buildPlate(L.labelW, t.labelHeight, "bad")) };
+  const plates = { idle: scene.tex(buildPlate(L.labelW, L.labelHeight, "idle")), good: scene.tex(buildPlate(L.labelW, L.labelHeight, "good")), bad: scene.tex(buildPlate(L.labelW, L.labelHeight, "bad")) };
   const enemyTex: Texture[][] = Array.from({ length: lanes }, (_, i) =>
     Array.from({ length: FRAME_COUNT }, (_, f) => scene.tex(buildEnemy(i, NEON_ACCENTS[i % NEON_ACCENTS.length], f))));
   const enemies = Array.from({ length: lanes }, (_, i) => {
@@ -49,9 +49,9 @@ export function create(ctx: GameContext): GameInstance {
     const body = scene.sprite(enemyTex[i][0], x, 0);
     body.scale.set(t.enemyScale);
     const plate = scene.sprite(plates.idle, x + L.enemyW / 2 - L.labelW / 2 - 1, 0);
-    const num = scene.text(8, NEON.yellow);
+    const num = scene.text(L.labelFont, NEON.yellow);
     num.text = String(i + 1);
-    const label = scene.text(8, "#ffffff");
+    const label = scene.text(L.labelFont, "#ffffff");
     return { body, plate, num, label, x };
   });
   const ship = scene.sprite(scene.tex(buildShip()), 0, L.shipY);
@@ -92,15 +92,15 @@ export function create(ctx: GameContext): GameInstance {
     enemies.forEach((e, i) => {
       if (e.body.visible === false && i >= logic.laneCount) return;
       const bob = Math.trunc(Math.sin(clock / t.enemyBobMs + i) * t.enemyBobPx) * motion;
-      const top = enemyTop(L, logic.enemyY) + bob;
+      const top = enemyTop(L, logic.enemyY, i) + bob;
       const hit = fb !== null && fb.lane === i;
       const reveal = fb !== null && i === logic.item.answer;
       e.body.texture = enemyTex[i][Math.floor(clock / (t.enemyBobMs * 2)) % FRAME_COUNT];
       e.body.y = top;
       e.plate.y = top + L.enemyW * (14 / 16) + t.labelGap;
       e.plate.texture = fb ? (reveal ? plates.good : hit ? plates.bad : plates.idle) : plates.idle;
-      e.num.position.set(e.plate.x + 4, e.plate.y + 2);
-      e.label.position.set(e.plate.x + BADGE + 4 + (L.labelW - BADGE - 6 - e.label.width) / 2, e.plate.y + 2);
+      e.num.position.set(e.plate.x + 4, e.plate.y + (L.labelHeight - e.num.height) / 2);
+      e.label.position.set(e.plate.x + BADGE + 4 + (L.labelW - BADGE - 6 - e.label.width) / 2, e.plate.y + (L.labelHeight - e.label.height) / 2);
       e.body.visible = !(hit && fb !== null);
       e.body.alpha = fb && !reveal ? DIM : 1;
       if (fb && (hit || reveal)) drawMark(pen, reveal, e.x + L.enemyW / 2 - 4, top - MARK_LIFT, MARK_SCALE);
@@ -108,7 +108,7 @@ export function create(ctx: GameContext): GameInstance {
     const b = logic.bullet;
     if (b) {
       const x = laneCenter(L, b.lane) - 1;
-      const y = bulletY(L, b.y);
+      const y = bulletY(L, b.y, b.lane, logic.enemyY);
       pen.rect(NEON.cyan, x, y, BULLET_W, BULLET_H);
       pen.rect("#ffffff", x, y, 1, BULLET_H);
       pen.rect(NEON.cyan, x, y + BULLET_H, BULLET_W, 3, 0.4);
@@ -131,7 +131,7 @@ export function create(ctx: GameContext): GameInstance {
       if (active && fb && fb !== before) {
         const i = fb.lane >= 0 ? fb.lane : logic.item.answer;
         const cx = laneCenter(L, i);
-        const cy = enemyTop(L, logic.enemyY) + L.enemyW / 2;
+        const cy = enemyTop(L, logic.enemyY, i) + L.enemyW / 2;
         fx.burst(cx, cy, fb.correct ? SPARKS_OK : SPARKS_BAD, fb.correct ? t.sparksCorrect : t.sparksWrong);
         if (!spoken) { spoken = true; void ctx.audio.play({ url: logic.item.audio, text: logic.item.options[logic.item.answer], lang: ctx.lang }); }
       }
@@ -144,7 +144,7 @@ export function create(ctx: GameContext): GameInstance {
       if (a.type === "select") fire(a.index);
       else if (a.type === "move") logic.move(a.dx);
       else if (a.type === "confirm") fire(logic.shipLane);
-      else if (a.type === "point") fire(laneAt(L, a.x));
+      else if (a.type === "point") fire(laneAt(L, a.x, a.y));
     },
     isOver: () => logic.isOver,
     result: () => ({ gameId: "pixel-blaster", itemResults: logic.results, score: logic.score.score }),

@@ -9,6 +9,6 @@ features:
 articles:
   definite:   { common: de, neuter: het, pl: de }
   indefinite: { common: een, neuter: een, pl: null }
-pronouns: { sg.1: ik, sg.2: jij, sg.3: hij, pl.1: wij, pl.2: jullie, pl.3: zij }
+pronouns: { sg.1: ik, sg.2: jij, sg.3: hij/zij/het, pl.1: wij, pl.2: jullie, pl.3: zij }
 wordOrder: { main: V2, subordinate: verb-final }
 tts: { piperVoice: nl_NL-mls-medium }

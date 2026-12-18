@@ -93,7 +93,7 @@ export function buildBackdrop(l: BlasterLayout): PixelBuffer {
   shadeN(b, -Math.round(l.width * 0.12), l.height - Math.round(l.height * 0.2), Math.round(l.width * 0.55), Math.round(l.height * 0.4), VIOLET, true, "#2e2e6b");
   shadeN(b, l.width - 36, l.hud + 34, 18, 18, STEEL, true, "#2e2e6b");
   b.rect(l.width - 30, l.hud + 38, 3, 3, STEEL[1]); b.rect(l.width - 25, l.hud + 44, 2, 2, STEEL[1]);
-  for (let i = 1; i < l.lanes; i++) {
+  for (let i = 1; i < l.columns; i++) {
     const x = Math.round(i * l.laneW);
     for (let y = l.fieldTop; y < l.shipY; y += DASH * 2) b.rect(x, y, 1, DASH, GUIDE);
   }

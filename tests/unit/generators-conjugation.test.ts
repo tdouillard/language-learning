@@ -2,7 +2,7 @@
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { createContext, generateItems, meetsRequirements } from "../../src/content/generators";
-import { paradigmCells } from "../../src/content/generators/conjugation";
+import { paradigmCells, sharesPronoun } from "../../src/content/generators/conjugation";
 import type { LanguageBundle } from "../../src/content/types";
 import { getGameMeta } from "../../src/games/registry";
 import { seededRng } from "../../src/learning/rng";
@@ -61,6 +61,33 @@ describe("conjugation generator", () => {
       return true;
     });
     expect(checked.length).toBeGreaterThan(0);
+  });
+
+  it("never offers a form that is also valid for the prompt's pronoun", () => {
+    const de = bundle("de");
+    const lang = { ...de.language, pronouns: { ...de.language.pronouns!, "sg.3": "er/sie/es" } };
+    const ctx = createContext({ ...de, language: lang }, null, concepts, seededRng(5));
+    const items = generateItems(meta, ctx, conceptIds, 200);
+    const forms = new Map(content.languages.de.lexicon.map((x) => [x.value.concept, x.value]));
+    let sie = 0;
+    for (const it of items) {
+      if (it.shape !== "choice" || !it.id.endsWith("#conj-pl.3")) continue;
+      sie++;
+      const lx = forms.get(it.id.split("#conj-")[0]!)!;
+      expect(it.options).not.toContain(lx.forms["sg.3"] === lx.forms["pl.3"] ? "\0" : lx.forms["sg.3"]);
+      expect(it.options[it.answer]).toBe(lx.forms["pl.3"]);
+    }
+    expect(sie).toBeGreaterThan(0);
+  });
+
+  it("shares pronouns across cells, including slash alternatives", () => {
+    const de = bundle("de").language;
+    const en = bundle("en").language;
+    expect(sharesPronoun({ ...de, pronouns: { ...de.pronouns!, "sg.3": "er/sie/es" } }, "pl.3", "sg.3")).toBe(true);
+    /* The real de data now lists "er/sie/es", so `sie` (pl.3) never gets the singular `hat` as a distractor. */
+    expect(sharesPronoun(de, "pl.3", "sg.3")).toBe(true);
+    expect(sharesPronoun(de, "sg.1", "sg.3")).toBe(false);
+    expect(sharesPronoun(en, "sg.2", "pl.2")).toBe(true);
   });
 
   it("is deterministic per seed and varies across seeds", () => {

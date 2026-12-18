@@ -22,6 +22,20 @@ export function paradigmCells(language: Language): string[] {
   );
 }
 
+const pronounTokens = (language: Language, cell: string): string[] =>
+  (language.pronouns?.[cell] ?? cell).split("/").map((p) => p.trim().toLowerCase());
+
+/**
+ * Two cells are homonyms when their subject pronouns overlap (en `you` for sg.2 and pl.2, or de sg.3 `er/sie/es`
+ * against pl.3 `sie`; alternatives are separated by `/`). A form of a homonym cell is also a correct answer for the
+ * prompt, so it must never be offered as a distractor.
+ */
+export function sharesPronoun(language: Language, a: string, b: string): boolean {
+  if (a === b) return true;
+  const tokens = pronounTokens(language, b);
+  return pronounTokens(language, a).some((p) => tokens.includes(p));
+}
+
 /**
  * Conjugation drills: "ich ___ (gehen)" with the verb's other declared forms as options.
  * Cells come from the declared verb features; the subject pronoun from `language.pronouns`.
@@ -39,7 +53,8 @@ export function conjugationChoice(ctx: GenContext, ids: readonly string[], limit
       if (out.length >= limit) break;
       const cell = order[round];
       const answer = v.lexeme.forms[cell];
-      const others = [...new Set(cells.map((c) => v.lexeme.forms[c]).filter((f) => f !== answer))];
+      const taken = new Set(cells.filter((c) => sharesPronoun(lang, cell, c)).map((c) => v.lexeme.forms[c]));
+      const others = [...new Set(cells.map((c) => v.lexeme.forms[c]).filter((f) => !taken.has(f)))];
       if (others.length === 0) continue;
       const { options, answer: idx } = placeAnswer(answer, sample(others, cfg.choiceOptions - 1, ctx.rng), ctx.rng);
       const subject = lang.pronouns?.[cell] ?? cell;

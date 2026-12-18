@@ -17,6 +17,6 @@ articles:
     m:  { nom: ein,   acc: einen, dat: einem, gen: eines }
     f:  { nom: eine,  acc: eine,  dat: einer, gen: einer }
     n:  { nom: ein,   acc: ein,   dat: einem, gen: eines }
-pronouns: { sg.1: ich, sg.2: du, sg.3: er, pl.1: wir, pl.2: ihr, pl.3: sie }
+pronouns: { sg.1: ich, sg.2: du, sg.3: er/sie/es, pl.1: wir, pl.2: ihr, pl.3: sie }
 wordOrder: { main: V2, subordinate: verb-final }
 tts: { piperVoice: de_DE-thorsten-medium }

@@ -19,7 +19,8 @@ export default defineConfig({
     { name: "desktop", use: { ...devices["Desktop Chrome"], viewport: DESKTOP_VIEWPORT } },
   ],
   webServer: {
-    command: `npm run dev -- --host ${HOST} --port ${PORT} --strictPort`,
+    /* public/content is gitignored build output: generate it first (a fresh CI checkout has none). */
+    command: `npm run content:build && npm run dev -- --host ${HOST} --port ${PORT} --strictPort`,
     url: BASE_URL,
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
