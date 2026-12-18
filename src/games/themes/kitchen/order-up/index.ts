@@ -6,6 +6,7 @@ import { Pen } from "../../../engine/pixel";
 import { bufferToTexture } from "../../../engine/pixeltexture";
 import { ListenPickLogic } from "../../../mechanics/listen-pick/logic";
 import type { GameContext, GameInstance, ListenChooseItem } from "../../../types";
+import { Captions } from "../../_shared/captions";
 import { buildChef, buildCustomer, buildFood, buildHeart } from "./art-actors";
 import { buildBackdrop, buildBadge, buildBubble, buildCounter, buildDishFrame, buildHudStrip, buildLight, buildPanel } from "./art-world";
 import type { DishState } from "./art-world";
@@ -35,6 +36,7 @@ export function create(ctx: GameContext): GameInstance {
   const L = buildLayout(ctx.width, ctx.height, t, optionCount);
   const logic = new ListenPickLogic(items, t, ctx.scoring, ctx.rng);
   const fx = new Fx(t, ctx.rng, !ctx.reducedMotion);
+  const captions = new Captions();
   const H = hudLayout(ctx.width, t.timerBarWidth);
   const view = new Container();
   const dyn = new Graphics();
@@ -90,7 +92,7 @@ export function create(ctx: GameContext): GameInstance {
   let showing = -1;
   let started = false;
 
-  const speak = () => { void ctx.audio.play({ url: logic.item.audio, text: logic.item.text, lang: ctx.lang }); };
+  const speak = () => { void captions.speak(ctx.audio, { url: logic.item.audio, text: logic.item.text, lang: ctx.lang }); };
 
   const refresh = () => {
     const item = logic.item;
@@ -111,6 +113,7 @@ export function create(ctx: GameContext): GameInstance {
   const pick = (i: number) => {
     const ok = logic.choose(i);
     if (ok === null) return;
+    captions.outcome(ok, logic.item.options[logic.item.answer]?.label);
     const r = L.dishes[i];
     fx.burst(r.x + r.w / 2, r.y + r.h / 3, ok);
     if (!ok) speak(); // wrong: hear the right word again while the answer is revealed
@@ -161,6 +164,6 @@ export function create(ctx: GameContext): GameInstance {
     },
     isOver: () => logic.isOver,
     result: () => ({ gameId: "order-up", itemResults: logic.results, score: logic.score.score }),
-    destroy() { ctx.audio.stop(); view.destroy({ children: true }); owned.forEach((x) => x.destroy(true)); },
+    destroy() { ctx.audio.stop(); captions.destroy(); view.destroy({ children: true }); owned.forEach((x) => x.destroy(true)); },
   };
 }

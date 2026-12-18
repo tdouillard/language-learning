@@ -1,6 +1,7 @@
 import type { InputAction } from "../../../engine/input";
 import { ListenPickLogic } from "../../../mechanics/listen-pick/logic";
 import type { GameContext, GameInstance, ListenChooseItem } from "../../../types";
+import { Captions } from "../../_shared/captions";
 import { drawBar, drawFocus, drawMark, MARK_W } from "../_shared/draw";
 import { NoirFx } from "../_shared/fx";
 import { Focus, hitIndex } from "../_shared/layout";
@@ -25,6 +26,7 @@ export function create(ctx: GameContext): GameInstance {
   const logic = new ListenPickLogic(items, t, ctx.scoring, ctx.rng);
   const fx = new NoirFx(ctx.rng, !ctx.reducedMotion);
   const focus = new Focus();
+  const captions = new Captions();
   const s = new Scene();
 
   // ---- pre-rendered layers ----
@@ -59,11 +61,12 @@ export function create(ctx: GameContext): GameInstance {
   let shown = -1;
   let started = false;
 
-  const speak = () => { void ctx.audio.play({ url: logic.item.audio, text: logic.item.text, lang: ctx.lang }); };
+  const speak = () => { void captions.speak(ctx.audio, { url: logic.item.audio, text: logic.item.text, lang: ctx.lang }); };
 
   const refresh = () => {
     const item = logic.item;
     shown = logic.serial;
+    captions.reset();
     focus.reset();
     witness.texture = busts[logic.serial % busts.length];
     cards.forEach((v, i) => {
@@ -82,6 +85,7 @@ export function create(ctx: GameContext): GameInstance {
   const pick = (i: number) => {
     const ok = logic.choose(i);
     if (ok === null) return;
+    captions.outcome(ok, logic.item.options[logic.item.answer]?.label);
     const c = L.cards[i];
     fx.burst(c.x + c.w / 2, c.y + c.h / 2, ok);
     if (!ok) speak(); // wrong: hear the word again while the answer is revealed
@@ -111,7 +115,7 @@ export function create(ctx: GameContext): GameInstance {
       clock += dtMs;
       if (active) logic.update(dtMs);
       if (shown !== logic.serial) refresh();
-      const want = logic.phase === "asking" ? HIDDEN_WORD : logic.item.text;
+      const want = logic.phase === "asking" && !captions.silent ? HIDDEN_WORD : logic.item.text;
       if (speech.text !== want) speech.text = want;
       if (active && started && spoken !== logic.serial) { spoken = logic.serial; speak(); }
       fx.update(dtMs);
@@ -128,6 +132,6 @@ export function create(ctx: GameContext): GameInstance {
     },
     isOver: () => logic.isOver,
     result: () => ({ gameId: "interrogation", itemResults: logic.results, score: logic.score.score }),
-    destroy() { ctx.audio.stop(); s.destroy(); },
+    destroy() { ctx.audio.stop(); captions.destroy(); s.destroy(); },
   };
 }

@@ -1,15 +1,20 @@
+import { Graphics } from "pixi.js";
 import type { Text } from "pixi.js";
 import type { InputAction } from "../../../engine/input";
+import { Pen } from "../../../engine/pixel";
 import { pointInRect } from "../../../engine/input";
 import { MemoryLogic } from "../../../mechanics/memory/logic";
 import type { GameContext, GameInstance, PairItem } from "../../../types";
 import { boxFor, buildSky } from "../_shared/art-world";
 import { C, RAMP } from "../_shared/palette";
 import { Fx, SPARKS_OK } from "../../video-games/_shared/fx";
-import { Hud } from "../../video-games/_shared/hud";
+import { Hud, drawMark } from "../../video-games/_shared/hud";
 import { Scene, setFitted } from "../../video-games/_shared/scene";
 import { memoryLayout } from "./layout";
 import type { MemoryTuning } from "./layout";
+
+/** drawMark's backing box width in mark pixels. */
+const MARK_W = 9;
 
 const isPair = (i: { shape: string }): i is PairItem => i.shape === "pair";
 
@@ -34,15 +39,25 @@ export function create(ctx: GameContext): GameInstance {
     scene.view.addChild(label);
     return { sp, label };
   });
+  const dyn = new Graphics();
+  const pen = new Pen(dyn);
+  scene.view.addChild(dyn);
   const hud = new Hud(scene, { width: ctx.width, lang: ctx.lang, hearts: 0, hudHeight: t.hudHeight, maxBarWidth: t.timerBarWidth });
 
   const draw = () => {
+    dyn.clear();
     cells.forEach((c, i) => {
       const card = logic.cards[i];
       c.sp.visible = c.label.visible = card !== undefined;
       if (!card) return;
       c.sp.texture = card.state === "matched" ? tex.matched : card.state === "up" ? tex.up : tex.down;
       setFitted(c.label, card.state === "down" ? "" : card.text, cw - 2 * t.textPad);
+      // A matched pair gets a check; two face-up cards held while the board is locked are a mismatch: a cross.
+      const verdict = card.state === "matched" ? true : card.state === "up" && logic.locked ? false : null;
+      if (verdict !== null) {
+        const r = L.cells[i];
+        drawMark(pen, verdict, r.x + r.w - MARK_W * t.markScale - t.markInset + t.markScale, r.y + t.markInset + t.markScale, t.markScale);
+      }
     });
     hud.update(0, logic.score.score, ctx.timer.fraction, logic.score.combo);
   };

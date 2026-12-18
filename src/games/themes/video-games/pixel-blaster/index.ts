@@ -9,12 +9,15 @@ import { Fx, SPARKS_BAD, SPARKS_OK } from "../_shared/fx";
 import { Hud, drawMark } from "../_shared/hud";
 import { Parallax, Scene, setFitted } from "../_shared/scene";
 import { buildBackdrop, buildEnemy, buildFarStars, buildNearStars, buildShip } from "./art";
-import { bulletY, enemyTop, laneAt, laneCenter, buildLayout } from "./layout";
+import { bulletY, enemyTop, laneAt, laneCenter, buildLayout, markPos, stepLane } from "./layout";
 import type { BlasterTuning } from "./layout";
 
 const BADGE = 9;
 const MARK_SCALE = 2;
 const MARK_LIFT = 12;
+/** drawMark's backing box in mark pixels. */
+const MARK_W = 9;
+const MARK_H = 7;
 const FRAME_COUNT = 2;
 const DIM = 0.35;
 const BULLET_W = 2;
@@ -103,7 +106,10 @@ export function create(ctx: GameContext): GameInstance {
       e.label.position.set(e.plate.x + BADGE + 4 + (L.labelW - BADGE - 6 - e.label.width) / 2, e.plate.y + (L.labelHeight - e.label.height) / 2);
       e.body.visible = !(hit && fb !== null);
       e.body.alpha = fb && !reveal ? DIM : 1;
-      if (fb && (hit || reveal)) drawMark(pen, reveal, e.x + L.enemyW / 2 - 4, top - MARK_LIFT, MARK_SCALE);
+      if (fb && (hit || reveal)) {
+        const m = markPos(L, i, top, MARK_W * MARK_SCALE, MARK_H * MARK_SCALE);
+        drawMark(pen, reveal, m.x + MARK_SCALE, m.y + MARK_SCALE, MARK_SCALE);
+      }
     });
     const b = logic.bullet;
     if (b) {
@@ -142,7 +148,7 @@ export function create(ctx: GameContext): GameInstance {
     },
     handle(a: InputAction) {
       if (a.type === "select") fire(a.index);
-      else if (a.type === "move") logic.move(a.dx);
+      else if (a.type === "move") logic.setLane(stepLane(L, logic.shipLane, a.dx, a.dy, logic.laneCount));
       else if (a.type === "confirm") fire(logic.shipLane);
       else if (a.type === "point") fire(laneAt(L, a.x, a.y));
     },

@@ -27,6 +27,7 @@
   "wrong": "Not quite",
   "ready": "Ready?",
   "go": "Go!",
+  "caption": { "heard": "Sound: \"{text}\"", "correct": "Correct", "wrong": "Wrong. The answer was: {answer}", "wrongNoAnswer": "Wrong" },
   "theme": { "video-games": "Video games", "comics": "Comics", "thriller": "Thriller", "kitchen": "Kitchen" },
   "skill": {
     "vocab": "Vocabulary", "gender": "Gender", "conjugation": "Conjugation", "order": "Word order",

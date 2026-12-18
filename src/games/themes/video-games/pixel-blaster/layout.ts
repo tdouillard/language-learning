@@ -69,6 +69,26 @@ export function laneAt(l: BlasterLayout, x: number, y = 0): number {
   return Math.max(0, lane);
 }
 
+/**
+ * Lane reached from `lane` by a key press. Landscape (one row) steps left/right through the lanes; a multi-row
+ * grid moves by column with dx and by row with dy. Moves off the grid, or onto a missing cell, stay put.
+ */
+export function stepLane(l: BlasterLayout, lane: number, dx: number, dy: number, count = l.lanes): number {
+  if (l.rows === 1) return Math.max(0, Math.min(count - 1, lane + dx));
+  const col = Math.max(0, Math.min(l.columns - 1, (lane % l.columns) + dx));
+  const row = Math.max(0, Math.min(l.rows - 1, laneRow(l, lane) + dy));
+  const next = row * l.columns + col;
+  return next < count ? next : lane;
+}
+
+/**
+ * Top-left of a correct/wrong mark (`markW` x `markH` px) centred on the enemy body whose top is `top`. Inside the
+ * body, never above it, so a bottom-row mark cannot cover the label of the row above.
+ */
+export function markPos(l: BlasterLayout, lane: number, top: number, markW: number, markH: number): { x: number; y: number } {
+  return { x: laneCenter(l, lane) - Math.round(markW / 2), y: top + Math.round((ENEMY_SIZE.h * (l.enemyW / ENEMY_SIZE.w) - markH) / 2) };
+}
+
 /** Top-left y of the enemy block of `lane` for normalised fall progress `y`. */
 export const enemyTop = (l: BlasterLayout, y: number, lane = 0): number =>
   Math.round(l.fieldTop + y * l.travel + laneRow(l, lane) * l.rowStride);

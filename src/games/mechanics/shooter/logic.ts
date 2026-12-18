@@ -65,6 +65,12 @@ export class ShooterLogic {
     this._lane = Math.max(0, Math.min(this.laneCount - 1, this._lane + dx));
   }
 
+  /** Put the ship under `lane` (clamped); used by grid-aware key moves. */
+  setLane(lane: number): void {
+    if (this._phase === "over") return;
+    this._lane = Math.max(0, Math.min(this.laneCount - 1, lane));
+  }
+
   /** Fire up `lane` (default: where the ship is). False while a bullet is in flight or the wave is resolved. */
   fire(lane = this._lane): boolean {
     if (this._phase !== "falling" || this._bullet || lane < 0 || lane >= this.laneCount) return false;

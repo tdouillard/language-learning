@@ -19,4 +19,4 @@ articles:
     n:  { nom: ein,   acc: ein,   dat: einem, gen: eines }
 pronouns: { sg.1: ich, sg.2: du, sg.3: er/sie/es, pl.1: wir, pl.2: ihr, pl.3: sie }
 wordOrder: { main: V2, subordinate: verb-final }
-tts: { piperVoice: de_DE-thorsten-medium }
+tts: { piperVoice: de_DE-mls-medium }

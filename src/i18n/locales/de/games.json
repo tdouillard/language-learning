@@ -27,6 +27,7 @@
   "wrong": "Leider falsch",
   "ready": "Bereit?",
   "go": "Los!",
+  "caption": { "heard": "Ton: „{text}“", "correct": "Richtig", "wrong": "Falsch. Die Antwort war: {answer}", "wrongNoAnswer": "Falsch" },
   "theme": { "video-games": "Videospiele", "comics": "Comics", "thriller": "Thriller", "kitchen": "Küche" },
   "skill": {
     "vocab": "Wortschatz", "gender": "Genus", "conjugation": "Konjugation", "order": "Wortstellung",

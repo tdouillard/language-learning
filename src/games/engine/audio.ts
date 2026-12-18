@@ -22,7 +22,30 @@ export function pickLocalVoice<T extends VoiceLike>(voices: readonly T[], lang: 
   );
 }
 
+/** Generated urls are relative ("assets/audio/de/x.ogg"): anchor them to the app base, never to the current route. */
+export function resolveAudioUrl(url: string, base: string = import.meta.env?.BASE_URL ?? "/"): string {
+  if (/^([a-z][a-z0-9+.-]*:|\/)/i.test(url)) return url;
+  const b = base.endsWith("/") ? base : `${base}/`;
+  return b + url.replace(/^\.\//, "");
+}
+
+/**
+ * Loads a clip as a blob (plain GET, so the service worker never sees a Range request) and rejects anything that
+ * is not audio: a missing file is often answered with index.html and status 200.
+ */
+export async function fetchClip(url: string, fetchFn: typeof fetch = fetch): Promise<Blob> {
+  const res = await fetchFn(url);
+  if (!res.ok) throw new Error(`audio ${res.status}`);
+  const blob = await res.blob();
+  const type = (res.headers.get("content-type") || blob.type || "").toLowerCase();
+  if (!/^(audio|application\/ogg)/.test(type)) throw new Error("not audio");
+  return blob;
+}
+
 export interface AudioEnv {
+  base?: string;
+  /** Resolves a (resolved) url to something an <audio> element can play; default: fetch -> blob -> object URL. */
+  loadClip?: (url: string) => Promise<string>;
   createAudio?: (url: string) => HTMLAudioElement;
   synth?: SpeechSynthesis | null;
   createUtterance?: (text: string) => SpeechSynthesisUtterance;
@@ -36,7 +59,20 @@ export function createAudioPlayer(opts: { enabled?: boolean; volume?: number } =
   const createAudio = env.createAudio ?? ((u: string) => new Audio(u));
   const createUtterance = env.createUtterance ?? ((t: string) => new SpeechSynthesisUtterance(t));
 
+  const clips = new Map<string, Promise<string>>();
+  const loadClip = env.loadClip ?? ((u: string) => {
+    let p = clips.get(u);
+    if (!p) {
+      p = fetchClip(u).then((b) => URL.createObjectURL(b));
+      p.catch(() => clips.delete(u)); // retry later (offline, then online)
+      clips.set(u, p);
+    }
+    return p;
+  });
+  let ticket = 0;
+
   const stop = () => {
+    ticket++;
     current?.pause();
     current = null;
     synth?.cancel();
@@ -58,14 +94,18 @@ export function createAudioPlayer(opts: { enabled?: boolean; volume?: number } =
     async play({ url, text, lang }) {
       if (!enabled) return "none";
       stop();
+      const mine = ticket;
       if (url) {
         try {
-          const el = createAudio(url);
+          const src = await loadClip(resolveAudioUrl(url, env.base));
+          if (mine !== ticket) return "none"; // superseded or stopped while loading
+          const el = createAudio(src);
           el.volume = volume;
           current = el;
           await el.play();
           return "file";
         } catch {
+          if (mine !== ticket) return "none";
           current = null; // missing/blocked file: fall through to local speech
         }
       }

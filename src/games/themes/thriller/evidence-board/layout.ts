@@ -5,7 +5,7 @@ import type { Rect } from "../_shared/layout";
 export interface EvidenceTuning {
   hearts: number; pairsPerRound: number; wrongFeedbackMs: number; roundClearMs: number; quickLinkMs: number;
   horizonFrac: number; topGapY: number; cardMargin: number; columnGap: number; rowGap: number; maxRowH: number;
-  cardTextSize: number; cardTextPad: number; stringSag: number; stringSteps: number; stringThickness: number;
+  cardTextSize: number; cardTextPad: number; stringSag: number; stringSteps: number; stringThickness: number; markScale: number;
 }
 
 export type Pt = [number, number];

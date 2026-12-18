@@ -20,9 +20,15 @@ Free and open-source only. Check a licence before adding anything here. No Googl
 |---|---|---|
 | kaikki.org / Wiktionary extracts | CC-BY-SA 4.0 | Optional word data. Share-alike applies to content derived from it; credit Wiktionary contributors. |
 | Piper TTS (rhasspy/piper) | MIT | Dev-time tool that generates `public/assets/audio`. Not shipped. |
-| Piper voices | **Per voice, check each one** | Each voice has its own licence (e.g. `de_DE-thorsten-medium`). Verify the model card before generating, and record it in `public/assets/CREDITS.md`. Some voices restrict commercial use or require attribution. |
+| Piper voices | **Per voice, check each one** | Model cards read on 2026-12-18 (rhasspy/piper-voices). Record every new voice in `public/assets/CREDITS.md`. |
+| `de_DE-mls-medium`, `nl_NL-mls-medium` | CC-BY 4.0 (Multilingual LibriSpeech, openslr.org/94; trained from scratch) | German and Dutch clips. Redistribution allowed; **attribution required** (see CREDITS). |
+| `en_US-ljspeech-medium` | Public domain (LJ Speech, keithito.com; trained from scratch) | English clips. |
 
-Generated audio is covered by the licence of the voice that produced it.
+Rejected voices: `en_US-lessac-medium` (dataset under the Blizzard 2013 *research* licence, per-organisation, no redistribution grant);
+libritts_r, thorsten low/high and kathleen are fine-tuned from lessac/ryan (research / NC-SA lineage). `de_DE-thorsten-medium` is CC0 but
+needs Piper >= 1.5 (GPL); the MIT 2023.11.14-2 binary cannot run it. `en_US-ryan`, `hfc_female`, `en_GB-alan`: non-commercial.
+
+Generated audio is covered by the licence of the voice that produced it. Piper binary used: 2023.11.14-2 (MIT). Clips: mono Ogg Opus 24 kbit/s.
 
 ## Dev-only (not shipped)
 | Package | Licence | Use |

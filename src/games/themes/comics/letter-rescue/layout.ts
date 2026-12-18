@@ -9,6 +9,7 @@ export interface RescueTuning {
   hudHeight: number; timerBarWidth: number; sparksCorrect: number; sparksWrong: number;
   progressTop: number; progressSlotW: number; progressSlotH: number; progressGap: number;
   tileSize: number; catchFromBottom: number; heroScale: number;
+  markScale: number; markMs: number; markLift: number;
 }
 
 export interface RescueLayout {

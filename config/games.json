@@ -686,7 +686,9 @@
       "cardTopGap": 6,
       "cardBottomGap": 8,
       "textSize": 8,
-      "textPad": 4
+      "textPad": 4,
+      "markScale": 2,
+      "markInset": 3
     },
     "letter-rescue": {
       "hearts": 3,
@@ -709,7 +711,10 @@
       "progressGap": 3,
       "tileSize": 22,
       "catchFromBottom": 8,
-      "heroScale": 2
+      "heroScale": 2,
+      "markScale": 2,
+      "markMs": 700,
+      "markLift": 6
     },
     "panel-shuffle": {
       "hearts": 3,
@@ -946,7 +951,8 @@
       "cardTextPad": 5,
       "stringSag": 6,
       "stringSteps": 14,
-      "stringThickness": 2
+      "stringThickness": 2,
+      "markScale": 1
     },
     "recipe-steps": {
       "hearts": 3,

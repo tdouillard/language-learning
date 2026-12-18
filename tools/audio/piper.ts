@@ -3,7 +3,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 
-/* Shells out to the Piper binary (MIT) and ffmpeg (WAV -> Ogg Vorbis). Neither is bundled or installed by this repo. */
+/* Shells out to the Piper binary (MIT) and ffmpeg (WAV -> Ogg Opus). Neither is bundled or installed by this repo. */
 
 export const ENV_PIPER = "PIPER_BIN";
 export const ENV_VOICES = "PIPER_VOICES_DIR";
@@ -13,6 +13,13 @@ export interface PiperConfig {
   piper: string;
   voicesDir: string;
   ffmpeg: string;
+}
+
+/** Mono, 24 kHz, 24 kbit/s Opus in Ogg: a single word is ~3-6 KB. */
+export const OPUS_BITRATE = "24k";
+export const OPUS_RATE = "24000";
+export function FFMPEG_ARGS(wav: string, out: string): string[] {
+  return ["-y", "-loglevel", "error", "-i", wav, "-ac", "1", "-ar", OPUS_RATE, "-c:a", "libopus", "-b:a", OPUS_BITRATE, "-application", "voip", out];
 }
 
 /** Returns the config, or the list of problems (so the CLI can print one clear message). */
@@ -43,7 +50,7 @@ export function synthesise(cfg: PiperConfig, voice: string, text: string, outOgg
     if (p.error) throw p.error;
     if (p.status !== 0) throw new Error(`piper failed: ${p.stderr}`);
     fs.mkdirSync(path.dirname(outOgg), { recursive: true });
-    const f = spawnSync(cfg.ffmpeg, ["-y", "-loglevel", "error", "-i", wav, "-c:a", "libvorbis", "-q:a", "3", outOgg], { encoding: "utf8" });
+    const f = spawnSync(cfg.ffmpeg, FFMPEG_ARGS(wav, outOgg), { encoding: "utf8" });
     if (f.error) throw f.error;
     if (f.status !== 0) throw new Error(`ffmpeg failed: ${f.stderr}`);
   } finally {

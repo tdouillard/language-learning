@@ -27,6 +27,7 @@
   "wrong": "Net niet",
   "ready": "Klaar?",
   "go": "Start!",
+  "caption": { "heard": "Geluid: \"{text}\"", "correct": "Goed", "wrong": "Fout. Het antwoord was: {answer}", "wrongNoAnswer": "Fout" },
   "theme": { "video-games": "Videogames", "comics": "Strips", "thriller": "Thriller", "kitchen": "Keuken" },
   "skill": {
     "vocab": "Woordenschat", "gender": "Geslacht", "conjugation": "Vervoeging", "order": "Woordvolgorde",

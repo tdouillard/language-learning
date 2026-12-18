@@ -2,7 +2,7 @@ import type { Sprite } from "pixi.js";
 import type { InputAction } from "../../../engine/input";
 import { ConnectLogic } from "../../../mechanics/connect/logic";
 import type { GameContext, GameInstance, PairItem } from "../../../types";
-import { drawFocus } from "../_shared/draw";
+import { drawFocus, drawMark, MARK_H, MARK_W } from "../_shared/draw";
 import { NoirFx } from "../_shared/fx";
 import { Focus, hitIndex, wrapIndex } from "../_shared/layout";
 import { TEXT_LIGHT, TEXT_PAPER } from "../_shared/palette";
@@ -92,6 +92,13 @@ export function create(ctx: GameContext): GameInstance {
     for (const k of logic.links) stringFor(`g${k.l}-${k.r}`, k.l, k.r, false).visible = true;
     const w = logic.wrongLink;
     if (w) stringFor(`b${w.l}-${w.r}`, w.l, w.r, true).visible = true;
+    // A check on every linked string and a cross on the wrong one: the string colour is never the only cue.
+    const markString = (l: number, r: number, ok: boolean) => {
+      const { from, to } = stringEnds(L, l, r);
+      drawMark(s.pen, ok, Math.round((from[0] + to[0] - MARK_W * t.markScale) / 2), Math.round((from[1] + to[1] - MARK_H * t.markScale) / 2), t.markScale);
+    };
+    for (const k of logic.links) markString(k.l, k.r, true);
+    if (w) markString(w.l, w.r, false);
     const sel = logic.selected;
     if (sel) drawFocus(s.pen, (sel.side === 0 ? L.left : L.right)[sel.index], TEXT_LIGHT);
     if (cursor.active && logic.phase === "play") drawFocus(s.pen, (cursorSide === 0 ? L.left : L.right)[cursor.index], TEXT_LIGHT);

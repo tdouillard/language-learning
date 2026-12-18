@@ -11,4 +11,4 @@ articles:
   indefinite: { sg: a, pl: null }   # "an" before vowel sounds; handled as a form rule in content
 pronouns: { sg.1: I, sg.2: you, sg.3: he, pl.1: we, pl.2: you, pl.3: they }
 wordOrder: { main: SVO, subordinate: SVO }
-tts: { piperVoice: en_US-lessac-medium }
+tts: { piperVoice: en_US-ljspeech-medium }

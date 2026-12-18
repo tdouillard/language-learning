@@ -8,13 +8,16 @@ import { buildHeroBust } from "../_shared/art-actors";
 import { boxFor, buildSky } from "../_shared/art-world";
 import { C, RAMP } from "../_shared/palette";
 import { Fx, SPARKS_BAD, SPARKS_OK } from "../../video-games/_shared/fx";
-import { drawBar, Hud } from "../../video-games/_shared/hud";
+import { drawBar, drawMark, Hud } from "../../video-games/_shared/hud";
 import { Scene } from "../../video-games/_shared/scene";
 import { rescueLayout } from "./layout";
 import type { RescueTuning } from "./layout";
 
 const isSpell = (i: { shape: string }): i is SpellItem => i.shape === "spell";
 const SKIP = " -'’.";
+/** drawMark's backing box in mark pixels. */
+const MARK_W = 9;
+const MARK_H = 7;
 
 /** Letters fall in lanes; move the hero under the letter you need next to spell the word. Wrong letters cost a heart. */
 export function create(ctx: GameContext): GameInstance {
@@ -59,6 +62,7 @@ export function create(ctx: GameContext): GameInstance {
   const hud = new Hud(scene, { width: ctx.width, lang: ctx.lang, hearts: t.hearts, hudHeight: t.hudHeight, maxBarWidth: t.timerBarWidth });
 
   let shown = 0;
+  let flash: { ok: boolean; lane: number; msLeft: number } | null = null;
 
   const refresh = () => {
     shown = logic.serial;
@@ -92,6 +96,12 @@ export function create(ctx: GameContext): GameInstance {
     hero.position.set(r.x, r.y);
     dyn.clear();
     drawBar(pen, 0, L.hud + 1, ctx.width, 2, logic.timeFraction, C.white);
+    // Check / cross over the hero for a moment after each catch: correctness is never colour alone.
+    if (flash) {
+      const m = L.hero(flash.lane);
+      const w = MARK_W * t.markScale;
+      drawMark(pen, flash.ok, Math.round(m.x + (m.w - w) / 2) + t.markScale, m.y - MARK_H * t.markScale - t.markLift + t.markScale, t.markScale);
+    }
     fx.draw(pen);
     hud.update(logic.hearts, logic.score.score, ctx.timer.fraction, logic.score.combo);
   };
@@ -106,7 +116,9 @@ export function create(ctx: GameContext): GameInstance {
         if (ev.type !== "catch") continue;
         const r = L.hero(ev.lane);
         fx.burst(r.x + r.w / 2, r.y, ev.ok ? SPARKS_OK : SPARKS_BAD, ev.ok ? t.sparksCorrect : t.sparksWrong);
+        flash = { ok: ev.ok, lane: ev.lane, msLeft: t.markMs };
       }
+      if (flash) { flash.msLeft -= dtMs; if (flash.msLeft <= 0) flash = null; }
       fx.update(dtMs);
       draw();
     },

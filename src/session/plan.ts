@@ -142,5 +142,7 @@ export function freePlayGames(input: PlanInput): GameMeta[] {
     input.prefs.game.disabledGames.includes(g.id) || input.prefs.game.disabledThemes.includes(g.theme) ||
     !!input.prefs.admin?.disabledGames.includes(g.id) || !!input.prefs.admin?.disabledThemes.includes(g.theme);
   const playable = input.isPlayable ?? isImplemented;
-  return (input.games ?? GAMES).filter((g) => !off(g) && playable(g.id) && build(g, p) !== null);
+  // Availability only: ask for each game's minimum number of items, not a full session's worth.
+  const feedable = (g: GameMeta) => generateItems(g, p.ctx, p.pool, 0).length > 0;
+  return (input.games ?? GAMES).filter((g) => !off(g) && playable(g.id) && feedable(g));
 }

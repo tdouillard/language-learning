@@ -11,7 +11,7 @@ import { ShooterLogic } from "../../src/games/mechanics/shooter/logic";
 import type { ShooterConfig } from "../../src/games/mechanics/shooter/logic";
 import { TyperLogic, extraKeys, keyboardRows } from "../../src/games/mechanics/typer/logic";
 import type { TyperConfig } from "../../src/games/mechanics/typer/logic";
-import { buildLayout, bulletY, enemyTop, laneAt, laneCenter } from "../../src/games/themes/video-games/pixel-blaster/layout";
+import { buildLayout, bulletY, enemyTop, laneAt, laneCenter, markPos, stepLane } from "../../src/games/themes/video-games/pixel-blaster/layout";
 import type { BlasterTuning } from "../../src/games/themes/video-games/pixel-blaster/layout";
 import { buildBackdrop, buildEnemy, buildShip } from "../../src/games/themes/video-games/pixel-blaster/art";
 import { NEON_ACCENTS } from "../../src/games/themes/video-games/_shared/art";
@@ -168,6 +168,31 @@ describe("pixel-blaster layout and art", () => {
     // the bullet leaves the ship and meets its own block
     expect(bulletY(port, 1, 3, 0.4)).toBeGreaterThan(bulletY(port, 0.5, 3, 0.4));
     expect(bulletY(port, 0.4, 3, 0.4)).toBe(enemyTop(port, 0.4, 3) + port.blockH);
+  });
+  it("portrait keys move by column (dx) and row (dy); landscape steps through lanes", () => {
+    const port = buildLayout(180, 320, T, 4);
+    expect(stepLane(port, 0, 1, 0)).toBe(1);
+    expect(stepLane(port, 1, 1, 0)).toBe(1); // edge
+    expect(stepLane(port, 0, 0, 1)).toBe(2);
+    expect(stepLane(port, 3, 0, -1)).toBe(1);
+    expect(stepLane(port, 2, -1, 0)).toBe(2);
+    expect(stepLane(buildLayout(180, 320, T, 3), 1, 0, 1, 3)).toBe(1); // no cell below
+    const land = buildLayout(320, 180, T, 4);
+    expect(stepLane(land, 1, 1, 0)).toBe(2);
+    expect(stepLane(land, 3, 1, 0)).toBe(3);
+    expect(stepLane(land, 1, 0, 1)).toBe(1);
+  });
+  it("the result mark sits inside its enemy body, clear of the label above", () => {
+    for (const r of [ENGINE_CONFIG.landscape, ENGINE_CONFIG.portrait]) {
+      const L = buildLayout(r.width, r.height, T, 4);
+      for (let lane = 0; lane < 4; lane++) {
+        const top = enemyTop(L, 0.5, lane);
+        const m = markPos(L, lane, top, 18, 14);
+        expect(m.y).toBeGreaterThanOrEqual(top);
+        expect(m.y + 14).toBeLessThanOrEqual(top + 14 * T.enemyScale);
+        if (lane >= L.columns) expect(m.y).toBeGreaterThan(enemyTop(L, 0.5, lane - L.columns) + L.blockH);
+      }
+    }
   });
   it("renders shaded, outlined, non-empty sprites", () => {
     const L = buildLayout(320, 180, T, 3);

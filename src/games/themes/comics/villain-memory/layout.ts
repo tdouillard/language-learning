@@ -6,6 +6,7 @@ export interface MemoryTuning {
   hudHeight: number; timerBarWidth: number; sparksCorrect: number; sparksWrong: number;
   colsLandscape: number; colsPortrait: number; cellMaxW: number; cellMaxH: number; cellGap: number;
   cardMargin: number; cardTopGap: number; cardBottomGap: number; textSize: number; textPad: number;
+  markScale: number; markInset: number;
 }
 
 export interface MemoryLayout { width: number; height: number; hud: number; cells: Rect[] }

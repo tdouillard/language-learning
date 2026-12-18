@@ -64,17 +64,31 @@ export function categorizeByTag(ctx: GenContext, ids: readonly string[], limit: 
     .filter(([, n]) => n >= cfg.minTagMembers && n < entries.length)
     .map(([t]) => t)
     .sort();
-  const tagsOf = (e: Entry) => e.concept?.tags ?? [];
-  const covered = (combo: string[]) => entries.filter((e) => combo.filter((t) => tagsOf(e).includes(t)).length === 1).length;
+  // Entries (by index) carrying each candidate tag; `hits[i]` = chosen tags entry i has, `covered` = entries with exactly one.
+  const members = candidates.map((t) => entries.flatMap((e, i) => ((e.concept?.tags ?? []).includes(t) ? [i] : [])));
+  const hits = new Array<number>(entries.length).fill(0);
+  let covered = 0;
+  const add = (c: number, delta: 1 | -1) => {
+    for (const i of members[c]) {
+      if (hits[i] === 1) covered--;
+      hits[i] += delta;
+      if (hits[i] === 1) covered++;
+    }
+  };
   // Best 2..maxTagBins tag combination: most items that fall into exactly one bin.
   let chosen: string[] = [];
   let best = 0;
-  const walk = (start: number, combo: string[]) => {
-    if (combo.length >= 2 && covered(combo) > best) { best = covered(combo); chosen = [...combo]; }
+  const combo: number[] = [];
+  const walk = (start: number) => {
+    if (combo.length >= 2 && covered > best) { best = covered; chosen = combo.map((c) => candidates[c]); }
     if (combo.length >= cfg.maxTagBins) return;
-    for (let i = start; i < candidates.length; i++) walk(i + 1, [...combo, candidates[i]]);
+    for (let i = start; i < candidates.length; i++) {
+      combo.push(i); add(i, 1);
+      walk(i + 1);
+      add(i, -1); combo.pop();
+    }
   };
-  walk(0, []);
+  walk(0);
   if (chosen.length < 2) return [];
   const out: CategorizeItem[] = [];
   for (const e of entries) {

@@ -1,10 +1,10 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from "react";
 import { useOutletContext, useSearchParams } from "react-router";
 import type { UiLang } from "../i18n";
 import { useSessionRunner } from "../session/useSessionRunner";
 import { Home } from "./play/Home";
 import { IntroCard, ResultCard, SummaryCard } from "./play/Cards";
-import { GameStage } from "./play/GameStage";
+
 import { usePlayEnv } from "./play/env";
 import { tr } from "./play/tr";
 import { useCourseContent, usePlayHome } from "./play/useCourseContent";
@@ -12,6 +12,9 @@ import { useAchievementSync } from "./play/useAchievementSync";
 import { hasSeenIntro, markIntroSeen } from "./play/introSeen";
 import "./play/play.css";
 import "./play/intro.css";
+
+/* The game stage pulls in Pixi (~170 KB gzip): load it only when a game actually starts, not for the Play home. */
+const GameStage = lazy(() => import("./play/GameStage").then((m) => ({ default: m.GameStage })));
 
 const prefersReducedMotion = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 /** Weakness given to skills named in `?focus=` (1 = weakest), so the planner favours them. */
@@ -95,7 +98,9 @@ export function Play() {
         <IntroCard lang={lang} meta={game.meta} index={state.index} total={state.plan.games.length} reducedMotion={reduced} onGo={startGame} />
       )}
       {state.phase === "playing" && game && content.course && (
-        <GameStage key={`${state.index}-${game.meta.id}`} planned={game} targetLang={content.course.target} lang={lang} reducedMotion={reduced} onResult={runner.gameDone} />
+        <Suspense fallback={<p className="pb-muted" role="status">{tr("play.loading", lang)}</p>}>
+          <GameStage key={`${state.index}-${game.meta.id}`} planned={game} targetLang={content.course.target} lang={lang} reducedMotion={reduced} onResult={runner.gameDone} />
+        </Suspense>
       )}
       {state.phase === "result" && game && (
         <ResultCard lang={lang} meta={game.meta} result={state.results[state.results.length - 1]} last={runner.isLast} onNext={() => void runner.next()} />

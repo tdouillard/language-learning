@@ -27,6 +27,7 @@
   "wrong": "Pas tout à fait",
   "ready": "Prêt ?",
   "go": "Partez !",
+  "caption": { "heard": "Son : « {text} »", "correct": "Correct", "wrong": "Faux. La réponse était : {answer}", "wrongNoAnswer": "Faux" },
   "theme": { "video-games": "Jeux vidéo", "comics": "Bandes dessinées", "thriller": "Thriller", "kitchen": "Cuisine" },
   "skill": {
     "vocab": "Vocabulaire", "gender": "Genre", "conjugation": "Conjugaison", "order": "Ordre des mots",

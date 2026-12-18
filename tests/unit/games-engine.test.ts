@@ -106,7 +106,7 @@ describe("audio", () => {
     const speak = vi.fn();
     const synth = { getVoices: () => voices, speak, cancel: vi.fn() } as unknown as SpeechSynthesis;
     const player = createAudioPlayer({}, {
-      synth, createAudio: () => ({ play: () => Promise.reject(new Error("404")), pause: vi.fn() }) as unknown as HTMLAudioElement,
+      synth, loadClip: async (u) => u, createAudio: () => ({ play: () => Promise.reject(new Error("404")), pause: vi.fn() }) as unknown as HTMLAudioElement,
       createUtterance: (t) => ({ text: t }) as SpeechSynthesisUtterance,
     });
     expect(await player.play({ url: "x.ogg", text: "Apfel", lang: "de" })).toBe("speech");
@@ -116,7 +116,7 @@ describe("audio", () => {
     expect(await player.play({ text: "Apfel", lang: "de" })).toBe("none");
   });
   it("plays the static file when available", async () => {
-    const player = createAudioPlayer({}, { synth: null, createAudio: () => ({ play: () => Promise.resolve(), pause: vi.fn() }) as unknown as HTMLAudioElement });
+    const player = createAudioPlayer({}, { synth: null, loadClip: async (u) => u, createAudio: () => ({ play: () => Promise.resolve(), pause: vi.fn() }) as unknown as HTMLAudioElement });
     expect(await player.play({ url: "a.ogg", lang: "de" })).toBe("file");
   });
 });

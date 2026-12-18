@@ -1,12 +1,22 @@
 /* Service worker: caches the app shell only (the page, built assets, kit scripts, icons).
    Never touches cross-origin requests (Supabase, Hub, model downloads), non-GET requests, /config.js or /auth/. */
-const CACHE = "learnings-shell-v2";
+const CACHE = "learnings-shell-v3";
 const SHELL = ["/", "/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/icon-512.png"];
 const CACHEABLE_PREFIXES = ["/assets/", "/vendor/"];
 const CACHEABLE_FILES = ["/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/icon-512.png"];
 
+/* The page that registers the worker loads its scripts before the worker controls it, so those requests never reach
+   `fetch` below. Cache what index.html references now, or a first visit followed by going offline would not start. */
+async function precache() {
+  const cache = await caches.open(CACHE);
+  await cache.addAll(SHELL);
+  const html = await (await cache.match("/"))?.text();
+  const assets = [...(html ?? "").matchAll(/(?:src|href)="(\/(?:assets|vendor)\/[^"]+)"/g)].map((m) => m[1]);
+  await Promise.all(assets.map((url) => cache.add(url).catch(() => { /* one missing asset must not fail the install */ })));
+}
+
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  event.waitUntil(precache().then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {
@@ -24,7 +34,7 @@ async function networkFirst(request, fallbackKey) {
     if (response.ok) await cache.put(fallbackKey, response.clone());
     return response;
   } catch (err) {
-    const cached = await cache.match(fallbackKey);
+    const cached = await cache.match(fallbackKey, { ignoreVary: true });
     if (cached) return cached;
     throw err;
   }
@@ -32,7 +42,7 @@ async function networkFirst(request, fallbackKey) {
 
 async function cacheFirst(request) {
   const cache = await caches.open(CACHE);
-  const cached = await cache.match(request);
+  const cached = await cache.match(request, { ignoreVary: true });
   if (cached) return cached;
   const response = await fetch(request);
   if (response.ok) await cache.put(request, response.clone());
