@@ -1,0 +1,380 @@
+# Achievements. Condition DSL: see src/learning/achievements.ts (words_learned, sessions, streak_days, games_played, perfect_game).
+# `lang` limits the count to one language; omitted = all languages. A word counts as learned once its memory is stable.
+- id: first-session
+  icon: "🎮"
+  title:
+    en: "First steps"
+    fr: "Premiers pas"
+    de: "Erste Schritte"
+    nl: "Eerste stappen"
+  description:
+    en: "Finish your first session."
+    fr: "Terminez votre première session."
+    de: "Schließe deine erste Sitzung ab."
+    nl: "Rond je eerste sessie af."
+  hint:
+    en: "Finish one session from the Play page."
+    fr: "Terminez une session depuis la page Jouer."
+    de: "Beende eine Sitzung auf der Spielen-Seite."
+    nl: "Rond een sessie af vanaf de Spelen-pagina."
+  condition: { type: sessions, count: 1 }
+- id: sessions-5
+  icon: "📅"
+  title:
+    en: "Getting into it"
+    fr: "On s'y met"
+    de: "Im Flow"
+    nl: "Op dreef"
+  description:
+    en: "Finish 5 sessions."
+    fr: "Terminez 5 sessions."
+    de: "Schließe 5 Sitzungen ab."
+    nl: "Rond 5 sessies af."
+  hint:
+    en: "Keep playing: 5 finished sessions."
+    fr: "Continuez à jouer : 5 sessions terminées."
+    de: "Spiel weiter: 5 abgeschlossene Sitzungen."
+    nl: "Blijf spelen: 5 afgeronde sessies."
+  condition: { type: sessions, count: 5 }
+- id: sessions-25
+  icon: "🗓️"
+  title:
+    en: "Regular"
+    fr: "Habitué"
+    de: "Stammgast"
+    nl: "Vaste klant"
+  description:
+    en: "Finish 25 sessions."
+    fr: "Terminez 25 sessions."
+    de: "Schließe 25 Sitzungen ab."
+    nl: "Rond 25 sessies af."
+  hint:
+    en: "Finish 25 sessions in total."
+    fr: "Terminez 25 sessions au total."
+    de: "Schließe insgesamt 25 Sitzungen ab."
+    nl: "Rond in totaal 25 sessies af."
+  condition: { type: sessions, count: 25 }
+- id: sessions-100
+  icon: "🏛️"
+  title:
+    en: "Centurion"
+    fr: "Centurion"
+    de: "Zenturio"
+    nl: "Centurio"
+  description:
+    en: "Finish 100 sessions."
+    fr: "Terminez 100 sessions."
+    de: "Schließe 100 Sitzungen ab."
+    nl: "Rond 100 sessies af."
+  hint:
+    en: "Finish 100 sessions in total."
+    fr: "Terminez 100 sessions au total."
+    de: "Schließe insgesamt 100 Sitzungen ab."
+    nl: "Rond in totaal 100 sessies af."
+  condition: { type: sessions, count: 100 }
+- id: words-10
+  icon: "🌱"
+  title:
+    en: "First words"
+    fr: "Premiers mots"
+    de: "Erste Wörter"
+    nl: "Eerste woorden"
+  description:
+    en: "Learn 10 words."
+    fr: "Apprenez 10 mots."
+    de: "Lerne 10 Wörter."
+    nl: "Leer 10 woorden."
+  hint:
+    en: "Practise words until 10 of them are solid."
+    fr: "Révisez jusqu'à maîtriser 10 mots."
+    de: "Übe, bis 10 Wörter sitzen."
+    nl: "Oefen tot 10 woorden vastzitten."
+  condition: { type: words_learned, count: 10 }
+- id: words-50
+  icon: "🌿"
+  title:
+    en: "Growing vocabulary"
+    fr: "Vocabulaire en herbe"
+    de: "Wachsender Wortschatz"
+    nl: "Groeiende woordenschat"
+  description:
+    en: "Learn 50 words."
+    fr: "Apprenez 50 mots."
+    de: "Lerne 50 Wörter."
+    nl: "Leer 50 woorden."
+  hint:
+    en: "Practise until 50 words are solid."
+    fr: "Révisez jusqu'à maîtriser 50 mots."
+    de: "Übe, bis 50 Wörter sitzen."
+    nl: "Oefen tot 50 woorden vastzitten."
+  condition: { type: words_learned, count: 50 }
+- id: words-100
+  icon: "🌳"
+  title:
+    en: "Hundred words"
+    fr: "Cent mots"
+    de: "Hundert Wörter"
+    nl: "Honderd woorden"
+  description:
+    en: "Learn 100 words."
+    fr: "Apprenez 100 mots."
+    de: "Lerne 100 Wörter."
+    nl: "Leer 100 woorden."
+  hint:
+    en: "Practise until 100 words are solid."
+    fr: "Révisez jusqu'à maîtriser 100 mots."
+    de: "Übe, bis 100 Wörter sitzen."
+    nl: "Oefen tot 100 woorden vastzitten."
+  condition: { type: words_learned, count: 100 }
+- id: words-250
+  icon: "📚"
+  title:
+    en: "Bookworm"
+    fr: "Rat de bibliothèque"
+    de: "Leseratte"
+    nl: "Boekenwurm"
+  description:
+    en: "Learn 250 words."
+    fr: "Apprenez 250 mots."
+    de: "Lerne 250 Wörter."
+    nl: "Leer 250 woorden."
+  hint:
+    en: "Practise until 250 words are solid."
+    fr: "Révisez jusqu'à maîtriser 250 mots."
+    de: "Übe, bis 250 Wörter sitzen."
+    nl: "Oefen tot 250 woorden vastzitten."
+  condition: { type: words_learned, count: 250 }
+- id: words-500
+  icon: "🏆"
+  title:
+    en: "Word master"
+    fr: "Maître des mots"
+    de: "Wortmeister"
+    nl: "Woordmeester"
+  description:
+    en: "Learn 500 words."
+    fr: "Apprenez 500 mots."
+    de: "Lerne 500 Wörter."
+    nl: "Leer 500 woorden."
+  hint:
+    en: "Practise until 500 words are solid."
+    fr: "Révisez jusqu'à maîtriser 500 mots."
+    de: "Übe, bis 500 Wörter sitzen."
+    nl: "Oefen tot 500 woorden vastzitten."
+  condition: { type: words_learned, count: 500 }
+- id: streak-3
+  icon: "🔥"
+  title:
+    en: "Three in a row"
+    fr: "Trois d'affilée"
+    de: "Drei am Stück"
+    nl: "Drie op rij"
+  description:
+    en: "Play 3 days in a row."
+    fr: "Jouez 3 jours de suite."
+    de: "Spiele 3 Tage in Folge."
+    nl: "Speel 3 dagen op rij."
+  hint:
+    en: "Finish a session on 3 consecutive days."
+    fr: "Terminez une session 3 jours consécutifs."
+    de: "Beende an 3 aufeinanderfolgenden Tagen eine Sitzung."
+    nl: "Rond op 3 opeenvolgende dagen een sessie af."
+  condition: { type: streak_days, count: 3 }
+- id: streak-7
+  icon: "⚡"
+  title:
+    en: "A full week"
+    fr: "Une semaine entière"
+    de: "Eine ganze Woche"
+    nl: "Een hele week"
+  description:
+    en: "Play 7 days in a row."
+    fr: "Jouez 7 jours de suite."
+    de: "Spiele 7 Tage in Folge."
+    nl: "Speel 7 dagen op rij."
+  hint:
+    en: "Finish a session on 7 consecutive days."
+    fr: "Terminez une session 7 jours consécutifs."
+    de: "Beende an 7 aufeinanderfolgenden Tagen eine Sitzung."
+    nl: "Rond op 7 opeenvolgende dagen een sessie af."
+  condition: { type: streak_days, count: 7 }
+- id: streak-30
+  icon: "🌟"
+  title:
+    en: "Unstoppable"
+    fr: "Inarrêtable"
+    de: "Unaufhaltsam"
+    nl: "Niet te stoppen"
+  description:
+    en: "Play 30 days in a row."
+    fr: "Jouez 30 jours de suite."
+    de: "Spiele 30 Tage in Folge."
+    nl: "Speel 30 dagen op rij."
+  hint:
+    en: "Finish a session on 30 consecutive days."
+    fr: "Terminez une session 30 jours consécutifs."
+    de: "Beende an 30 aufeinanderfolgenden Tagen eine Sitzung."
+    nl: "Rond op 30 opeenvolgende dagen een sessie af."
+  condition: { type: streak_days, count: 30 }
+- id: games-5
+  icon: "🕹️"
+  title:
+    en: "Warming up"
+    fr: "Échauffement"
+    de: "Aufwärmen"
+    nl: "Opwarmen"
+  description:
+    en: "Play 5 games."
+    fr: "Jouez à 5 jeux."
+    de: "Spiele 5 Spiele."
+    nl: "Speel 5 spellen."
+  hint:
+    en: "Play 5 mini-games."
+    fr: "Jouez à 5 mini-jeux."
+    de: "Spiele 5 Minispiele."
+    nl: "Speel 5 minispelletjes."
+  condition: { type: games_played, count: 5 }
+- id: games-25
+  icon: "🎯"
+  title:
+    en: "Game on"
+    fr: "Dans le jeu"
+    de: "Spiel läuft"
+    nl: "In het spel"
+  description:
+    en: "Play 25 games."
+    fr: "Jouez à 25 jeux."
+    de: "Spiele 25 Spiele."
+    nl: "Speel 25 spellen."
+  hint:
+    en: "Play 25 mini-games."
+    fr: "Jouez à 25 mini-jeux."
+    de: "Spiele 25 Minispiele."
+    nl: "Speel 25 minispelletjes."
+  condition: { type: games_played, count: 25 }
+- id: games-100
+  icon: "👾"
+  title:
+    en: "Arcade regular"
+    fr: "Roi de l'arcade"
+    de: "Arcade-Profi"
+    nl: "Arcadekoning"
+  description:
+    en: "Play 100 games."
+    fr: "Jouez à 100 jeux."
+    de: "Spiele 100 Spiele."
+    nl: "Speel 100 spellen."
+  hint:
+    en: "Play 100 mini-games."
+    fr: "Jouez à 100 mini-jeux."
+    de: "Spiele 100 Minispiele."
+    nl: "Speel 100 minispelletjes."
+  condition: { type: games_played, count: 100 }
+- id: perfect-1
+  icon: "✨"
+  title:
+    en: "Flawless"
+    fr: "Sans faute"
+    de: "Makellos"
+    nl: "Foutloos"
+  description:
+    en: "Finish a game with no mistakes."
+    fr: "Terminez un jeu sans erreur."
+    de: "Beende ein Spiel ohne Fehler."
+    nl: "Rond een spel foutloos af."
+  hint:
+    en: "Answer every item correctly in one game."
+    fr: "Répondez juste à tout dans un jeu."
+    de: "Beantworte in einem Spiel alles richtig."
+    nl: "Beantwoord in één spel alles goed."
+  condition: { type: perfect_game, count: 1 }
+- id: perfect-5
+  icon: "💎"
+  title:
+    en: "Sharp mind"
+    fr: "Esprit vif"
+    de: "Scharfer Geist"
+    nl: "Scherpe geest"
+  description:
+    en: "Finish 5 games with no mistakes."
+    fr: "Terminez 5 jeux sans erreur."
+    de: "Beende 5 Spiele ohne Fehler."
+    nl: "Rond 5 spellen foutloos af."
+  hint:
+    en: "Get 5 perfect games."
+    fr: "Réussissez 5 jeux parfaits."
+    de: "Erreiche 5 perfekte Spiele."
+    nl: "Behaal 5 perfecte spellen."
+  condition: { type: perfect_game, count: 5 }
+- id: perfect-25
+  icon: "👑"
+  title:
+    en: "Perfectionist"
+    fr: "Perfectionniste"
+    de: "Perfektionist"
+    nl: "Perfectionist"
+  description:
+    en: "Finish 25 games with no mistakes."
+    fr: "Terminez 25 jeux sans erreur."
+    de: "Beende 25 Spiele ohne Fehler."
+    nl: "Rond 25 spellen foutloos af."
+  hint:
+    en: "Get 25 perfect games."
+    fr: "Réussissez 25 jeux parfaits."
+    de: "Erreiche 25 perfekte Spiele."
+    nl: "Behaal 25 perfecte spellen."
+  condition: { type: perfect_game, count: 25 }
+- id: de-words-50
+  icon: "🥨"
+  title:
+    en: "German explorer"
+    fr: "Explorateur allemand"
+    de: "Deutsch-Entdecker"
+    nl: "Duitse ontdekker"
+  description:
+    en: "Learn 50 German words."
+    fr: "Apprenez 50 mots d'allemand."
+    de: "Lerne 50 deutsche Wörter."
+    nl: "Leer 50 Duitse woorden."
+  hint:
+    en: "Practise German until 50 words are solid."
+    fr: "Révisez l'allemand jusqu'à maîtriser 50 mots."
+    de: "Übe Deutsch, bis 50 Wörter sitzen."
+    nl: "Oefen Duits tot 50 woorden vastzitten."
+  condition: { type: words_learned, count: 50, lang: de }
+- id: nl-words-50
+  icon: "🌷"
+  title:
+    en: "Dutch explorer"
+    fr: "Explorateur néerlandais"
+    de: "Niederländisch-Entdecker"
+    nl: "Nederlandse ontdekker"
+  description:
+    en: "Learn 50 Dutch words."
+    fr: "Apprenez 50 mots de néerlandais."
+    de: "Lerne 50 niederländische Wörter."
+    nl: "Leer 50 Nederlandse woorden."
+  hint:
+    en: "Practise Dutch until 50 words are solid."
+    fr: "Révisez le néerlandais jusqu'à maîtriser 50 mots."
+    de: "Übe Niederländisch, bis 50 Wörter sitzen."
+    nl: "Oefen Nederlands tot 50 woorden vastzitten."
+  condition: { type: words_learned, count: 50, lang: nl }
+- id: en-words-50
+  icon: "☕"
+  title:
+    en: "English explorer"
+    fr: "Explorateur anglais"
+    de: "Englisch-Entdecker"
+    nl: "Engelse ontdekker"
+  description:
+    en: "Learn 50 English words."
+    fr: "Apprenez 50 mots d'anglais."
+    de: "Lerne 50 englische Wörter."
+    nl: "Leer 50 Engelse woorden."
+  hint:
+    en: "Practise English until 50 words are solid."
+    fr: "Révisez l'anglais jusqu'à maîtriser 50 mots."
+    de: "Übe Englisch, bis 50 Wörter sitzen."
+    nl: "Oefen Engels tot 50 woorden vastzitten."
+  condition: { type: words_learned, count: 50, lang: en }

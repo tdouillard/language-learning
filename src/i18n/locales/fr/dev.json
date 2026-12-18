@@ -1,0 +1,8 @@
+{
+  "games": {
+    "title": "Bac à sable des jeux (dev uniquement)",
+    "todo": "pas encore créé",
+    "restart": "Nouvelle partie",
+    "items": "{n} éléments issus du vrai contenu."
+  }
+}

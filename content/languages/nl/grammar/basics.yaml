@@ -1,0 +1,40 @@
+- id: nl.number.plural
+  cefr: A1
+  skill: grammar
+  explain:
+    en: "Most Dutch plurals add -en (hond, honden) or -s (tafel, tafels). Spelling adjusts: huis becomes huizen, vis becomes vissen."
+    fr: "La plupart des pluriels néerlandais ajoutent -en (hond, honden) ou -s (tafel, tafels). L'orthographe s'adapte : huis devient huizen, vis devient vissen."
+    de: "Die meisten niederländischen Plurale hängen -en (hond, honden) oder -s (tafel, tafels) an. Die Schreibung passt sich an: huis wird huizen, vis wird vissen."
+    nl: "De meeste meervouden krijgen -en (hond, honden) of -s (tafel, tafels). De spelling past zich aan: huis wordt huizen, vis wordt vissen."
+  generators:
+    - shape: form-build
+      source: { pos: noun }
+- id: nl.diminutive
+  cefr: A1
+  skill: grammar
+  explain:
+    en: "Add -je (or -tje, -etje, -pje) to make a word smaller or cuter: huis, huisje. A diminutive is always a het-word: het huisje."
+    fr: "Ajoutez -je (ou -tje, -etje, -pje) pour rendre un mot plus petit ou mignon : huis, huisje. Un diminutif est toujours un mot en « het » : het huisje."
+    de: "Mit -je (oder -tje, -etje, -pje) wird ein Wort klein oder niedlich: huis, huisje. Ein Diminutiv ist immer ein het-Wort: het huisje."
+    nl: "Voeg -je (of -tje, -etje, -pje) toe om een woord kleiner of schattiger te maken: huis, huisje. Een verkleinwoord is altijd een het-woord: het huisje."
+  generators: []
+- id: nl.verb.present
+  cefr: A1
+  skill: conjugation
+  explain:
+    en: "Present tense: ik takes the bare stem (ik woon); jij, hij and zij add -t (hij woont); plural forms use the infinitive (wij wonen)."
+    fr: "Présent : ik prend le radical seul (ik woon) ; jij, hij et zij ajoutent -t (hij woont) ; le pluriel utilise l'infinitif (wij wonen)."
+    de: "Präsens: ik nimmt den bloßen Stamm (ik woon); jij, hij und zij hängen -t an (hij woont); der Plural nutzt den Infinitiv (wij wonen)."
+    nl: "Tegenwoordige tijd: ik krijgt de kale stam (ik woon); jij, hij en zij krijgen -t (hij woont); het meervoud gebruikt de infinitief (wij wonen)."
+  generators:
+    - shape: choice
+- id: nl.verb.position
+  cefr: A1
+  skill: grammar
+  explain:
+    en: "In a main clause the conjugated verb is the second element: Ik eet brood. Vandaag eet ik brood."
+    fr: "Dans une proposition principale, le verbe conjugué est en deuxième position : Ik eet brood. Vandaag eet ik brood."
+    de: "Im Hauptsatz steht das konjugierte Verb an zweiter Stelle: Ik eet brood. Vandaag eet ik brood."
+    nl: "In een hoofdzin staat de persoonsvorm op de tweede plaats: Ik eet brood. Vandaag eet ik brood."
+  generators:
+    - shape: sequence

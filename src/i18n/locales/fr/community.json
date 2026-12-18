@@ -1,0 +1,27 @@
+{
+  "title": "Communauté",
+  "subtitle": "Un coup d'œil amical sur ce que nous apprenons ensemble. Pas de classement, pas de scores.",
+  "off": { "title": "La page communauté est désactivée", "text": "Un administrateur l'a désactivée pour le moment." },
+  "together": "Ensemble, nous avons appris {n} mots cette semaine",
+  "sessions": "{n} séances d'entraînement cette semaine",
+  "sessions_one": "{n} séance d'entraînement cette semaine",
+  "players": "{n} personnes apprennent ici",
+  "players_one": "{n} personne apprend ici",
+  "languages": { "title": "Langues apprises", "hint": "Part des apprenants par langue, juste pour voir ce qui plaît." },
+  "share": "{pct} % des apprenants",
+  "gallery": {
+    "title": "Joueurs qui ont choisi d'apparaître",
+    "order": "Ordre",
+    "alpha": "A à Z",
+    "shuffle": "Mélangé",
+    "orderHint": "L'ordre n'a aucune signification.",
+    "milestones": "Étapes récentes",
+    "noMilestones": "Vient de commencer",
+    "empty": { "title": "Personne n'a encore rejoint la galerie", "text": "Soyez le premier : partagez votre nom dans les réglages et dites bonjour." }
+  },
+  "privacy": {
+    "title": "Ce qui est partagé",
+    "text": "Uniquement si vous l'acceptez : votre nom affiché, les langues que vous apprenez et vos dernières étapes. Jamais votre e-mail, vos scores ou votre progression exacte. Vous pouvez changer d'avis à tout moment.",
+    "button": "Ouvrir les réglages"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "minutesLow": 5,
+  "minutesHigh": 10,
+  "playSkill": { "vocab": "vocab", "grammar": "grammar", "listening": "listening", "reading": "grammar" },
+  "fallbackPlaySkill": "grammar",
+  "historyLimit": 10,
+  "optionKeys": ["1", "2", "3", "4"],
+  "bankSeed": 1,
+  "seedRange": 1000000
+}

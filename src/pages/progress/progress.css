@@ -1,0 +1,20 @@
+/* Progress page layout on top of Pebble tokens. Tap targets use --pb-tap (>= 44px). */
+.prog { max-width: 56rem; }
+.prog-tap { min-height: var(--pb-tap); min-width: var(--pb-tap); display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.prog-seg { flex-wrap: wrap; }
+.prog-seg > button { min-height: var(--pb-tap); }
+.prog-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--pb-s3); grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); }
+.prog-ach, .prog-game { display: grid; gap: var(--pb-s2); align-content: start; justify-items: start; }
+.prog-ach--off, .prog-game--off { opacity: 0.6; }
+.prog-ach__icon { font-size: 2rem; line-height: 1; }
+.prog-bar { width: 100%; height: 8px; }
+.prog-dl { display: grid; gap: var(--pb-s1); margin: 0; width: 100%; }
+.prog-dl > div { display: flex; justify-content: space-between; gap: var(--pb-s2); }
+.prog-dl dt { color: var(--pb-mute); }
+.prog-dl dd { margin: 0; font-weight: 700; }
+.prog-list, .prog-path { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--pb-s1); }
+.prog-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--pb-s2) var(--pb-s3); min-height: var(--pb-tap); }
+.prog-step--locked, .prog-word--locked { opacity: 0.6; }
+.prog-step--current .prog-step__name { font-weight: 800; color: var(--pb-accent); }
+.prog-step__name, .prog-word__lemma { flex: 1 1 8rem; min-width: 0; }
+.prog-filters { display: grid; gap: var(--pb-s3); grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }

@@ -1,0 +1,8 @@
+# Opus-MT (Helsinki-NLP, CC-BY-4.0) ONNX conversions served by Hugging Face (Xenova/*), run in the browser.
+# de<->nl has no direct model: it pivots through `pivot`.
+pivot: en
+models:
+  en-de: Xenova/opus-mt-en-de
+  de-en: Xenova/opus-mt-de-en
+  en-nl: Xenova/opus-mt-en-nl
+  nl-en: Xenova/opus-mt-nl-en

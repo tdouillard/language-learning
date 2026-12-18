@@ -1,0 +1,63 @@
+import type { GameItem, GameMeta } from "../../games/types";
+import type { Language } from "../types";
+import type { GenContext } from "./context";
+import { caseChoice } from "./case";
+import { conjugationChoice } from "./conjugation";
+import { categorizeByFeature, categorizeByTag, clozeItems, errorSpotItems, formBuildItems, sequenceItems } from "./grammar";
+import { articleChoice, listenChoose, spellItems, translationChoice, wordPairs } from "./vocab";
+
+export { cardIdOf, createContext } from "./context";
+export type { GenContext } from "./context";
+
+/** A game's declared feature requirements against the course's language.yaml. */
+export function meetsRequirements(meta: Pick<GameMeta, "requires">, language: Language): boolean {
+  return meta.requires.every((r) => {
+    const f = language.features[r.feature];
+    return !!f && (!r.display || f.display === r.display);
+  });
+}
+
+type Gen = (ctx: GenContext, ids: readonly string[], limit: number) => GameItem[];
+
+/** Which generator feeds a game: decided by declared shape, skills and feature requirements only. */
+function pickGenerator(meta: GameMeta): Gen | null {
+  switch (meta.itemShape) {
+    case "listen-choose": return listenChoose;
+    case "pair": return wordPairs;
+    case "spell": return spellItems;
+    case "cloze": return clozeItems;
+    case "sequence": return sequenceItems;
+    case "form-build": return formBuildItems;
+    case "error-spot": return errorSpotItems;
+    case "choice":
+      if (meta.skills.includes("gender")) return articleChoice;
+      if (meta.skills.includes("vocab")) return translationChoice;
+      if (meta.skills.includes("grammar") && meta.requires[0]) {
+        const feature = meta.requires[0].feature;
+        return (c, ids, n) => caseChoice(c, ids, n, feature);
+      }
+      if (meta.skills.includes("conjugation")) return conjugationChoice;
+      return null;
+    case "categorize": {
+      const feature = meta.requires[0]?.feature;
+      return feature ? (c, ids, n) => categorizeByFeature(c, ids, n, feature) : categorizeByTag;
+    }
+    default: return null;
+  }
+}
+
+/**
+ * Items for one game, drawn from `conceptIds` in order (callers put due/new words first).
+ * Returns [] when the language lacks the required features or yields fewer than the game's minimum.
+ */
+export function generateItems(meta: GameMeta, ctx: GenContext, conceptIds: readonly string[], count?: number): GameItem[] {
+  if (!meetsRequirements(meta, ctx.target.language)) return [];
+  const gen = pickGenerator(meta);
+  if (!gen) return [];
+  const limit = Math.min(meta.maxItems, Math.max(meta.minItems, count ?? meta.minItems));
+  const items = gen(ctx, conceptIds, limit);
+  return items.length >= meta.minItems ? items : [];
+}
+
+export const canGenerate = (meta: GameMeta, ctx: GenContext, conceptIds: readonly string[]): boolean =>
+  generateItems(meta, ctx, conceptIds).length > 0;

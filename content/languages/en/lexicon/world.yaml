@@ -1,0 +1,62 @@
+- { concept: animal.dog,    lemma: dog,    features: { countable: true }, forms: { pl: dogs },    audio: auto, examples: [{ text: "The dog sleeps.", concepts: [animal.dog, verb.sleep] }] }
+- { concept: animal.cat,    lemma: cat,    features: { countable: true }, forms: { pl: cats },    audio: auto, examples: [{ text: "The cat is small.", concepts: [animal.cat] }] }
+- { concept: animal.bird,   lemma: bird,   features: { countable: true }, forms: { pl: birds },   audio: auto, examples: [{ text: "The bird is yellow.", concepts: [animal.bird, colour.yellow] }] }
+- { concept: animal.horse,  lemma: horse,  features: { countable: true }, forms: { pl: horses },  audio: auto, examples: [{ text: "The horse is brown.", concepts: [animal.horse, colour.brown] }] }
+- { concept: animal.cow,    lemma: cow,    features: { countable: true }, forms: { pl: cows },    audio: auto, examples: [{ text: "The cow drinks water.", concepts: [animal.cow, verb.drink, food.water] }] }
+- { concept: animal.pig,    lemma: pig,    features: { countable: true }, forms: { pl: pigs },    audio: auto, examples: [{ text: "The pig is pink.", concepts: [animal.pig, colour.pink] }] }
+- { concept: animal.mouse,  lemma: mouse,  features: { countable: true }, forms: { pl: mice },    audio: auto, examples: [{ text: "The mouse eats cheese.", concepts: [animal.mouse, verb.eat, food.cheese] }] }
+- { concept: animal.rabbit, lemma: rabbit, features: { countable: true }, forms: { pl: rabbits }, audio: auto, examples: [{ text: "The rabbit is white.", concepts: [animal.rabbit, colour.white] }] }
+- { concept: animal.sheep,  lemma: sheep,  features: { countable: true }, forms: { pl: sheep },   audio: auto, examples: [{ text: "The sheep is in the garden.", concepts: [animal.sheep, home.garden] }] }
+- { concept: animal.duck,   lemma: duck,   features: { countable: true }, forms: { pl: ducks },   audio: auto, examples: [{ text: "The duck is in the water.", concepts: [animal.duck, food.water] }] }
+- { concept: animal.bear,   lemma: bear,   features: { countable: true }, forms: { pl: bears },   audio: auto, examples: [{ text: "The bear is big.", concepts: [animal.bear] }] }
+- { concept: animal.fox,    lemma: fox,    features: { countable: true }, forms: { pl: foxes },   audio: auto, examples: [{ text: "The fox is fast.", concepts: [animal.fox] }] }
+
+- { concept: family.mother,      lemma: mother,      features: { countable: true }, forms: { pl: mothers },      audio: auto, examples: [{ text: "The mother reads a book.", concepts: [family.mother, verb.read] }] }
+- { concept: family.father,      lemma: father,      features: { countable: true }, forms: { pl: fathers },      audio: auto, examples: [{ text: "The father comes home.", concepts: [family.father, verb.come] }] }
+- { concept: family.sister,      lemma: sister,      features: { countable: true }, forms: { pl: sisters },      audio: auto, examples: [{ text: "My sister plays.", concepts: [family.sister, verb.play] }] }
+- { concept: family.brother,     lemma: brother,     features: { countable: true }, forms: { pl: brothers },     audio: auto, examples: [{ text: "My brother sleeps.", concepts: [family.brother, verb.sleep] }] }
+- { concept: family.son,         lemma: son,         features: { countable: true }, forms: { pl: sons },         audio: auto, examples: [{ text: "The son is nine.", concepts: [family.son, number.nine] }] }
+- { concept: family.daughter,    lemma: daughter,    features: { countable: true }, forms: { pl: daughters },    audio: auto, examples: [{ text: "The daughter is twelve.", concepts: [family.daughter, number.twelve] }] }
+- { concept: family.grandmother, lemma: grandmother, features: { countable: true }, forms: { pl: grandmothers }, audio: auto, examples: [{ text: "The grandmother bakes a cake.", concepts: [family.grandmother, food.cake] }] }
+- { concept: family.grandfather, lemma: grandfather, features: { countable: true }, forms: { pl: grandfathers }, audio: auto, examples: [{ text: "The grandfather lives in the house.", concepts: [family.grandfather, verb.live, home.house] }] }
+- { concept: family.baby,        lemma: baby,        features: { countable: true }, forms: { pl: babies },       audio: auto, examples: [{ text: "The baby drinks milk.", concepts: [family.baby, verb.drink, food.milk] }] }
+- { concept: family.child,       lemma: child,       features: { countable: true }, forms: { pl: children },     audio: auto, examples: [{ text: "The child plays in the garden.", concepts: [family.child, verb.play, home.garden] }] }
+- { concept: family.friend,      lemma: friend,      features: { countable: true }, forms: { pl: friends },      audio: auto, examples: [{ text: "My friend has a cat.", concepts: [family.friend, verb.have, animal.cat] }] }
+- { concept: family.family,      lemma: family,      features: { countable: true }, forms: { pl: families },     audio: auto, examples: [{ text: "The family eats soup.", concepts: [family.family, verb.eat, food.soup] }] }
+
+- { concept: colour.red,    lemma: red,    audio: auto, examples: [{ text: "The apple is red.", concepts: [food.apple, colour.red] }] }
+- { concept: colour.blue,   lemma: blue,   audio: auto, examples: [{ text: "The door is blue.", concepts: [home.door, colour.blue] }] }
+- { concept: colour.green,  lemma: green,  audio: auto, examples: [{ text: "The salad is green.", concepts: [food.salad, colour.green] }] }
+- { concept: colour.yellow, lemma: yellow, audio: auto, examples: [{ text: "The butter is yellow.", concepts: [food.butter, colour.yellow] }] }
+- { concept: colour.black,  lemma: black,  audio: auto, examples: [{ text: "The cat is black.", concepts: [animal.cat, colour.black] }] }
+- { concept: colour.white,  lemma: white,  audio: auto, examples: [{ text: "The milk is white.", concepts: [food.milk, colour.white] }] }
+- { concept: colour.brown,  lemma: brown,  audio: auto, examples: [{ text: "The bear is brown.", concepts: [animal.bear, colour.brown] }] }
+- { concept: colour.grey,   lemma: grey,   audio: auto, examples: [{ text: "The mouse is grey.", concepts: [animal.mouse, colour.grey] }] }
+- { concept: colour.pink,   lemma: pink,   audio: auto, examples: [{ text: "The lamp is pink.", concepts: [home.lamp, colour.pink] }] }
+- { concept: colour.orange, lemma: orange, audio: auto, examples: [{ text: "The fox is orange.", concepts: [animal.fox, colour.orange] }] }
+
+- { concept: number.zero,   lemma: zero,   audio: auto, examples: [{ text: "Zero apples.", concepts: [number.zero, food.apple] }] }
+- { concept: number.one,    lemma: one,    audio: auto, examples: [{ text: "I have one.", concepts: [number.one, verb.have] }] }
+- { concept: number.two,    lemma: two,    audio: auto, examples: [{ text: "Two cats sleep.", concepts: [number.two, animal.cat, verb.sleep] }] }
+- { concept: number.three,  lemma: three,  audio: auto, examples: [{ text: "We have three eggs.", concepts: [number.three, verb.have, food.egg] }] }
+- { concept: number.four,   lemma: four,   audio: auto, examples: [{ text: "The table has four chairs.", concepts: [number.four, home.table, home.chair] }] }
+- { concept: number.five,   lemma: five,   audio: auto, examples: [{ text: "Five children play.", concepts: [number.five, family.child, verb.play] }] }
+- { concept: number.six,    lemma: six,    audio: auto, examples: [{ text: "I see six birds.", concepts: [number.six, verb.see, animal.bird] }] }
+- { concept: number.seven,  lemma: seven,  audio: auto, examples: [{ text: "Seven days.", concepts: [number.seven] }] }
+- { concept: number.eight,  lemma: eight,  audio: auto, examples: [{ text: "The house has eight windows.", concepts: [number.eight, home.house, home.window] }] }
+- { concept: number.nine,   lemma: nine,   audio: auto, examples: [{ text: "Nine sheep.", concepts: [number.nine, animal.sheep] }] }
+- { concept: number.ten,    lemma: ten,    audio: auto, examples: [{ text: "Ten loaves of bread.", concepts: [number.ten, food.bread] }] }
+- { concept: number.twelve, lemma: twelve, audio: auto, examples: [{ text: "Twelve eggs.", concepts: [number.twelve, food.egg] }] }
+
+- { concept: home.house,    lemma: house,    features: { countable: true }, forms: { pl: houses },    audio: auto, examples: [{ text: "The house is big.", concepts: [home.house] }] }
+- { concept: home.door,     lemma: door,     features: { countable: true }, forms: { pl: doors },     audio: auto, examples: [{ text: "The door is open.", concepts: [home.door] }] }
+- { concept: home.window,   lemma: window,   features: { countable: true }, forms: { pl: windows },   audio: auto, examples: [{ text: "The window is small.", concepts: [home.window] }] }
+- { concept: home.table,    lemma: table,    features: { countable: true }, forms: { pl: tables },    audio: auto, examples: [{ text: "The table is brown.", concepts: [home.table, colour.brown] }] }
+- { concept: home.chair,    lemma: chair,    features: { countable: true }, forms: { pl: chairs },    audio: auto, examples: [{ text: "The chair is red.", concepts: [home.chair, colour.red] }] }
+- { concept: home.bed,      lemma: bed,      features: { countable: true }, forms: { pl: beds },      audio: auto, examples: [{ text: "The bed is soft.", concepts: [home.bed] }] }
+- { concept: home.kitchen,  lemma: kitchen,  features: { countable: true }, forms: { pl: kitchens },  audio: auto, examples: [{ text: "The kitchen is warm.", concepts: [home.kitchen] }] }
+- { concept: home.room,     lemma: room,     features: { countable: true }, forms: { pl: rooms },     audio: auto, examples: [{ text: "The room is bright.", concepts: [home.room] }] }
+- { concept: home.garden,   lemma: garden,   features: { countable: true }, forms: { pl: gardens },   audio: auto, examples: [{ text: "The garden is green.", concepts: [home.garden, colour.green] }] }
+- { concept: home.lamp,     lemma: lamp,     features: { countable: true }, forms: { pl: lamps },     audio: auto, examples: [{ text: "The lamp is on.", concepts: [home.lamp] }] }
+- { concept: home.key,      lemma: key,      features: { countable: true }, forms: { pl: keys },      audio: auto, examples: [{ text: "Where is the key?", concepts: [home.key] }] }
+- { concept: home.bathroom, lemma: bathroom, features: { countable: true }, forms: { pl: bathrooms }, audio: auto, examples: [{ text: "The bathroom is white.", concepts: [home.bathroom, colour.white] }] }

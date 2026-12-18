@@ -1,0 +1,62 @@
+- { concept: animal.dog,    lemma: hond,    features: { gender: common }, forms: { pl: honden,   dim: hondje },   audio: auto, examples: [{ text: "De hond slaapt.", concepts: [animal.dog, verb.sleep] }] }
+- { concept: animal.cat,    lemma: kat,     features: { gender: common }, forms: { pl: katten,   dim: katje },    audio: auto, examples: [{ text: "De kat is klein.", concepts: [animal.cat] }] }
+- { concept: animal.bird,   lemma: vogel,   features: { gender: common }, forms: { pl: vogels,   dim: vogeltje }, audio: auto, examples: [{ text: "De vogel is geel.", concepts: [animal.bird, colour.yellow] }] }
+- { concept: animal.horse,  lemma: paard,   features: { gender: neuter }, forms: { pl: paarden,  dim: paardje },  audio: auto, examples: [{ text: "Het paard is bruin.", concepts: [animal.horse, colour.brown] }] }
+- { concept: animal.cow,    lemma: koe,     features: { gender: common }, forms: { pl: koeien,   dim: koetje },   audio: auto, examples: [{ text: "De koe drinkt water.", concepts: [animal.cow, verb.drink, food.water] }] }
+- { concept: animal.pig,    lemma: varken,  features: { gender: neuter }, forms: { pl: varkens,  dim: varkentje }, audio: auto, examples: [{ text: "Het varken is roze.", concepts: [animal.pig, colour.pink] }] }
+- { concept: animal.mouse,  lemma: muis,    features: { gender: common }, forms: { pl: muizen,   dim: muisje },   audio: auto, examples: [{ text: "De muis eet kaas.", concepts: [animal.mouse, verb.eat, food.cheese] }] }
+- { concept: animal.rabbit, lemma: konijn,  features: { gender: neuter }, forms: { pl: konijnen, dim: konijntje }, audio: auto, examples: [{ text: "Het konijn is wit.", concepts: [animal.rabbit, colour.white] }] }
+- { concept: animal.sheep,  lemma: schaap,  features: { gender: neuter }, forms: { pl: schapen,  dim: schaapje }, audio: auto, examples: [{ text: "Het schaap is in de tuin.", concepts: [animal.sheep, home.garden] }] }
+- { concept: animal.duck,   lemma: eend,    features: { gender: common }, forms: { pl: eenden,   dim: eendje },   audio: auto, examples: [{ text: "De eend zit in het water.", concepts: [animal.duck, food.water] }] }
+- { concept: animal.bear,   lemma: beer,    features: { gender: common }, forms: { pl: beren,    dim: beertje },  audio: auto, examples: [{ text: "De beer is groot.", concepts: [animal.bear] }] }
+- { concept: animal.fox,    lemma: vos,     features: { gender: common }, forms: { pl: vossen,   dim: vosje },    audio: auto, examples: [{ text: "De vos is snel.", concepts: [animal.fox] }] }
+
+- { concept: family.mother,      lemma: moeder,  features: { gender: common }, forms: { pl: moeders },  audio: auto, examples: [{ text: "De moeder leest een boek.", concepts: [family.mother, verb.read] }] }
+- { concept: family.father,      lemma: vader,   features: { gender: common }, forms: { pl: vaders },   audio: auto, examples: [{ text: "De vader komt thuis.", concepts: [family.father, verb.come] }] }
+- { concept: family.sister,      lemma: zus,     features: { gender: common }, forms: { pl: zussen, dim: zusje }, audio: auto, examples: [{ text: "Mijn zus speelt.", concepts: [family.sister, verb.play] }] }
+- { concept: family.brother,     lemma: broer,   features: { gender: common }, forms: { pl: broers, dim: broertje }, audio: auto, examples: [{ text: "Mijn broer slaapt.", concepts: [family.brother, verb.sleep] }] }
+- { concept: family.son,         lemma: zoon,    features: { gender: common }, forms: { pl: zonen, dim: zoontje }, audio: auto, examples: [{ text: "De zoon is negen.", concepts: [family.son, number.nine] }] }
+- { concept: family.daughter,    lemma: dochter, features: { gender: common }, forms: { pl: dochters, dim: dochtertje }, audio: auto, examples: [{ text: "De dochter is twaalf.", concepts: [family.daughter, number.twelve] }] }
+- { concept: family.grandmother, lemma: oma,     features: { gender: common }, forms: { pl: "oma's" },  audio: auto, examples: [{ text: "De oma bakt een taart.", concepts: [family.grandmother, food.cake] }] }
+- { concept: family.grandfather, lemma: opa,     features: { gender: common }, forms: { pl: "opa's" },  audio: auto, examples: [{ text: "De opa woont in het huis.", concepts: [family.grandfather, verb.live, home.house] }] }
+- { concept: family.baby,        lemma: baby,    features: { gender: common }, forms: { pl: "baby's" }, audio: auto, examples: [{ text: "De baby drinkt melk.", concepts: [family.baby, verb.drink, food.milk] }] }
+- { concept: family.child,       lemma: kind,    features: { gender: neuter }, forms: { pl: kinderen, dim: kindje }, audio: auto, examples: [{ text: "Het kind speelt in de tuin.", concepts: [family.child, verb.play, home.garden] }] }
+- { concept: family.friend,      lemma: vriend,  features: { gender: common }, forms: { pl: vrienden, dim: vriendje }, audio: auto, examples: [{ text: "Mijn vriend heeft een kat.", concepts: [family.friend, verb.have, animal.cat] }] }
+- { concept: family.family,      lemma: familie, features: { gender: common }, forms: { pl: families }, audio: auto, examples: [{ text: "De familie eet soep.", concepts: [family.family, verb.eat, food.soup] }] }
+
+- { concept: colour.red,    lemma: rood,   audio: auto, examples: [{ text: "De appel is rood.", concepts: [food.apple, colour.red] }] }
+- { concept: colour.blue,   lemma: blauw,  audio: auto, examples: [{ text: "De deur is blauw.", concepts: [home.door, colour.blue] }] }
+- { concept: colour.green,  lemma: groen,  audio: auto, examples: [{ text: "De salade is groen.", concepts: [food.salad, colour.green] }] }
+- { concept: colour.yellow, lemma: geel,   audio: auto, examples: [{ text: "De boter is geel.", concepts: [food.butter, colour.yellow] }] }
+- { concept: colour.black,  lemma: zwart,  audio: auto, examples: [{ text: "De kat is zwart.", concepts: [animal.cat, colour.black] }] }
+- { concept: colour.white,  lemma: wit,    audio: auto, examples: [{ text: "De melk is wit.", concepts: [food.milk, colour.white] }] }
+- { concept: colour.brown,  lemma: bruin,  audio: auto, examples: [{ text: "De beer is bruin.", concepts: [animal.bear, colour.brown] }] }
+- { concept: colour.grey,   lemma: grijs,  audio: auto, examples: [{ text: "De muis is grijs.", concepts: [animal.mouse, colour.grey] }] }
+- { concept: colour.pink,   lemma: roze,   audio: auto, examples: [{ text: "De lamp is roze.", concepts: [home.lamp, colour.pink] }] }
+- { concept: colour.orange, lemma: oranje, audio: auto, examples: [{ text: "De vos is oranje.", concepts: [animal.fox, colour.orange] }] }
+
+- { concept: number.zero,   lemma: nul,    audio: auto, examples: [{ text: "Nul appels.", concepts: [number.zero, food.apple] }] }
+- { concept: number.one,    lemma: een,    audio: auto, examples: [{ text: "Ik heb er een.", concepts: [number.one, verb.have] }] }
+- { concept: number.two,    lemma: twee,   audio: auto, examples: [{ text: "Twee katten slapen.", concepts: [number.two, animal.cat, verb.sleep] }] }
+- { concept: number.three,  lemma: drie,   audio: auto, examples: [{ text: "Wij hebben drie eieren.", concepts: [number.three, verb.have, food.egg] }] }
+- { concept: number.four,   lemma: vier,   audio: auto, examples: [{ text: "De tafel heeft vier stoelen.", concepts: [number.four, home.table, home.chair] }] }
+- { concept: number.five,   lemma: vijf,   audio: auto, examples: [{ text: "Vijf kinderen spelen.", concepts: [number.five, family.child, verb.play] }] }
+- { concept: number.six,    lemma: zes,    audio: auto, examples: [{ text: "Ik zie zes vogels.", concepts: [number.six, verb.see, animal.bird] }] }
+- { concept: number.seven,  lemma: zeven,  audio: auto, examples: [{ text: "Zeven dagen.", concepts: [number.seven] }] }
+- { concept: number.eight,  lemma: acht,   audio: auto, examples: [{ text: "Het huis heeft acht ramen.", concepts: [number.eight, home.house, home.window] }] }
+- { concept: number.nine,   lemma: negen,  audio: auto, examples: [{ text: "Negen schapen.", concepts: [number.nine, animal.sheep] }] }
+- { concept: number.ten,    lemma: tien,   audio: auto, examples: [{ text: "Tien broden.", concepts: [number.ten, food.bread] }] }
+- { concept: number.twelve, lemma: twaalf, audio: auto, examples: [{ text: "Twaalf eieren.", concepts: [number.twelve, food.egg] }] }
+
+- { concept: home.house,    lemma: huis,     features: { gender: neuter }, forms: { pl: huizen,  dim: huisje },    audio: auto, examples: [{ text: "Het huis is groot.", concepts: [home.house] }] }
+- { concept: home.door,     lemma: deur,     features: { gender: common }, forms: { pl: deuren,  dim: deurtje },   audio: auto, examples: [{ text: "De deur is open.", concepts: [home.door] }] }
+- { concept: home.window,   lemma: raam,     features: { gender: neuter }, forms: { pl: ramen,   dim: raampje },   audio: auto, examples: [{ text: "Het raam is klein.", concepts: [home.window] }] }
+- { concept: home.table,    lemma: tafel,    features: { gender: common }, forms: { pl: tafels,  dim: tafeltje },  audio: auto, examples: [{ text: "De tafel is bruin.", concepts: [home.table, colour.brown] }] }
+- { concept: home.chair,    lemma: stoel,    features: { gender: common }, forms: { pl: stoelen, dim: stoeltje },  audio: auto, examples: [{ text: "De stoel is rood.", concepts: [home.chair, colour.red] }] }
+- { concept: home.bed,      lemma: bed,      features: { gender: neuter }, forms: { pl: bedden,  dim: bedje },     audio: auto, examples: [{ text: "Het bed is zacht.", concepts: [home.bed] }] }
+- { concept: home.kitchen,  lemma: keuken,   features: { gender: common }, forms: { pl: keukens, dim: keukentje }, audio: auto, examples: [{ text: "De keuken is warm.", concepts: [home.kitchen] }] }
+- { concept: home.room,     lemma: kamer,    features: { gender: common }, forms: { pl: kamers,  dim: kamertje },  audio: auto, examples: [{ text: "De kamer is licht.", concepts: [home.room] }] }
+- { concept: home.garden,   lemma: tuin,     features: { gender: common }, forms: { pl: tuinen,  dim: tuintje },   audio: auto, examples: [{ text: "De tuin is groen.", concepts: [home.garden, colour.green] }] }
+- { concept: home.lamp,     lemma: lamp,     features: { gender: common }, forms: { pl: lampen,  dim: lampje },    audio: auto, examples: [{ text: "De lamp is aan.", concepts: [home.lamp] }] }
+- { concept: home.key,      lemma: sleutel,  features: { gender: common }, forms: { pl: sleutels, dim: sleuteltje }, audio: auto, examples: [{ text: "Waar is de sleutel?", concepts: [home.key] }] }
+- { concept: home.bathroom, lemma: badkamer, features: { gender: common }, forms: { pl: badkamers, dim: badkamertje }, audio: auto, examples: [{ text: "De badkamer is wit.", concepts: [home.bathroom, colour.white] }] }

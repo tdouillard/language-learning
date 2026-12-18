@@ -1,0 +1,21 @@
+/* Play tab layout on top of Pebble tokens. Tap targets use --pb-tap (>= 44px). */
+.play { max-width: 44rem; }
+.play__cta { min-height: var(--pb-tap); }
+.play-card { max-width: 36rem; display: grid; gap: var(--pb-s3); }
+.play-path { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--pb-s2); }
+.play-path__step {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--pb-s2) var(--pb-s3);
+  min-height: var(--pb-tap);
+}
+.play-path__step > .pb-small { grid-column: 2 / -1; }
+.play-path__step--locked { opacity: 0.55; }
+.play-path__step--current .play-path__name { font-weight: 800; color: var(--pb-accent); }
+.play-theme { display: grid; gap: var(--pb-s2); margin-top: var(--pb-s3); }
+.play-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: var(--pb-s2); }
+.play-grid__game { min-height: var(--pb-tap); }
+.dev-games { display: grid; gap: var(--pb-s3); }
+.dev-games__list { columns: 2 14rem; margin: 0; padding-left: var(--pb-s4); }
+.dev-games__stage { min-height: 16rem; }

@@ -1,0 +1,26 @@
+/* Fluency test on Pebble tokens. Every tap target is at least --pb-tap (44px). */
+.test-start, .test-question, .test-result { max-width: 44rem; }
+.test-question { display: grid; gap: var(--pb-s3); }
+.test-progress { display: grid; gap: var(--pb-s1); }
+.test-progress progress, .test-bar { width: 100%; height: 0.75rem; accent-color: var(--pb-accent); }
+.test-prompt { font-size: 1.5rem; font-weight: 800; margin: 0; overflow-wrap: anywhere; }
+.test-listen, .test-quit, .test-cta, .test-next { min-height: var(--pb-tap); }
+.test-options { display: grid; gap: var(--pb-s2); }
+.test-option {
+  min-height: var(--pb-tap);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--pb-s2);
+  text-align: left;
+}
+.test-option--on { outline: 3px solid var(--pb-accent); outline-offset: 2px; font-weight: 800; }
+.test-option__key { opacity: 0.7; font-variant-numeric: tabular-nums; }
+.test-bars, .test-history, .test-focus { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--pb-s2); }
+.test-bars__row { display: grid; grid-template-columns: 7rem 1fr 4.5rem; align-items: center; gap: var(--pb-s2); min-height: var(--pb-tap); }
+.test-bars__num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 800; }
+.test-cefr { font-size: 1.25rem; }
+.test-cefr__tag { font-size: 1.5rem; }
+.test-history__row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--pb-s2) var(--pb-s3); min-height: var(--pb-tap); }
+.test-focus { list-style: decimal inside; }
+.test-focus__item p { margin: var(--pb-s1) 0 0; }

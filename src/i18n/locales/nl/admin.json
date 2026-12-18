@@ -1,0 +1,28 @@
+{
+  "title": "Beheer",
+  "subtitle": "Kies wat iedereen in Learnings te zien krijgt. Wijzigingen gelden meteen.",
+  "noAccess": { "title": "Geen toegang", "text": "Deze pagina is alleen voor beheerders." },
+  "on": "Aan",
+  "off": "Uit",
+  "saving": "Opslaan…",
+  "saved": "Opgeslagen",
+  "error": "Opslaan is mislukt. Er is niets gewijzigd.",
+  "lastChanged": "Laatst gewijzigd in deze sessie om {time}",
+  "neverChanged": "In deze sessie is nog niets gewijzigd.",
+  "lastChangedBy": "Laatst gewijzigd door {who} op {when}",
+  "byYou": "jou",
+  "byUnknown": "een verwijderd account",
+  "features": { "title": "Functies", "hint": "Verborgen functies verdwijnen uit het menu." },
+  "feature": { "translator": "Vertaler", "test": "Niveautest", "dashboard": "Community-overzicht", "achievements": "Prestaties" },
+  "themes": { "title": "Thema's", "hint": "Een thema uitzetten verbergt al zijn spellen." },
+  "games": { "title": "Spellen", "hint": "Elk spel kan apart uitgezet worden.", "built": "Speelbaar", "notBuilt": "Nog niet gebouwd", "hiddenByTheme": "Verborgen omdat het thema uit staat" },
+  "languages": { "title": "Talen", "hint": "Talen uit de gebouwde inhoud.", "empty": "Er is nog geen taalinhoud gebouwd." },
+  "summary": {
+    "title": "Wat spelers nu zien",
+    "features": "Zichtbare functies: {on} van {total}",
+    "themes": "Zichtbare thema's: {on} van {total}",
+    "games": "Spellen die te starten zijn: {playable} (gebouwd: {built}, gepland: {total})",
+    "languages": "Aangeboden talen: {on} van {total}"
+  },
+  "reset": { "button": "Standaardwaarden herstellen", "confirm": "Alles weer aanzetten voor alle spelers?", "yes": "Ja, herstellen", "cancel": "Annuleren", "done": "Alles staat weer op de standaardwaarden." }
+}

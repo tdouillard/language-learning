@@ -1,0 +1,74 @@
+{
+  "loading": "Loading…",
+  "error": "The test could not be prepared. Please try again.",
+  "noCourse": "Add a language in Settings to take a fluency test.",
+  "progress": { "label": "Test progress", "text": "Question {n} of {total}" },
+  "q": {
+    "word-to-meaning": "What does this word mean?",
+    "meaning-to-word": "Which word matches this meaning?",
+    "article": "Which article goes with this word?",
+    "feature": "Pick the right {feature} for this word.",
+    "form": "Pick the right form.",
+    "spot": "Which sentence is correct?",
+    "listen-word": "Listen, then pick the meaning.",
+    "listen-spell": "Listen, then pick the word you hear.",
+    "listen-sentence": "Listen, then pick the sentence you hear.",
+    "read-word": "Read the sentence. What does “{word}” mean here?",
+    "cloze": "Fill the gap."
+  },
+  "feature": {
+    "gender": "gender / article",
+    "number": "singular and plural",
+    "case": "cases and endings",
+    "person": "verb persons",
+    "forms": "word forms (like plurals)",
+    "sentence": "correct sentences"
+  },
+  "skill": { "vocab": "Vocabulary", "grammar": "Grammar", "listening": "Listening", "reading": "Reading" },
+  "audio": { "play": "Play audio", "none": "Audio is not available on this device. The text is: “{text}”." },
+  "next": "Next",
+  "finish": "Finish test",
+  "quit": "Save and quit for now",
+  "keys": { "hint": "Tip: press 1–4 to choose, Enter to continue." },
+  "start": {
+    "title": "Check your level",
+    "explain": "A short test finds out how well you know this language. It takes about {min}–{max} minutes.",
+    "adaptive": "Questions get harder when you answer well and easier when you do not, so do not worry about mistakes.",
+    "quit": "You can quit at any time and continue later.",
+    "count": "{n} questions: {skills}.",
+    "degraded": "This course has little content for some levels, so a few questions come from the nearest level. The result is a rough estimate.",
+    "empty": "This course does not have enough content for a test yet.",
+    "go": "Start the test"
+  },
+  "resume": "Continue the test",
+  "restart": "Start over",
+  "history": {
+    "title": "Your tests",
+    "empty": "No test yet. Your results will appear here.",
+    "score": "Score {score}",
+    "first": "First test",
+    "same": "No change since the last test",
+    "up": "Up {n} since the last test",
+    "down": "Down {n} since the last test"
+  },
+  "score": { "of": "{score}/100" },
+  "result": {
+    "title": "Your result",
+    "cefr": "Estimated level {cefr} (overall score {score}/100)",
+    "untested": "Not tested",
+    "degraded": "The course has limited content, so this is a rough estimate.",
+    "saveFailed": "Your result could not be saved.",
+    "retrySave": "Try saving again",
+    "back": "Back to the test page"
+  },
+  "focus": { "title": "What to concentrate on", "practise": "Practise these now" },
+  "why": {
+    "skill": {
+      "vocab": "You knew fewer words than other areas. Short word games will help most.",
+      "grammar": "Sentence rules and word endings were the hardest part.",
+      "listening": "Understanding spoken words was tricky. Practise with audio games.",
+      "reading": "Understanding words inside sentences was tricky. Practise with sentence games."
+    },
+    "feature": "You made several mistakes on {name}. A few rounds on this will pay off quickly."
+  }
+}

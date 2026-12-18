@@ -1,0 +1,20 @@
+{
+  "loading": "Loading…",
+  "error": "Something went wrong. Please try again.",
+  "noItems": "This game has no words to play with yet.",
+  "empty": "No game is available for this course right now. Check your game settings.",
+  "pause": "Pause",
+  "resume": "Resume",
+  "path": { "title": "Your path" },
+  "status": { "done": "Done", "current": "Up next", "locked": "Locked", "open": "Open" },
+  "mastery": "{pct}% mastered",
+  "free": { "title": "Free play", "empty": "No games are enabled for this course." },
+  "theme": { "video-games": "Video games", "comics": "Comics", "thriller": "Thriller", "kitchen": "Kitchen" },
+  "intro": { "step": "Game {n} of {total}", "go": "Let's go" },
+  "result": { "score": "Score", "correct": "Correct", "next": "Next game", "finish": "See summary" },
+  "summary": {
+    "title": "Session complete", "xp": "XP", "newWords": "New words", "accuracy": "Accuracy",
+    "again": "Play again", "home": "Back to path",
+    "saveFailed": "Your progress could not be saved. It will be retried next time."
+  }
+}

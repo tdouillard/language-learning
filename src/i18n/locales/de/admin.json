@@ -1,0 +1,28 @@
+{
+  "title": "Verwaltung",
+  "subtitle": "Legen Sie fest, was alle in Learnings sehen. Änderungen gelten sofort.",
+  "noAccess": { "title": "Kein Zugriff", "text": "Diese Seite ist nur für Administratoren." },
+  "on": "An",
+  "off": "Aus",
+  "saving": "Speichern…",
+  "saved": "Gespeichert",
+  "error": "Speichern nicht möglich. Es wurde nichts geändert.",
+  "lastChanged": "Zuletzt in dieser Sitzung geändert um {time}",
+  "neverChanged": "In dieser Sitzung wurde noch nichts geändert.",
+  "lastChangedBy": "Zuletzt geändert von {who} am {when}",
+  "byYou": "dir",
+  "byUnknown": "einem gelöschten Konto",
+  "features": { "title": "Funktionen", "hint": "Ausgeblendete Funktionen verschwinden aus dem Menü." },
+  "feature": { "translator": "Übersetzer", "test": "Sprachtest", "dashboard": "Community-Übersicht", "achievements": "Erfolge" },
+  "themes": { "title": "Themen", "hint": "Ein ausgeschaltetes Thema blendet alle seine Spiele aus." },
+  "games": { "title": "Spiele", "hint": "Jedes Spiel lässt sich einzeln ausschalten.", "built": "Spielbar", "notBuilt": "Noch nicht gebaut", "hiddenByTheme": "Ausgeblendet, weil das Thema aus ist" },
+  "languages": { "title": "Sprachen", "hint": "Sprachen aus den erzeugten Inhalten.", "empty": "Es wurden noch keine Sprachinhalte erzeugt." },
+  "summary": {
+    "title": "Das sehen die Spielenden jetzt",
+    "features": "Sichtbare Funktionen: {on} von {total}",
+    "themes": "Sichtbare Themen: {on} von {total}",
+    "games": "Startbare Spiele: {playable} (gebaut: {built}, geplant: {total})",
+    "languages": "Angebotene Sprachen: {on} von {total}"
+  },
+  "reset": { "button": "Auf Standard zurücksetzen", "confirm": "Für alle Spielenden wieder alles einschalten?", "yes": "Ja, zurücksetzen", "cancel": "Abbrechen", "done": "Alles ist wieder auf dem Standard." }
+}

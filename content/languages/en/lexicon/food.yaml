@@ -1,0 +1,64 @@
+- concept: food.apple
+  lemma: apple
+  features: { countable: true }
+  forms: { pl: apples }
+  audio: auto
+  examples:
+    - { text: "The apple is fresh.", concepts: [food.apple] }
+- concept: food.bread
+  lemma: bread
+  features: { countable: false }
+  audio: auto
+  examples:
+    - { text: "The bread is warm.", concepts: [food.bread] }
+- concept: food.cheese
+  lemma: cheese
+  features: { countable: false }
+  audio: auto
+- concept: food.milk
+  lemma: milk
+  features: { countable: false }
+  audio: auto
+  examples:
+    - { text: "The milk is cold.", concepts: [food.milk] }
+- concept: food.water
+  lemma: water
+  features: { countable: false }
+  audio: auto
+- concept: food.egg
+  lemma: egg
+  features: { countable: true }
+  forms: { pl: eggs }
+  audio: auto
+- concept: food.fish
+  lemma: fish
+  features: { countable: true }
+  forms: { pl: fish }
+  audio: auto
+  examples:
+    - { text: "The fish swims in the water.", concepts: [food.fish, food.water] }
+- concept: food.rice
+  lemma: rice
+  features: { countable: false }
+  audio: auto
+- concept: food.soup
+  lemma: soup
+  features: { countable: true }
+  forms: { pl: soups }
+  audio: auto
+  examples:
+    - { text: "The soup is hot.", concepts: [food.soup] }
+- concept: food.cake
+  lemma: cake
+  features: { countable: true }
+  forms: { pl: cakes }
+  audio: auto
+- concept: food.butter
+  lemma: butter
+  features: { countable: false }
+  audio: auto
+- concept: food.salad
+  lemma: salad
+  features: { countable: true }
+  forms: { pl: salads }
+  audio: auto

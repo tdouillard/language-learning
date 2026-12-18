@@ -1,0 +1,14 @@
+code: nl
+name: { en: Dutch, fr: Néerlandais, de: Niederländisch, nl: Nederlands }
+script: latin
+features:
+  gender:     { values: [common, neuter], appliesTo: [noun], display: article }
+  number:     { values: [sg, pl], appliesTo: [noun, verb] }
+  diminutive: { values: [true, false], appliesTo: [noun] }
+  person:     { values: [1, 2, 3], appliesTo: [verb] }
+articles:
+  definite:   { common: de, neuter: het, pl: de }
+  indefinite: { common: een, neuter: een, pl: null }
+pronouns: { sg.1: ik, sg.2: jij, sg.3: hij, pl.1: wij, pl.2: jullie, pl.3: zij }
+wordOrder: { main: V2, subordinate: verb-final }
+tts: { piperVoice: nl_NL-mls-medium }

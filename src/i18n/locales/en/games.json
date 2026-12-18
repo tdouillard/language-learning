@@ -1,0 +1,39 @@
+{
+  "pixel-blaster": { "title": "Pixel Blaster", "howto": "Shoot the alien carrying the correct translation before the wave reaches you." },
+  "article-runner": { "title": "Article Runner", "howto": "Run and jump into the lane with the right article for each noun." },
+  "boss-typer": { "title": "Boss Typer", "howto": "Type the word correctly to hit the boss before its timer runs out." },
+  "dungeon-doors": { "title": "Dungeon Doors", "howto": "Pick the door with the correct verb form for the pronoun shown." },
+  "combo-chain": { "title": "Combo Chain", "howto": "Tap the words in the right order to build the sentence and keep your combo going." },
+  "speech-bubble": { "title": "Speech Bubble", "howto": "Fill the gap in the speech bubble with the word that fits." },
+  "panel-shuffle": { "title": "Panel Shuffle", "howto": "Put the comic panels back in the right order." },
+  "letter-rescue": { "title": "Letter Rescue", "howto": "Catch the falling letters in the right order to spell the word." },
+  "villain-memory": { "title": "Villain Memory", "howto": "Flip cards to match each word with its translation." },
+  "ink-studio": { "title": "Ink Studio", "howto": "Drag each word into the bin that matches its gender." },
+  "interrogation": { "title": "Interrogation", "howto": "Listen to the witness and choose what was really said." },
+  "vault-cracker": { "title": "Vault Cracker", "howto": "Spin the dials to spell the secret word and open the vault." },
+  "evidence-board": { "title": "Evidence Board", "howto": "Connect each clue to its matching partner with a string." },
+  "wire-defuse": { "title": "Wire Defuse", "howto": "Cut the wire with the right grammatical form before the bomb goes off." },
+  "suspect-lineup": { "title": "Suspect Lineup", "howto": "Spot the sentence with the mistake among the suspects." },
+  "order-up": { "title": "Order Up", "howto": "Listen to the customer and serve the dish they asked for." },
+  "chop-chop": { "title": "Chop Chop", "howto": "Sort the ingredients into the right bins before they pile up." },
+  "recipe-steps": { "title": "Recipe Steps", "howto": "Put the recipe steps in the right order." },
+  "spice-rack": { "title": "Spice Rack", "howto": "Put each spice jar on the shelf with the matching gender." },
+  "word-kitchen": { "title": "Word Kitchen", "howto": "Combine the pieces to cook the correct word form." },
+  "pause": "Pause",
+  "resume": "Resume",
+  "score": "Score",
+  "time": "Time",
+  "correct": "Correct!",
+  "wrong": "Not quite",
+  "ready": "Ready?",
+  "go": "Go!",
+  "theme": { "video-games": "Video games", "comics": "Comics", "thriller": "Thriller", "kitchen": "Kitchen" },
+  "skill": {
+    "vocab": "Vocabulary", "gender": "Gender", "conjugation": "Conjugation", "order": "Word order",
+    "listening": "Listening", "spelling": "Spelling", "grammar": "Grammar", "morphology": "Word forms"
+  },
+  "cefr": {
+    "A0": "Beginner (A0)", "A1": "Elementary (A1)", "A2": "Pre-intermediate (A2)", "B1": "Intermediate (B1)",
+    "B2": "Upper intermediate (B2)", "C1": "Advanced (C1)", "C2": "Proficient (C2)"
+  }
+}

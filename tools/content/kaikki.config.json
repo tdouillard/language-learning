@@ -1,0 +1,16 @@
+{
+  "posMap": { "noun": "noun", "verb": "verb", "adj": "adjective", "adv": "adverb" },
+  "genderTags": { "masculine": ["m", "common"], "feminine": ["f", "common"], "neuter": ["n", "neuter"], "common": ["common"], "common-gender": ["common"] },
+  "cefrBands": [
+    { "upToRank": 500, "cefr": "A1" },
+    { "upToRank": 1500, "cefr": "A2" },
+    { "upToRank": 3000, "cefr": "B1" },
+    { "upToRank": 6000, "cefr": "B2" },
+    { "upToRank": 12000, "cefr": "C1" }
+  ],
+  "fallbackCefr": "C2",
+  "license": "CC-BY-SA 4.0",
+  "source": "Wiktionary via kaikki.org (wiktextract)",
+  "sourceUrl": "https://kaikki.org/",
+  "maxGlossWords": 3
+}

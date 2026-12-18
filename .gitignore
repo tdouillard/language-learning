@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+playwright-report/
+test-results/
+.DS_Store
+# Build output of the content pipeline
+public/content/
+
+# Design mockups and plans are not published
+mockups/
+HANDOVER.md

@@ -1,0 +1,72 @@
+{
+  "title": "Voortgang",
+  "loading": "Laden…",
+  "error": "Je voortgang kon niet worden geladen. Probeer het opnieuw.",
+  "noCourse": "Kies een taal om je voortgang bij te houden.",
+  "noContent": "Deze taal heeft nog geen inhoud.",
+  "play": "Spelen",
+  "courses": "Talen",
+  "sections": "Onderdelen",
+  "tab": {
+    "overview": "Overzicht",
+    "achievements": "Prestaties",
+    "games": "Spellen",
+    "sessions": "Sessies",
+    "lessons": "Lessen",
+    "vocabulary": "Woordenschat"
+  },
+  "overview": {
+    "words": "Geleerde woorden",
+    "sessions": "Sessies",
+    "minutes": "Gespeelde minuten",
+    "streak": "Dagen op rij",
+    "cefr": "Geschat niveau",
+    "noTest": "Nog geen test"
+  },
+  "achievements": {
+    "count": "{done} van {total} ontgrendeld",
+    "unlocked": "Ontgrendeld",
+    "locked": "Vergrendeld",
+    "on": "Ontgrendeld op {date}",
+    "progress": "Voortgang: {value} van {target}"
+  },
+  "game": {
+    "plays": "Keer gespeeld",
+    "best": "Beste score",
+    "accuracy": "Nauwkeurigheid",
+    "locked": "Nog niet gespeeld"
+  },
+  "sessions": {
+    "empty": "Nog geen sessies. Speel je eerste!",
+    "xp": "{xp} XP",
+    "min": "{n} min",
+    "mode": {
+      "recommended": "Aanbevolen",
+      "manual": "Vrij spelen",
+      "test": "Test"
+    }
+  },
+  "lessons": {
+    "done": "Klaar",
+    "current": "Hierna",
+    "open": "Open",
+    "locked": "Vergrendeld",
+    "mastery": "{pct}% beheerst"
+  },
+  "vocab": {
+    "status": "Status",
+    "cefr": "Niveau",
+    "tag": "Thema",
+    "all": "Alle",
+    "count": "{n} van {total} woorden",
+    "empty": "Geen woorden passen bij deze filters.",
+    "listen": "Beluister {word}",
+    "s": {
+      "all": "Alle",
+      "learned": "Geleerd",
+      "learning": "Bezig",
+      "new": "Niet begonnen",
+      "locked": "Vergrendeld"
+    }
+  }
+}

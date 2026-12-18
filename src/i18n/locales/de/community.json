@@ -1,0 +1,27 @@
+{
+  "title": "Community",
+  "subtitle": "Ein freundlicher Blick darauf, was wir gemeinsam lernen. Keine Ranglisten, keine Punktestände.",
+  "off": { "title": "Die Community-Seite ist ausgeschaltet", "text": "Ein Administrator hat sie vorerst ausgeschaltet." },
+  "together": "Gemeinsam haben wir diese Woche {n} Wörter gelernt",
+  "sessions": "{n} Übungseinheiten diese Woche",
+  "sessions_one": "{n} Übungseinheit diese Woche",
+  "players": "{n} Menschen lernen hier",
+  "players_one": "{n} Mensch lernt hier",
+  "languages": { "title": "Gelernte Sprachen", "hint": "Anteil der Lernenden je Sprache, nur um zu sehen, was beliebt ist." },
+  "share": "{pct} % der Lernenden",
+  "gallery": {
+    "title": "Spielende, die sich zeigen möchten",
+    "order": "Reihenfolge",
+    "alpha": "A bis Z",
+    "shuffle": "Gemischt",
+    "orderHint": "Die Reihenfolge hat keine Bedeutung.",
+    "milestones": "Neueste Meilensteine",
+    "noMilestones": "Gerade erst gestartet",
+    "empty": { "title": "Noch niemand ist in der Galerie", "text": "Sei die erste Person: Teile deinen Namen in den Einstellungen und sag hallo." }
+  },
+  "privacy": {
+    "title": "Was geteilt wird",
+    "text": "Nur wenn du zustimmst: dein Anzeigename, die Sprachen, die du lernst, und deine letzten Meilensteine. Nie deine E-Mail, Punkte oder dein genauer Fortschritt. Du kannst das jederzeit ändern.",
+    "button": "Einstellungen öffnen"
+  }
+}

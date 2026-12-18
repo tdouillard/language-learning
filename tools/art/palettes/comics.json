@@ -1,0 +1,5 @@
+{
+  "name": "comics",
+  "description": "Halftone primaries: ink black, CMY-leaning primaries, paper tones.",
+  "colors": ["#111111","#2b2b2b","#555555","#8a8a8a","#c9c9c9","#f6f1e0","#ffffff","#e8d9a8","#d62828","#9b1b1b","#5e0f0f","#ff6b6b","#f77f00","#ffa94d","#fcbf49","#ffe45e","#fff3a8","#2a9d3f","#1b6b2a","#8fd14f","#0077b6","#004e7c","#00a8e8","#90e0ef","#1d3fbf","#0d1f6b","#7b2cbf","#4a1580","#e056a0","#a02870","#8a5a3b","#e9b98a"]
+}

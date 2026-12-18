@@ -1,0 +1,7 @@
+{
+  "sections": ["courses", "mode", "themes", "session", "privacy", "account"],
+  "sessionLengths": ["short", "normal", "long"],
+  "volume": { "min": 0, "max": 1, "step": 0.05 },
+  "displayNameMax": 40,
+  "savedToastMs": 2500
+}

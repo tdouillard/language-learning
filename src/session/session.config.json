@@ -1,0 +1,11 @@
+{
+  "gamesPerSession": 4,
+  "minGames": 3,
+  "maxGames": 5,
+  "xpPerCorrect": 5,
+  "xpPerNewWord": 10,
+  "xpPerGame": 10,
+  "weaknessFromAccuracy": true,
+  "recentGameCount": 4,
+  "freePlayItems": 12
+}

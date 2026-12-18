@@ -1,0 +1,8 @@
+{
+  "games": {
+    "title": "Speeltuin voor spellen (alleen dev)",
+    "todo": "nog niet gebouwd",
+    "restart": "Nieuwe ronde",
+    "items": "{n} items uit echte inhoud."
+  }
+}

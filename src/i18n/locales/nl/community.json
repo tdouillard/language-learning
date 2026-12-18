@@ -1,0 +1,27 @@
+{
+  "title": "Community",
+  "subtitle": "Een vriendelijke blik op wat we samen leren. Geen ranglijsten, geen scores.",
+  "off": { "title": "De communitypagina staat uit", "text": "Een beheerder heeft hem voorlopig uitgezet." },
+  "together": "Samen leerden we deze week {n} woorden",
+  "sessions": "{n} oefensessies deze week",
+  "sessions_one": "{n} oefensessie deze week",
+  "players": "{n} mensen leren hier",
+  "players_one": "{n} persoon leert hier",
+  "languages": { "title": "Talen die geleerd worden", "hint": "Aandeel van de leerlingen per taal, gewoon om te zien wat populair is." },
+  "share": "{pct}% van de leerlingen",
+  "gallery": {
+    "title": "Spelers die zichtbaar willen zijn",
+    "order": "Volgorde",
+    "alpha": "A tot Z",
+    "shuffle": "Door elkaar",
+    "orderHint": "De volgorde heeft geen betekenis.",
+    "milestones": "Recente mijlpalen",
+    "noMilestones": "Net begonnen",
+    "empty": { "title": "Nog niemand staat in de galerij", "text": "Wees de eerste: deel je naam in de instellingen en zeg hallo." }
+  },
+  "privacy": {
+    "title": "Wat er gedeeld wordt",
+    "text": "Alleen als je dat toestaat: je weergavenaam, de talen die je leert en je laatste mijlpalen. Nooit je e-mail, scores of precieze voortgang. Je kunt dit altijd wijzigen.",
+    "button": "Instellingen openen"
+  }
+}

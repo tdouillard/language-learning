@@ -1,0 +1,86 @@
+{
+  "subtitle": "Kies wat je leert, hoe je speelt en wat je deelt.",
+  "nav": "Onderdelen van de instellingen",
+  "saving": "Opslaan…",
+  "saved": "Opgeslagen",
+  "error": "Opslaan is mislukt. Je wijziging is teruggedraaid, probeer het opnieuw.",
+  "lang": { "en": "English", "fr": "Français", "de": "Deutsch", "nl": "Nederlands" },
+  "tab": {
+    "courses": "🌍 Talen", "mode": "🎯 Leermodus", "themes": "🎮 Thema's en spellen",
+    "session": "⚙️ Sessie en geluid", "privacy": "🔒 Privacy", "account": "👤 Account"
+  },
+  "courses": {
+    "title": "Talen die je leert",
+    "hint": "Leer meerdere talen tegelijk. Een verwijderde cursus bewaart je voortgang: voeg hem opnieuw toe om verder te gaan.",
+    "empty": "Nog geen cursus. Voeg hieronder je eerste toe.",
+    "pair": "{target} vanuit {source}",
+    "current": "Nu bezig",
+    "use": "Deze spelen",
+    "archive": "Verwijderen",
+    "archiveFor": "Cursus {name} verwijderen",
+    "addTitle": "Cursus toevoegen",
+    "target": "Ik wil leren",
+    "source": "Ik spreek",
+    "choose": "Kies…",
+    "add": "Cursus toevoegen",
+    "same": "Kies twee verschillende talen.",
+    "duplicate": "Je hebt deze cursus al.",
+    "needTwo": "Voor een cursus zijn minstens twee talen nodig.",
+    "loadFailed": "De lijst met talen kon niet worden geladen."
+  },
+  "mode": {
+    "title": "Leermodus",
+    "hint": "Wie bepaalt wat je speelt?",
+    "recommended": "Aanbevolen (de app kiest)",
+    "recommendedHint": "De app kiest spellen die passen bij wat je moet oefenen.",
+    "manual": "Ik kies zelf",
+    "manualHint": "Kies de vaardigheden en speltypes die je wilt oefenen.",
+    "skills": "Vaardigheden die ik wil oefenen",
+    "mechanics": "Speltypes die ik leuk vind",
+    "mechanicsHint": "Spellen met hetzelfde type worden samen aangevinkt.",
+    "noGames": "Er staat geen spel aan. Zet er een paar aan bij Thema's en spellen."
+  },
+  "themes": {
+    "title": "Thema's en spellen",
+    "hint": "Zet uit wat je niet leuk vindt. Laat minstens één spel aan.",
+    "adminOff": "Door de beheerder voor iedereen uitgezet.",
+    "lastTheme": "Laat minstens één thema aan: anders blijft er geen spel over.",
+    "lastGame": "Laat minstens één spel aan: dit is het laatste."
+  },
+  "session": {
+    "title": "Sessie en geluid",
+    "length": "Lengte van de sessie",
+    "lengthHint": "Hoeveel spellen een dagelijkse sessie bevat.",
+    "short": "Kort", "normal": "Normaal", "long": "Lang",
+    "audio": "Geluid",
+    "volume": "Volume",
+    "motion": "Minder beweging",
+    "motionHint": "Minder schudden, flitsen en bewegende achtergronden in de spellen.",
+    "language": "Taal van de interface"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "hint": "Jij bepaalt wat andere spelers zien. Standaard wordt niets gedeeld.",
+    "optIn": "Toon mij op het communitydashboard",
+    "optInHint": "Standaard uit. Als dit aan staat, zien andere spelers een kaart met de gegevens hieronder.",
+    "sharedTitle": "Wat op je kaart staat",
+    "shared": {
+      "name": "Je weergavenaam",
+      "languages": "De talen die je leert",
+      "words": "Hoeveel woorden je hebt geleerd",
+      "achievements": "Je recente prestaties"
+    },
+    "notShared": "Nooit gedeeld: je e-mailadres, je scores, je antwoorden of je voortgang per spel. Er zijn geen ranglijsten.",
+    "name": "Weergavenaam",
+    "nameHint": "Alleen zichtbaar op het communitydashboard als je dat aanzet.",
+    "saveName": "Naam opslaan"
+  },
+  "account": {
+    "title": "Account",
+    "hint": "Je naam, foto, wachtwoord en gegevens beheer je in de Hub.",
+    "manage": "Mijn account beheren",
+    "manageHint": "Opent je accountpagina in de Hub.",
+    "open": "Accountpagina openen",
+    "signOutLabel": "Dit apparaat verlaten"
+  }
+}

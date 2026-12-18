@@ -1,0 +1,8 @@
+{
+  "games": {
+    "title": "Games playground (dev only)",
+    "todo": "not built",
+    "restart": "New run",
+    "items": "{n} items from real content."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skills": ["vocab", "grammar", "listening", "reading"],
+  "cefrBase": { "A1": 1, "A2": 2, "B1": 3, "B2": 4, "C1": 5, "C2": 5 },
+  "kindOffset": {
+    "word-to-meaning": 0,
+    "meaning-to-word": 1,
+    "article": 1,
+    "feature": 1,
+    "form": 2,
+    "spot": 3,
+    "listen-word": 0,
+    "listen-spell": 1,
+    "listen-sentence": 2,
+    "read-word": 1,
+    "cloze": 2
+  },
+  "easyBonus": -1,
+  "hardBonus": 1,
+  "easyOptions": 2,
+  "hardOptions": 4,
+  "maxFeatureOptions": 4,
+  "spotOptions": 3,
+  "spotTries": 4
+}

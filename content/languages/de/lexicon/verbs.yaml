@@ -1,0 +1,36 @@
+- concept: verb.be
+  lemma: sein
+  forms: { sg.1: bin, sg.2: bist, sg.3: ist, pl.1: sind, pl.2: seid, pl.3: sind }
+- concept: verb.have
+  lemma: haben
+  forms: { sg.1: habe, sg.2: hast, sg.3: hat, pl.1: haben, pl.2: habt, pl.3: haben }
+- concept: verb.go
+  lemma: gehen
+  forms: { sg.1: gehe, sg.2: gehst, sg.3: geht, pl.1: gehen, pl.2: geht, pl.3: gehen }
+- concept: verb.come
+  lemma: kommen
+  forms: { sg.1: komme, sg.2: kommst, sg.3: kommt, pl.1: kommen, pl.2: kommt, pl.3: kommen }
+- concept: verb.eat
+  lemma: essen
+  forms: { sg.1: esse, sg.2: isst, sg.3: isst, pl.1: essen, pl.2: esst, pl.3: essen }
+- concept: verb.drink
+  lemma: trinken
+  forms: { sg.1: trinke, sg.2: trinkst, sg.3: trinkt, pl.1: trinken, pl.2: trinkt, pl.3: trinken }
+- concept: verb.see
+  lemma: sehen
+  forms: { sg.1: sehe, sg.2: siehst, sg.3: sieht, pl.1: sehen, pl.2: seht, pl.3: sehen }
+- concept: verb.want
+  lemma: wollen
+  forms: { sg.1: will, sg.2: willst, sg.3: will, pl.1: wollen, pl.2: wollt, pl.3: wollen }
+- concept: verb.play
+  lemma: spielen
+  forms: { sg.1: spiele, sg.2: spielst, sg.3: spielt, pl.1: spielen, pl.2: spielt, pl.3: spielen }
+- concept: verb.sleep
+  lemma: schlafen
+  forms: { sg.1: schlafe, sg.2: schläfst, sg.3: schläft, pl.1: schlafen, pl.2: schlaft, pl.3: schlafen }
+- concept: verb.live
+  lemma: wohnen
+  forms: { sg.1: wohne, sg.2: wohnst, sg.3: wohnt, pl.1: wohnen, pl.2: wohnt, pl.3: wohnen }
+- concept: verb.read
+  lemma: lesen
+  forms: { sg.1: lese, sg.2: liest, sg.3: liest, pl.1: lesen, pl.2: lest, pl.3: lesen }

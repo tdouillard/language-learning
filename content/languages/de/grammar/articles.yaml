@@ -1,0 +1,13 @@
+- id: de.gender.basic
+  cefr: A1
+  skill: gender
+  explain:
+    en: "German nouns have three genders: masculine (der), feminine (die) and neuter (das). Learn each noun together with its article."
+    fr: "Les noms allemands ont trois genres : masculin (der), féminin (die) et neutre (das). Apprenez chaque nom avec son article."
+    de: "Deutsche Nomen haben drei Genera: maskulin (der), feminin (die) und neutral (das). Lerne jedes Nomen mit seinem Artikel."
+    nl: "Duitse zelfstandige naamwoorden hebben drie geslachten: mannelijk (der), vrouwelijk (die) en onzijdig (das). Leer elk woord samen met het lidwoord."
+  generators:
+    - shape: categorize
+      source: { pos: noun, feature: gender }
+    - shape: choice
+      template: "{article?} {lemma}"

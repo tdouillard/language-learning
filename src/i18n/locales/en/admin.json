@@ -1,0 +1,28 @@
+{
+  "title": "Admin",
+  "subtitle": "Choose what everyone in Learnings can see. Changes apply right away.",
+  "noAccess": { "title": "No access", "text": "This page is only for administrators." },
+  "on": "On",
+  "off": "Off",
+  "saving": "Saving…",
+  "saved": "Saved",
+  "error": "Could not save. Nothing was changed.",
+  "lastChanged": "Last changed in this session at {time}",
+  "neverChanged": "No change made in this session yet.",
+  "lastChangedBy": "Last changed by {who} on {when}",
+  "byYou": "you",
+  "byUnknown": "a removed account",
+  "features": { "title": "Features", "hint": "Hidden features disappear from the menu." },
+  "feature": { "translator": "Translator", "test": "Fluency test", "dashboard": "Community dashboard", "achievements": "Achievements" },
+  "themes": { "title": "Themes", "hint": "Turning a theme off hides all its games." },
+  "games": { "title": "Games", "hint": "Each game can be turned off on its own.", "built": "Playable", "notBuilt": "Not built yet", "hiddenByTheme": "Hidden because its theme is off" },
+  "languages": { "title": "Languages", "hint": "Languages found in the built content.", "empty": "No language content has been built yet." },
+  "summary": {
+    "title": "What players see now",
+    "features": "Features shown: {on} of {total}",
+    "themes": "Themes shown: {on} of {total}",
+    "games": "Games players can start: {playable} (built: {built}, planned: {total})",
+    "languages": "Languages offered: {on} of {total}"
+  },
+  "reset": { "button": "Reset to defaults", "confirm": "Turn everything back on for all players?", "yes": "Yes, reset", "cancel": "Cancel", "done": "Everything is back to the defaults." }
+}

@@ -1,0 +1,86 @@
+{
+  "subtitle": "Wähle, was du lernst, wie du spielst und was du teilst.",
+  "nav": "Bereiche der Einstellungen",
+  "saving": "Wird gespeichert …",
+  "saved": "Gespeichert",
+  "error": "Speichern fehlgeschlagen. Deine Änderung wurde zurückgenommen, bitte versuche es erneut.",
+  "lang": { "en": "English", "fr": "Français", "de": "Deutsch", "nl": "Nederlands" },
+  "tab": {
+    "courses": "🌍 Sprachen", "mode": "🎯 Lernmodus", "themes": "🎮 Themen & Spiele",
+    "session": "⚙️ Sitzung & Ton", "privacy": "🔒 Datenschutz", "account": "👤 Konto"
+  },
+  "courses": {
+    "title": "Sprachen, die du lernst",
+    "hint": "Lerne mehrere Sprachen gleichzeitig. Ein entfernter Kurs behält deinen Fortschritt: Füge ihn wieder hinzu, um weiterzumachen.",
+    "empty": "Noch kein Kurs. Füge unten deinen ersten hinzu.",
+    "pair": "{target} ausgehend von {source}",
+    "current": "Läuft gerade",
+    "use": "Diesen spielen",
+    "archive": "Entfernen",
+    "archiveFor": "Kurs {name} entfernen",
+    "addTitle": "Kurs hinzufügen",
+    "target": "Ich möchte lernen",
+    "source": "Ich spreche",
+    "choose": "Auswählen …",
+    "add": "Kurs hinzufügen",
+    "same": "Wähle zwei verschiedene Sprachen.",
+    "duplicate": "Diesen Kurs hast du schon.",
+    "needTwo": "Für einen Kurs braucht es mindestens zwei Sprachen.",
+    "loadFailed": "Die Sprachliste konnte nicht geladen werden."
+  },
+  "mode": {
+    "title": "Lernmodus",
+    "hint": "Wer entscheidet, was du spielst?",
+    "recommended": "Empfohlen (die App wählt)",
+    "recommendedHint": "Die App wählt Spiele, die zu dem passen, was du üben musst.",
+    "manual": "Ich wähle selbst",
+    "manualHint": "Wähle die Fähigkeiten und Spieltypen, die du üben möchtest.",
+    "skills": "Fähigkeiten, die ich üben will",
+    "mechanics": "Spieltypen, die ich mag",
+    "mechanicsHint": "Spiele mit demselben Typ werden zusammen angehakt.",
+    "noGames": "Kein Spiel ist aktiviert. Aktiviere welche unter Themen & Spiele."
+  },
+  "themes": {
+    "title": "Themen & Spiele",
+    "hint": "Schalte aus, was dir nicht gefällt. Lass mindestens ein Spiel an.",
+    "adminOff": "Vom Administrator für alle ausgeschaltet.",
+    "lastTheme": "Lass mindestens ein Thema an: Sonst gäbe es kein Spiel mehr.",
+    "lastGame": "Lass mindestens ein Spiel an: Dies ist das letzte."
+  },
+  "session": {
+    "title": "Sitzung & Ton",
+    "length": "Länge der Sitzung",
+    "lengthHint": "Wie viele Spiele eine tägliche Sitzung enthält.",
+    "short": "Kurz", "normal": "Normal", "long": "Lang",
+    "audio": "Ton",
+    "volume": "Lautstärke",
+    "motion": "Bewegung reduzieren",
+    "motionHint": "Weniger Wackeln, Blitze und bewegte Hintergründe in den Spielen.",
+    "language": "Sprache der Oberfläche"
+  },
+  "privacy": {
+    "title": "Datenschutz",
+    "hint": "Du entscheidest, was andere Spieler sehen. Standardmäßig wird nichts geteilt.",
+    "optIn": "Mich im Community-Dashboard anzeigen",
+    "optInHint": "Standardmäßig aus. Wenn an, sehen andere Spieler eine Karte mit den Angaben unten.",
+    "sharedTitle": "Was auf deiner Karte steht",
+    "shared": {
+      "name": "Dein Anzeigename",
+      "languages": "Die Sprachen, die du lernst",
+      "words": "Wie viele Wörter du gelernt hast",
+      "achievements": "Deine letzten Erfolge"
+    },
+    "notShared": "Nie geteilt: deine E-Mail-Adresse, deine Punkte, deine Antworten oder dein Fortschritt pro Spiel. Es gibt keine Ranglisten.",
+    "name": "Anzeigename",
+    "nameHint": "Nur im Community-Dashboard sichtbar, wenn du dich dafür entscheidest.",
+    "saveName": "Name speichern"
+  },
+  "account": {
+    "title": "Konto",
+    "hint": "Name, Foto, Passwort und Daten verwaltest du im Hub.",
+    "manage": "Mein Konto verwalten",
+    "manageHint": "Öffnet deine Kontoseite im Hub.",
+    "open": "Kontoseite öffnen",
+    "signOutLabel": "Dieses Gerät verlassen"
+  }
+}

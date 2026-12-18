@@ -1,0 +1,26 @@
+{
+  "onboarding": {
+    "title": "Choisissez votre première langue",
+    "text": "Choisissez la langue à apprendre et celle que vous parlez déjà. Vous pourrez en ajouter d'autres plus tard.",
+    "uiLang": "Langue de l'application",
+    "target": "Je veux apprendre",
+    "source": "Je parle",
+    "start": "Commencer à apprendre",
+    "sameLang": "Choisissez deux langues différentes.",
+    "noLanguages": "Aucun contenu de langue n'est disponible pour l'instant.",
+    "loading": "Chargement…",
+    "error": "Le cours n'a pas pu être créé. Réessayez."
+  },
+  "add": {
+    "title": "Ajouter une langue",
+    "text": "Ajoutez un autre cours. Il apparaît dans la barre du haut à côté des autres.",
+    "button": "Ajouter le cours",
+    "cancel": "Retour"
+  },
+  "course": {
+    "chip": "{target} depuis {source}",
+    "add": "+ ajouter",
+    "addLabel": "Ajouter une langue",
+    "switcher": "Vos cours"
+  }
+}

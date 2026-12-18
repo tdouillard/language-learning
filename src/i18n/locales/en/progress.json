@@ -1,0 +1,72 @@
+{
+  "title": "Progress",
+  "loading": "Loading…",
+  "error": "Your progress could not be loaded. Please try again.",
+  "noCourse": "Pick a language to start tracking your progress.",
+  "noContent": "This language has no content yet.",
+  "play": "Play",
+  "courses": "Languages",
+  "sections": "Sections",
+  "tab": {
+    "overview": "Overview",
+    "achievements": "Achievements",
+    "games": "Games",
+    "sessions": "Sessions",
+    "lessons": "Lessons",
+    "vocabulary": "Vocabulary"
+  },
+  "overview": {
+    "words": "Words learned",
+    "sessions": "Sessions",
+    "minutes": "Minutes played",
+    "streak": "Day streak",
+    "cefr": "Level estimate",
+    "noTest": "No test yet"
+  },
+  "achievements": {
+    "count": "{done} of {total} unlocked",
+    "unlocked": "Unlocked",
+    "locked": "Locked",
+    "on": "Unlocked on {date}",
+    "progress": "Progress: {value} of {target}"
+  },
+  "game": {
+    "plays": "Plays",
+    "best": "Best score",
+    "accuracy": "Accuracy",
+    "locked": "Not played yet"
+  },
+  "sessions": {
+    "empty": "No sessions yet. Play your first one!",
+    "xp": "{xp} XP",
+    "min": "{n} min",
+    "mode": {
+      "recommended": "Recommended",
+      "manual": "Free play",
+      "test": "Test"
+    }
+  },
+  "lessons": {
+    "done": "Done",
+    "current": "Up next",
+    "open": "Open",
+    "locked": "Locked",
+    "mastery": "{pct}% mastered"
+  },
+  "vocab": {
+    "status": "Status",
+    "cefr": "Level",
+    "tag": "Topic",
+    "all": "All",
+    "count": "{n} of {total} words",
+    "empty": "No words match these filters.",
+    "listen": "Listen to {word}",
+    "s": {
+      "all": "All",
+      "learned": "Learned",
+      "learning": "Learning",
+      "new": "Not started",
+      "locked": "Locked"
+    }
+  }
+}

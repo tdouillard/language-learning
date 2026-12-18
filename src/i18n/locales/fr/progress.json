@@ -1,0 +1,72 @@
+{
+  "title": "Progression",
+  "loading": "Chargement…",
+  "error": "Impossible de charger votre progression. Réessayez.",
+  "noCourse": "Choisissez une langue pour suivre votre progression.",
+  "noContent": "Cette langue n'a pas encore de contenu.",
+  "play": "Jouer",
+  "courses": "Langues",
+  "sections": "Sections",
+  "tab": {
+    "overview": "Aperçu",
+    "achievements": "Succès",
+    "games": "Jeux",
+    "sessions": "Sessions",
+    "lessons": "Leçons",
+    "vocabulary": "Vocabulaire"
+  },
+  "overview": {
+    "words": "Mots appris",
+    "sessions": "Sessions",
+    "minutes": "Minutes jouées",
+    "streak": "Jours d'affilée",
+    "cefr": "Niveau estimé",
+    "noTest": "Pas encore de test"
+  },
+  "achievements": {
+    "count": "{done} sur {total} débloqués",
+    "unlocked": "Débloqué",
+    "locked": "Verrouillé",
+    "on": "Débloqué le {date}",
+    "progress": "Progression : {value} sur {target}"
+  },
+  "game": {
+    "plays": "Parties",
+    "best": "Meilleur score",
+    "accuracy": "Précision",
+    "locked": "Pas encore joué"
+  },
+  "sessions": {
+    "empty": "Aucune session pour l'instant. Lancez la première !",
+    "xp": "{xp} XP",
+    "min": "{n} min",
+    "mode": {
+      "recommended": "Recommandée",
+      "manual": "Jeu libre",
+      "test": "Test"
+    }
+  },
+  "lessons": {
+    "done": "Terminée",
+    "current": "À suivre",
+    "open": "Ouverte",
+    "locked": "Verrouillée",
+    "mastery": "{pct} % maîtrisé"
+  },
+  "vocab": {
+    "status": "Statut",
+    "cefr": "Niveau",
+    "tag": "Thème",
+    "all": "Tous",
+    "count": "{n} mots sur {total}",
+    "empty": "Aucun mot ne correspond à ces filtres.",
+    "listen": "Écouter {word}",
+    "s": {
+      "all": "Tous",
+      "learned": "Appris",
+      "learning": "En cours",
+      "new": "Pas commencé",
+      "locked": "Verrouillé"
+    }
+  }
+}

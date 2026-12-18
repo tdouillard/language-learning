@@ -1,0 +1,62 @@
+- { concept: animal.dog,    lemma: Hund,    features: { gender: m }, forms: { pl: Hunde },     audio: auto, examples: [{ text: "Der Hund schläft.", concepts: [animal.dog, verb.sleep] }] }
+- { concept: animal.cat,    lemma: Katze,   features: { gender: f }, forms: { pl: Katzen },    audio: auto, examples: [{ text: "Die Katze ist klein.", concepts: [animal.cat] }] }
+- { concept: animal.bird,   lemma: Vogel,   features: { gender: m }, forms: { pl: Vögel },     audio: auto, examples: [{ text: "Der Vogel ist gelb.", concepts: [animal.bird, colour.yellow] }] }
+- { concept: animal.horse,  lemma: Pferd,   features: { gender: n }, forms: { pl: Pferde },    audio: auto, examples: [{ text: "Das Pferd ist braun.", concepts: [animal.horse, colour.brown] }] }
+- { concept: animal.cow,    lemma: Kuh,     features: { gender: f }, forms: { pl: Kühe },      audio: auto, examples: [{ text: "Die Kuh trinkt Wasser.", concepts: [animal.cow, verb.drink, food.water] }] }
+- { concept: animal.pig,    lemma: Schwein, features: { gender: n }, forms: { pl: Schweine },  audio: auto, examples: [{ text: "Das Schwein ist rosa.", concepts: [animal.pig, colour.pink] }] }
+- { concept: animal.mouse,  lemma: Maus,    features: { gender: f }, forms: { pl: Mäuse },     audio: auto, examples: [{ text: "Die Maus isst Käse.", concepts: [animal.mouse, verb.eat, food.cheese] }] }
+- { concept: animal.rabbit, lemma: Kaninchen, features: { gender: n }, forms: { pl: Kaninchen }, audio: auto, examples: [{ text: "Das Kaninchen ist weiß.", concepts: [animal.rabbit, colour.white] }] }
+- { concept: animal.sheep,  lemma: Schaf,   features: { gender: n }, forms: { pl: Schafe },    audio: auto, examples: [{ text: "Das Schaf ist im Garten.", concepts: [animal.sheep, home.garden] }] }
+- { concept: animal.duck,   lemma: Ente,    features: { gender: f }, forms: { pl: Enten },     audio: auto, examples: [{ text: "Die Ente ist im Wasser.", concepts: [animal.duck, food.water] }] }
+- { concept: animal.bear,   lemma: Bär,     features: { gender: m }, forms: { pl: Bären },     audio: auto, examples: [{ text: "Der Bär ist groß.", concepts: [animal.bear] }] }
+- { concept: animal.fox,    lemma: Fuchs,   features: { gender: m }, forms: { pl: Füchse },    audio: auto, examples: [{ text: "Der Fuchs ist schnell.", concepts: [animal.fox] }] }
+
+- { concept: family.mother,      lemma: Mutter,  features: { gender: f }, forms: { pl: Mütter },   audio: auto, examples: [{ text: "Die Mutter liest ein Buch.", concepts: [family.mother, verb.read] }] }
+- { concept: family.father,      lemma: Vater,   features: { gender: m }, forms: { pl: Väter },    audio: auto, examples: [{ text: "Der Vater kommt nach Hause.", concepts: [family.father, verb.come] }] }
+- { concept: family.sister,      lemma: Schwester, features: { gender: f }, forms: { pl: Schwestern }, audio: auto, examples: [{ text: "Meine Schwester spielt.", concepts: [family.sister, verb.play] }] }
+- { concept: family.brother,     lemma: Bruder,  features: { gender: m }, forms: { pl: Brüder },   audio: auto, examples: [{ text: "Mein Bruder schläft.", concepts: [family.brother, verb.sleep] }] }
+- { concept: family.son,         lemma: Sohn,    features: { gender: m }, forms: { pl: Söhne },    audio: auto, examples: [{ text: "Der Sohn ist neun.", concepts: [family.son, number.nine] }] }
+- { concept: family.daughter,    lemma: Tochter, features: { gender: f }, forms: { pl: Töchter },  audio: auto, examples: [{ text: "Die Tochter ist zwölf.", concepts: [family.daughter, number.twelve] }] }
+- { concept: family.grandmother, lemma: Oma,     features: { gender: f }, forms: { pl: Omas },     audio: auto, examples: [{ text: "Die Oma backt einen Kuchen.", concepts: [family.grandmother, food.cake] }] }
+- { concept: family.grandfather, lemma: Opa,     features: { gender: m }, forms: { pl: Opas },     audio: auto, examples: [{ text: "Der Opa wohnt im Haus.", concepts: [family.grandfather, verb.live, home.house] }] }
+- { concept: family.baby,        lemma: Baby,    features: { gender: n }, forms: { pl: Babys },    audio: auto, examples: [{ text: "Das Baby trinkt Milch.", concepts: [family.baby, verb.drink, food.milk] }] }
+- { concept: family.child,       lemma: Kind,    features: { gender: n }, forms: { pl: Kinder },   audio: auto, examples: [{ text: "Das Kind spielt im Garten.", concepts: [family.child, verb.play, home.garden] }] }
+- { concept: family.friend,      lemma: Freund,  features: { gender: m }, forms: { pl: Freunde },   audio: auto, examples: [{ text: "Mein Freund hat eine Katze.", concepts: [family.friend, verb.have, animal.cat] }] }
+- { concept: family.family,      lemma: Familie, features: { gender: f }, forms: { pl: Familien }, audio: auto, examples: [{ text: "Die Familie isst Suppe.", concepts: [family.family, verb.eat, food.soup] }] }
+
+- { concept: colour.red,    lemma: rot,     audio: auto, examples: [{ text: "Der Apfel ist rot.", concepts: [food.apple, colour.red] }] }
+- { concept: colour.blue,   lemma: blau,    audio: auto, examples: [{ text: "Die Tür ist blau.", concepts: [home.door, colour.blue] }] }
+- { concept: colour.green,  lemma: grün,    audio: auto, examples: [{ text: "Der Salat ist grün.", concepts: [food.salad, colour.green] }] }
+- { concept: colour.yellow, lemma: gelb,    audio: auto, examples: [{ text: "Die Butter ist gelb.", concepts: [food.butter, colour.yellow] }] }
+- { concept: colour.black,  lemma: schwarz, audio: auto, examples: [{ text: "Die Katze ist schwarz.", concepts: [animal.cat, colour.black] }] }
+- { concept: colour.white,  lemma: weiß,    audio: auto, examples: [{ text: "Die Milch ist weiß.", concepts: [food.milk, colour.white] }] }
+- { concept: colour.brown,  lemma: braun,   audio: auto, examples: [{ text: "Der Bär ist braun.", concepts: [animal.bear, colour.brown] }] }
+- { concept: colour.grey,   lemma: grau,    audio: auto, examples: [{ text: "Die Maus ist grau.", concepts: [animal.mouse, colour.grey] }] }
+- { concept: colour.pink,   lemma: rosa,    audio: auto, examples: [{ text: "Die Lampe ist rosa.", concepts: [home.lamp, colour.pink] }] }
+- { concept: colour.orange, lemma: orange,  audio: auto, examples: [{ text: "Der Fuchs ist orange.", concepts: [animal.fox, colour.orange] }] }
+
+- { concept: number.zero,   lemma: "null", audio: auto, examples: [{ text: "Null Äpfel.", concepts: [number.zero, food.apple] }] }
+- { concept: number.one,    lemma: eins,   audio: auto, examples: [{ text: "Ich habe eins.", concepts: [number.one, verb.have] }] }
+- { concept: number.two,    lemma: zwei,   audio: auto, examples: [{ text: "Zwei Katzen schlafen.", concepts: [number.two, animal.cat, verb.sleep] }] }
+- { concept: number.three,  lemma: drei,   audio: auto, examples: [{ text: "Wir haben drei Eier.", concepts: [number.three, verb.have, food.egg] }] }
+- { concept: number.four,   lemma: vier,   audio: auto, examples: [{ text: "Der Tisch hat vier Stühle.", concepts: [number.four, home.table, home.chair] }] }
+- { concept: number.five,   lemma: fünf,   audio: auto, examples: [{ text: "Fünf Kinder spielen.", concepts: [number.five, family.child, verb.play] }] }
+- { concept: number.six,    lemma: sechs,  audio: auto, examples: [{ text: "Ich sehe sechs Vögel.", concepts: [number.six, verb.see, animal.bird] }] }
+- { concept: number.seven,  lemma: sieben, audio: auto, examples: [{ text: "Sieben Tage.", concepts: [number.seven] }] }
+- { concept: number.eight,  lemma: acht,   audio: auto, examples: [{ text: "Das Haus hat acht Fenster.", concepts: [number.eight, home.house, home.window] }] }
+- { concept: number.nine,   lemma: neun,   audio: auto, examples: [{ text: "Neun Schafe.", concepts: [number.nine, animal.sheep] }] }
+- { concept: number.ten,    lemma: zehn,   audio: auto, examples: [{ text: "Zehn Brote.", concepts: [number.ten, food.bread] }] }
+- { concept: number.twelve, lemma: zwölf,  audio: auto, examples: [{ text: "Zwölf Eier.", concepts: [number.twelve, food.egg] }] }
+
+- { concept: home.house,    lemma: Haus,     features: { gender: n }, forms: { pl: Häuser },   audio: auto, examples: [{ text: "Das Haus ist groß.", concepts: [home.house] }] }
+- { concept: home.door,     lemma: Tür,      features: { gender: f }, forms: { pl: Türen },    audio: auto, examples: [{ text: "Die Tür ist offen.", concepts: [home.door] }] }
+- { concept: home.window,   lemma: Fenster,  features: { gender: n }, forms: { pl: Fenster },  audio: auto, examples: [{ text: "Das Fenster ist klein.", concepts: [home.window] }] }
+- { concept: home.table,    lemma: Tisch,    features: { gender: m }, forms: { pl: Tische },   audio: auto, examples: [{ text: "Der Tisch ist braun.", concepts: [home.table, colour.brown] }] }
+- { concept: home.chair,    lemma: Stuhl,    features: { gender: m }, forms: { pl: Stühle },   audio: auto, examples: [{ text: "Der Stuhl ist rot.", concepts: [home.chair, colour.red] }] }
+- { concept: home.bed,      lemma: Bett,     features: { gender: n }, forms: { pl: Betten },   audio: auto, examples: [{ text: "Das Bett ist weich.", concepts: [home.bed] }] }
+- { concept: home.kitchen,  lemma: Küche,    features: { gender: f }, forms: { pl: Küchen },   audio: auto, examples: [{ text: "Die Küche ist warm.", concepts: [home.kitchen] }] }
+- { concept: home.room,     lemma: Zimmer,   features: { gender: n }, forms: { pl: Zimmer },   audio: auto, examples: [{ text: "Das Zimmer ist hell.", concepts: [home.room] }] }
+- { concept: home.garden,   lemma: Garten,   features: { gender: m }, forms: { pl: Gärten },   audio: auto, examples: [{ text: "Der Garten ist grün.", concepts: [home.garden, colour.green] }] }
+- { concept: home.lamp,     lemma: Lampe,    features: { gender: f }, forms: { pl: Lampen },   audio: auto, examples: [{ text: "Die Lampe ist an.", concepts: [home.lamp] }] }
+- { concept: home.key,      lemma: Schlüssel, features: { gender: m }, forms: { pl: Schlüssel }, audio: auto, examples: [{ text: "Wo ist der Schlüssel?", concepts: [home.key] }] }
+- { concept: home.bathroom, lemma: Bad,      features: { gender: n }, forms: { pl: Bäder },    audio: auto, examples: [{ text: "Das Bad ist weiß.", concepts: [home.bathroom, colour.white] }] }

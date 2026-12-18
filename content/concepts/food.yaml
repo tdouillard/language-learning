@@ -1,0 +1,12 @@
+- { id: food.apple,  pos: noun, tags: [food, fruit, kitchen],   image: food/apple,  cefr: A1 }
+- { id: food.bread,  pos: noun, tags: [food, bakery, kitchen],  image: food/bread,  cefr: A1 }
+- { id: food.cheese, pos: noun, tags: [food, dairy, kitchen],   image: food/cheese, cefr: A1 }
+- { id: food.milk,   pos: noun, tags: [food, dairy, drink],     image: food/milk,   cefr: A1 }
+- { id: food.water,  pos: noun, tags: [food, drink],            image: food/water,  cefr: A1 }
+- { id: food.egg,    pos: noun, tags: [food, kitchen],          image: food/egg,    cefr: A1 }
+- { id: food.fish,   pos: noun, tags: [food, kitchen],          image: food/fish,   cefr: A1 }
+- { id: food.rice,   pos: noun, tags: [food, grain, kitchen],   image: food/rice,   cefr: A1 }
+- { id: food.soup,   pos: noun, tags: [food, kitchen],          image: food/soup,   cefr: A1 }
+- { id: food.cake,   pos: noun, tags: [food, bakery, sweet],    image: food/cake,   cefr: A1 }
+- { id: food.butter, pos: noun, tags: [food, dairy, kitchen],   image: food/butter, cefr: A1 }
+- { id: food.salad,  pos: noun, tags: [food, vegetable, kitchen], image: food/salad, cefr: A1 }

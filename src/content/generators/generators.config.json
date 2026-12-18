@@ -1,0 +1,12 @@
+{
+  "choiceOptions": 4,
+  "listenOptions": 3,
+  "clozeOptions": 3,
+  "maxBins": 4,
+  "minSequenceTokens": 3,
+  "maxSequenceTokens": 8,
+  "minStemChars": 2,
+  "errorSpotSentences": 3,
+  "minTagMembers": 2,
+  "maxTagBins": 3
+}

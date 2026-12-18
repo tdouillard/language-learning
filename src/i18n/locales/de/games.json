@@ -1,0 +1,39 @@
+{
+  "pixel-blaster": { "title": "Pixel Blaster", "howto": "Schieße auf den Alien mit der richtigen Übersetzung, bevor die Welle dich erreicht." },
+  "article-runner": { "title": "Article Runner", "howto": "Lauf und spring auf die Spur mit dem richtigen Artikel für jedes Nomen." },
+  "boss-typer": { "title": "Boss Typer", "howto": "Tippe das Wort richtig, um den Boss zu treffen, bevor die Zeit abläuft." },
+  "dungeon-doors": { "title": "Dungeon Doors", "howto": "Wähle die Tür mit der passenden Verbform für das gezeigte Pronomen." },
+  "combo-chain": { "title": "Combo Chain", "howto": "Tippe die Wörter in der richtigen Reihenfolge an, bilde den Satz und halte deine Combo." },
+  "speech-bubble": { "title": "Speech Bubble", "howto": "Ergänze die Sprechblase mit dem passenden Wort." },
+  "panel-shuffle": { "title": "Panel Shuffle", "howto": "Bring die Comic-Bilder wieder in die richtige Reihenfolge." },
+  "letter-rescue": { "title": "Letter Rescue", "howto": "Fange die fallenden Buchstaben in der richtigen Reihenfolge, um das Wort zu schreiben." },
+  "villain-memory": { "title": "Villain Memory", "howto": "Decke Karten auf und ordne jedem Wort seine Übersetzung zu." },
+  "ink-studio": { "title": "Ink Studio", "howto": "Zieh jedes Wort in den Behälter mit dem passenden Genus." },
+  "interrogation": { "title": "Interrogation", "howto": "Hör der Zeugin zu und wähle, was wirklich gesagt wurde." },
+  "vault-cracker": { "title": "Vault Cracker", "howto": "Dreh die Rädchen, bilde das Geheimwort und öffne den Tresor." },
+  "evidence-board": { "title": "Evidence Board", "howto": "Verbinde jeden Hinweis mit seinem passenden Gegenstück." },
+  "wire-defuse": { "title": "Wire Defuse", "howto": "Schneide das Kabel mit der richtigen grammatischen Form durch, bevor die Bombe hochgeht." },
+  "suspect-lineup": { "title": "Suspect Lineup", "howto": "Finde unter den Verdächtigen den Satz mit dem Fehler." },
+  "order-up": { "title": "Order Up", "howto": "Hör dem Gast zu und serviere das bestellte Gericht." },
+  "chop-chop": { "title": "Chop Chop", "howto": "Sortiere die Zutaten in die richtigen Behälter, bevor sie sich stapeln." },
+  "recipe-steps": { "title": "Recipe Steps", "howto": "Bring die Schritte des Rezepts in die richtige Reihenfolge." },
+  "spice-rack": { "title": "Spice Rack", "howto": "Stell jedes Gewürzglas in das Regal mit dem passenden Genus." },
+  "word-kitchen": { "title": "Word Kitchen", "howto": "Setze die Teile zusammen und koche die richtige Wortform." },
+  "pause": "Pause",
+  "resume": "Weiter",
+  "score": "Punkte",
+  "time": "Zeit",
+  "correct": "Richtig!",
+  "wrong": "Leider falsch",
+  "ready": "Bereit?",
+  "go": "Los!",
+  "theme": { "video-games": "Videospiele", "comics": "Comics", "thriller": "Thriller", "kitchen": "Küche" },
+  "skill": {
+    "vocab": "Wortschatz", "gender": "Genus", "conjugation": "Konjugation", "order": "Wortstellung",
+    "listening": "Hörverstehen", "spelling": "Rechtschreibung", "grammar": "Grammatik", "morphology": "Wortformen"
+  },
+  "cefr": {
+    "A0": "Anfänger (A0)", "A1": "Grundlagen (A1)", "A2": "Grundstufe (A2)", "B1": "Mittelstufe (B1)",
+    "B2": "Obere Mittelstufe (B2)", "C1": "Fortgeschritten (C1)", "C2": "Exzellent (C2)"
+  }
+}

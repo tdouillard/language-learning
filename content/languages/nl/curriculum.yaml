@@ -1,0 +1,49 @@
+units:
+  - id: nl.u1
+    cefr: A1
+    title: { en: "First words", fr: "Premiers mots", de: "Erste Wörter", nl: "Eerste woorden" }
+    lessons:
+      - id: nl.u1.l1
+        title: { en: "Food & kitchen", fr: "Nourriture et cuisine", de: "Essen und Küche", nl: "Eten en keuken" }
+        concepts: [food.apple, food.bread, food.cheese, food.milk, food.water, food.egg, food.fish, food.rice, food.soup, food.cake, food.butter, food.salad]
+        grammar: [nl.gender.basic]
+        unlock: { after: null }
+      - id: nl.u1.l2
+        title: { en: "Common verbs", fr: "Verbes courants", de: "Häufige Verben", nl: "Veelgebruikte werkwoorden" }
+        concepts: [verb.be, verb.have, verb.go, verb.come, verb.eat, verb.drink]
+        grammar: [nl.verb.present]
+        unlock: { after: nl.u1.l1 }
+      - id: nl.u1.l3
+        title: { en: "Colours", fr: "Couleurs", de: "Farben", nl: "Kleuren" }
+        concepts: [colour.red, colour.blue, colour.green, colour.yellow, colour.black, colour.white, colour.brown, colour.grey, colour.pink, colour.orange]
+        grammar: []
+        unlock: { after: nl.u1.l2 }
+      - id: nl.u1.l4
+        title: { en: "Numbers", fr: "Nombres", de: "Zahlen", nl: "Getallen" }
+        concepts: [number.zero, number.one, number.two, number.three, number.four, number.five, number.six, number.seven, number.eight, number.nine, number.ten, number.twelve]
+        grammar: []
+        unlock: { after: nl.u1.l3 }
+  - id: nl.u2
+    cefr: A1
+    title: { en: "My world", fr: "Mon monde", de: "Meine Welt", nl: "Mijn wereld" }
+    lessons:
+      - id: nl.u2.l1
+        title: { en: "Animals", fr: "Animaux", de: "Tiere", nl: "Dieren" }
+        concepts: [animal.dog, animal.cat, animal.bird, animal.horse, animal.cow, animal.pig, animal.mouse, animal.rabbit, animal.sheep, animal.duck, animal.bear, animal.fox]
+        grammar: [nl.number.plural]
+        unlock: { after: nl.u1.l4 }
+      - id: nl.u2.l2
+        title: { en: "Family & friends", fr: "Famille et amis", de: "Familie und Freunde", nl: "Familie en vrienden" }
+        concepts: [family.mother, family.father, family.sister, family.brother, family.son, family.daughter, family.grandmother, family.grandfather, family.baby, family.child, family.friend, family.family]
+        grammar: [nl.diminutive]
+        unlock: { after: nl.u2.l1 }
+      - id: nl.u2.l3
+        title: { en: "Home", fr: "Maison", de: "Zuhause", nl: "Thuis" }
+        concepts: [home.house, home.door, home.window, home.table, home.chair, home.bed, home.kitchen, home.room, home.garden, home.lamp, home.key, home.bathroom]
+        grammar: [nl.verb.position]
+        unlock: { after: nl.u2.l2 }
+      - id: nl.u2.l4
+        title: { en: "Everyday verbs", fr: "Verbes du quotidien", de: "Verben im Alltag", nl: "Alledaagse werkwoorden" }
+        concepts: [verb.see, verb.want, verb.play, verb.sleep, verb.live, verb.read]
+        grammar: [nl.verb.present]
+        unlock: { after: nl.u2.l3 }

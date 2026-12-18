@@ -1,0 +1,74 @@
+{
+  "loading": "Wird geladen…",
+  "error": "Der Test konnte nicht vorbereitet werden. Bitte versuche es erneut.",
+  "noCourse": "Füge in den Einstellungen eine Sprache hinzu, um einen Sprachtest zu machen.",
+  "progress": { "label": "Testfortschritt", "text": "Frage {n} von {total}" },
+  "q": {
+    "word-to-meaning": "Was bedeutet dieses Wort?",
+    "meaning-to-word": "Welches Wort passt zu dieser Bedeutung?",
+    "article": "Welcher Artikel passt zu diesem Wort?",
+    "feature": "Wähle das Richtige ({feature}) für dieses Wort.",
+    "form": "Wähle die richtige Form.",
+    "spot": "Welcher Satz ist richtig?",
+    "listen-word": "Hör zu und wähle die Bedeutung.",
+    "listen-spell": "Hör zu und wähle das gehörte Wort.",
+    "listen-sentence": "Hör zu und wähle den gehörten Satz.",
+    "read-word": "Lies den Satz. Was bedeutet „{word}“ hier?",
+    "cloze": "Fülle die Lücke."
+  },
+  "feature": {
+    "gender": "Genus / Artikel",
+    "number": "Einzahl und Mehrzahl",
+    "case": "Fälle und Endungen",
+    "person": "Verbpersonen",
+    "forms": "Wortformen (z. B. Plural)",
+    "sentence": "richtige Sätze"
+  },
+  "skill": { "vocab": "Wortschatz", "grammar": "Grammatik", "listening": "Hören", "reading": "Lesen" },
+  "audio": { "play": "Audio abspielen", "none": "Audio ist auf diesem Gerät nicht verfügbar. Der Text lautet: „{text}“." },
+  "next": "Weiter",
+  "finish": "Test beenden",
+  "quit": "Speichern und jetzt beenden",
+  "keys": { "hint": "Tipp: Mit 1–4 wählen, mit Enter weiter." },
+  "start": {
+    "title": "Prüfe dein Niveau",
+    "explain": "Ein kurzer Test zeigt, wie gut du diese Sprache kannst. Er dauert etwa {min}–{max} Minuten.",
+    "adaptive": "Die Fragen werden schwerer, wenn du gut antwortest, und leichter, wenn nicht. Fehler sind kein Problem.",
+    "quit": "Du kannst jederzeit aufhören und später weitermachen.",
+    "count": "{n} Fragen: {skills}.",
+    "degraded": "Dieser Kurs hat für manche Niveaus wenig Inhalt, daher stammen einige Fragen vom nächstliegenden Niveau. Das Ergebnis ist nur eine grobe Schätzung.",
+    "empty": "Dieser Kurs hat noch nicht genug Inhalt für einen Test.",
+    "go": "Test starten"
+  },
+  "resume": "Test fortsetzen",
+  "restart": "Neu beginnen",
+  "history": {
+    "title": "Deine Tests",
+    "empty": "Noch kein Test. Deine Ergebnisse erscheinen hier.",
+    "score": "Ergebnis {score}",
+    "first": "Erster Test",
+    "same": "Keine Veränderung seit dem letzten Test",
+    "up": "+{n} seit dem letzten Test",
+    "down": "−{n} seit dem letzten Test"
+  },
+  "score": { "of": "{score}/100" },
+  "result": {
+    "title": "Dein Ergebnis",
+    "cefr": "Geschätztes Niveau {cefr} (Gesamtergebnis {score}/100)",
+    "untested": "Nicht getestet",
+    "degraded": "Der Kurs hat begrenzten Inhalt, daher ist dies nur eine grobe Schätzung.",
+    "saveFailed": "Dein Ergebnis konnte nicht gespeichert werden.",
+    "retrySave": "Erneut speichern",
+    "back": "Zurück zur Testseite"
+  },
+  "focus": { "title": "Darauf solltest du dich konzentrieren", "practise": "Jetzt üben" },
+  "why": {
+    "skill": {
+      "vocab": "Du kanntest weniger Wörter als in anderen Bereichen. Kurze Wortspiele helfen am meisten.",
+      "grammar": "Satzregeln und Wortendungen waren am schwersten.",
+      "listening": "Gesprochene Wörter zu verstehen war schwierig. Übe mit Audiospielen.",
+      "reading": "Wörter im Satz zu verstehen war schwierig. Übe mit Satzspielen."
+    },
+    "feature": "Du hast mehrere Fehler bei {name} gemacht. Ein paar Runden dazu bringen schnell etwas."
+  }
+}

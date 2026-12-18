@@ -1,0 +1,43 @@
+name: db
+
+# Applies supabase/schema.sql. Runs when a merge lands on main and touches the database files, or manually.
+# No pull_request trigger: pull requests and forks can never reach the database secrets.
+# The file is idempotent (create if not exists, drop policy if exists, create or replace) and safe to re-run.
+# The platform schema (infra supabase/ciam.sql) must already be applied: the file checks for public.has_app().
+on:
+  push:
+    branches: [main]
+    paths:
+      - supabase/**
+      - .github/workflows/db.yml
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: db
+  cancel-in-progress: false
+
+jobs:
+  migrate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    # Same environment as the other apps (apps.json ci.environment). Restrict its deployment branch to main in
+    # repository settings. It holds SUPABASE_DB_HOST, SUPABASE_DB_USER and SUPABASE_DB_PASSWORD.
+    environment: core-db
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    env:
+      PGHOST: ${{ secrets.SUPABASE_DB_HOST }}
+      PGUSER: ${{ secrets.SUPABASE_DB_USER }}
+      PGPASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+      PGDATABASE: postgres
+      PGPORT: '5432'
+      PGSSLMODE: require
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Apply schema
+        run: psql --set ON_ERROR_STOP=1 --single-transaction --file supabase/schema.sql

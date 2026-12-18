@@ -1,0 +1,160 @@
+import { describe, expect, it } from "vitest";
+import { ENGINE_CONFIG, TUNING } from "../../src/games/config";
+import { createRng } from "../../src/games/engine/rng";
+import { ChainLogic } from "../../src/games/mechanics/chain/logic";
+import type { ChainConfig } from "../../src/games/mechanics/chain/logic";
+import { DoorsLogic } from "../../src/games/mechanics/doors/logic";
+import type { DoorsConfig } from "../../src/games/mechanics/doors/logic";
+import { RunnerLogic } from "../../src/games/mechanics/runner/logic";
+import type { RunnerConfig } from "../../src/games/mechanics/runner/logic";
+import { ShooterLogic } from "../../src/games/mechanics/shooter/logic";
+import type { ShooterConfig } from "../../src/games/mechanics/shooter/logic";
+import { TyperLogic, extraKeys, keyboardRows } from "../../src/games/mechanics/typer/logic";
+import type { TyperConfig } from "../../src/games/mechanics/typer/logic";
+import { buildLayout, laneAt } from "../../src/games/themes/video-games/pixel-blaster/layout";
+import type { BlasterTuning } from "../../src/games/themes/video-games/pixel-blaster/layout";
+import { buildBackdrop, buildEnemy, buildShip } from "../../src/games/themes/video-games/pixel-blaster/art";
+import { NEON_ACCENTS } from "../../src/games/themes/video-games/_shared/art";
+
+const S = ENGINE_CONFIG.scoring;
+const choice = (id: string, answer = 1) => ({ id, prompt: id, options: ["a", "b", "c"], answer });
+
+describe("shooter logic (pixel-blaster)", () => {
+  const cfg = TUNING["pixel-blaster"] as unknown as ShooterConfig;
+  it("a bullet up the right lane resolves the wave as correct", () => {
+    const l = new ShooterLogic([choice("x")], cfg, S, createRng(1));
+    expect(l.fire(1)).toBe(true);
+    expect(l.fire(0)).toBe(false); // one bullet at a time
+    for (let i = 0; i < 400 && l.phase === "falling"; i++) l.update(10);
+    expect(l.feedback).toMatchObject({ lane: 1, correct: true });
+    expect(l.score.score).toBeGreaterThan(0);
+  });
+  it("a wrong lane costs a heart; reaching the ship counts as wrong; hearts end the game", () => {
+    const l = new ShooterLogic([choice("x")], cfg, S, createRng(1));
+    l.fire(0);
+    for (let i = 0; i < 400 && l.phase === "falling"; i++) l.update(10);
+    expect(l.hearts).toBe(cfg.hearts - 1);
+    l.update(cfg.wrongRevealMs);
+    l.update(cfg.fallMs + 1);
+    expect(l.feedback?.lane).toBe(-1);
+    l.update(cfg.wrongRevealMs);
+    l.update(cfg.fallMs + 1);
+    l.update(cfg.wrongRevealMs);
+    expect(l.isOver).toBe(true);
+    expect(l.results.every((r) => !r.correct)).toBe(true);
+  });
+  it("is deterministic for a given seed", () => {
+    const run = () => {
+      const l = new ShooterLogic([choice("a"), choice("b"), choice("c")], cfg, S, createRng(7));
+      const ids: string[] = [];
+      for (let i = 0; i < 3; i++) { ids.push(l.item.id); l.fire(1); while (l.phase === "falling") l.update(10); l.update(cfg.correctFeedbackMs); }
+      return ids;
+    };
+    expect(run()).toEqual(run());
+  });
+});
+
+describe("runner logic (article-runner)", () => {
+  const cfg = TUNING["article-runner"] as unknown as RunnerConfig;
+  it("commits once and judges when the gate arrives", () => {
+    const l = new RunnerLogic([choice("x")], cfg, S, createRng(1));
+    expect(l.choose(1)).toBe(true);
+    expect(l.choose(0)).toBe(false);
+    l.update(cfg.approachMs);
+    expect(l.feedback).toMatchObject({ choice: 1, correct: true });
+  });
+  it("no commitment is a miss", () => {
+    const l = new RunnerLogic([choice("x")], cfg, S, createRng(1));
+    l.update(cfg.approachMs);
+    expect(l.feedback).toMatchObject({ choice: -1, correct: false });
+    expect(l.hearts).toBe(cfg.hearts - 1);
+  });
+});
+
+describe("typer logic (boss-typer)", () => {
+  const cfg = TUNING["boss-typer"] as unknown as TyperConfig;
+  const item = { id: "w", prompt: "house", target: "Haus" };
+  it("a clean word damages the boss; a mistake does not", () => {
+    const l = new TyperLogic([item], cfg, S, createRng(1));
+    for (const c of "haus") expect(l.type(c)).toBe("hit");
+    expect(l.hp).toBe(cfg.bossHp - cfg.damage);
+    l.update(cfg.correctFeedbackMs);
+    expect(l.type("x")).toBe("miss");
+    for (const c of "haus") l.type(c);
+    expect(l.results.map((r) => r.correct)).toEqual([true, false]);
+    expect(l.hp).toBe(cfg.bossHp - cfg.damage);
+  });
+  it("timing out costs a heart; defeating the boss ends the game", () => {
+    const l = new TyperLogic([item], cfg, S, createRng(1));
+    l.update(cfg.wordBaseMs + cfg.wordPerCharMs * 4 + 1);
+    expect(l.hearts).toBe(cfg.hearts - 1);
+    const w = new TyperLogic([item], { ...cfg, bossHp: 1 }, S, createRng(1));
+    for (const c of "haus") w.type(c);
+    w.update(cfg.correctFeedbackMs);
+    expect(w.won && w.isOver).toBe(true);
+  });
+  it("builds a keyboard that includes extra characters", () => {
+    expect(extraKeys([{ id: "a", prompt: "", target: "Füße" }])).toEqual(["ß", "ü"]);
+    const rows = keyboardRows(["ß", "ü"], 8);
+    expect(rows.flat()).toHaveLength(28);
+    expect(Math.max(...rows.map((r) => r.length))).toBeLessThanOrEqual(8);
+  });
+});
+
+describe("doors logic (dungeon-doors)", () => {
+  const cfg = TUNING["dungeon-doors"] as unknown as DoorsConfig;
+  it("right door advances the depth, torch burning out is wrong", () => {
+    const l = new DoorsLogic([choice("x")], cfg, S, createRng(1));
+    expect(l.open(1)).toBe(true);
+    l.update(cfg.correctFeedbackMs);
+    expect(l.depth).toBe(2);
+    l.update(cfg.torchMs + 1);
+    expect(l.feedback?.choice).toBe(-1);
+    expect(l.hearts).toBe(cfg.hearts - 1);
+  });
+});
+
+describe("chain logic (combo-chain)", () => {
+  const cfg = TUNING["combo-chain"] as unknown as ChainConfig;
+  const item = { id: "s", tokens: ["ich", "gehe", "nach", "Hause"] };
+  it("builds the chain in order and a clean chain is correct", () => {
+    const l = new ChainLogic([item], cfg, S, createRng(3));
+    expect(l.blockCount).toBe(4);
+    for (const tok of item.tokens) {
+      const b = Array.from({ length: 4 }, (_, i) => i).find((i) => !l.isUsed(i) && l.blockText(i) === tok) as number;
+      expect(l.pick(b)).toBe("ok");
+    }
+    expect(l.feedback?.correct).toBe(true);
+    expect(l.score.bestCombo).toBe(4);
+  });
+  it("a wrong block resets the combo and too many mistakes break the chain", () => {
+    const l = new ChainLogic([item], cfg, S, createRng(3));
+    const wrong = Array.from({ length: 4 }, (_, i) => i).find((i) => l.blockText(i) !== item.tokens[0]) as number;
+    for (let i = 0; i <= cfg.maxMistakes; i++) expect(l.pick(wrong)).toBe("bad");
+    expect(l.phase).toBe("feedback");
+    expect(l.feedback?.broke).toBe(true);
+    expect(l.hearts).toBe(cfg.hearts - 1);
+  });
+});
+
+describe("pixel-blaster layout and art", () => {
+  const T = TUNING["pixel-blaster"] as unknown as BlasterTuning;
+  it("fits lanes in landscape and portrait", () => {
+    for (const r of [ENGINE_CONFIG.landscape, ENGINE_CONFIG.portrait]) {
+      const L = buildLayout(r.width, r.height, T, 4);
+      expect(L.travel).toBeGreaterThan(30);
+      expect(laneAt(L, r.width + 50)).toBe(3);
+      expect(L.labelW).toBeGreaterThan(20);
+    }
+  });
+  it("renders shaded, outlined, non-empty sprites", () => {
+    const L = buildLayout(320, 180, T, 3);
+    expect(buildBackdrop(L).opaqueCount()).toBeGreaterThan(20000);
+    expect(buildShip().opaqueCount()).toBeGreaterThan(80);
+    for (let lane = 0; lane < 3; lane++) for (const f of [0, 1]) {
+      const e = buildEnemy(lane, NEON_ACCENTS[lane], f);
+      expect([e.width, e.height]).toEqual([16, 14]);
+      expect(e.opaqueCount()).toBeGreaterThan(60);
+    }
+  });
+});

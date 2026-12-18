@@ -1,0 +1,26 @@
+{
+  "onboarding": {
+    "title": "Kies je eerste taal",
+    "text": "Kies wat je wilt leren en welke taal je al spreekt. Je kunt er later meer toevoegen.",
+    "uiLang": "Taal van de app",
+    "target": "Ik wil leren",
+    "source": "Ik spreek",
+    "start": "Begin met leren",
+    "sameLang": "Kies twee verschillende talen.",
+    "noLanguages": "Er is nog geen taalinhoud beschikbaar.",
+    "loading": "Laden…",
+    "error": "De cursus kon niet worden gemaakt. Probeer het opnieuw."
+  },
+  "add": {
+    "title": "Taal toevoegen",
+    "text": "Voeg nog een cursus toe. Hij verschijnt bovenaan naast de andere.",
+    "button": "Cursus toevoegen",
+    "cancel": "Terug"
+  },
+  "course": {
+    "chip": "{target} vanuit {source}",
+    "add": "+ toevoegen",
+    "addLabel": "Taal toevoegen",
+    "switcher": "Je cursussen"
+  }
+}

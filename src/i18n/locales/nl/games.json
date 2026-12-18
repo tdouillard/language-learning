@@ -1,0 +1,39 @@
+{
+  "pixel-blaster": { "title": "Pixel Blaster", "howto": "Schiet op de alien met de juiste vertaling voordat de golf je bereikt." },
+  "article-runner": { "title": "Article Runner", "howto": "Ren en spring naar de baan met het juiste lidwoord bij elk zelfstandig naamwoord." },
+  "boss-typer": { "title": "Boss Typer", "howto": "Typ het woord foutloos om de baas te raken voordat de tijd om is." },
+  "dungeon-doors": { "title": "Dungeon Doors", "howto": "Kies de deur met de juiste werkwoordsvorm bij het getoonde voornaamwoord." },
+  "combo-chain": { "title": "Combo Chain", "howto": "Tik de woorden in de juiste volgorde aan om de zin te maken en je combo vast te houden." },
+  "speech-bubble": { "title": "Speech Bubble", "howto": "Vul de tekstballon aan met het woord dat past." },
+  "panel-shuffle": { "title": "Panel Shuffle", "howto": "Zet de stripplaatjes weer in de juiste volgorde." },
+  "letter-rescue": { "title": "Letter Rescue", "howto": "Vang de vallende letters in de juiste volgorde om het woord te spellen." },
+  "villain-memory": { "title": "Villain Memory", "howto": "Draai kaarten om en koppel elk woord aan zijn vertaling." },
+  "ink-studio": { "title": "Ink Studio", "howto": "Sleep elk woord naar de bak die bij het geslacht past." },
+  "interrogation": { "title": "Interrogation", "howto": "Luister naar de getuige en kies wat er echt gezegd is." },
+  "vault-cracker": { "title": "Vault Cracker", "howto": "Draai aan de schijven om het geheime woord te spellen en de kluis te openen." },
+  "evidence-board": { "title": "Evidence Board", "howto": "Verbind elke aanwijzing met de bijpassende partner." },
+  "wire-defuse": { "title": "Wire Defuse", "howto": "Knip de draad met de juiste grammaticale vorm door voordat de bom afgaat." },
+  "suspect-lineup": { "title": "Suspect Lineup", "howto": "Ontdek tussen de verdachten de zin met de fout." },
+  "order-up": { "title": "Order Up", "howto": "Luister naar de klant en serveer het gerecht dat besteld is." },
+  "chop-chop": { "title": "Chop Chop", "howto": "Sorteer de ingrediënten in de juiste bakken voordat ze zich opstapelen." },
+  "recipe-steps": { "title": "Recipe Steps", "howto": "Zet de stappen van het recept in de juiste volgorde." },
+  "spice-rack": { "title": "Spice Rack", "howto": "Zet elk kruidenpotje op de plank met het juiste geslacht." },
+  "word-kitchen": { "title": "Word Kitchen", "howto": "Voeg de stukjes samen en kook de juiste woordvorm." },
+  "pause": "Pauze",
+  "resume": "Verder",
+  "score": "Score",
+  "time": "Tijd",
+  "correct": "Goed zo!",
+  "wrong": "Net niet",
+  "ready": "Klaar?",
+  "go": "Start!",
+  "theme": { "video-games": "Videogames", "comics": "Strips", "thriller": "Thriller", "kitchen": "Keuken" },
+  "skill": {
+    "vocab": "Woordenschat", "gender": "Geslacht", "conjugation": "Vervoeging", "order": "Woordvolgorde",
+    "listening": "Luisteren", "spelling": "Spelling", "grammar": "Grammatica", "morphology": "Woordvormen"
+  },
+  "cefr": {
+    "A0": "Beginner (A0)", "A1": "Basis (A1)", "A2": "Voortgezet basis (A2)", "B1": "Gemiddeld (B1)",
+    "B2": "Hoger gemiddeld (B2)", "C1": "Gevorderd (C1)", "C2": "Vloeiend (C2)"
+  }
+}

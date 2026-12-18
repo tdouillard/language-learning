@@ -1,0 +1,28 @@
+{
+  "title": "Administration",
+  "subtitle": "Choisissez ce que tout le monde voit dans Learnings. Les changements s'appliquent tout de suite.",
+  "noAccess": { "title": "Accès refusé", "text": "Cette page est réservée aux administrateurs." },
+  "on": "Activé",
+  "off": "Désactivé",
+  "saving": "Enregistrement…",
+  "saved": "Enregistré",
+  "error": "Enregistrement impossible. Rien n'a été modifié.",
+  "lastChanged": "Dernière modification pendant cette session à {time}",
+  "neverChanged": "Aucune modification pendant cette session.",
+  "lastChangedBy": "Dernière modification par {who}, le {when}",
+  "byYou": "vous",
+  "byUnknown": "un compte supprimé",
+  "features": { "title": "Fonctionnalités", "hint": "Une fonctionnalité masquée disparaît du menu." },
+  "feature": { "translator": "Traducteur", "test": "Test de niveau", "dashboard": "Tableau de la communauté", "achievements": "Succès" },
+  "themes": { "title": "Thèmes", "hint": "Désactiver un thème masque tous ses jeux." },
+  "games": { "title": "Jeux", "hint": "Chaque jeu peut être désactivé séparément.", "built": "Jouable", "notBuilt": "Pas encore créé", "hiddenByTheme": "Masqué car son thème est désactivé" },
+  "languages": { "title": "Langues", "hint": "Langues trouvées dans le contenu généré.", "empty": "Aucun contenu de langue n'a encore été généré." },
+  "summary": {
+    "title": "Ce que voient les joueurs",
+    "features": "Fonctionnalités affichées : {on} sur {total}",
+    "themes": "Thèmes affichés : {on} sur {total}",
+    "games": "Jeux lançables : {playable} (créés : {built}, prévus : {total})",
+    "languages": "Langues proposées : {on} sur {total}"
+  },
+  "reset": { "button": "Rétablir les valeurs par défaut", "confirm": "Tout réactiver pour tous les joueurs ?", "yes": "Oui, rétablir", "cancel": "Annuler", "done": "Tout est revenu aux valeurs par défaut." }
+}

@@ -1,0 +1,22 @@
+code: de
+name: { en: German, fr: Allemand, de: Deutsch, nl: Duits }
+script: latin
+features:
+  gender:    { values: [m, f, n], appliesTo: [noun], display: article }
+  number:    { values: [sg, pl], appliesTo: [noun, verb] }
+  case:      { values: [nom, acc, dat, gen], appliesTo: [noun, article, adjective] }
+  person:    { values: [1, 2, 3], appliesTo: [verb] }
+  separable: { values: [true, false], appliesTo: [verb] }
+articles:
+  definite:
+    m:  { nom: der, acc: den, dat: dem, gen: des }
+    f:  { nom: die, acc: die, dat: der, gen: der }
+    n:  { nom: das, acc: das, dat: dem, gen: des }
+    pl: { nom: die, acc: die, dat: den, gen: der }
+  indefinite:
+    m:  { nom: ein,   acc: einen, dat: einem, gen: eines }
+    f:  { nom: eine,  acc: eine,  dat: einer, gen: einer }
+    n:  { nom: ein,   acc: ein,   dat: einem, gen: eines }
+pronouns: { sg.1: ich, sg.2: du, sg.3: er, pl.1: wir, pl.2: ihr, pl.3: sie }
+wordOrder: { main: V2, subordinate: verb-final }
+tts: { piperVoice: de_DE-thorsten-medium }

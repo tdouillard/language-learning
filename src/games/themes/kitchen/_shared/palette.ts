@@ -1,0 +1,22 @@
+/** Kitchen colour ramps (dark -> light). Every value comes from the theme palette in config/games.json. */
+export const SKIN = ["#9a5a44", "#c98462", "#e8aa80", "#f8cfa8"];
+export const WHITE = ["#8c96ac", "#bfc8d8", "#e8edf5", "#ffffff"];
+export const WOOD = ["#4a2a14", "#6e4222", "#8e5a2e", "#b07a3e"];
+export const NAVY = ["#241a44", "#3a2c70", "#5a46a8", "#7e68d0"];
+export const RED = ["#7a1424", "#a82234", "#d03a4c", "#f06a76"];
+export const PLATE = ["#e8e0cc", "#f6f0e0", "#fffbee", "#ffffff"];
+export const GOOD = ["#1f5a22", "#2f8f3a", "#58c04a", "#8be070"];
+export const BAD = ["#5a0f18", "#8e1f22", "#d03a4c", "#f06a76"];
+export const GOLD = ["#7a4a1a", "#b87820", "#e8a030", "#ffd166"];
+export const TEAL = ["#14464a", "#1f6e6e", "#2f9a94", "#6fd0c0"];
+export const PAPER = ["#c8b890", "#e8dcb8", "#f6ecd0", "#fffbee"];
+export const IRON = ["#2a2a34", "#44444f", "#6a6a78", "#9a9aaa"];
+export const TILE = ["#b8a888", "#d8c8a8", "#efe2c4", "#fff6d8"];
+export const GRAIN = ["#4a2a14", "#6e4222", "#8e5a2e", "#b07a3e"];
+export const INK = "#160c10";
+export const BROW = "#3a2412";
+export const GOLD_TEXT = "#ffd166";
+export const CREAM_TEXT = "#fff6d8";
+export const DARK_TEXT = "#160c10";
+export const CHECK_COLOR = "#8be070";
+export const CROSS_COLOR = "#f06a76";

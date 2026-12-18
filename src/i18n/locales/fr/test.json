@@ -1,0 +1,74 @@
+{
+  "loading": "Chargement…",
+  "error": "Le test n'a pas pu être préparé. Réessayez.",
+  "noCourse": "Ajoutez une langue dans les réglages pour passer un test de niveau.",
+  "progress": { "label": "Progression du test", "text": "Question {n} sur {total}" },
+  "q": {
+    "word-to-meaning": "Que signifie ce mot ?",
+    "meaning-to-word": "Quel mot correspond à ce sens ?",
+    "article": "Quel article va avec ce mot ?",
+    "feature": "Choisissez le bon élément ({feature}) pour ce mot.",
+    "form": "Choisissez la bonne forme.",
+    "spot": "Quelle phrase est correcte ?",
+    "listen-word": "Écoutez, puis choisissez le sens.",
+    "listen-spell": "Écoutez, puis choisissez le mot entendu.",
+    "listen-sentence": "Écoutez, puis choisissez la phrase entendue.",
+    "read-word": "Lisez la phrase. Que signifie « {word} » ici ?",
+    "cloze": "Complétez la phrase."
+  },
+  "feature": {
+    "gender": "genre / article",
+    "number": "singulier et pluriel",
+    "case": "cas et terminaisons",
+    "person": "personnes des verbes",
+    "forms": "formes des mots (pluriels…)",
+    "sentence": "phrases correctes"
+  },
+  "skill": { "vocab": "Vocabulaire", "grammar": "Grammaire", "listening": "Écoute", "reading": "Lecture" },
+  "audio": { "play": "Écouter", "none": "L'audio n'est pas disponible sur cet appareil. Le texte est : « {text} »." },
+  "next": "Suivant",
+  "finish": "Terminer le test",
+  "quit": "Enregistrer et quitter pour l'instant",
+  "keys": { "hint": "Astuce : touches 1–4 pour choisir, Entrée pour continuer." },
+  "start": {
+    "title": "Testez votre niveau",
+    "explain": "Un court test mesure votre niveau dans cette langue. Il dure environ {min} à {max} minutes.",
+    "adaptive": "Les questions deviennent plus difficiles si vous réussissez et plus faciles sinon : les erreurs ne sont pas un problème.",
+    "quit": "Vous pouvez quitter à tout moment et reprendre plus tard.",
+    "count": "{n} questions : {skills}.",
+    "degraded": "Ce cours a peu de contenu pour certains niveaux : quelques questions viennent du niveau le plus proche. Le résultat est une estimation approximative.",
+    "empty": "Ce cours n'a pas encore assez de contenu pour un test.",
+    "go": "Commencer le test"
+  },
+  "resume": "Reprendre le test",
+  "restart": "Recommencer",
+  "history": {
+    "title": "Vos tests",
+    "empty": "Aucun test pour l'instant. Vos résultats apparaîtront ici.",
+    "score": "Score {score}",
+    "first": "Premier test",
+    "same": "Aucun changement depuis le dernier test",
+    "up": "+{n} depuis le dernier test",
+    "down": "−{n} depuis le dernier test"
+  },
+  "score": { "of": "{score}/100" },
+  "result": {
+    "title": "Votre résultat",
+    "cefr": "Niveau estimé {cefr} (score global {score}/100)",
+    "untested": "Non testé",
+    "degraded": "Le cours a un contenu limité : il s'agit d'une estimation approximative.",
+    "saveFailed": "Votre résultat n'a pas pu être enregistré.",
+    "retrySave": "Réessayer l'enregistrement",
+    "back": "Retour à la page du test"
+  },
+  "focus": { "title": "Sur quoi se concentrer", "practise": "S'entraîner maintenant" },
+  "why": {
+    "skill": {
+      "vocab": "Vous connaissiez moins de mots que dans les autres domaines. De courts jeux de vocabulaire aideront le plus.",
+      "grammar": "Les règles de phrase et les terminaisons étaient le plus difficile.",
+      "listening": "Comprendre les mots à l'oral était difficile. Entraînez-vous avec les jeux audio.",
+      "reading": "Comprendre les mots dans une phrase était difficile. Entraînez-vous avec les jeux de phrases."
+    },
+    "feature": "Vous avez fait plusieurs erreurs sur : {name}. Quelques parties dessus porteront vite leurs fruits."
+  }
+}

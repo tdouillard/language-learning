@@ -1,0 +1,4 @@
+{
+  "gamesPerSession": { "short": 3, "normal": 4, "long": 5 },
+  "demo": { "userId": "demo-user", "displayName": "Demo", "storageKey": "learnings.demo" }
+}

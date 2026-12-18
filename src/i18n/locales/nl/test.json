@@ -1,0 +1,74 @@
+{
+  "loading": "Laden…",
+  "error": "De test kon niet worden voorbereid. Probeer het opnieuw.",
+  "noCourse": "Voeg in de instellingen een taal toe om een niveautest te doen.",
+  "progress": { "label": "Voortgang van de test", "text": "Vraag {n} van {total}" },
+  "q": {
+    "word-to-meaning": "Wat betekent dit woord?",
+    "meaning-to-word": "Welk woord hoort bij deze betekenis?",
+    "article": "Welk lidwoord hoort bij dit woord?",
+    "feature": "Kies het juiste ({feature}) voor dit woord.",
+    "form": "Kies de juiste vorm.",
+    "spot": "Welke zin is correct?",
+    "listen-word": "Luister en kies de betekenis.",
+    "listen-spell": "Luister en kies het woord dat je hoort.",
+    "listen-sentence": "Luister en kies de zin die je hoort.",
+    "read-word": "Lees de zin. Wat betekent “{word}” hier?",
+    "cloze": "Vul de zin aan."
+  },
+  "feature": {
+    "gender": "geslacht / lidwoord",
+    "number": "enkelvoud en meervoud",
+    "case": "naamvallen en uitgangen",
+    "person": "werkwoordspersonen",
+    "forms": "woordvormen (zoals meervouden)",
+    "sentence": "correcte zinnen"
+  },
+  "skill": { "vocab": "Woordenschat", "grammar": "Grammatica", "listening": "Luisteren", "reading": "Lezen" },
+  "audio": { "play": "Audio afspelen", "none": "Audio is niet beschikbaar op dit apparaat. De tekst is: “{text}”." },
+  "next": "Volgende",
+  "finish": "Test afronden",
+  "quit": "Opslaan en nu stoppen",
+  "keys": { "hint": "Tip: kies met 1–4, ga verder met Enter." },
+  "start": {
+    "title": "Check je niveau",
+    "explain": "Een korte test laat zien hoe goed je deze taal kent. Hij duurt ongeveer {min}–{max} minuten.",
+    "adaptive": "De vragen worden moeilijker als je goed antwoordt en makkelijker als niet. Fouten maken is geen probleem.",
+    "quit": "Je kunt op elk moment stoppen en later verdergaan.",
+    "count": "{n} vragen: {skills}.",
+    "degraded": "Deze cursus heeft weinig inhoud voor sommige niveaus, dus enkele vragen komen van het dichtstbijzijnde niveau. Het resultaat is een grove schatting.",
+    "empty": "Deze cursus heeft nog niet genoeg inhoud voor een test.",
+    "go": "Start de test"
+  },
+  "resume": "Test hervatten",
+  "restart": "Opnieuw beginnen",
+  "history": {
+    "title": "Je tests",
+    "empty": "Nog geen test. Je resultaten verschijnen hier.",
+    "score": "Score {score}",
+    "first": "Eerste test",
+    "same": "Geen verandering sinds de vorige test",
+    "up": "+{n} sinds de vorige test",
+    "down": "−{n} sinds de vorige test"
+  },
+  "score": { "of": "{score}/100" },
+  "result": {
+    "title": "Je resultaat",
+    "cefr": "Geschat niveau {cefr} (totaalscore {score}/100)",
+    "untested": "Niet getest",
+    "degraded": "De cursus heeft beperkte inhoud, dus dit is een grove schatting.",
+    "saveFailed": "Je resultaat kon niet worden opgeslagen.",
+    "retrySave": "Opnieuw proberen op te slaan",
+    "back": "Terug naar de testpagina"
+  },
+  "focus": { "title": "Waar je je op moet richten", "practise": "Nu oefenen" },
+  "why": {
+    "skill": {
+      "vocab": "Je kende minder woorden dan in andere onderdelen. Korte woordspellen helpen het meest.",
+      "grammar": "Zinsregels en woorduitgangen waren het moeilijkst.",
+      "listening": "Gesproken woorden verstaan was lastig. Oefen met audiospellen.",
+      "reading": "Woorden in zinnen begrijpen was lastig. Oefen met zinsspellen."
+    },
+    "feature": "Je maakte meerdere fouten bij {name}. Een paar rondes hierop betalen zich snel uit."
+  }
+}

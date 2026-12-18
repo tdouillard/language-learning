@@ -1,0 +1,14 @@
+code: en
+name: { en: English, fr: Anglais, de: Englisch, nl: Engels }
+script: latin
+features:
+  number:    { values: [sg, pl], appliesTo: [noun, verb] }
+  countable: { values: [true, false], appliesTo: [noun] }
+  person:    { values: [1, 2, 3], appliesTo: [verb] }
+  irregular: { values: [true, false], appliesTo: [verb] }
+articles:
+  definite:   { sg: the, pl: the }
+  indefinite: { sg: a, pl: null }   # "an" before vowel sounds; handled as a form rule in content
+pronouns: { sg.1: I, sg.2: you, sg.3: he, pl.1: we, pl.2: you, pl.3: they }
+wordOrder: { main: SVO, subordinate: SVO }
+tts: { piperVoice: en_US-lessac-medium }

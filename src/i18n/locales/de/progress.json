@@ -1,0 +1,72 @@
+{
+  "title": "Fortschritt",
+  "loading": "Lädt…",
+  "error": "Dein Fortschritt konnte nicht geladen werden. Bitte versuche es erneut.",
+  "noCourse": "Wähle eine Sprache, um deinen Fortschritt zu verfolgen.",
+  "noContent": "Für diese Sprache gibt es noch keine Inhalte.",
+  "play": "Spielen",
+  "courses": "Sprachen",
+  "sections": "Bereiche",
+  "tab": {
+    "overview": "Übersicht",
+    "achievements": "Erfolge",
+    "games": "Spiele",
+    "sessions": "Sitzungen",
+    "lessons": "Lektionen",
+    "vocabulary": "Wortschatz"
+  },
+  "overview": {
+    "words": "Gelernte Wörter",
+    "sessions": "Sitzungen",
+    "minutes": "Gespielte Minuten",
+    "streak": "Tage in Folge",
+    "cefr": "Geschätztes Niveau",
+    "noTest": "Noch kein Test"
+  },
+  "achievements": {
+    "count": "{done} von {total} freigeschaltet",
+    "unlocked": "Freigeschaltet",
+    "locked": "Gesperrt",
+    "on": "Freigeschaltet am {date}",
+    "progress": "Fortschritt: {value} von {target}"
+  },
+  "game": {
+    "plays": "Partien",
+    "best": "Bestes Ergebnis",
+    "accuracy": "Genauigkeit",
+    "locked": "Noch nicht gespielt"
+  },
+  "sessions": {
+    "empty": "Noch keine Sitzungen. Starte die erste!",
+    "xp": "{xp} XP",
+    "min": "{n} Min.",
+    "mode": {
+      "recommended": "Empfohlen",
+      "manual": "Freies Spiel",
+      "test": "Test"
+    }
+  },
+  "lessons": {
+    "done": "Fertig",
+    "current": "Als Nächstes",
+    "open": "Offen",
+    "locked": "Gesperrt",
+    "mastery": "{pct} % gemeistert"
+  },
+  "vocab": {
+    "status": "Status",
+    "cefr": "Niveau",
+    "tag": "Thema",
+    "all": "Alle",
+    "count": "{n} von {total} Wörtern",
+    "empty": "Keine Wörter passen zu diesen Filtern.",
+    "listen": "{word} anhören",
+    "s": {
+      "all": "Alle",
+      "learned": "Gelernt",
+      "learning": "In Arbeit",
+      "new": "Nicht begonnen",
+      "locked": "Gesperrt"
+    }
+  }
+}

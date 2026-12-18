@@ -1,0 +1,39 @@
+{
+  "pixel-blaster": { "title": "Pixel Blaster", "howto": "Tire sur l'alien qui porte la bonne traduction avant que la vague ne t'atteigne." },
+  "article-runner": { "title": "Article Runner", "howto": "Cours et saute dans la voie qui porte le bon article pour chaque nom." },
+  "boss-typer": { "title": "Boss Typer", "howto": "Tape le mot sans faute pour frapper le boss avant la fin du chrono." },
+  "dungeon-doors": { "title": "Dungeon Doors", "howto": "Choisis la porte avec la bonne forme du verbe pour le pronom affiché." },
+  "combo-chain": { "title": "Combo Chain", "howto": "Touche les mots dans le bon ordre pour former la phrase et garder ton combo." },
+  "speech-bubble": { "title": "Speech Bubble", "howto": "Complète la bulle avec le mot qui convient." },
+  "panel-shuffle": { "title": "Panel Shuffle", "howto": "Remets les cases de la bande dessinée dans le bon ordre." },
+  "letter-rescue": { "title": "Letter Rescue", "howto": "Attrape les lettres qui tombent dans le bon ordre pour écrire le mot." },
+  "villain-memory": { "title": "Villain Memory", "howto": "Retourne les cartes pour associer chaque mot à sa traduction." },
+  "ink-studio": { "title": "Ink Studio", "howto": "Glisse chaque mot dans le bac qui correspond à son genre." },
+  "interrogation": { "title": "Interrogation", "howto": "Écoute le témoin et choisis ce qui a vraiment été dit." },
+  "vault-cracker": { "title": "Vault Cracker", "howto": "Tourne les molettes pour écrire le mot secret et ouvrir le coffre-fort." },
+  "evidence-board": { "title": "Evidence Board", "howto": "Relie chaque indice à son partenaire avec un fil." },
+  "wire-defuse": { "title": "Wire Defuse", "howto": "Coupe le fil portant la bonne forme grammaticale avant que la bombe n'explose." },
+  "suspect-lineup": { "title": "Suspect Lineup", "howto": "Repère la phrase fautive parmi les suspects." },
+  "order-up": { "title": "Order Up", "howto": "Écoute le client et sers le plat qu'il a commandé." },
+  "chop-chop": { "title": "Chop Chop", "howto": "Trie les ingrédients dans les bons bacs avant qu'ils ne s'accumulent." },
+  "recipe-steps": { "title": "Recipe Steps", "howto": "Remets les étapes de la recette dans le bon ordre." },
+  "spice-rack": { "title": "Spice Rack", "howto": "Range chaque pot d'épices sur l'étagère du bon genre." },
+  "word-kitchen": { "title": "Word Kitchen", "howto": "Assemble les morceaux pour cuisiner la bonne forme du mot." },
+  "pause": "Pause",
+  "resume": "Reprendre",
+  "score": "Score",
+  "time": "Temps",
+  "correct": "Bravo !",
+  "wrong": "Pas tout à fait",
+  "ready": "Prêt ?",
+  "go": "Partez !",
+  "theme": { "video-games": "Jeux vidéo", "comics": "Bandes dessinées", "thriller": "Thriller", "kitchen": "Cuisine" },
+  "skill": {
+    "vocab": "Vocabulaire", "gender": "Genre", "conjugation": "Conjugaison", "order": "Ordre des mots",
+    "listening": "Compréhension orale", "spelling": "Orthographe", "grammar": "Grammaire", "morphology": "Formes des mots"
+  },
+  "cefr": {
+    "A0": "Débutant (A0)", "A1": "Élémentaire (A1)", "A2": "Pré-intermédiaire (A2)", "B1": "Intermédiaire (B1)",
+    "B2": "Intermédiaire supérieur (B2)", "C1": "Avancé (C1)", "C2": "Maîtrise (C2)"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Community",
+  "subtitle": "A friendly look at what we are learning together. No rankings, no scores.",
+  "off": { "title": "The community page is switched off", "text": "An administrator has turned it off for now." },
+  "together": "Together we learned {n} words this week",
+  "sessions": "{n} practice sessions this week",
+  "sessions_one": "{n} practice session this week",
+  "players": "{n} people are learning here",
+  "players_one": "{n} person is learning here",
+  "languages": { "title": "Languages being learned", "hint": "Shares of learners per language, just to see what is popular." },
+  "share": "{pct}% of learners",
+  "gallery": {
+    "title": "Players who chose to be shown",
+    "order": "Order",
+    "alpha": "A to Z",
+    "shuffle": "Shuffled",
+    "orderHint": "The order carries no meaning.",
+    "milestones": "Recent milestones",
+    "noMilestones": "Just getting started",
+    "empty": { "title": "Nobody has joined the gallery yet", "text": "Be the first: share your name in Settings and say hello." }
+  },
+  "privacy": {
+    "title": "What is shared",
+    "text": "Only if you opt in: your display name, the languages you learn and your latest milestones. Never your email, scores or exact progress. You can change this at any time.",
+    "button": "Open Settings"
+  }
+}

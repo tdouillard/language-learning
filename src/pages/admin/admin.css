@@ -1,0 +1,18 @@
+/* Admin tab layout on top of Pebble tokens. Tap targets use --pb-tap (>= 44px). */
+.admin { max-width: 48rem; }
+.admin-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--pb-s1); }
+.admin-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: var(--pb-s3);
+  min-height: var(--pb-tap);
+}
+.admin-row__text { display: grid; gap: 0.125rem; min-width: 0; }
+.admin-row__label { font-weight: 700; overflow-wrap: anywhere; }
+.admin-row__switch { min-width: var(--pb-tap); min-height: var(--pb-tap); }
+.admin-theme { display: grid; gap: var(--pb-s2); margin-top: var(--pb-s3); }
+.admin-actions { display: flex; flex-wrap: wrap; gap: var(--pb-s2); align-items: center; }
+.admin-actions .pb-btn { min-height: var(--pb-tap); }
+.admin-status { min-height: var(--pb-tap); display: flex; align-items: center; }
+.admin-summary { margin: 0; padding-left: var(--pb-s4); display: grid; gap: var(--pb-s1); }

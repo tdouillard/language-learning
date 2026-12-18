@@ -1,0 +1,45 @@
+{
+  "fsrs": {
+    "requestRetention": 0.9,
+    "maximumIntervalDays": 36500,
+    "enableFuzz": false
+  },
+  "rating": {
+    "fastMs": 2000,
+    "slowMs": 6000
+  },
+  "session": {
+    "size": 20,
+    "newRatio": 0.3,
+    "maxNew": 10
+  },
+  "mastery": {
+    "stabilityDays": 7,
+    "unlockThreshold": 0.8
+  },
+  "recommender": {
+    "baseWeight": 0.1,
+    "weaknessWeight": 1,
+    "preferenceBoost": 1.5,
+    "recentPenalty": 0.3,
+    "recentWindow": 2,
+    "defaultWeakness": 0.5
+  },
+  "fluency": {
+    "maxLevel": 5,
+    "startLevel": 2,
+    "upStep": 1,
+    "downStep": 1,
+    "itemsPerSkill": 8,
+    "estimateWindow": 6,
+    "minFeatureAnswers": 2,
+    "focusCount": 3,
+    "cefrThresholds": [
+      { "cefr": "A0", "min": 0 },
+      { "cefr": "A1", "min": 20 },
+      { "cefr": "A2", "min": 45 },
+      { "cefr": "B1", "min": 65 },
+      { "cefr": "B2", "min": 85 }
+    ]
+  }
+}

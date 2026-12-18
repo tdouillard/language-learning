@@ -1,0 +1,66 @@
+- concept: food.apple
+  lemma: appel
+  features: { gender: common }
+  forms: { pl: appels, dim: appeltje }
+  audio: auto
+  examples:
+    - { text: "De appel is vers.", concepts: [food.apple] }
+- concept: food.bread
+  lemma: brood
+  features: { gender: neuter }
+  forms: { pl: broden, dim: broodje }
+  audio: auto
+  examples:
+    - { text: "Het brood is warm.", concepts: [food.bread] }
+- concept: food.cheese
+  lemma: kaas
+  features: { gender: common }
+  forms: { pl: kazen, dim: kaasje }
+  audio: auto
+  examples:
+    - { text: "Ik eet de kaas.", concepts: [food.cheese] }
+- concept: food.milk
+  lemma: melk
+  features: { gender: common }
+  audio: auto
+  examples:
+    - { text: "De melk is koud.", concepts: [food.milk] }
+- concept: food.water
+  lemma: water
+  features: { gender: neuter }
+  audio: auto
+  examples:
+    - { text: "Het water is koud.", concepts: [food.water] }
+- concept: food.egg
+  lemma: ei
+  features: { gender: neuter }
+  forms: { pl: eieren, dim: eitje }
+  audio: auto
+- concept: food.fish
+  lemma: vis
+  features: { gender: common }
+  forms: { pl: vissen, dim: visje }
+  audio: auto
+- concept: food.rice
+  lemma: rijst
+  features: { gender: common }
+  audio: auto
+- concept: food.soup
+  lemma: soep
+  features: { gender: common }
+  forms: { pl: soepen, dim: soepje }
+  audio: auto
+- concept: food.cake
+  lemma: taart
+  features: { gender: common }
+  forms: { pl: taarten, dim: taartje }
+  audio: auto
+- concept: food.butter
+  lemma: boter
+  features: { gender: common }
+  audio: auto
+- concept: food.salad
+  lemma: salade
+  features: { gender: common }
+  forms: { pl: salades, dim: saladetje }
+  audio: auto

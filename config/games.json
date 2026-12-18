@@ -1,0 +1,1058 @@
+{
+  "engine": {
+    "landscape": {
+      "width": 320,
+      "height": 180
+    },
+    "portrait": {
+      "width": 180,
+      "height": 320
+    },
+    "maxScale": 8,
+    "countdownMs": 3000,
+    "countdownStepMs": 1000,
+    "maxFrameMs": 100,
+    "scoring": {
+      "basePoints": 10,
+      "speedBonusMax": 5,
+      "comboStep": 0.1,
+      "comboMax": 3,
+      "wrongPenalty": 0
+    }
+  },
+  "themes": {
+    "video-games": {
+      "palette": [
+        "#0b0b1e",
+        "#1b1b3a",
+        "#2e2e6b",
+        "#5b3fd1",
+        "#00e5ff",
+        "#ff2bd6",
+        "#39ff14",
+        "#fff200",
+        "#ff3860",
+        "#ffffff",
+        "#8a8aa8",
+        "#ff9100",
+        "#00a8c6",
+        "#a01f8f",
+        "#1f9e0b",
+        "#c9b800"
+      ]
+    },
+    "comics": {
+      "palette": [
+        "#111111",
+        "#ffffff",
+        "#e8202a",
+        "#1c4fd8",
+        "#ffd400",
+        "#f7a8b8",
+        "#7ec8e3",
+        "#2e8b3d",
+        "#f28c28",
+        "#8b4fb8",
+        "#f4e9d0",
+        "#b0b0b0",
+        "#7a1018",
+        "#10286e",
+        "#a88f00",
+        "#d9d9d9"
+      ]
+    },
+    "thriller": {
+      "palette": [
+        "#05070d",
+        "#0d1424",
+        "#16233f",
+        "#24396b",
+        "#3d5a99",
+        "#6f8fcf",
+        "#c9d6f0",
+        "#ffb347",
+        "#d98324",
+        "#8a4b0f",
+        "#e5e5e5",
+        "#7a7f8c",
+        "#b3202f",
+        "#3b0b10",
+        "#2a2f3a",
+        "#f5d28a"
+      ]
+    },
+    "kitchen": {
+      "palette": [
+        "#160c10",
+        "#120d1c",
+        "#2a1a0e",
+        "#3a2412",
+        "#4a2a14",
+        "#6e4222",
+        "#8e5a2e",
+        "#b07a3e",
+        "#d29a56",
+        "#2a1d36",
+        "#46324f",
+        "#241a44",
+        "#7e68d0",
+        "#7a1424",
+        "#d03a4c",
+        "#f06a76",
+        "#2f6b2c",
+        "#58c04a",
+        "#8be070",
+        "#c8312a",
+        "#f4c430",
+        "#ffe27a",
+        "#ffd166",
+        "#fff6d8",
+        "#9a5a44",
+        "#e8aa80",
+        "#f8cfa8",
+        "#8c96ac",
+        "#e8edf5",
+        "#ffffff",
+        "#fffbee",
+        "#ffc46e"
+      ]
+    }
+  },
+  "games": [
+    {
+      "id": "pixel-blaster",
+      "theme": "video-games",
+      "mechanic": "shooter",
+      "skills": [
+        "vocab"
+      ],
+      "itemShape": "choice",
+      "durationSec": [
+        60,
+        120
+      ],
+      "minItems": 8,
+      "maxItems": 30,
+      "requires": [],
+      "titleKey": "games.pixel-blaster.title"
+    },
+    {
+      "id": "article-runner",
+      "theme": "video-games",
+      "mechanic": "runner",
+      "skills": [
+        "gender"
+      ],
+      "itemShape": "choice",
+      "durationSec": [
+        60,
+        120
+      ],
+      "minItems": 10,
+      "maxItems": 40,
+      "requires": [
+        {
+          "feature": "gender",
+          "display": "article"
+        }
+      ],
+      "titleKey": "games.article-runner.title"
+    },
+    {
+      "id": "boss-typer",
+      "theme": "video-games",
+      "mechanic": "typer",
+      "skills": [
+        "spelling",
+        "vocab"
+      ],
+      "itemShape": "spell",
+      "durationSec": [
+        90,
+        150
+      ],
+      "minItems": 6,
+      "maxItems": 25,
+      "requires": [],
+      "titleKey": "games.boss-typer.title"
+    },
+    {
+      "id": "dungeon-doors",
+      "theme": "video-games",
+      "mechanic": "doors",
+      "skills": [
+        "conjugation"
+      ],
+      "itemShape": "choice",
+      "durationSec": [
+        60,
+        120
+      ],
+      "minItems": 8,
+      "maxItems": 30,
+      "requires": [
+        {
+          "feature": "person"
+        }
+      ],
+      "titleKey": "games.dungeon-doors.title"
+    },
+    {
+      "id": "combo-chain",
+      "theme": "video-games",
+      "mechanic": "chain",
+      "skills": [
+        "order"
+      ],
+      "itemShape": "sequence",
+      "durationSec": [
+        90,
+        150
+      ],
+      "minItems": 5,
+      "maxItems": 20,
+      "requires": [],
+      "titleKey": "games.combo-chain.title"
+    },
+    {
+      "id": "speech-bubble",
+      "theme": "comics",
+      "mechanic": "cloze-panel",
+      "skills": [
+        "vocab",
+        "grammar"
+      ],
+      "itemShape": "cloze",
+      "durationSec": [
+        60,
+        120
+      ],
+      "minItems": 5,
+      "maxItems": 30,
+      "requires": [],
+      "titleKey": "games.speech-bubble.title"
+    },
+    {
+      "id": "panel-shuffle",
+      "theme": "comics",
+      "mechanic": "shuffle",
+      "skills": [
+        "order"
+      ],
+      "itemShape": "sequence",
+      "durationSec": [
+        90,
+        150
+      ],
+      "minItems": 5,
+      "maxItems": 20,
+      "requires": [],
+      "titleKey": "games.panel-shuffle.title"
+    },
+    {
+      "id": "letter-rescue",
+      "theme": "comics",
+      "mechanic": "catcher",
+      "skills": [
+        "spelling"
+      ],
+      "itemShape": "spell",
+      "durationSec": [
+        60,
+        120
+      ],
+      "minItems": 6,
+      "maxItems": 25,
+      "requires": [],
+      "titleKey": "games.letter-rescue.title"
+    },
+    {
+      "id": "villain-memory",
+      "theme": "comics",
+      "mechanic": "memory",
+      "skills": [
+        "vocab"
+      ],
+      "itemShape": "pair",
+      "durationSec": [
+        90,
+        150
+      ],
+      "minItems": 6,
+      "maxItems": 12,
+      "requires": [],
+      "titleKey": "games.villain-memory.title"
+    },
+    {
+      "id": "ink-studio",
+      "theme": "comics",
+      "mechanic": "sort-bins",
+      "skills": [
+        "gender",
+        "grammar"
+      ],
+      "itemShape": "categorize",
+      "durationSec": [
+        60,
+        120
+      ],
+      "minItems": 10,
+      "maxItems": 30,
+      "requires": [
+        {
+          "feature": "gender"
+        }
+      ],
+      "titleKey": "games.ink-studio.title"
+    },
+    {
+      "id": "interrogation",
+      "theme": "thriller",
+      "mechanic": "listen-pick",
+      "skills": [
+        "listening"
+      ],
+      "itemShape": "listen-choose",
+      "durationSec": [
+        90,
+        150
+      ],
+      "minItems": 8,
+      "maxItems": 25,
+      "requires": [],
+      "titleKey": "games.interrogation.title"
+    },
+    {
+      "id": "vault-cracker",
+      "theme": "thriller",
+      "mechanic": "dials",
+      "skills": [
+        "spelling"
+      ],
+      "itemShape": "spell",
+      "durationSec": [
+        90,
+        150
+      ],
+      "minItems": 5,
+      "maxItems": 15,
+      "requires": [],
+      "titleKey": "games.vault-cracker.title"
+    },
+    {
+      "id": "evidence-board",
+      "theme": "thriller",
+      "mechanic": "connect",
+      "skills": [
+        "vocab",
+        "grammar"
+      ],
+      "itemShape": "pair",
+      "durationSec": [
+        90,
+        150
+      ],
+      "minItems": 6,
+      "maxItems": 12,
+      "requires": [],
+      "titleKey": "games.evidence-board.title"
+    },
+    {
+      "id": "wire-defuse",
+      "theme": "thriller",
+      "mechanic": "timed-choice",
+      "skills": [
+        "grammar"
+      ],
+      "itemShape": "choice",
+      "durationSec": [
+        60,
+        120
+      ],
+      "minItems": 6,
+      "maxItems": 30,
+      "requires": [
+        {
+          "feature": "case"
+        }
+      ],
+      "titleKey": "games.wire-defuse.title"
+    },
+    {
+      "id": "suspect-lineup",
+      "theme": "thriller",
+      "mechanic": "error-spot",
+      "skills": [
+        "grammar"
+      ],
+      "itemShape": "error-spot",
+      "durationSec": [
+        90,
+        180
+      ],
+      "minItems": 6,
+      "maxItems": 20,
+      "requires": [],
+      "titleKey": "games.suspect-lineup.title"
+    },
+    {
+      "id": "order-up",
+      "theme": "kitchen",
+      "mechanic": "listen-pick",
+      "skills": [
+        "listening",
+        "vocab"
+      ],
+      "itemShape": "listen-choose",
+      "durationSec": [
+        60,
+        120
+      ],
+      "minItems": 6,
+      "maxItems": 30,
+      "requires": [],
+      "titleKey": "games.order-up.title"
+    },
+    {
+      "id": "chop-chop",
+      "theme": "kitchen",
+      "mechanic": "sort-bins",
+      "skills": [
+        "vocab",
+        "grammar"
+      ],
+      "itemShape": "categorize",
+      "durationSec": [
+        60,
+        120
+      ],
+      "minItems": 10,
+      "maxItems": 30,
+      "requires": [],
+      "titleKey": "games.chop-chop.title"
+    },
+    {
+      "id": "recipe-steps",
+      "theme": "kitchen",
+      "mechanic": "shuffle",
+      "skills": [
+        "order",
+        "conjugation"
+      ],
+      "itemShape": "sequence",
+      "durationSec": [
+        90,
+        150
+      ],
+      "minItems": 5,
+      "maxItems": 20,
+      "requires": [],
+      "titleKey": "games.recipe-steps.title"
+    },
+    {
+      "id": "spice-rack",
+      "theme": "kitchen",
+      "mechanic": "sort-bins",
+      "skills": [
+        "gender"
+      ],
+      "itemShape": "categorize",
+      "durationSec": [
+        60,
+        120
+      ],
+      "minItems": 10,
+      "maxItems": 30,
+      "requires": [
+        {
+          "feature": "gender",
+          "display": "article"
+        }
+      ],
+      "titleKey": "games.spice-rack.title"
+    },
+    {
+      "id": "word-kitchen",
+      "theme": "kitchen",
+      "mechanic": "builder",
+      "skills": [
+        "morphology"
+      ],
+      "itemShape": "form-build",
+      "durationSec": [
+        90,
+        150
+      ],
+      "minItems": 3,
+      "maxItems": 20,
+      "requires": [],
+      "titleKey": "games.word-kitchen.title"
+    }
+  ],
+  "tuning": {
+    "pixel-blaster": {
+      "hearts": 3,
+      "fallMs": 9000,
+      "minFallMs": 4500,
+      "fallSpeedUpMs": 250,
+      "bulletSpeedPerMs": 0.0022,
+      "correctFeedbackMs": 600,
+      "wrongRevealMs": 1100,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "promptHeight": 16,
+      "promptMaxWidth": 150,
+      "fieldTopGap": 24,
+      "shipFromBottom": 26,
+      "labelHeight": 13,
+      "labelGap": 3,
+      "labelMargin": 3,
+      "enemyScale": 2,
+      "shipScale": 2,
+      "shipSlideMs": 90,
+      "enemyBobPx": 2,
+      "enemyBobMs": 260,
+      "starSpeedFar": 0.006,
+      "starSpeedNear": 0.02,
+      "sparksCorrect": 20,
+      "sparksWrong": 10
+    },
+    "article-runner": {
+      "hearts": 3,
+      "approachMs": 5200,
+      "minApproachMs": 3000,
+      "approachSpeedUpMs": 120,
+      "correctFeedbackMs": 700,
+      "wrongRevealMs": 1100,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "promptHeight": 16,
+      "promptMaxWidth": 150,
+      "heroX": 52,
+      "heroScale": 2,
+      "groundFromBottom": 22,
+      "lowestLift": 14,
+      "topGap": 24,
+      "maxRowStep": 40,
+      "platformWidth": 56,
+      "platformHeight": 13,
+      "jumpLeadFrac": 0.22,
+      "jumpArcPx": 18,
+      "runStepMs": 110,
+      "skylineSpeed": 0.012,
+      "nebulaSpeed": 0.004,
+      "groundSpeedBase": 1,
+      "sparksCorrect": 20,
+      "sparksWrong": 10
+    },
+    "boss-typer": {
+      "hearts": 3,
+      "bossHp": 8,
+      "damage": 1,
+      "wordBaseMs": 5000,
+      "wordPerCharMs": 1200,
+      "correctFeedbackMs": 800,
+      "wrongRevealMs": 1400,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "promptHeight": 16,
+      "promptMaxWidth": 150,
+      "hintFraction": 0.5,
+      "keyHeightLandscape": 13,
+      "keyHeightPortrait": 17,
+      "keyColsLandscape": 10,
+      "keyColsPortrait": 8,
+      "keyGap": 1,
+      "keyFlashMs": 160,
+      "slotMaxWidth": 12,
+      "slotHeight": 14,
+      "bossIdleBobPx": 2,
+      "bossBobMs": 300,
+      "hitShakeMs": 260,
+      "hitShakePx": 3,
+      "sparksCorrect": 24,
+      "sparksWrong": 10,
+      "bossScale": 3,
+      "bossTopGap": 6,
+      "hpBarH": 4,
+      "hpGap": 4,
+      "slotGap": 2,
+      "keyMargin": 4,
+      "markScale": 1,
+      "markInset": 3
+    },
+    "dungeon-doors": {
+      "hearts": 3,
+      "torchMs": 12000,
+      "correctFeedbackMs": 900,
+      "wrongRevealMs": 1300,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "promptHeight": 16,
+      "promptMaxWidth": 170,
+      "doorMaxWidth": 56,
+      "doorHeight": 74,
+      "doorGapMin": 6,
+      "doorsFromBottom": 40,
+      "plaqueHeight": 13,
+      "plaqueGap": 3,
+      "heroScale": 2,
+      "heroFromBottom": 6,
+      "walkMs": 380,
+      "flickerMs": 90,
+      "sparksCorrect": 22,
+      "sparksWrong": 12,
+      "signMarginY": 4,
+      "torchGapY": 4,
+      "torchBarH": 3,
+      "markScale": 1,
+      "markInset": 3
+    },
+    "combo-chain": {
+      "hearts": 3,
+      "maxMistakes": 3,
+      "chainBaseMs": 8000,
+      "chainPerTokenMs": 3500,
+      "correctFeedbackMs": 900,
+      "wrongRevealMs": 1700,
+      "shuffleTries": 6,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "blockHeight": 15,
+      "blockGap": 4,
+      "blockPadX": 5,
+      "minBlockWidth": 22,
+      "railTop": 30,
+      "railGap": 6,
+      "poolBottomMargin": 10,
+      "easeFraction": 0.35,
+      "shakeMs": 280,
+      "shakePx": 2,
+      "pulseMs": 220,
+      "sparksCorrect": 14,
+      "sparksWrong": 6,
+      "charPx": 5,
+      "blockMaxW": 80,
+      "cardMargin": 8,
+      "timerBarH": 3
+    },
+    "speech-bubble": {
+      "hearts": 3,
+      "patienceMs": 12000,
+      "correctFeedbackMs": 800,
+      "wrongRevealMs": 1300,
+      "lowPatience": 0.3,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "sparksCorrect": 16,
+      "sparksWrong": 8,
+      "bubbleMaxW": 260,
+      "bubbleH": 44,
+      "bubbleTop": 6,
+      "bubbleTailX": 40,
+      "textSize": 9,
+      "textPad": 6,
+      "patienceGapY": 4,
+      "patienceBarH": 3,
+      "boxMargin": 10,
+      "boxGap": 6,
+      "boxH": 34,
+      "boxMaxW": 96,
+      "boxStackH": 30,
+      "boxesFromBottom": 8,
+      "markScale": 1,
+      "markBoxW": 9,
+      "markInset": 3
+    },
+    "villain-memory": {
+      "pairsPerBoard": 4,
+      "mismatchHoldMs": 900,
+      "boardPauseMs": 1200,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "sparksCorrect": 14,
+      "sparksWrong": 6,
+      "colsLandscape": 4,
+      "colsPortrait": 2,
+      "cellMaxW": 64,
+      "cellMaxH": 44,
+      "cellGap": 6,
+      "cardMargin": 10,
+      "cardTopGap": 6,
+      "cardBottomGap": 8,
+      "textSize": 8,
+      "textPad": 4
+    },
+    "letter-rescue": {
+      "hearts": 3,
+      "fallMs": 2600,
+      "spawnEveryMs": 900,
+      "needChance": 0.5,
+      "wordMs": 16000,
+      "correctFeedbackMs": 800,
+      "wrongRevealMs": 1200,
+      "laneGap": 0.25,
+      "lanesLandscape": 4,
+      "lanesPortrait": 3,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "sparksCorrect": 14,
+      "sparksWrong": 6,
+      "progressTop": 4,
+      "progressSlotW": 12,
+      "progressSlotH": 14,
+      "progressGap": 3,
+      "tileSize": 22,
+      "catchFromBottom": 8,
+      "heroScale": 2
+    },
+    "panel-shuffle": {
+      "hearts": 3,
+      "itemMs": 20000,
+      "correctFeedbackMs": 900,
+      "wrongRevealMs": 1400,
+      "reshuffleTries": 6,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "lowPatience": 0.3,
+      "patienceBarH": 3,
+      "boardTopGap": 8,
+      "margin": 8,
+      "poolGap": 8,
+      "colsLandscape": 4,
+      "colsPortrait": 2,
+      "panelMaxW": 72,
+      "panelMaxH": 80,
+      "panelGap": 8,
+      "poolColsLandscape": 4,
+      "poolColsPortrait": 2,
+      "chipMaxW": 72,
+      "chipH": 22,
+      "chipGap": 5,
+      "captionH": 14,
+      "captionInset": 3,
+      "captionTextSize": 8,
+      "chipTextSize": 8,
+      "badgeSize": 12,
+      "badgeTextSize": 8,
+      "artSize": 18,
+      "artGap": 2,
+      "textPad": 3,
+      "shakePx": 2,
+      "shakeMs": 500,
+      "shakePeriodMs": 90
+    },
+    "ink-studio": {
+      "hearts": 3,
+      "patienceMs": 9000,
+      "correctFeedbackMs": 800,
+      "wrongRevealMs": 1300,
+      "lowPatience": 0.3,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "sparksCorrect": 14,
+      "sparksWrong": 6,
+      "wordTop": 6,
+      "wordW": 150,
+      "wordH": 30,
+      "patienceGapY": 5,
+      "patienceBarH": 3,
+      "binW": 84,
+      "binH": 46,
+      "binGap": 8,
+      "binsFromBottom": 10,
+      "textSize": 8,
+      "markScale": 1,
+      "markBoxW": 9,
+      "markInset": 3
+    },
+    "order-up": {
+      "hearts": 3,
+      "patienceMs": 9000,
+      "correctFeedbackMs": 700,
+      "wrongRevealMs": 1000,
+      "lowPatience": 0.3,
+      "hudHeight": 12,
+      "counterFromBottom": 62,
+      "actorAboveCounter": 68,
+      "chefX": 8,
+      "customerFromRight": 68,
+      "dishWidth": 56,
+      "dishHeight": 44,
+      "dishYFromBottom": 54,
+      "minDishGap": 2,
+      "spriteScale": 2,
+      "dishBobPx": 1,
+      "dishBobMs": 160,
+      "bubbleWidth": 128,
+      "bubbleHeight": 26,
+      "bubbleMarginRight": 24,
+      "bubbleAboveActor": 36,
+      "actorBobPx": 1.5,
+      "actorBobMs": 230,
+      "timerBarWidth": 104,
+      "steamEveryMs": 117,
+      "steamLifeMs": 920,
+      "steamRisePerMs": 0.03,
+      "sparkLifeMs": 570,
+      "sparkSpread": 0.036,
+      "sparkLift": 0.024,
+      "sparkRand": 0.096,
+      "gravityPerMs2": 0.00025,
+      "sparksCorrect": 18,
+      "sparksWrong": 8
+    },
+    "interrogation": {
+      "hearts": 3,
+      "patienceMs": 10000,
+      "correctFeedbackMs": 800,
+      "wrongRevealMs": 1400,
+      "lowPatience": 0.3,
+      "horizonFrac": 0.55,
+      "bustX": 12,
+      "bustGapY": 8,
+      "bustBobPx": 1,
+      "bustBobMs": 300,
+      "bubbleMaxWidth": 150,
+      "bubbleHeight": 30,
+      "bubbleGapX": 4,
+      "bubbleTailX": 4,
+      "textPad": 4,
+      "patienceGapY": 4,
+      "patienceBarH": 3,
+      "lampTopW": 10,
+      "lampBottomW": 120,
+      "cardMargin": 8,
+      "cardsFromBottom": 8,
+      "cardMaxWidth": 84,
+      "cardHeight": 40,
+      "cardStackHeight": 40,
+      "cardGap": 6,
+      "cardTextSize": 8,
+      "cardTextPad": 5,
+      "cardNumberSize": 7,
+      "cardInset": 2,
+      "markScale": 1
+    },
+    "wire-defuse": {
+      "hearts": 3,
+      "baseMs": 9000,
+      "minMs": 4000,
+      "shrinkMs": 400,
+      "correctFeedbackMs": 800,
+      "wrongRevealMs": 1300,
+      "lowFuse": 0.3,
+      "horizonFrac": 0.45,
+      "noteWidth": 220,
+      "noteHeight": 30,
+      "noteGapY": 6,
+      "noteTextSize": 8,
+      "textPad": 5,
+      "fuseInset": 3,
+      "fuseH": 3,
+      "tileMargin": 10,
+      "tileWidth": 84,
+      "tileHeight": 40,
+      "tileStackHeight": 40,
+      "tileGap": 6,
+      "cardsFromBottom": 8,
+      "tileTextSize": 8,
+      "tileTextPad": 5,
+      "cardInset": 2,
+      "cardNumberSize": 7,
+      "markScale": 1,
+      "spineX": 8,
+      "spineW": 6,
+      "wireSag": 8,
+      "wireSteps": 12,
+      "wireThickness": 2
+    },
+    "suspect-lineup": {
+      "hearts": 3,
+      "patienceMs": 12000,
+      "correctFeedbackMs": 800,
+      "wrongRevealMs": 1300,
+      "lowPatience": 0.3,
+      "horizonFrac": 0.5,
+      "topGapY": 10,
+      "patienceGapY": 3,
+      "patienceBarH": 3,
+      "cardMargin": 8,
+      "slotMaxWidth": 96,
+      "slotGap": 6,
+      "slotInnerGap": 3,
+      "captionH": 34,
+      "portraitSlotH": 60,
+      "captionPad": 4,
+      "captionTextSize": 8,
+      "bustBobPx": 1,
+      "bustBobMs": 300,
+      "markScale": 1,
+      "cardInset": 2,
+      "cardNumberSize": 7
+    },
+    "vault-cracker": {
+      "hearts": 3,
+      "itemMs": 14000,
+      "maxAttempts": 3,
+      "attemptFeedbackMs": 900,
+      "correctFeedbackMs": 900,
+      "wrongRevealMs": 1500,
+      "lowPatience": 0.3,
+      "horizonFrac": 0.4,
+      "noteWidth": 220,
+      "noteHeight": 26,
+      "noteGapY": 6,
+      "noteTextSize": 8,
+      "textPad": 5,
+      "patienceGapY": 4,
+      "patienceBarH": 3,
+      "vaultGapY": 6,
+      "vaultMargin": 8,
+      "vaultPad": 6,
+      "dialMaxW": 24,
+      "dialH": 30,
+      "dialGap": 5,
+      "dialTextSize": 10,
+      "arrowGap": 3,
+      "arrowScale": 2,
+      "leverW": 44,
+      "leverH": 24,
+      "leverGapY": 6,
+      "iconScale": 2,
+      "pipSize": 4,
+      "pipGap": 4,
+      "markScale": 1,
+      "markGapY": 3
+    },
+    "evidence-board": {
+      "hearts": 3,
+      "pairsPerRound": 4,
+      "wrongFeedbackMs": 1100,
+      "roundClearMs": 1200,
+      "quickLinkMs": 4000,
+      "horizonFrac": 0.5,
+      "topGapY": 6,
+      "cardMargin": 8,
+      "columnGap": 28,
+      "rowGap": 5,
+      "maxRowH": 32,
+      "cardTextSize": 8,
+      "cardTextPad": 5,
+      "stringSag": 6,
+      "stringSteps": 14,
+      "stringThickness": 2
+    },
+    "recipe-steps": {
+      "hearts": 3,
+      "itemMs": 20000,
+      "correctFeedbackMs": 900,
+      "wrongRevealMs": 1400,
+      "reshuffleTries": 6,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "lowPatience": 0.3,
+      "topGapY": 6,
+      "cardMargin": 8,
+      "promptH": 22,
+      "promptTextSize": 8,
+      "promptPad": 5,
+      "patienceGapY": 4,
+      "patienceBarH": 3,
+      "stripGapY": 6,
+      "poolGapY": 10,
+      "stripCols": 4,
+      "poolCols": 4,
+      "chipMaxW": 72,
+      "chipH": 22,
+      "chipGap": 5,
+      "chipTextSize": 8,
+      "markScale": 1,
+      "markInset": 3,
+      "markBoxW": 9
+    },
+    "word-kitchen": {
+      "hearts": 3,
+      "itemMs": 18000,
+      "correctFeedbackMs": 900,
+      "wrongRevealMs": 1400,
+      "reshuffleTries": 6,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "lowPatience": 0.3,
+      "topGapY": 6,
+      "cardMargin": 8,
+      "promptH": 22,
+      "promptTextSize": 8,
+      "promptPad": 5,
+      "patienceGapY": 4,
+      "patienceBarH": 3,
+      "stripGapY": 6,
+      "poolGapY": 10,
+      "stripCols": 4,
+      "poolCols": 4,
+      "chipMaxW": 72,
+      "chipH": 22,
+      "chipGap": 5,
+      "chipTextSize": 8,
+      "markScale": 1,
+      "markInset": 3,
+      "markBoxW": 9
+    },
+    "chop-chop": {
+      "hearts": 3,
+      "slots": 6,
+      "matchMax": 3,
+      "roundMs": 14000,
+      "settleMs": 1300,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "lowPatience": 0.3,
+      "topGapY": 6,
+      "cardMargin": 8,
+      "recipeH": 22,
+      "recipeTextSize": 8,
+      "recipePad": 5,
+      "knifeScale": 2,
+      "timerGapY": 4,
+      "timerBarH": 3,
+      "gridGapY": 8,
+      "cols": 3,
+      "cellMaxW": 84,
+      "cellH": 56,
+      "cellGap": 6,
+      "foodScale": 2,
+      "cellLabelSize": 8,
+      "cellLabelBottom": 12,
+      "markScale": 1,
+      "markInset": 3,
+      "markBoxW": 9
+    },
+    "spice-rack": {
+      "hearts": 3,
+      "patienceMs": 9000,
+      "correctFeedbackMs": 800,
+      "wrongRevealMs": 1300,
+      "lowPatience": 0.3,
+      "hudHeight": 12,
+      "timerBarWidth": 104,
+      "cardMargin": 8,
+      "jarW": 40,
+      "jarH": 46,
+      "jarLabelH": 12,
+      "jarTopGapY": 16,
+      "patienceGapY": 5,
+      "patienceBarH": 3,
+      "patienceMaxW": 120,
+      "drawerMaxW": 92,
+      "drawerH": 52,
+      "drawerGap": 8,
+      "drawerBottomGap": 8,
+      "drawerTextSize": 8,
+      "drawerTextY": 20,
+      "markScale": 1,
+      "markInset": 3,
+      "markBoxW": 9
+    }
+  }
+}

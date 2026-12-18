@@ -1,0 +1,30 @@
+- id: en.article.basic
+  cefr: A1
+  skill: grammar
+  explain:
+    en: "Use 'a' before a consonant sound (a dog) and 'an' before a vowel sound (an apple). Use 'the' for a specific thing. Plurals take no 'a' (dogs)."
+    fr: "Utilisez « a » devant un son consonne (a dog) et « an » devant un son voyelle (an apple). « The » désigne une chose précise. Le pluriel n'a pas de « a » (dogs)."
+    de: "Vor einem Konsonantenlaut steht „a“ (a dog), vor einem Vokallaut „an“ (an apple). „The“ bezeichnet etwas Bestimmtes. Der Plural hat kein „a“ (dogs)."
+    nl: "Gebruik 'a' voor een medeklinkerklank (a dog) en 'an' voor een klinkerklank (an apple). 'The' wijst iets bepaalds aan. Het meervoud heeft geen 'a' (dogs)."
+  generators: []
+- id: en.number.plural
+  cefr: A1
+  skill: grammar
+  explain:
+    en: "Most plurals add -s (cat, cats) or -es after s, x, ch, sh (fox, foxes). A few are irregular: child, children; mouse, mice; sheep, sheep."
+    fr: "La plupart des pluriels ajoutent -s (cat, cats) ou -es après s, x, ch, sh (fox, foxes). Quelques-uns sont irréguliers : child, children ; mouse, mice ; sheep, sheep."
+    de: "Die meisten Plurale hängen -s an (cat, cats) oder -es nach s, x, ch, sh (fox, foxes). Einige sind unregelmäßig: child, children; mouse, mice; sheep, sheep."
+    nl: "De meeste meervouden krijgen -s (cat, cats) of -es na s, x, ch, sh (fox, foxes). Enkele zijn onregelmatig: child, children; mouse, mice; sheep, sheep."
+  generators:
+    - shape: form-build
+      source: { pos: noun }
+- id: en.verb.present
+  cefr: A1
+  skill: conjugation
+  explain:
+    en: "In the present simple only he/she/it changes: add -s (he plays, she reads). Be and have are irregular: I am, he is, he has."
+    fr: "Au présent simple, seul he/she/it change : ajoutez -s (he plays, she reads). Be et have sont irréguliers : I am, he is, he has."
+    de: "Im Present Simple ändert sich nur he/she/it: -s anhängen (he plays, she reads). Be und have sind unregelmäßig: I am, he is, he has."
+    nl: "In de present simple verandert alleen he/she/it: voeg -s toe (he plays, she reads). Be en have zijn onregelmatig: I am, he is, he has."
+  generators:
+    - shape: choice

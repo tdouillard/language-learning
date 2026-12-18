@@ -1,0 +1,60 @@
+.game-host {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* The host sizes itself (16:9, or 9:16 on a portrait screen) so scaling never depends on the parent's height. */
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: calc(100dvh - 7.5rem);
+  background: #000;
+  outline: none;
+  touch-action: manipulation;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+@media (orientation: portrait) {
+  .game-host {
+    aspect-ratio: 9 / 16;
+    max-height: calc(100dvh - 10rem);
+  }
+}
+.game-host canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  display: block;
+  /* Drags reach the game (swipe-to-slice) instead of scrolling the page. */
+  touch-action: none;
+}
+.game-host:focus-visible {
+  outline: 3px solid var(--pb-focus, #ffd166);
+  outline-offset: -3px;
+}
+.game-host__overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  font: 700 clamp(48px, 18vmin, 120px) / 1 monospace;
+  color: #fff6d8;
+  text-shadow: 0 4px 0 #3a2412;
+}
+.game-host__overlay--paused {
+  background: rgb(0 0 0 / 55%);
+  pointer-events: auto;
+}
+.game-host__btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  min-width: var(--pb-tap, 44px);
+  min-height: var(--pb-tap, 44px);
+  border: 0;
+  border-bottom: 3px solid #5e3b1e;
+  border-radius: 10px;
+  background: #a8743a;
+  color: #fff6d8;
+  font: 700 18px system-ui, sans-serif;
+  cursor: pointer;
+}

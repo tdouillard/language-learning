@@ -1,0 +1,12 @@
+- { id: verb.be,    pos: verb, tags: [verb, basic],  cefr: A1 }
+- { id: verb.have,  pos: verb, tags: [verb, basic],  cefr: A1 }
+- { id: verb.go,    pos: verb, tags: [verb, motion], cefr: A1 }
+- { id: verb.come,  pos: verb, tags: [verb, motion], cefr: A1 }
+- { id: verb.eat,   pos: verb, tags: [verb, food],   cefr: A1 }
+- { id: verb.drink, pos: verb, tags: [verb, food],   cefr: A1 }
+- { id: verb.see,   pos: verb, tags: [verb, basic],  cefr: A1 }
+- { id: verb.want,  pos: verb, tags: [verb, basic],  cefr: A1 }
+- { id: verb.play,  pos: verb, tags: [verb, leisure], cefr: A1 }
+- { id: verb.sleep, pos: verb, tags: [verb, home],   cefr: A1 }
+- { id: verb.live,  pos: verb, tags: [verb, home],   cefr: A1 }
+- { id: verb.read,  pos: verb, tags: [verb, leisure], cefr: A1 }

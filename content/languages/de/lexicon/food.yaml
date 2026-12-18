@@ -1,0 +1,70 @@
+- concept: food.apple
+  lemma: Apfel
+  features: { gender: m }
+  forms: { pl: Äpfel }
+  audio: auto
+  examples:
+    - { text: "Der Apfel ist frisch.", concepts: [food.apple] }
+- concept: food.bread
+  lemma: Brot
+  features: { gender: n }
+  forms: { pl: Brote }
+  audio: auto
+  examples:
+    - { text: "Das Brot ist warm.", concepts: [food.bread] }
+- concept: food.cheese
+  lemma: Käse
+  features: { gender: m }
+  forms: { pl: Käse }
+  audio: auto
+  examples:
+    - { text: "Ich esse den Käse.", concepts: [food.cheese] }
+- concept: food.milk
+  lemma: Milch
+  features: { gender: f }
+  audio: auto
+  examples:
+    - { text: "Die Milch ist kalt.", concepts: [food.milk] }
+- concept: food.water
+  lemma: Wasser
+  features: { gender: n }
+  audio: auto
+  examples:
+    - { text: "Das Wasser ist kalt.", concepts: [food.water] }
+- concept: food.egg
+  lemma: Ei
+  features: { gender: n }
+  forms: { pl: Eier }
+  audio: auto
+- concept: food.fish
+  lemma: Fisch
+  features: { gender: m }
+  forms: { pl: Fische }
+  audio: auto
+  examples:
+    - { text: "Der Fisch schwimmt im Wasser.", concepts: [food.fish, food.water] }
+- concept: food.rice
+  lemma: Reis
+  features: { gender: m }
+  audio: auto
+- concept: food.soup
+  lemma: Suppe
+  features: { gender: f }
+  forms: { pl: Suppen }
+  audio: auto
+  examples:
+    - { text: "Die Suppe ist heiß.", concepts: [food.soup] }
+- concept: food.cake
+  lemma: Kuchen
+  features: { gender: m }
+  forms: { pl: Kuchen }
+  audio: auto
+- concept: food.butter
+  lemma: Butter
+  features: { gender: f }
+  audio: auto
+- concept: food.salad
+  lemma: Salat
+  features: { gender: m }
+  forms: { pl: Salate }
+  audio: auto

@@ -1,0 +1,86 @@
+{
+  "subtitle": "Choose what you learn, how you play and what you share.",
+  "nav": "Settings sections",
+  "saving": "Saving…",
+  "saved": "Saved",
+  "error": "Could not save. Your change was undone; please try again.",
+  "lang": { "en": "English", "fr": "Français", "de": "Deutsch", "nl": "Nederlands" },
+  "tab": {
+    "courses": "🌍 Languages", "mode": "🎯 Learning mode", "themes": "🎮 Themes & games",
+    "session": "⚙️ Session & sound", "privacy": "🔒 Privacy", "account": "👤 Account"
+  },
+  "courses": {
+    "title": "Languages you learn",
+    "hint": "Learn several languages at once. Removing a course keeps your progress: add it again to pick up where you left off.",
+    "empty": "No course yet. Add your first one below.",
+    "pair": "{target} from {source}",
+    "current": "Playing now",
+    "use": "Play this one",
+    "archive": "Remove",
+    "archiveFor": "Remove the {name} course",
+    "addTitle": "Add a course",
+    "target": "I want to learn",
+    "source": "I speak",
+    "choose": "Choose…",
+    "add": "Add course",
+    "same": "Pick two different languages.",
+    "duplicate": "You already have this course.",
+    "needTwo": "At least two languages are needed to make a course.",
+    "loadFailed": "Could not load the list of languages."
+  },
+  "mode": {
+    "title": "Learning mode",
+    "hint": "Who decides what you play?",
+    "recommended": "Recommended (let the app choose)",
+    "recommendedHint": "The app picks games that fit what you need to practise.",
+    "manual": "I choose",
+    "manualHint": "Pick the skills and game types you want to practise.",
+    "skills": "Skills I want to practise",
+    "mechanics": "Game types I like",
+    "mechanicsHint": "Games that share a type are ticked together.",
+    "noGames": "No game is turned on. Turn some on in Themes & games."
+  },
+  "themes": {
+    "title": "Themes & games",
+    "hint": "Turn off what you do not enjoy. Keep at least one game on.",
+    "adminOff": "Turned off for everyone by the admin.",
+    "lastTheme": "Keep at least one theme on: turning this one off would leave no game to play.",
+    "lastGame": "Keep at least one game on: this is the last one."
+  },
+  "session": {
+    "title": "Session & sound",
+    "length": "Session length",
+    "lengthHint": "How many games a daily session holds.",
+    "short": "Short", "normal": "Normal", "long": "Long",
+    "audio": "Sound",
+    "volume": "Volume",
+    "motion": "Reduce motion",
+    "motionHint": "Fewer shakes, flashes and moving backgrounds in games.",
+    "language": "Interface language"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "hint": "You decide what other players can see. Nothing is shared by default.",
+    "optIn": "Show me on the community dashboard",
+    "optInHint": "Off by default. When on, other players can see a card with your details below.",
+    "sharedTitle": "What is shown on your card",
+    "shared": {
+      "name": "Your display name",
+      "languages": "The languages you are learning",
+      "words": "How many words you have learned",
+      "achievements": "Your recent achievements"
+    },
+    "notShared": "Never shared: your email, your scores, your answers or your progress per game. There are no rankings.",
+    "name": "Display name",
+    "nameHint": "Shown on the community dashboard only if you opt in.",
+    "saveName": "Save name"
+  },
+  "account": {
+    "title": "Account",
+    "hint": "Your name, photo, password and data are managed on the Hub.",
+    "manage": "Manage my account",
+    "manageHint": "Opens your account page on the Hub.",
+    "open": "Open account page",
+    "signOutLabel": "Leave this device"
+  }
+}

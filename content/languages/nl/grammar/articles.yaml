@@ -1,0 +1,13 @@
+- id: nl.gender.basic
+  cefr: A1
+  skill: gender
+  explain:
+    en: "Dutch nouns are either common (article 'de') or neuter (article 'het'). Plurals always use 'de'. Learn each noun with its article."
+    fr: "Les noms néerlandais sont soit communs (article « de »), soit neutres (article « het »). Le pluriel utilise toujours « de ». Apprenez chaque nom avec son article."
+    de: "Niederländische Nomen sind entweder Utrum (Artikel „de“) oder Neutrum (Artikel „het“). Der Plural nimmt immer „de“. Lerne jedes Nomen mit seinem Artikel."
+    nl: "Nederlandse zelfstandige naamwoorden zijn de-woorden (algemeen) of het-woorden (onzijdig). Het meervoud krijgt altijd 'de'. Leer elk woord samen met het lidwoord."
+  generators:
+    - shape: categorize
+      source: { pos: noun, feature: gender }
+    - shape: choice
+      template: "{article?} {lemma}"
