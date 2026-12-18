@@ -11,7 +11,8 @@
   min-height: var(--pb-tap);
 }
 .play-path__step > .pb-small { grid-column: 2 / -1; }
-.play-path__step--locked { opacity: 0.55; }
+/* Locked is shown by a dashed outline, not by fading: opacity would drop the text below the 4.5:1 contrast minimum. */
+.play-path__step--locked { border-style: dashed; }
 .play-path__step--current .play-path__name { font-weight: 800; color: var(--pb-accent); }
 .play-theme { display: grid; gap: var(--pb-s2); margin-top: var(--pb-s3); }
 .play-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: var(--pb-s2); }
