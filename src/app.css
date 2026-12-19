@@ -31,6 +31,12 @@
   background: var(--pb-accent);
   color: var(--pb-on-accent, #fff);
 }
+/* The frame without a nav (signed out, no access, loading, first-run onboarding): one column. */
+.pb-app--bare {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-areas: "top" "main";
+}
 .onboarding {
   max-width: 32rem;
 }
@@ -38,7 +44,8 @@
   display: grid;
   gap: var(--pb-s4);
   justify-items: start;
-  padding-top: var(--pb-s7);
+  max-width: 32rem;
+  margin: var(--pb-s6) auto 0;
 }
 /* Keyboard focus ring for the shell controls (visible on every theme, keyboard only). */
 .pb-nav__btn:focus-visible,

@@ -1,9 +1,10 @@
 import { Suspense, lazy, useState, useSyncExternalStore } from "react";
 import { Route, Routes } from "react-router";
 import { AuthedApp } from "./app/AuthedApp";
+import { AppFrame } from "./components/AppFrame";
 import { readDemoParams } from "./app/demo/params";
 import { Onboarding } from "./app/Onboarding";
-import { useUiLang, type UiLang } from "./i18n";
+import { t, useUiLang, type UiLang } from "./i18n";
 import { createSupabaseRepo } from "./services";
 import { auth, hub } from "./services/hub";
 import { AuthCallbackPage } from "./pages/AuthCallbackPage";
@@ -38,8 +39,8 @@ function useAuthState() {
 
 function gateElement(lang: UiLang, demo: string | null, a: ReturnType<typeof useAuthState>) {
   if (demo && DemoApp) return <Suspense fallback={null}><DemoApp role={demo} lang={lang} /></Suspense>;
-  if (!a.signedIn || !auth.user) return <SignInPage lang={lang} />;
-  if (!a.hasAccess) return <NoAccessPage lang={lang} />;
+  if (!a.signedIn || !auth.user) return <AppFrame lang={lang}><SignInPage lang={lang} /></AppFrame>;
+  if (!a.hasAccess) return <AppFrame lang={lang}><NoAccessPage lang={lang} /></AppFrame>;
   return <AuthedApp repo={repo} userId={auth.user.id} role={a.role} lang={lang} />;
 }
 
@@ -51,7 +52,7 @@ export function App() {
   const role = demo ?? authState.role;
 
   return (
-    <Suspense fallback={<p className="pb-muted pb-view" role="status">…</p>}>
+    <Suspense fallback={<AppFrame lang={lang}><p className="pb-muted" role="status">{t("loading", lang)}</p></AppFrame>}>
     <Routes>
       <Route path="/auth/callback" element={<AuthCallbackPage />} />
       {/* Dev-only playground, outside the sign-in gate so games can be tried locally without a login. */}

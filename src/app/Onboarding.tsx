@@ -53,7 +53,7 @@ export function Onboarding({ lang, mode }: { lang: UiLang; mode: "first" | "add"
   );
 
   return (
-    <main className="pb-view onboarding">
+    <div className="onboarding">
       <h1 className="pb-view__title">{k("title")}</h1>
       <p className="pb-view__sub">{k("text")}</p>
       {loading ? <p className="pb-muted" role="status">{t("app.onboarding.loading", lang)}</p> : null}
@@ -80,6 +80,6 @@ export function Onboarding({ lang, mode }: { lang: UiLang; mode: "first" | "add"
           </div>
         </div>
       ) : null}
-    </main>
+    </div>
   );
 }

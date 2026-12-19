@@ -1,13 +1,40 @@
 # Learnings
 
-Pixel-art mini-games to learn languages (app id `learnings`, https://learnings.tdouillard.fr/).
-React 18 + Vite + TypeScript, Pebble styling, Hub sign-in, PixiJS games, `ts-fsrs` scheduling, Supabase schema `learnings`.
-Working rules: `AGENTS.md`. Current state and gaps: `HANDOVER.md`. Ops: `docs/ops.md`. Licences: `THIRD_PARTY.md`.
+Pixel-art mini-games to learn languages, in the browser, on phone, tablet and desktop.
+Live at <https://learnings.tdouillard.fr/> (app id `learnings`).
 
-## Setup
+![Play page on desktop](docs/screenshots/play.png)
+
+| Phone | Signed out |
+|---|---|
+| <img src="docs/screenshots/play-phone.png" alt="Play page on a phone" width="240"> | <img src="docs/screenshots/signed-out.png" alt="Sign-in screen" width="520"> |
+
+## What it is
+- **20 games** in four themes (video games, comics, thriller, kitchen), each a small pixel-art scene on top of a shared
+  mechanic (shooter, runner, typer, doors, chain, cloze, shuffle, catcher, memory, sort, listen and pick, dials, connect,
+  timed choice, error spotting, builder).
+- **A learning core**: `ts-fsrs` spaced repetition, a path of lessons that unlock with mastery, a placement test, a progress
+  page, a test mode and an offline translator.
+- **Data-driven languages**: the content is YAML. Adding a language is adding a folder, never engine code.
+  Today: German, Dutch and English, with generated audio (Piper).
+- **Hub sign-in**: accounts, language and theme come from the Hub kit, like the other apps of the platform.
+
+| Pixel Blaster | Panel Shuffle |
+|---|---|
+| ![Pixel Blaster](docs/screenshots/game-pixel-blaster.png) | ![Panel Shuffle](docs/screenshots/game-panel-shuffle.png) |
+| **Evidence Board** | **Spice Rack** |
+| ![Evidence Board](docs/screenshots/game-evidence-board.png) | ![Spice Rack](docs/screenshots/game-spice-rack.png) |
+
+## Stack
+React 18, Vite, TypeScript · Pebble (`shared-style-lib`) · Hub kit (`hub/kit`) · PixiJS · `ts-fsrs` · Supabase (schema
+`learnings`) · Vitest and Playwright. Hosting: GitHub Pages and the existing free Supabase project.
+
+## Quick start
 1. `cp .env.example .env.local` and fill it in.
 2. `npm install` (`hub` and `shared-style-lib` are git dependencies; git must be able to read them).
-3. `npm run dev`, open http://localhost:5173/. Dev-only: `/dev/games` (game playground), `/?demo=1` (no login; `&role=admin|member`).
+3. `npm run content:build`, then `npm run dev` and open <http://localhost:5173/>.
+
+Dev only: `/dev/games` (game playground) and `/?demo=1` (no login, seeded data; add `&role=admin` or `&role=member`).
 
 | Variable | Meaning |
 |---|---|
@@ -16,32 +43,36 @@ Working rules: `AGENTS.md`. Current state and gaps: `HANDOVER.md`. Ops: `docs/op
 | `SUPABASE_URL` | Shared Supabase project URL |
 | `SUPABASE_PUBLISHABLE_KEY` | Publishable (anon) key |
 
+`npm run build` builds the content first (`public/content` is generated and not committed).
+
 ## Commands
 | Command | Does |
 |---|---|
-| `npm run dev` / `build` / `preview` | Vite dev server, production build, preview |
+| `npm run dev` / `build` / `preview` | Dev server, production build (content included), preview |
 | `npm run typecheck` / `lint` / `test` | Checks (run all three before finishing) |
 | `npm run test:e2e` / `format` | Playwright, Prettier |
-| `npm run content:validate` | Validate all content (errors fail, warnings do not) |
-| `npm run content:build` | Build content JSON into `public/content` |
+| `npm run content:validate` / `build` / `stats` | Validate, build to `public/content`, count content |
 | `npm run content:new-language <code>` | Scaffold `content/languages/<code>/` |
 | `npm run content:import-csv <lang> <file> [--map col=field]` | Import lexemes from CSV |
-| `npm run content:stats` | Content counts |
-| `npm run content:audio <lang> [--dry-run]` | Generate missing/changed word audio with Piper |
+| `npm run content:audio <lang> [--dry-run]` | Generate missing or changed word audio with Piper |
 | `npm run art:pixelate` / `art:pack` | Art pipeline (`tools/art/README.md`) |
 
-## Structure
+## Project layout
 ```
 src/            app: pages, components, services, state, session, learning (FSRS), games, i18n
-src/games/      engine, mechanics (pure logic), themes/<theme>/<game>/index.ts (auto-registered scenes)
-src/content/    zod schemas + item generators (content -> game items)
+src/games/      engine, mechanics (pure logic), themes/<theme>/<game>/ (auto-registered scenes)
+src/content/    zod schemas and item generators (content to game items)
 content/        language content as YAML (the source of truth)
 config/         games.json (tuning), learning.json
-tools/          content (validate/build/scaffold), art, audio
+tools/          content (validate, build, scaffold), art, audio
 public/assets/  art atlases, generated audio, CREDITS.md
-supabase/       schema SQL (not yet applied)
-tests/unit/     vitest
+supabase/       schema SQL
+tests/          unit (Vitest) and e2e (Playwright)
+docs/           ops.md (rollout), screenshots
 ```
+
+App structure: one frame (`AppFrame`: top bar with the Hub account menu) wraps every state, signed out, no access, loading,
+first-run onboarding and the full app (tab bar on phones, side menu from 1024 px).
 
 ## Add a language
 Content only; no engine code.
@@ -55,14 +86,13 @@ Content only; no engine code.
 
 ## Audio (Piper)
 `content:audio <lang>` reads `tts.piperVoice` from `language.yaml` and writes `public/assets/audio/<lang>/<concept>.ogg` for
-lexemes with `audio: auto`. Only missing or changed clips (voice or lemma changed) are generated; a `manifest.json` per
-language records what was synthesised. Piper and ffmpeg are not installed by this repo. Set:
+lexemes with `audio: auto`. Only missing or changed clips are generated; a `manifest.json` per language records what was
+synthesised. Piper and ffmpeg are not installed by this repo. Set:
 - `PIPER_BIN`: path to the piper executable
 - `PIPER_VOICES_DIR`: folder with `<voice>.onnx` and `<voice>.onnx.json`
 - `FFMPEG_BIN`: optional, defaults to `ffmpeg` (WAV to Ogg Vorbis)
 
-Use `--dry-run` to list the work without Piper. Check each voice's licence first (`THIRD_PARTY.md`).
+`--dry-run` lists the work without Piper. Check each voice's licence first (`THIRD_PARTY.md`).
 
-## Status
-All 20 declared games have scenes; content is A1 food vocabulary for de, nl, en. Not verified anywhere: real Supabase, real
-hub sign-in, deployment, portrait layouts, audio generation, translator model download. See `HANDOVER.md`.
+## More
+Working rules: `AGENTS.md` · Rollout and ops: `docs/ops.md` · Licences: `THIRD_PARTY.md` · Art credits: `public/assets/CREDITS.md`.

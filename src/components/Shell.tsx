@@ -1,9 +1,10 @@
+import { Suspense } from "react";
 import { Outlet, useLocation, useNavigate } from "react-router";
 import { t, type UiLang } from "../i18n";
 import { useFlags } from "../state";
+import { AppFrame } from "./AppFrame";
 import { CourseSwitcher } from "./CourseSwitcher";
 import { Icon } from "./Icon";
-import { ProfileMenu } from "./ProfileMenu";
 import { navItemsFor, type NavItem } from "./navItems";
 
 /* The route a nav item is current for: "/" only on the exact path, the others on their sub-paths too. */
@@ -18,36 +19,29 @@ export function Shell({ role, lang }: { role: string; lang: UiLang }) {
   const { featureEnabled } = useFlags();
   const items = navItemsFor(role, featureEnabled);
 
+  const nav = (
+    <nav className="pb-nav" aria-label={t("nav.label", lang)}>
+      <div className="pb-nav__brand">{t("app.name", lang)}</div>
+      {items.map((item) => (
+        <button
+          key={item.id}
+          type="button"
+          className="pb-nav__btn"
+          aria-current={isCurrent(item, pathname) ? "page" : undefined}
+          onClick={() => navigate(item.path)}
+        >
+          <Icon name={item.icon} />
+          <span>{t(item.labelKey, lang)}</span>
+        </button>
+      ))}
+    </nav>
+  );
+
   return (
-    <div className="pb-app">
-      <a className="skip-link" href="#main">{t("nav.skip", lang)}</a>
-      <header className="pb-top">
-        <div className="shell-top">
-          <span className="shell-brand">{t("app.name", lang)}</span>
-          <CourseSwitcher lang={lang} />
-          <ProfileMenu lang={lang} />
-        </div>
-      </header>
-      <nav className="pb-nav" aria-label={t("nav.label", lang)}>
-        <div className="pb-nav__brand">{t("app.name", lang)}</div>
-        {items.map((item) => (
-          <button
-            key={item.id}
-            type="button"
-            className="pb-nav__btn"
-            aria-current={isCurrent(item, pathname) ? "page" : undefined}
-            onClick={() => navigate(item.path)}
-          >
-            <Icon name={item.icon} />
-            <span>{t(item.labelKey, lang)}</span>
-          </button>
-        ))}
-      </nav>
-      <main className="pb-main" id="main" tabIndex={-1}>
-        <div className="pb-view">
-          <Outlet context={{ lang, role }} />
-        </div>
-      </main>
-    </div>
+    <AppFrame lang={lang} nav={nav} switcher={<CourseSwitcher lang={lang} />}>
+      <Suspense fallback={<p className="pb-muted" role="status">{t("loading", lang)}</p>}>
+        <Outlet context={{ lang, role }} />
+      </Suspense>
+    </AppFrame>
   );
 }
