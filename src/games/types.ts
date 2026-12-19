@@ -24,6 +24,10 @@ export const ITEM_SHAPES = [
 ] as const;
 export type ItemShape = (typeof ITEM_SHAPES)[number];
 
+/** Difficulty tiers: recognise (see/hear and pick), recall (produce/build), judge (spot errors under pressure). */
+export const TIER_IDS = ["recognise", "recall", "judge"] as const;
+export type TierId = (typeof TIER_IDS)[number];
+
 // ---- Generic item shapes (language-agnostic; produced by src/content generators) ----
 export interface PairItem { shape: "pair"; id: string; a: string; b: string; image?: string }
 export interface ChoiceItem { shape: "choice"; id: string; prompt: string; options: string[]; answer: number; audio?: string }
@@ -53,7 +57,7 @@ export interface FeatureRequirement { feature: string; display?: string }
 
 /** Pure data, declared in config/games.json. */
 export interface GameMeta {
-  id: string; theme: ThemeId; mechanic: MechanicId; skills: SkillId[]; itemShape: ItemShape;
+  id: string; theme: ThemeId; mechanic: MechanicId; skills: SkillId[]; itemShape: ItemShape; tier: TierId;
   durationSec: [number, number]; minItems: number; maxItems: number;
   requires: FeatureRequirement[]; titleKey: string;
 }

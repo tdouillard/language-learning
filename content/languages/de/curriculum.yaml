@@ -8,6 +8,13 @@ units:
         concepts: [food.apple, food.bread, food.cheese, food.milk, food.water, food.egg, food.fish, food.rice, food.soup, food.cake, food.butter, food.salad]
         grammar: [de.gender.basic]
         unlock: { after: null }
+        learn:
+          - { card: word, concepts: [food.apple] }
+          - { card: word, concepts: [food.bread] }
+          - { card: word, concepts: [food.cheese] }
+          - { card: word, concepts: [food.milk] }
+          - { card: rule, grammar: de.gender.basic, examples: ["der Apfel", "das Brot"] }
+          - { card: check, grammar: de.gender.basic }
       - id: de.u1.l2
         title: { en: "Common verbs", fr: "Verbes courants", de: "Häufige Verben", nl: "Veelgebruikte werkwoorden" }
         concepts: [verb.be, verb.have, verb.go, verb.come, verb.eat, verb.drink]

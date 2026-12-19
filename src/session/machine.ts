@@ -3,8 +3,8 @@ import type { CardState } from "../learning/types";
 import { applyResults, summarize } from "./results";
 import type { SessionPlan, SessionRecord, SessionSummary } from "./types";
 
-/** idle -> loading -> intro (how to play) -> playing -> result -> intro ... -> summary */
-export type Phase = "idle" | "loading" | "intro" | "playing" | "result" | "summary" | "empty" | "error";
+/** idle -> loading -> [learn (lesson words and rules)] -> intro (how to play) -> playing -> result -> intro ... -> summary */
+export type Phase = "idle" | "loading" | "learn" | "intro" | "playing" | "result" | "summary" | "empty" | "error";
 
 export interface RunnerState {
   phase: Phase;
@@ -19,9 +19,16 @@ export interface RunnerState {
 
 export const initialRunnerState: RunnerState = { phase: "idle", plan: null, index: 0, results: [], startedAt: null, summary: null, error: null };
 
+const hasLearn = (plan: SessionPlan): boolean => (plan.learn?.length ?? 0) > 0;
+
+/** Pure: a plan whose lesson the learner has already been taught starts straight at the games. */
+export const withoutSeenLearn = (plan: SessionPlan, seen: ((lessonId: string) => boolean) | undefined): SessionPlan =>
+  plan.lessonId !== null && seen?.(plan.lessonId) ? { ...plan, learn: [] } : plan;
+
 export type RunnerAction =
   | { type: "loading" }
   | { type: "planned"; plan: SessionPlan; now: Date }
+  | { type: "learnDone" }
   | { type: "play" }
   | { type: "gameDone"; result: GameResult }
   | { type: "next" }
@@ -32,10 +39,12 @@ export type RunnerAction =
 export function runnerReducer(s: RunnerState, a: RunnerAction): RunnerState {
   switch (a.type) {
     case "loading": return { ...initialRunnerState, phase: "loading" };
-    case "planned":
-      return a.plan.games.length === 0
-        ? { ...initialRunnerState, phase: "empty", plan: a.plan }
-        : { ...initialRunnerState, phase: "intro", plan: a.plan, startedAt: a.now };
+    case "planned": {
+      if (a.plan.games.length === 0) return { ...initialRunnerState, phase: "empty", plan: a.plan };
+      const phase: Phase = hasLearn(a.plan) ? "learn" : "intro";
+      return { ...initialRunnerState, phase, plan: a.plan, startedAt: a.now };
+    }
+    case "learnDone": return s.phase === "learn" ? { ...s, phase: "intro" } : s;
     case "play": return s.phase === "intro" ? { ...s, phase: "playing" } : s;
     case "gameDone": return s.phase === "playing" ? { ...s, phase: "result", results: [...s.results, a.result] } : s;
     case "next": {

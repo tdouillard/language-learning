@@ -45,6 +45,33 @@
     "home": "Back to path",
     "saveFailed": "Your progress could not be saved. It will be retried next time."
   },
+  "learn": {
+    "lesson": "Lesson {n}",
+    "region": "Lesson: {title}",
+    "start": "Start",
+    "skip": "Skip",
+    "back": "Back",
+    "summary": "You'll learn {words} and {rules}.",
+    "words_one": "{n} word",
+    "words_other": "{n} words",
+    "rules_one": "{n} rule",
+    "rules_other": "{n} rules",
+    "newWord": "New word",
+    "newRule": "Grammar rule",
+    "examples": "Examples",
+    "listen": "Listen",
+    "listenAria": "Listen to {word}",
+    "picture": "Picture of {word}",
+    "pictureQuiz": "Picture to name",
+    "next": "Next",
+    "continue": "Continue",
+    "check": "Quick check",
+    "checkArticle": "Which article? … {lemma}",
+    "checkPicture": "Which word matches the picture?",
+    "correct": "Yes — {answer}",
+    "wrong": "It's {answer}",
+    "progress": "{n} / {total}"
+  },
   "announce": {
     "result": "{title}: score {score}, {right} of {total} correct.",
     "summary": "Session complete. {xp} XP, {newWords} new words, {accuracy}% accuracy."

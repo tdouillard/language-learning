@@ -45,6 +45,33 @@
     "home": "Zurück zum Weg",
     "saveFailed": "Dein Fortschritt konnte nicht gespeichert werden. Beim nächsten Mal wird es erneut versucht."
   },
+  "learn": {
+    "lesson": "Lektion {n}",
+    "region": "Lektion: {title}",
+    "start": "Start",
+    "skip": "Überspringen",
+    "back": "Zurück",
+    "summary": "Du lernst {words} und {rules}.",
+    "words_one": "{n} Wort",
+    "words_other": "{n} Wörter",
+    "rules_one": "{n} Regel",
+    "rules_other": "{n} Regeln",
+    "newWord": "Neues Wort",
+    "newRule": "Grammatikregel",
+    "examples": "Beispiele",
+    "listen": "Anhören",
+    "listenAria": "{word} anhören",
+    "picture": "Bild von {word}",
+    "pictureQuiz": "Bild benennen",
+    "next": "Weiter",
+    "continue": "Fortfahren",
+    "check": "Kurzer Test",
+    "checkArticle": "Welcher Artikel? … {lemma}",
+    "checkPicture": "Welches Wort passt zum Bild?",
+    "correct": "Ja — {answer}",
+    "wrong": "Es ist {answer}",
+    "progress": "{n} / {total}"
+  },
   "announce": {
     "result": "{title}: Punktzahl {score}, {right} von {total} richtig.",
     "summary": "Sitzung beendet. {xp} XP, {newWords} neue Wörter, {accuracy} % Genauigkeit."

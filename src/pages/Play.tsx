@@ -10,6 +10,9 @@ import { tr } from "./play/tr";
 import { useCourseContent, usePlayHome } from "./play/useCourseContent";
 import { useAchievementSync } from "./play/useAchievementSync";
 import { hasSeenIntro, markIntroSeen } from "./play/introSeen";
+import { hasSeenLearn, markLearnSeen } from "./play/learnSeen";
+import { LearnFlow } from "./play/learn/LearnFlow";
+import { lessonRef } from "./play/learn/learnRefs";
 import "./play/play.css";
 import "./play/intro.css";
 
@@ -33,9 +36,12 @@ export function Play() {
     () => ({ ...env.weakness, ...Object.fromEntries(focusSkills.map((s) => [s, FOCUS_WEIGHT])) }),
     [env.weakness, focusSkills],
   );
+  // Per signed-in user: which lessons' Learn steps were seen, and which game "how to play" cards were.
+  const userKey = env.userKey ?? "local";
   const runner = useSessionRunner({
     course: content.course ?? { target: "", source: "" }, target: content.target, source: content.source, concepts: content.concepts,
     store: env.store, prefs: { game: env.prefs, admin: env.admin, gameCount: env.gameCount }, weakness,
+    learnSeen: (lessonId) => hasSeenLearn(userKey, lessonId),
   });
   const { state, game, begin } = runner;
   const reduced = env.reducedMotion ?? prefersReducedMotion();
@@ -57,7 +63,6 @@ export function Play() {
   }, [state.phase, syncAchievements]);
 
   // The "how to play" card shows on the first play of each game only (per user); later plays go straight in.
-  const userKey = env.userKey ?? "local";
   const introGameId = state.phase === "intro" && game ? game.meta.id : null;
   const showIntro = introGameId !== null && !hasSeenIntro(userKey, introGameId);
   const { play } = runner;
@@ -65,6 +70,12 @@ export function Play() {
     if (introGameId !== null && !showIntro) play();
   }, [introGameId, showIntro, play]);
   const startGame = () => { if (introGameId) markIntroSeen(userKey, introGameId); play(); };
+
+  // The Learn step is shown once per lesson; finishing (or skipping) it marks the lesson seen.
+  const finishLearn = () => {
+    if (state.plan?.lessonId) markLearnSeen(userKey, state.plan.lessonId);
+    runner.learnDone();
+  };
 
   // One persistent polite live region announces what each result / summary card shows (cards alone mount silently).
   const last = state.results[state.results.length - 1];
@@ -94,6 +105,12 @@ export function Play() {
         </div>
       )}
 
+      {state.phase === "learn" && state.plan?.learn && content.target && content.source && (
+        <LearnFlow
+          lang={lang} lesson={lessonRef(content.target, state.plan.lessonId)} items={state.plan.learn}
+          source={content.source} targetCode={content.target.language.code} onDone={finishLearn}
+        />
+      )}
       {showIntro && game && state.plan && (
         <IntroCard lang={lang} meta={game.meta} index={state.index} total={state.plan.games.length} reducedMotion={reduced} onGo={startGame} />
       )}

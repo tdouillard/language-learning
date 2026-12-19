@@ -98,6 +98,16 @@ export const SelectorSchema = z.object({
   pos: z.string().optional(),
   limit: z.number().int().positive().optional(),
 });
+/* "Learn" step before a lesson's games: short teaching cards. Omitted `learn` = derived defaults (learning/learn.ts). */
+export const LearnCardSchema = z.discriminatedUnion("card", [
+  z.object({ card: z.literal("word"), concepts: z.array(id).min(1) }),
+  z.object({ card: z.literal("rule"), grammar: id, examples: z.array(z.string().min(1)).default([]) }),
+  z
+    .object({ card: z.literal("check"), grammar: id.optional(), concepts: z.array(id).min(1).optional() })
+    .refine((c) => (c.grammar !== undefined) !== (c.concepts !== undefined), {
+      message: "a check card needs exactly one of `grammar` or `concepts`",
+    }),
+]);
 export const LessonSchema = z
   .object({
     id,
@@ -106,6 +116,7 @@ export const LessonSchema = z
     selector: SelectorSchema.optional(),
     grammar: z.array(id).default([]),
     unlock: z.object({ after: z.string().nullable() }).default({ after: null }),
+    learn: z.array(LearnCardSchema).optional(),
   })
   .refine((l) => (l.concepts !== undefined) !== (l.selector !== undefined), {
     message: "a lesson needs exactly one of `concepts` or `selector`",

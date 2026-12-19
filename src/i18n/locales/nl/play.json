@@ -45,6 +45,33 @@
     "home": "Terug naar het pad",
     "saveFailed": "Je voortgang kon niet worden opgeslagen. Volgende keer proberen we het opnieuw."
   },
+  "learn": {
+    "lesson": "Les {n}",
+    "region": "Les: {title}",
+    "start": "Start",
+    "skip": "Overslaan",
+    "back": "Terug",
+    "summary": "Je leert {words} en {rules}.",
+    "words_one": "{n} woord",
+    "words_other": "{n} woorden",
+    "rules_one": "{n} regel",
+    "rules_other": "{n} regels",
+    "newWord": "Nieuw woord",
+    "newRule": "Grammaticaregel",
+    "examples": "Voorbeelden",
+    "listen": "Luister",
+    "listenAria": "Luister naar {word}",
+    "picture": "Afbeelding van {word}",
+    "pictureQuiz": "Afbeelding benoemen",
+    "next": "Volgende",
+    "continue": "Doorgaan",
+    "check": "Snelle check",
+    "checkArticle": "Welk lidwoord? … {lemma}",
+    "checkPicture": "Welk woord hoort bij de afbeelding?",
+    "correct": "Ja — {answer}",
+    "wrong": "Het is {answer}",
+    "progress": "{n} / {total}"
+  },
   "announce": {
     "result": "{title}: score {score}, {right} van {total} goed.",
     "summary": "Sessie voltooid. {xp} XP, {newWords} nieuwe woorden, {accuracy}% nauwkeurigheid."

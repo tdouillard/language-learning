@@ -28,6 +28,8 @@ export interface LearningConfig {
   rating: { fastMs: number; slowMs: number };
   session: { size: number; newRatio: number; maxNew: number };
   mastery: { stabilityDays: number; unlockThreshold: number };
+  /** Minimum active-lesson mastery (0..1) to unlock a game tier. "recognise" is always open. */
+  tiers: { recall: number; judge: number };
   /** Placement: CEFR order (low to high) and the FSRS fields given to lessons marked as already known. */
   placement: { cefrOrder: string[]; difficulty: number; reps: number };
   recommender: {
