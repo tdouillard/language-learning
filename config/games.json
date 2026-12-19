@@ -127,6 +127,7 @@
         "vocab"
       ],
       "itemShape": "choice",
+      "tier": "recognise",
       "durationSec": [
         60,
         120
@@ -144,6 +145,7 @@
         "gender"
       ],
       "itemShape": "choice",
+      "tier": "judge",
       "durationSec": [
         60,
         120
@@ -167,6 +169,7 @@
         "vocab"
       ],
       "itemShape": "spell",
+      "tier": "recall",
       "durationSec": [
         90,
         150
@@ -184,6 +187,7 @@
         "conjugation"
       ],
       "itemShape": "choice",
+      "tier": "judge",
       "durationSec": [
         60,
         120
@@ -205,6 +209,7 @@
         "order"
       ],
       "itemShape": "sequence",
+      "tier": "recall",
       "durationSec": [
         90,
         150
@@ -223,6 +228,7 @@
         "grammar"
       ],
       "itemShape": "cloze",
+      "tier": "recall",
       "durationSec": [
         60,
         120
@@ -240,6 +246,7 @@
         "order"
       ],
       "itemShape": "sequence",
+      "tier": "recall",
       "durationSec": [
         90,
         150
@@ -257,6 +264,7 @@
         "spelling"
       ],
       "itemShape": "spell",
+      "tier": "recall",
       "durationSec": [
         60,
         120
@@ -274,6 +282,7 @@
         "vocab"
       ],
       "itemShape": "pair",
+      "tier": "recognise",
       "durationSec": [
         90,
         150
@@ -292,6 +301,7 @@
         "grammar"
       ],
       "itemShape": "categorize",
+      "tier": "recall",
       "durationSec": [
         60,
         120
@@ -313,6 +323,7 @@
         "listening"
       ],
       "itemShape": "listen-choose",
+      "tier": "recognise",
       "durationSec": [
         90,
         150
@@ -330,6 +341,7 @@
         "spelling"
       ],
       "itemShape": "spell",
+      "tier": "recall",
       "durationSec": [
         90,
         150
@@ -348,6 +360,7 @@
         "grammar"
       ],
       "itemShape": "pair",
+      "tier": "recognise",
       "durationSec": [
         90,
         150
@@ -365,6 +378,7 @@
         "grammar"
       ],
       "itemShape": "choice",
+      "tier": "judge",
       "durationSec": [
         60,
         120
@@ -386,6 +400,7 @@
         "grammar"
       ],
       "itemShape": "error-spot",
+      "tier": "judge",
       "durationSec": [
         90,
         180
@@ -404,6 +419,7 @@
         "vocab"
       ],
       "itemShape": "listen-choose",
+      "tier": "recognise",
       "durationSec": [
         60,
         120
@@ -422,6 +438,7 @@
         "grammar"
       ],
       "itemShape": "categorize",
+      "tier": "recall",
       "durationSec": [
         60,
         120
@@ -440,6 +457,7 @@
         "conjugation"
       ],
       "itemShape": "sequence",
+      "tier": "recall",
       "durationSec": [
         90,
         150
@@ -457,6 +475,7 @@
         "gender"
       ],
       "itemShape": "categorize",
+      "tier": "recall",
       "durationSec": [
         60,
         120
@@ -479,6 +498,7 @@
         "morphology"
       ],
       "itemShape": "form-build",
+      "tier": "recall",
       "durationSec": [
         90,
         150

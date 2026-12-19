@@ -45,6 +45,33 @@
     "home": "Retour au parcours",
     "saveFailed": "Votre progression n'a pas pu être enregistrée. Nouvel essai la prochaine fois."
   },
+  "learn": {
+    "lesson": "Leçon {n}",
+    "region": "Leçon : {title}",
+    "start": "Commencer",
+    "skip": "Passer",
+    "back": "Retour",
+    "summary": "Tu vas apprendre {words} et {rules}.",
+    "words_one": "{n} mot",
+    "words_other": "{n} mots",
+    "rules_one": "{n} règle",
+    "rules_other": "{n} règles",
+    "newWord": "Nouveau mot",
+    "newRule": "Règle de grammaire",
+    "examples": "Exemples",
+    "listen": "Écouter",
+    "listenAria": "Écouter {word}",
+    "picture": "Image de {word}",
+    "pictureQuiz": "Image à nommer",
+    "next": "Suivant",
+    "continue": "Continuer",
+    "check": "Petit test",
+    "checkArticle": "Quel article ? … {lemma}",
+    "checkPicture": "Quel mot correspond à l'image ?",
+    "correct": "Oui — {answer}",
+    "wrong": "C'est {answer}",
+    "progress": "{n} / {total}"
+  },
   "announce": {
     "result": "{title} : score {score}, {right} sur {total} correct.",
     "summary": "Session terminée. {xp} XP, {newWords} nouveaux mots, {accuracy} % de précision."

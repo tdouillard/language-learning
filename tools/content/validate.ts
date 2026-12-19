@@ -1,8 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import { UI_LANGS } from "../../src/content/schemas";
-import type { Concept, Lexeme, Selector } from "../../src/content/types";
-import { formatIssue, type Issue } from "./io";
+import { matchesSelector } from "../../src/content/selector";
+import type { Concept, LearnCard, Lexeme } from "../../src/content/types";
+import { formatIssue, type Issue, type YamlFile } from "./io";
 import { loadContent, type LoadedContent, type LoadedLanguage, type Sourced } from "./load";
 
 export interface ValidateOptions {
@@ -25,10 +26,6 @@ export interface Report {
 }
 
 const DEFAULT_MIN_ITEMS = 4;
-
-export function matchesSelector(c: Concept, s: Selector): boolean {
-  return (!s.tags || s.tags.every((t) => c.tags.includes(t))) && (!s.cefr || c.cefr === s.cefr) && (!s.pos || c.pos === s.pos);
-}
 
 class Collector {
   constructor(readonly issues: Issue[]) {}
@@ -106,6 +103,24 @@ function checkGrammar(code: string, L: LoadedLanguage, concepts: Map<string, Con
   }
 }
 
+/* Learn cards: every concept must exist and have a lexeme in this language; every grammar id must exist. */
+function checkLearn(code: string, cards: LearnCard[], p: PropertyKey[], src: { src: YamlFile }, ctx: { concepts: Map<string, Concept>; withLexeme: Set<string>; grammarIds: Set<string> }, out: Collector) {
+  const concept = (c: string, path: PropertyKey[]) => {
+    if (!ctx.concepts.has(c)) out.at("error", src, path, `unknown concept '${c}'`);
+    else if (!ctx.withLexeme.has(c)) out.at("error", src, path, `concept '${c}' has no lexeme in '${code}'`);
+  };
+  const grammar = (g: string, path: PropertyKey[]) => {
+    if (!ctx.grammarIds.has(g)) out.at("error", src, path, `unknown grammar point '${g}'`);
+  };
+  cards.forEach((card, ci) => {
+    const cp = [...p, "learn", ci];
+    if (card.card === "word") card.concepts.forEach((c, k) => concept(c, [...cp, "concepts", k]));
+    else if (card.card === "rule") grammar(card.grammar, [...cp, "grammar"]);
+    else if (card.grammar !== undefined) grammar(card.grammar, [...cp, "grammar"]);
+    else card.concepts?.forEach((c, k) => concept(c, [...cp, "concepts", k]));
+  });
+}
+
 function checkCurriculum(code: string, L: LoadedLanguage, concepts: Map<string, Concept>, out: Collector) {
   if (!L.curriculum || !L.curriculumSrc) return;
   const src = { src: L.curriculumSrc };
@@ -132,6 +147,7 @@ function checkCurriculum(code: string, L: LoadedLanguage, concepts: Map<string, 
         if (!hits.length) out.at("error", src, [...p, "selector"], `selector of lesson '${l.id}' matches no concept that has a '${code}' lexeme`);
       }
       for (const [gi, g] of l.grammar.entries()) if (!grammarIds.has(g)) out.at("error", src, [...p, "grammar", gi], `unknown grammar point '${g}'`);
+      if (l.learn) checkLearn(code, l.learn, p, src, { concepts, withLexeme, grammarIds }, out);
     });
   });
   const after = new Map(all.map((l) => [l.id, l]));

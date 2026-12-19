@@ -1,4 +1,5 @@
 import type { GameItem, GameMeta, GameResult } from "../games/types";
+import type { LearnItem } from "../learning/learn";
 import type { AdminFlags, GamePrefs } from "../learning/recommender";
 import type { CardState } from "../learning/types";
 
@@ -14,6 +15,8 @@ export interface SessionPlan {
   newIds: string[];
   games: PlannedGame[];
   mode: "recommended" | "free";
+  /** Teaching cards of the active lesson, shown before the games (recommended sessions only). Empty = skip. */
+  learn?: LearnItem[];
 }
 
 export interface SessionSummary {

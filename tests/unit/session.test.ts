@@ -107,7 +107,7 @@ describe("runner machine + store", () => {
   it("runs a whole session and persists once", async () => {
     const store = createMemoryStore();
     const course = { target: "de", source: "en" };
-    const plan = planSession(input());
+    const plan = { ...planSession(input()), learn: [] }; // no Learn step: this test covers the games
     let s = runnerReducer(initialRunnerState, { type: "planned", plan, now });
     expect(s.phase).toBe("intro");
     const rs: GameResult[] = [];

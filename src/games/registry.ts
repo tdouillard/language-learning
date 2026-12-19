@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { RAW_GAMES } from "./config";
-import { ITEM_SHAPES, MECHANIC_IDS, SKILL_IDS, THEME_IDS } from "./types";
+import { ITEM_SHAPES, MECHANIC_IDS, SKILL_IDS, THEME_IDS, TIER_IDS } from "./types";
 import type { GameDefinition, GameMeta, ThemeId } from "./types";
 
 export const MIN_DURATION_SEC = 60;
@@ -12,6 +12,7 @@ const metaSchema = z.object({
   mechanic: z.enum(MECHANIC_IDS),
   skills: z.array(z.enum(SKILL_IDS)).min(1),
   itemShape: z.enum(ITEM_SHAPES),
+  tier: z.enum(TIER_IDS),
   durationSec: z
     .tuple([z.number(), z.number()])
     .refine(([lo, hi]) => lo >= MIN_DURATION_SEC && hi <= MAX_DURATION_SEC && lo <= hi, "duration must be within 60-180 s"),

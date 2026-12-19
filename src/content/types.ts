@@ -8,6 +8,7 @@ import type {
   GeneratorSchema,
   GrammarPointSchema,
   LanguageSchema,
+  LearnCardSchema,
   LessonSchema,
   LexemeSchema,
   LocalizedSchema,
@@ -27,6 +28,7 @@ export type Generator = z.infer<typeof GeneratorSchema>;
 export type GrammarPoint = z.infer<typeof GrammarPointSchema>;
 export type Selector = z.infer<typeof SelectorSchema>;
 export type Lesson = z.infer<typeof LessonSchema>;
+export type LearnCard = z.infer<typeof LearnCardSchema>;
 export type Unit = z.infer<typeof UnitSchema>;
 export type Curriculum = z.infer<typeof CurriculumSchema>;
 export type Achievement = z.infer<typeof AchievementSchema>;

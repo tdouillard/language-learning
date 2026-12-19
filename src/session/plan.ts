@@ -4,12 +4,14 @@ import type { Concept, Lesson, LanguageBundle } from "../content/types";
 import { GAMES, isImplemented } from "../games/registry";
 import type { GameMeta } from "../games/types";
 import { learningConfig } from "../learning/config";
+import { learnCards } from "../learning/learn";
 import { currentLesson, lessonMastery } from "../learning/mastery";
 import type { LessonRef } from "../learning/mastery";
 import { pickNextGame } from "../learning/recommender";
 import type { RecommendInput } from "../learning/recommender";
 import { seededRng } from "../learning/rng";
 import { buildSessionPlan } from "../learning/scheduler";
+import { allowedTiers } from "../learning/tiers";
 import type { CardState } from "../learning/types";
 import cfg from "./session.config.json";
 import type { PlannedGame, SessionPlan, SessionPrefs } from "./types";
@@ -70,12 +72,17 @@ export function lessonPath(lessons: readonly LessonInfo[], states: Record<string
   });
 }
 
-/** Planned ids first (so they are drawn first), then the rest of the lesson, then everything else. */
-function orderedPool(planned: string[], lessonIds: string[], target: LanguageBundle): string[] {
-  return [...new Set([...planned, ...lessonIds, ...target.lexicon.map((l) => l.concept)])];
+/**
+ * Known words only: planned ids first (drawn first), then the active lesson, then the lessons already passed
+ * in curriculum order. Words from later lessons are never offered, so no distractor or sentence can be unseen.
+ */
+function knownPool(planned: string[], lessons: readonly LessonInfo[], active: LessonInfo | undefined): string[] {
+  const at = active ? lessons.findIndex((l) => l.id === active.id) : -1;
+  const passed = at < 0 ? [] : lessons.slice(0, at).flatMap((l) => l.conceptIds);
+  return [...new Set([...planned, ...(active?.conceptIds ?? []), ...passed])];
 }
 
-interface Prepared { ctx: GenContext; lessonId: string | null; planned: string[]; newIds: string[]; pool: string[] }
+interface Prepared { ctx: GenContext; lessonId: string | null; lesson: Lesson | null; planned: string[]; newIds: string[]; pool: string[]; tiers: string[] }
 
 function prepare(input: PlanInput, size?: number): Prepared {
   const rng = seededRng(input.seed);
@@ -87,9 +94,10 @@ function prepare(input: PlanInput, size?: number): Prepared {
   const planned = items.map((p) => p.itemId).filter((id) => have.has(id));
   const ctx = createContext(input.target, input.source, input.concepts, rng);
   return {
-    ctx, lessonId: active?.id ?? null, planned,
+    ctx, lessonId: active?.id ?? null, lesson: active?.lesson ?? null, planned,
     newIds: items.filter((p) => p.kind === "new").map((p) => p.itemId),
-    pool: orderedPool(planned, active?.conceptIds ?? [], input.target),
+    pool: knownPool(planned, lessons, active),
+    tiers: allowedTiers(lessonMastery(active?.conceptIds ?? [], input.states)),
   };
 }
 
@@ -98,10 +106,10 @@ const build = (meta: GameMeta, p: Prepared): PlannedGame | null => {
   return items.length ? { meta, items } : null;
 };
 
-/** 3-5 games chosen by the recommender among those the course can actually feed with items. */
+/** 3-5 games chosen by the recommender among those the course can actually feed with items and the learner's tiers allow. */
 export function planSession(input: PlanInput): SessionPlan {
   const p = prepare(input);
-  const games = input.games ?? GAMES;
+  const games = (input.games ?? GAMES).filter((g) => p.tiers.includes(g.tier));
   const playable = input.isPlayable ?? isImplemented;
   const built = new Map<string, PlannedGame>();
   for (const g of games) {
@@ -123,7 +131,8 @@ export function planSession(input: PlanInput): SessionPlan {
     chosen.push(built.get(next.id)!);
     recent.push(next.id);
   }
-  return { lessonId: p.lessonId, plannedIds: p.planned, newIds: p.newIds, games: chosen, mode: "recommended" };
+  const learn = p.lesson ? learnCards(p.lesson, input.target, input.concepts) : [];
+  return { lessonId: p.lessonId, plannedIds: p.planned, newIds: p.newIds, games: chosen, mode: "recommended", learn };
 }
 
 /** Free play: one chosen game fed with the same due/new words. Null when the course cannot feed it. */
@@ -144,5 +153,6 @@ export function freePlayGames(input: PlanInput): GameMeta[] {
   const playable = input.isPlayable ?? isImplemented;
   // Availability only: ask for each game's minimum number of items, not a full session's worth.
   const feedable = (g: GameMeta) => generateItems(g, p.ctx, p.pool, 0).length > 0;
+  // Free play is the learner's explicit choice: not tier-gated (only recommended sessions are), still known words only.
   return (input.games ?? GAMES).filter((g) => !off(g) && playable(g.id) && feedable(g));
 }

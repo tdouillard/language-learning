@@ -1,7 +1,7 @@
 import { useCallback, useMemo, useReducer, useRef } from "react";
 import type { Concept, LanguageBundle } from "../content/types";
 import type { GameMeta, GameResult } from "../games/types";
-import { finalizeSession, initialRunnerState, isLastGame, runnerReducer } from "./machine";
+import { finalizeSession, initialRunnerState, isLastGame, runnerReducer, withoutSeenLearn } from "./machine";
 import { planFreePlay, planSession } from "./plan";
 import type { PlanInput } from "./plan";
 import type { Course, SessionPrefs, SessionStore } from "./types";
@@ -18,6 +18,8 @@ export interface RunnerOptions {
   isPlayable?: (id: string) => boolean;
   now?: () => Date;
   seed?: () => number;
+  /** True when the learner has already been taught this lesson (its Learn cards are then skipped). */
+  learnSeen?: (lessonId: string) => boolean;
 }
 
 /** React wrapper around the pure session machine; persistence goes through the injected store. */
@@ -39,7 +41,7 @@ export function useSessionRunner(o: RunnerOptions) {
         target: cur.target, source: cur.source, concepts: cur.concepts, states, recentGameIds: recent, prefs: cur.prefs,
         now: (cur.now ?? (() => new Date()))(), seed: (cur.seed ?? Date.now)(), weakness: cur.weakness, games: cur.games, isPlayable: cur.isPlayable,
       };
-      const plan = gameId ? planFreePlay(input, gameId) : planSession(input);
+      const plan = gameId ? planFreePlay(input, gameId) : withoutSeenLearn(planSession(input), cur.learnSeen);
       if (!plan) dispatch({ type: "fail", message: "no-items" });
       else dispatch({ type: "planned", plan, now: input.now });
     } catch (e) {
@@ -48,6 +50,7 @@ export function useSessionRunner(o: RunnerOptions) {
   }, []);
 
   const play = useCallback(() => dispatch({ type: "play" }), []);
+  const learnDone = useCallback(() => dispatch({ type: "learnDone" }), []);
   const gameDone = useCallback((result: GameResult) => dispatch({ type: "gameDone", result }), []);
 
   /** Move on from a game result; after the last game, finalize, persist and show the summary. */
@@ -68,5 +71,5 @@ export function useSessionRunner(o: RunnerOptions) {
   const reset = useCallback(() => dispatch({ type: "reset" }), []);
   const game = useMemo(() => state.plan?.games[state.index] ?? null, [state.plan, state.index]);
 
-  return { state, game, begin, play, gameDone, next, reset, saveError: saveError.current, isLast: isLastGame(state) };
+  return { state, game, begin, play, learnDone, gameDone, next, reset, saveError: saveError.current, isLast: isLastGame(state) };
 }
