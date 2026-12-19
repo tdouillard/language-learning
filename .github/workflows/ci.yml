@@ -28,6 +28,12 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test
+      - name: Upload coverage to Codecov
+        uses: codecov/codecov-action@v5
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          files: coverage/lcov.info
+          fail_ci_if_error: false
       - name: Validate content
         run: |
           if node -e "process.exit(require('./package.json').scripts?.['content:validate'] ? 0 : 1)"; then
