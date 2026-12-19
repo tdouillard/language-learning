@@ -3,10 +3,12 @@ import { createAudioPlayer } from "../../../games/engine/audio";
 import type { LanguageBundle } from "../../../content/types";
 import type { UiLang } from "../../../i18n";
 import type { LearnItem } from "../../../learning/learn";
+import type { ItemResult } from "../../../learning/types";
+import type { LearnOutcome } from "../../../session/types";
 import { localized } from "../Home";
 import { tr } from "../tr";
 import { LearnCheck } from "./LearnCheck";
-import { LearnStart, RuleView, WordView } from "./LearnViews";
+import { LearnStart, RuleView, WordView, declaredArticles } from "./LearnViews";
 import { meaningOf } from "./learnRefs";
 import type { LessonRef } from "./learnRefs";
 import "./learn.css";
@@ -17,15 +19,21 @@ interface Props {
   items: LearnItem[];
   /** The learner's own-language course, for the meaning under each word. */
   source: LanguageBundle;
-  /** Language code of the course being learned (speech fallback for Listen). */
-  targetCode: string;
-  onDone: () => void;
+  /** The course being learned: its code is the speech fallback for Listen, its articles colour the rule chips. */
+  target: LanguageBundle;
+  /** Reports what the learner was shown and answered; skipping reports nothing. */
+  onDone: (outcome: LearnOutcome) => void;
 }
 
 /* The Learn step before a lesson's games: a start card, then word / rule / check cards, then onDone.
-   Step 0 is the start card; step k shows items[k - 1]. */
-export function LearnFlow({ lang, lesson, items, source, targetCode, onDone }: Props) {
+   Step 0 is the start card; step k shows items[k - 1]. `reached` is the furthest step visited: every word card
+   up to it was shown. Each check keeps only its first answer. */
+export function LearnFlow({ lang, lesson, items, source, target, onDone }: Props) {
+  const targetCode = target.language.code;
+  const articles = useMemo(() => declaredArticles(target.language), [target.language]);
   const [step, setStep] = useState(0);
+  const [reached, setReached] = useState(0);
+  const [answers, setAnswers] = useState<Record<number, ItemResult>>({});
   const player = useMemo(() => createAudioPlayer(), []);
   useEffect(() => () => player.stop(), [player]);
 
@@ -33,8 +41,13 @@ export function LearnFlow({ lang, lesson, items, source, targetCode, onDone }: P
   const item = step > 0 ? items[step - 1] : undefined;
   const current = Math.max(step - 1, 0);
   const title = localized(lesson.title, lang);
-  const go = (n: number) => { player.stop(); setStep(n); };
-  const next = () => (step >= total ? onDone() : go(step + 1));
+  const go = (n: number) => { player.stop(); setStep(n); setReached((r) => Math.max(r, n)); };
+  const finish = () => onDone({
+    shown: items.slice(0, reached).flatMap((i) => (i.kind === "word" ? [i.conceptId] : [])),
+    checks: Object.values(answers),
+  });
+  const next = () => (step >= total ? finish() : go(step + 1));
+  const answer = (n: number) => (result: ItemResult) => setAnswers((prev) => (n in prev ? prev : { ...prev, [n]: result }));
   const listen = (audio: string, lemma: string) => () => void player.play({ url: audio, text: lemma, lang: targetCode });
 
   return (
@@ -44,7 +57,7 @@ export function LearnFlow({ lang, lesson, items, source, targetCode, onDone }: P
           type="button"
           className="pb-btn learn__back"
           aria-label={tr(step === 0 ? "play.learn.skip" : "play.learn.back", lang)}
-          onClick={step === 0 ? onDone : () => go(step - 1)}
+          onClick={step === 0 ? finish : () => go(step - 1)}
         >
           {step === 0 ? tr("play.learn.skip", lang) : "←"}
         </button>
@@ -65,8 +78,8 @@ export function LearnFlow({ lang, lesson, items, source, targetCode, onDone }: P
           onListen={item.audio ? listen(item.audio, item.lemma) : undefined} onNext={next}
         />
       )}
-      {item?.kind === "rule" && <RuleView key={step} lang={lang} card={item} onNext={next} />}
-      {item?.kind === "check" && <LearnCheck key={step} lang={lang} card={item} onNext={next} />}
+      {item?.kind === "rule" && <RuleView key={step} lang={lang} card={item} articles={articles} onNext={next} />}
+      {item?.kind === "check" && <LearnCheck key={step} lang={lang} card={item} onNext={next} onAnswer={answer(step)} />}
     </section>
   );
 }

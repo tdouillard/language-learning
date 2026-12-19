@@ -18,6 +18,13 @@
 .learn__rule { margin: 0; font-size: var(--pb-fs-lg); font-weight: 700; }
 .learn__chips { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--pb-s3); margin: 0; padding: 0; list-style: none; }
 .learn__chip { min-height: var(--pb-tap); display: flex; align-items: center; padding: 0 var(--pb-s4); border-radius: var(--pb-r-pill); background: var(--pb-bg-2); box-shadow: var(--pb-inset-sm); font-weight: 800; }
+/* Article chips on a rule card: one colour + one border style per article (never colour alone). */
+.learn__chip--art { background: var(--pb-bg); box-shadow: none; border: 3px solid currentColor; }
+.learn__chip--art0 { color: var(--pb-accent); border-style: solid; }
+.learn__chip--art1 { color: var(--pb-warn); border-style: dashed; }
+.learn__chip--art2 { color: var(--pb-ok); border-style: dotted; }
+.learn__chip--art3 { color: var(--pb-bad); border-style: double; }
+.learn__legend { margin: 0; color: var(--pb-mute); }
 .learn__question { margin: 0; font-size: var(--pb-fs-lg); font-weight: 800; }
 .learn__opts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--pb-s3); width: 100%; }
 .learn__opt {

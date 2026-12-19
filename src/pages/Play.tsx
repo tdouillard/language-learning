@@ -2,6 +2,7 @@ import { Suspense, lazy, useEffect, useMemo, useRef, useState } from "react";
 import { useOutletContext, useSearchParams } from "react-router";
 import type { UiLang } from "../i18n";
 import { useSessionRunner } from "../session/useSessionRunner";
+import type { LearnOutcome } from "../session/types";
 import { Home } from "./play/Home";
 import { IntroCard, ResultCard, SummaryCard } from "./play/Cards";
 
@@ -72,9 +73,9 @@ export function Play() {
   const startGame = () => { if (introGameId) markIntroSeen(userKey, introGameId); play(); };
 
   // The Learn step is shown once per lesson; finishing (or skipping) it marks the lesson seen.
-  const finishLearn = () => {
+  const finishLearn = (outcome: LearnOutcome) => {
     if (state.plan?.lessonId) markLearnSeen(userKey, state.plan.lessonId);
-    runner.learnDone();
+    runner.learnDone(outcome);
   };
 
   // One persistent polite live region announces what each result / summary card shows (cards alone mount silently).
@@ -108,7 +109,7 @@ export function Play() {
       {state.phase === "learn" && state.plan?.learn && content.target && content.source && (
         <LearnFlow
           lang={lang} lesson={lessonRef(content.target, state.plan.lessonId)} items={state.plan.learn}
-          source={content.source} targetCode={content.target.language.code} onDone={finishLearn}
+          source={content.source} target={content.target} onDone={finishLearn}
         />
       )}
       {showIntro && game && state.plan && (

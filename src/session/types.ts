@@ -1,12 +1,16 @@
 import type { GameItem, GameMeta, GameResult } from "../games/types";
 import type { LearnItem } from "../learning/learn";
 import type { AdminFlags, GamePrefs } from "../learning/recommender";
-import type { CardState } from "../learning/types";
+import type { CardState, ItemResult } from "../learning/types";
 
 export interface Course { target: string; source: string }
 export const courseKey = (c: Course): string => `${c.target}-${c.source}`;
 
 export interface PlannedGame { meta: GameMeta; items: GameItem[] }
+
+/** What the Learn step recorded: concept ids of the word cards reached, and one result per check card answered. */
+export interface LearnOutcome { shown: string[]; checks: ItemResult[] }
+export const noLearn: LearnOutcome = { shown: [], checks: [] };
 
 export interface SessionPlan {
   lessonId: string | null;

@@ -4,7 +4,7 @@ import type { GameMeta, GameResult } from "../games/types";
 import { finalizeSession, initialRunnerState, isLastGame, runnerReducer, withoutSeenLearn } from "./machine";
 import { planFreePlay, planSession } from "./plan";
 import type { PlanInput } from "./plan";
-import type { Course, SessionPrefs, SessionStore } from "./types";
+import type { Course, LearnOutcome, SessionPrefs, SessionStore } from "./types";
 
 export interface RunnerOptions {
   course: Course;
@@ -50,7 +50,7 @@ export function useSessionRunner(o: RunnerOptions) {
   }, []);
 
   const play = useCallback(() => dispatch({ type: "play" }), []);
-  const learnDone = useCallback(() => dispatch({ type: "learnDone" }), []);
+  const learnDone = useCallback((outcome: LearnOutcome) => dispatch({ type: "learnDone", outcome }), []);
   const gameDone = useCallback((result: GameResult) => dispatch({ type: "gameDone", result }), []);
 
   /** Move on from a game result; after the last game, finalize, persist and show the summary. */
@@ -58,7 +58,7 @@ export function useSessionRunner(o: RunnerOptions) {
     if (!state.plan || !state.startedAt) return;
     if (!isLastGame(state)) return dispatch({ type: "next" });
     const cur = optsRef.current;
-    const record = finalizeSession(statesRef.current, state.plan, state.results, state.startedAt, (cur.now ?? (() => new Date()))());
+    const record = finalizeSession(statesRef.current, state.plan, state.results, state.startedAt, (cur.now ?? (() => new Date()))(), state.learn);
     saveError.current = null;
     try {
       await cur.store.saveSession(cur.course, record);
