@@ -28,12 +28,27 @@ const items: LearnItem[] = [
   { kind: "check", type: "article", conceptId: "food.apple", lemma: "appel", options: ["de", "het"], answer: 0 },
 ];
 
-function mount(onDone = vi.fn()) {
+/* Dutch target: its articles (de, het) decide the rule chip classes. */
+const dutch: LanguageBundle = {
+  ...source,
+  language: { code: "nl", name: { en: "Dutch" }, script: "latin", tts: {}, features: {}, articles: { definite: { common: "de", neuter: "het" } } } as unknown as LanguageBundle["language"],
+};
+/* German target: case tables, so the nominative forms der / die / das are the articles. */
+const german: LanguageBundle = {
+  ...source,
+  language: {
+    code: "de", name: { en: "German" }, script: "latin", tts: {}, features: {},
+    articles: { definite: { m: { nom: "der", acc: "den" }, f: { nom: "die", acc: "die" }, n: { nom: "das", acc: "das" } } },
+  } as unknown as LanguageBundle["language"],
+};
+const germanRule: LearnItem = { kind: "rule", grammarId: "de.gender", explain: { en: "Nouns take der, die or das." }, examples: ["der Apfel", "das Brot"] };
+
+function mount(onDone = vi.fn(), target: LanguageBundle = dutch, learnItems: LearnItem[] = items) {
   const host = document.createElement("div");
   document.body.appendChild(host);
   const root = createRoot(host);
   roots.push(root);
-  act(() => root.render(createElement(LearnFlow, { lang: "en", lesson, items, source, targetCode: "nl", onDone })));
+  act(() => root.render(createElement(LearnFlow, { lang: "en", lesson, items: learnItems, source, target, onDone })));
   return { host, onDone };
 }
 
@@ -70,10 +85,14 @@ describe("Learn flow", () => {
     click(button(host, "Continue"));
 
     expect(onDone).toHaveBeenCalledTimes(1);
+    expect(onDone).toHaveBeenCalledWith({
+      shown: ["food.apple"],
+      checks: [{ itemId: "food.apple#learn-article", correct: false, ms: expect.any(Number) }],
+    });
   });
 
   it("a right answer is confirmed and only the first answer counts", () => {
-    const { host } = mount();
+    const { host, onDone } = mount();
     click(button(host, "Start"));
     click(button(host, "Next"));
     click(button(host, "Next"));
@@ -81,11 +100,25 @@ describe("Learn flow", () => {
     click(option(host, "het"));
     expect(host.textContent).toContain("Yes — de appel");
     expect(host.querySelector(".learn__opt.is-bad")).toBeNull();
+    click(button(host, "Continue"));
+    expect(onDone).toHaveBeenCalledWith(expect.objectContaining({ checks: [expect.objectContaining({ correct: true })] }));
+    expect(onDone.mock.calls[0][0].checks).toHaveLength(1);
   });
 
-  it("skip on the start card finishes the step without showing any card", () => {
+  it("skip on the start card finishes the step with an empty outcome", () => {
     const { host, onDone } = mount();
     click(button(host, "Skip"));
     expect(onDone).toHaveBeenCalledTimes(1);
+    expect(onDone).toHaveBeenCalledWith({ shown: [], checks: [] });
+  });
+
+  it("colours a German rule card's der and das chips with different article classes", () => {
+    const { host } = mount(vi.fn(), german, [germanRule]);
+    click(button(host, "Start"));
+    const [apple, bread] = [...host.querySelectorAll<HTMLElement>(".learn__chip")];
+    expect(apple?.className).toContain("learn__chip--art0"); // der
+    expect(bread?.className).toContain("learn__chip--art2"); // das
+    expect(apple?.className).not.toBe(bread?.className);
+    expect(host.querySelector(".learn__legend")?.textContent).toBe("Borders: solid = der · dotted = das");
   });
 });

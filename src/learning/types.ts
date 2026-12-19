@@ -30,6 +30,8 @@ export interface LearningConfig {
   mastery: { stabilityDays: number; unlockThreshold: number };
   /** Minimum active-lesson mastery (0..1) to unlock a game tier. "recognise" is always open. */
   tiers: { recall: number; judge: number };
+  /** Learn step: the FSRS rating given to a word shown for the first time (no check answered it). */
+  learn: { introRating: RatingName };
   /** Placement: CEFR order (low to high) and the FSRS fields given to lessons marked as already known. */
   placement: { cefrOrder: string[]; difficulty: number; reps: number };
   recommender: {

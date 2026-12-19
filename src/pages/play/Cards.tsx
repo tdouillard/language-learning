@@ -1,7 +1,7 @@
 import type { UiLang } from "../../i18n";
 import type { GameMeta, GameResult } from "../../games/types";
 import type { SessionSummary } from "../../session/types";
-import { IntroDemo } from "./IntroDemo";
+import { HowtoArt } from "./howto/HowtoArt";
 import { tr } from "./tr";
 
 const PCT = 100;
@@ -9,14 +9,15 @@ const pct = (x: number) => Math.round(x * PCT);
 
 interface IntroProps { lang: UiLang; meta: GameMeta; index: number; total: number; reducedMotion?: boolean; onGo: () => void }
 
-/** First play of a game only: a ~3 s demo, one sentence, and a single "Let's go" button (which also skips the demo). */
+/** First play of a game only: a short illustration of the item shape, one sentence, a muted note, and a single "Let's go" button. */
 export function IntroCard({ lang, meta, index, total, reducedMotion, onGo }: IntroProps) {
   return (
     <section className="pb-card pb-card--pad play-card" aria-labelledby="play-intro">
       <p className="pb-eyebrow">{tr("play.intro.step", lang, { n: index + 1, total })}</p>
       <h2 className="pb-card__title" id="play-intro">{tr(meta.titleKey, lang)}</h2>
-      <IntroDemo caption={tr("play.intro.demo", lang)} still={reducedMotion} />
+      <HowtoArt shape={meta.itemShape} still={reducedMotion} />
       <p>{tr(`games.${meta.id}.howto`, lang)}</p>
+      <p className="pb-muted pb-small">{tr("play.intro.known", lang)}</p>
       <button type="button" className="pb-btn pb-btn--primary pb-btn--lg pb-btn--block" onClick={onGo}>{tr("play.intro.go", lang)}</button>
     </section>
   );

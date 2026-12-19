@@ -1,15 +1,19 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { itemId } from "../../../content/generators/context";
 import type { UiLang } from "../../../i18n";
 import type { CheckCard } from "../../../learning/learn";
+import type { ItemResult } from "../../../learning/types";
 import { tr } from "../tr";
 import { LearnPicture } from "./LearnPicture";
 
-/* One quick question per lesson. A wrong answer is shown and explained, never punished: this step teaches. */
+/* One quick question per lesson. A wrong answer is shown and explained, never punished: this step teaches.
+   The first answer is reported once, as an item result on the card's concept (same id format as the games). */
 
-interface Props { lang: UiLang; card: CheckCard; onNext: () => void }
+interface Props { lang: UiLang; card: CheckCard; onNext: () => void; onAnswer: (result: ItemResult) => void }
 
-export function LearnCheck({ lang, card, onNext }: Props) {
+export function LearnCheck({ lang, card, onNext, onAnswer }: Props) {
   const [picked, setPicked] = useState<number | null>(null);
+  const shownAt = useRef(performance.now());
   const answered = picked !== null;
   const correct = picked === card.answer;
   const isArticle = card.type === "article";
@@ -17,7 +21,11 @@ export function LearnCheck({ lang, card, onNext }: Props) {
   const question = isArticle ? tr("play.learn.checkArticle", lang, { lemma: card.lemma }) : tr("play.learn.checkPicture", lang);
   const feedback = !answered ? "" : tr(correct ? "play.learn.correct" : "play.learn.wrong", lang, { answer });
 
-  const choose = (i: number) => { if (!answered) setPicked(i); };
+  const choose = (i: number) => {
+    if (answered) return;
+    setPicked(i);
+    onAnswer({ itemId: itemId(card.conceptId, `learn-${card.type}`), correct: i === card.answer, ms: performance.now() - shownAt.current });
+  };
   const optionClass = (i: number) =>
     ["learn__opt", answered && i === card.answer ? "is-ok" : "", answered && i === picked && i !== card.answer ? "is-bad" : ""]
       .filter(Boolean)

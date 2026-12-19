@@ -1,5 +1,6 @@
 import { t } from "../../../i18n";
 import type { UiLang } from "../../../i18n";
+import type { Language } from "../../../content/types";
 import type { RuleCard, WordCard } from "../../../learning/learn";
 import { localized } from "../Home";
 import { tr } from "../tr";
@@ -53,17 +54,61 @@ export function WordView({ lang, card, meaning, onListen, onNext }: WordProps) {
   );
 }
 
-interface RuleProps { lang: UiLang; card: RuleCard; onNext: () => void }
+/* Border cue per article position: a colour AND a border style, so the cue still works without colour.
+   Four positions cover the usual case (de/het, der/die/das); later positions wrap around. */
+const ARTICLE_STYLES = [
+  { cls: "learn__chip--art0", border: "solid" },
+  { cls: "learn__chip--art1", border: "dashed" },
+  { cls: "learn__chip--art2", border: "dotted" },
+  { cls: "learn__chip--art3", border: "double" },
+] as const;
+const styleAt = (i: number) => ARTICLE_STYLES[i % ARTICLE_STYLES.length];
+const LEGEND_SEP = " · ";
 
-export function RuleView({ lang, card, onNext }: RuleProps) {
+/** The language's declared definite articles in a stable order (the position picks the chip style).
+ *  A case table contributes its citation form (nominative, or the first form), as in app/articles.ts. */
+export function declaredArticles(language: Language): string[] {
+  const out = new Set<string>();
+  for (const cell of Object.values(language.articles.definite ?? {})) {
+    const form = typeof cell === "string" ? cell : cell ? (cell.nom ?? Object.values(cell).find((v) => typeof v === "string")) : null;
+    if (typeof form === "string") out.add(form);
+  }
+  return [...out];
+}
+
+/** Position of a chip's leading article in `articles` (case-insensitive), or -1 when the chip starts with no article. */
+export function articleIndex(chip: string, articles: readonly string[]): number {
+  const first = (chip.split(" ")[0] ?? "").toLowerCase();
+  return articles.findIndex((a) => a.toLowerCase() === first);
+}
+
+const chipClass = (i: number): string => (i < 0 ? "learn__chip" : `learn__chip learn__chip--art ${styleAt(i).cls}`);
+
+interface RuleProps {
+  lang: UiLang;
+  card: RuleCard;
+  /** The target language's declared articles (see declaredArticles). Without them every chip stays neutral. */
+  articles?: readonly string[];
+  onNext: () => void;
+}
+
+export function RuleView({ lang, card, articles = [], onNext }: RuleProps) {
+  const marks = card.examples.map((e) => articleIndex(e, articles));
+  const shown = [...new Set(marks.filter((i) => i >= 0))];
+  const legend = shown
+    .map((i) => tr("play.learn.articleItem", lang, { style: tr(`play.learn.borders.${styleAt(i).border}`, lang), article: articles[i] ?? "" }))
+    .join(LEGEND_SEP);
   return (
     <div className="learn__body">
       <p className="pb-eyebrow">{tr("play.learn.newRule", lang)}</p>
       <p className="learn__rule">{localized(card.explain, lang)}</p>
       {card.examples.length > 0 && (
-        <ul className="learn__chips" aria-label={tr("play.learn.examples", lang)}>
-          {card.examples.map((e) => <li key={e} className="learn__chip">{e}</li>)}
-        </ul>
+        <>
+          <ul className="learn__chips" aria-label={tr("play.learn.examples", lang)}>
+            {card.examples.map((e, k) => <li key={e} className={chipClass(marks[k] ?? -1)}>{e}</li>)}
+          </ul>
+          {shown.length > 0 && <p className="learn__legend pb-small">{tr("play.learn.articleLegend", lang, { items: legend })}</p>}
+        </>
       )}
       <button type="button" className="pb-btn pb-btn--primary pb-btn--lg pb-btn--block" onClick={onNext}>
         {tr("play.learn.next", lang)}

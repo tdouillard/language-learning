@@ -1,49 +1,71 @@
-/* "How to play" demo: one 3 s run, then it rests on the final frame. Honours the app setting and the OS preference. */
-.intro-demo { margin: 0; display: grid; gap: var(--pb-s2); }
-.intro-demo__stage {
-  position: relative;
-  height: 6rem;
-  border: 2px solid var(--pb-border, currentColor);
-  border-radius: var(--pb-r2, 8px);
-  overflow: hidden;
-  image-rendering: pixelated;
+/* How-to card illustrations (one per item shape, see howto/shapes.tsx). Pebble tokens only. Plays once in about 2.6 s, then rests
+   on its end frame. Movers travel from --howto-dx / --howto-dy to their place; badges pop in last. Still or reduced motion: end frame. */
+.howto-art {
+  display: grid; place-items: center; min-height: 7rem; padding: var(--pb-s4);
+  border-radius: var(--pb-r2); background: var(--pb-bg-2); box-shadow: var(--pb-inset); overflow: hidden;
 }
-.intro-demo__slot, .intro-demo__tile {
-  position: absolute;
-  top: 50%;
-  width: 3rem;
-  height: 3rem;
-  margin-top: -1.5rem;
+.howto-row, .howto-col {
+  position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--pb-s3);
 }
-.intro-demo__slot { right: 18%; border: 3px dashed var(--pb-accent); }
-.intro-demo__tile {
-  left: 12%;
-  background: var(--pb-accent);
-  box-shadow: inset -4px -4px 0 rgb(0 0 0 / 0.25);
-  animation: intro-slide 3s steps(12, end) 1 forwards;
+.howto-col { flex-direction: column; }
+.howto-tile {
+  position: relative; display: grid; place-items: center; min-width: 2.75rem; height: 2.75rem; padding: 0 var(--pb-s3);
+  border-radius: var(--pb-r1); background: var(--pb-bg); box-shadow: var(--pb-raise-sm); font-weight: 800;
 }
-.intro-demo__check {
-  position: absolute;
-  right: calc(18% + 0.6rem);
-  top: 50%;
-  margin-top: -1rem;
-  font-size: 1.6rem;
-  font-weight: 800;
-  color: var(--pb-on-accent, #fff);
-  opacity: 0;
-  animation: intro-check 3s steps(1, end) 1 forwards;
+.howto-tile--wide { min-width: 6rem; }
+.howto-gap {
+  display: grid; place-items: center; min-width: 3.25rem; min-height: 2.75rem;
+  border: 2px dashed var(--pb-accent); border-radius: var(--pb-r1);
 }
-@keyframes intro-slide {
-  0%, 15% { left: 12%; }
-  75%, 100% { left: calc(82% - 3rem); }
+.howto-slot { display: grid; justify-items: center; gap: var(--pb-s1); }
+.howto-slot__no { font-size: 0.8rem; font-weight: 800; color: var(--pb-mute); }
+.howto-bin {
+  display: grid; place-items: center; width: 4.5rem; height: 3rem; border-radius: var(--pb-r1);
+  background: var(--pb-bg); box-shadow: var(--pb-inset-sm); font-weight: 800; color: var(--pb-mute);
 }
-@keyframes intro-check {
-  0%, 75% { opacity: 0; }
-  100% { opacity: 1; }
+.howto-link { width: 3rem; height: 3px; border-radius: 2px; background: var(--pb-accent); transform-origin: left; }
+.howto-speaker {
+  display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%;
+  background: var(--pb-bg); box-shadow: var(--pb-raise-sm); color: var(--pb-accent); font-size: 1.5rem; font-weight: 800;
 }
-.intro-demo--still .intro-demo__tile { animation: none; left: calc(82% - 3rem); }
-.intro-demo--still .intro-demo__check { animation: none; opacity: 1; }
+.howto-panel {
+  position: relative; width: 4.5rem; aspect-ratio: 1; border-radius: var(--pb-r1);
+  background: var(--pb-bg); box-shadow: var(--pb-inset-sm);
+}
+.howto-panel--bad { outline: 3px solid var(--pb-bad); outline-offset: 2px; }
+.howto-face { position: absolute; left: calc(50% - 1rem); top: 1rem; width: 2rem; height: 2rem; border-radius: 50%; background: var(--pb-faint); }
+.howto-plate { position: absolute; top: 0.3rem; right: -0.25rem; width: 2.5rem; height: 0.9rem; border-radius: 0.3rem; background: var(--pb-text); }
+.howto-mark {
+  position: absolute; top: -0.6rem; right: -0.6rem; display: grid; place-items: center; width: 1.5rem; height: 1.5rem;
+  border-radius: 50%; font-size: 0.95rem; font-weight: 800; animation: howto-pop 0.4s ease-out 2.2s both;
+}
+.howto-mark--ok { background: var(--pb-ok); color: var(--pb-bg); }
+.howto-mark--bad { background: var(--pb-bad); color: var(--pb-on-bad); }
+.howto-panel .howto-mark { top: auto; right: auto; bottom: -0.6rem; left: calc(50% - 0.75rem); }
+
+/* Movers: start offset by their --howto-dx/--howto-dy, then rest in place. Staggered items add --howto-i. */
+.howto-mover { animation: howto-travel 1.2s ease-out calc(0.2s + var(--howto-i, 0) * 0.3s) both; }
+.howto-art--pair .howto-mover, .howto-art--form-build .howto-mover { --howto-dx: 3rem; }
+.howto-art--cloze .howto-mover { --howto-dy: 2.75rem; }
+.howto-art--categorize .howto-mover { --howto-dy: -3.5rem; }
+.howto-art--sequence .howto-mover, .howto-art--spell .howto-mover { --howto-dy: -2.75rem; }
+.howto-stagger > :nth-child(2) { --howto-i: 1; }
+.howto-stagger > :nth-child(3) { --howto-i: 2; }
+.howto-link { animation: howto-grow 0.4s ease-out 1.6s both; }
+
+@keyframes howto-travel {
+  from { transform: translate(var(--howto-dx, 0), var(--howto-dy, 0)); }
+  to { transform: none; }
+}
+@keyframes howto-pop {
+  from { opacity: 0; transform: scale(0.5); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes howto-grow {
+  from { transform: scaleX(0); }
+  to { transform: none; }
+}
+.howto-art--still *, .howto-art--still { animation: none !important; }
 @media (prefers-reduced-motion: reduce) {
-  .intro-demo__tile { animation: none; left: calc(82% - 3rem); }
-  .intro-demo__check { animation: none; opacity: 1; }
+  .howto-art *, .howto-art { animation: none !important; }
 }

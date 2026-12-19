@@ -1,17 +1,17 @@
 # Generated once from a compact table; edit freely (this YAML is the source of truth).
-- { id: body.head, pos: noun, tags: [body], cefr: A1 }
-- { id: body.face, pos: noun, tags: [body], cefr: A1 }
-- { id: body.eye, pos: noun, tags: [body], cefr: A1 }
+- { id: body.head, pos: noun, tags: [body], image: body/head, cefr: A1 }
+- { id: body.face, pos: noun, tags: [body], image: body/face, cefr: A1 }
+- { id: body.eye, pos: noun, tags: [body], image: body/eye, cefr: A1 }
 - { id: body.ear, pos: noun, tags: [body], cefr: A1 }
 - { id: body.nose, pos: noun, tags: [body], cefr: A1 }
-- { id: body.mouth, pos: noun, tags: [body], cefr: A1 }
-- { id: body.tooth, pos: noun, tags: [body], cefr: A1 }
+- { id: body.mouth, pos: noun, tags: [body], image: body/mouth, cefr: A1 }
+- { id: body.tooth, pos: noun, tags: [body], image: body/tooth, cefr: A1 }
 - { id: body.hair, pos: noun, tags: [body], cefr: A1 }
 - { id: body.arm, pos: noun, tags: [body], cefr: A1 }
-- { id: body.hand, pos: noun, tags: [body], cefr: A1 }
+- { id: body.hand, pos: noun, tags: [body], image: body/hand, cefr: A1 }
 - { id: body.finger, pos: noun, tags: [body], cefr: A1 }
 - { id: body.leg, pos: noun, tags: [body], cefr: A1 }
 - { id: body.foot, pos: noun, tags: [body], cefr: A1 }
 - { id: body.back, pos: noun, tags: [body], cefr: A1 }
 - { id: body.stomach, pos: noun, tags: [body], cefr: A1 }
-- { id: body.heart, pos: noun, tags: [body], cefr: A1 }
+- { id: body.heart, pos: noun, tags: [body], image: body/heart, cefr: A1 }

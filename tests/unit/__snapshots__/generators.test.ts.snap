@@ -81,7 +81,7 @@ exports[`snapshots per language (seed 7) > de/order-up 1`] = `
     "id": "food.apple#listen",
     "options": [
       {
-        "image": undefined,
+        "image": "animal/bear",
         "label": "bear",
       },
       {
@@ -89,7 +89,7 @@ exports[`snapshots per language (seed 7) > de/order-up 1`] = `
         "label": "apple",
       },
       {
-        "image": undefined,
+        "image": "home/bed",
         "label": "bed",
       },
     ],
@@ -251,7 +251,7 @@ exports[`snapshots per language (seed 7) > en/order-up 1`] = `
     "id": "food.apple#listen",
     "options": [
       {
-        "image": undefined,
+        "image": "animal/bear",
         "label": "Bär",
       },
       {
@@ -259,7 +259,7 @@ exports[`snapshots per language (seed 7) > en/order-up 1`] = `
         "label": "Apfel",
       },
       {
-        "image": undefined,
+        "image": "home/bed",
         "label": "Bett",
       },
     ],
@@ -421,7 +421,7 @@ exports[`snapshots per language (seed 7) > nl/order-up 1`] = `
     "id": "food.apple#listen",
     "options": [
       {
-        "image": undefined,
+        "image": "animal/bear",
         "label": "bear",
       },
       {
@@ -429,7 +429,7 @@ exports[`snapshots per language (seed 7) > nl/order-up 1`] = `
         "label": "apple",
       },
       {
-        "image": undefined,
+        "image": "home/bed",
         "label": "bed",
       },
     ],

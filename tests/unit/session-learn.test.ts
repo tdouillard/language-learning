@@ -5,6 +5,8 @@ import type { LanguageBundle } from "../../src/content/types";
 import { initialRunnerState, runnerReducer, withoutSeenLearn } from "../../src/session/machine";
 import { planFreePlay, planSession } from "../../src/session/plan";
 import type { PlanInput } from "../../src/session/plan";
+import { noLearn } from "../../src/session/types";
+import type { LearnOutcome } from "../../src/session/types";
 import { loadContent } from "../../tools/content/load";
 
 const content = loadContent(path.resolve(__dirname, "../../content"));
@@ -25,20 +27,34 @@ describe("Learn phase in the session machine", () => {
     expect(plan.learn?.length).toBeGreaterThan(0);
     let s = runnerReducer(initialRunnerState, { type: "planned", plan, now });
     expect(s.phase).toBe("learn");
-    s = runnerReducer(s, { type: "learnDone" });
+    s = runnerReducer(s, { type: "learnDone", outcome: noLearn });
     expect(s.phase).toBe("intro");
     expect(s.index).toBe(0);
+  });
+
+  it("learnDone stores the outcome it is given in the runner state", () => {
+    const plan = planSession(input());
+    const outcome: LearnOutcome = { shown: ["food.apple"], checks: [{ itemId: "food.apple#learn-article", correct: true, ms: 900 }] };
+    const learning = runnerReducer(initialRunnerState, { type: "planned", plan, now });
+    const s = runnerReducer(learning, { type: "learnDone", outcome });
+    expect(s.learn).toEqual(outcome);
+    expect(s.phase).toBe("intro");
+  });
+
+  it("a skipped Learn step stores an empty outcome", () => {
+    const learning = runnerReducer(initialRunnerState, { type: "planned", plan: planSession(input()), now });
+    expect(runnerReducer(learning, { type: "learnDone", outcome: noLearn }).learn).toEqual({ shown: [], checks: [] });
   });
 
   it("a planned session without learn cards goes straight to intro, and learnDone is ignored there", () => {
     const plan = { ...planSession(input()), learn: [] };
     const s = runnerReducer(initialRunnerState, { type: "planned", plan, now });
     expect(s.phase).toBe("intro");
-    expect(runnerReducer(s, { type: "learnDone" })).toBe(s);
+    expect(runnerReducer(s, { type: "learnDone", outcome: noLearn })).toBe(s);
   });
 
   it("learnDone is ignored outside the learn phase", () => {
-    expect(runnerReducer(initialRunnerState, { type: "learnDone" })).toBe(initialRunnerState);
+    expect(runnerReducer(initialRunnerState, { type: "learnDone", outcome: noLearn })).toBe(initialRunnerState);
   });
 });
 

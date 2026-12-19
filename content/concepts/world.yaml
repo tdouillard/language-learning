@@ -1,16 +1,16 @@
 # A1 vocabulary beyond food: animals, family, colours, numbers, home.
-- { id: animal.dog,       pos: noun, tags: [animal, pet],           cefr: A1 }
-- { id: animal.cat,       pos: noun, tags: [animal, pet],           cefr: A1 }
-- { id: animal.bird,      pos: noun, tags: [animal, wild],          cefr: A1 }
+- { id: animal.dog,       pos: noun, tags: [animal, pet],           image: animal/dog, cefr: A1 }
+- { id: animal.cat,       pos: noun, tags: [animal, pet],           image: animal/cat, cefr: A1 }
+- { id: animal.bird,      pos: noun, tags: [animal, wild],          image: animal/bird, cefr: A1 }
 - { id: animal.horse,     pos: noun, tags: [animal, farm],          cefr: A1 }
-- { id: animal.cow,       pos: noun, tags: [animal, farm],          cefr: A1 }
-- { id: animal.pig,       pos: noun, tags: [animal, farm],          cefr: A1 }
-- { id: animal.mouse,     pos: noun, tags: [animal, wild],          cefr: A1 }
-- { id: animal.rabbit,    pos: noun, tags: [animal, pet],           cefr: A1 }
-- { id: animal.sheep,     pos: noun, tags: [animal, farm],          cefr: A1 }
-- { id: animal.duck,      pos: noun, tags: [animal, farm, wild],    cefr: A1 }
-- { id: animal.bear,      pos: noun, tags: [animal, wild],          cefr: A1 }
-- { id: animal.fox,       pos: noun, tags: [animal, wild],          cefr: A1 }
+- { id: animal.cow,       pos: noun, tags: [animal, farm],          image: animal/cow, cefr: A1 }
+- { id: animal.pig,       pos: noun, tags: [animal, farm],          image: animal/pig, cefr: A1 }
+- { id: animal.mouse,     pos: noun, tags: [animal, wild],          image: animal/mouse, cefr: A1 }
+- { id: animal.rabbit,    pos: noun, tags: [animal, pet],           image: animal/rabbit, cefr: A1 }
+- { id: animal.sheep,     pos: noun, tags: [animal, farm],          image: animal/sheep, cefr: A1 }
+- { id: animal.duck,      pos: noun, tags: [animal, farm, wild],    image: animal/duck, cefr: A1 }
+- { id: animal.bear,      pos: noun, tags: [animal, wild],          image: animal/bear, cefr: A1 }
+- { id: animal.fox,       pos: noun, tags: [animal, wild],          image: animal/fox, cefr: A1 }
 
 - { id: family.mother,      pos: noun, tags: [family, person],  cefr: A1 }
 - { id: family.father,      pos: noun, tags: [family, person],  cefr: A1 }
@@ -25,39 +25,39 @@
 - { id: family.friend,      pos: noun, tags: [family, person],  cefr: A1 }
 - { id: family.family,      pos: noun, tags: [family, person],  cefr: A1 }
 
-- { id: colour.red,    pos: adjective, tags: [colour],  cefr: A1 }
-- { id: colour.blue,   pos: adjective, tags: [colour],  cefr: A1 }
-- { id: colour.green,  pos: adjective, tags: [colour],  cefr: A1 }
-- { id: colour.yellow, pos: adjective, tags: [colour],  cefr: A1 }
-- { id: colour.black,  pos: adjective, tags: [colour],  cefr: A1 }
-- { id: colour.white,  pos: adjective, tags: [colour],  cefr: A1 }
-- { id: colour.brown,  pos: adjective, tags: [colour],  cefr: A1 }
-- { id: colour.grey,   pos: adjective, tags: [colour],  cefr: A1 }
-- { id: colour.pink,   pos: adjective, tags: [colour],  cefr: A1 }
-- { id: colour.orange, pos: adjective, tags: [colour],  cefr: A1 }
+- { id: colour.red,    pos: adjective, tags: [colour],  image: colour/red, cefr: A1 }
+- { id: colour.blue,   pos: adjective, tags: [colour],  image: colour/blue, cefr: A1 }
+- { id: colour.green,  pos: adjective, tags: [colour],  image: colour/green, cefr: A1 }
+- { id: colour.yellow, pos: adjective, tags: [colour],  image: colour/yellow, cefr: A1 }
+- { id: colour.black,  pos: adjective, tags: [colour],  image: colour/black, cefr: A1 }
+- { id: colour.white,  pos: adjective, tags: [colour],  image: colour/white, cefr: A1 }
+- { id: colour.brown,  pos: adjective, tags: [colour],  image: colour/brown, cefr: A1 }
+- { id: colour.grey,   pos: adjective, tags: [colour],  image: colour/grey, cefr: A1 }
+- { id: colour.pink,   pos: adjective, tags: [colour],  image: colour/pink, cefr: A1 }
+- { id: colour.orange, pos: adjective, tags: [colour],  image: colour/orange, cefr: A1 }
 
-- { id: number.zero,   pos: numeral, tags: [number], cefr: A1 }
-- { id: number.one,    pos: numeral, tags: [number], cefr: A1 }
-- { id: number.two,    pos: numeral, tags: [number], cefr: A1 }
-- { id: number.three,  pos: numeral, tags: [number], cefr: A1 }
-- { id: number.four,   pos: numeral, tags: [number], cefr: A1 }
-- { id: number.five,   pos: numeral, tags: [number], cefr: A1 }
-- { id: number.six,    pos: numeral, tags: [number], cefr: A1 }
-- { id: number.seven,  pos: numeral, tags: [number], cefr: A1 }
-- { id: number.eight,  pos: numeral, tags: [number], cefr: A1 }
-- { id: number.nine,   pos: numeral, tags: [number], cefr: A1 }
-- { id: number.ten,    pos: numeral, tags: [number], cefr: A1 }
-- { id: number.twelve, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.zero,   pos: numeral, tags: [number], image: number/zero, cefr: A1 }
+- { id: number.one,    pos: numeral, tags: [number], image: number/one, cefr: A1 }
+- { id: number.two,    pos: numeral, tags: [number], image: number/two, cefr: A1 }
+- { id: number.three,  pos: numeral, tags: [number], image: number/three, cefr: A1 }
+- { id: number.four,   pos: numeral, tags: [number], image: number/four, cefr: A1 }
+- { id: number.five,   pos: numeral, tags: [number], image: number/five, cefr: A1 }
+- { id: number.six,    pos: numeral, tags: [number], image: number/six, cefr: A1 }
+- { id: number.seven,  pos: numeral, tags: [number], image: number/seven, cefr: A1 }
+- { id: number.eight,  pos: numeral, tags: [number], image: number/eight, cefr: A1 }
+- { id: number.nine,   pos: numeral, tags: [number], image: number/nine, cefr: A1 }
+- { id: number.ten,    pos: numeral, tags: [number], image: number/ten, cefr: A1 }
+- { id: number.twelve, pos: numeral, tags: [number], image: number/twelve, cefr: A1 }
 
-- { id: home.house,    pos: noun, tags: [home, building],  cefr: A1 }
-- { id: home.door,     pos: noun, tags: [home, part],      cefr: A1 }
-- { id: home.window,   pos: noun, tags: [home, part],      cefr: A1 }
-- { id: home.table,    pos: noun, tags: [home, furniture], cefr: A1 }
-- { id: home.chair,    pos: noun, tags: [home, furniture], cefr: A1 }
-- { id: home.bed,      pos: noun, tags: [home, furniture], cefr: A1 }
+- { id: home.house,    pos: noun, tags: [home, building],  image: home/house, cefr: A1 }
+- { id: home.door,     pos: noun, tags: [home, part],      image: home/door, cefr: A1 }
+- { id: home.window,   pos: noun, tags: [home, part],      image: home/window, cefr: A1 }
+- { id: home.table,    pos: noun, tags: [home, furniture], image: home/table, cefr: A1 }
+- { id: home.chair,    pos: noun, tags: [home, furniture], image: home/chair, cefr: A1 }
+- { id: home.bed,      pos: noun, tags: [home, furniture], image: home/bed, cefr: A1 }
 - { id: home.kitchen,  pos: noun, tags: [home, room],      cefr: A1 }
 - { id: home.room,     pos: noun, tags: [home, room],      cefr: A1 }
 - { id: home.garden,   pos: noun, tags: [home, outdoor],   cefr: A1 }
-- { id: home.lamp,     pos: noun, tags: [home, furniture], cefr: A1 }
-- { id: home.key,      pos: noun, tags: [home, part],      cefr: A1 }
+- { id: home.lamp,     pos: noun, tags: [home, furniture], image: home/lamp, cefr: A1 }
+- { id: home.key,      pos: noun, tags: [home, part],      image: home/key, cefr: A1 }
 - { id: home.bathroom, pos: noun, tags: [home, room],      cefr: A1 }

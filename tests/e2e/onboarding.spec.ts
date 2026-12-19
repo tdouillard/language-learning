@@ -42,11 +42,9 @@ test.describe("how-to-play intro card", () => {
     await goTo(page, "Play");
     await orderUpButton(page).click();
     await expect(letsGo(page)).toBeVisible();
-    for (const part of ["tile", "check"]) {
-      const name = await page.locator(`.intro-demo__${part}`).evaluate((el) => getComputedStyle(el).animationName);
-      expect(name, `${part} animation`).toBe("none");
-    }
-    await expect(page.locator(".intro-demo__check")).toHaveCSS("opacity", "1");
+    const names = await page.locator(".howto-art *").evaluateAll((els) => els.map((el) => getComputedStyle(el).animationName));
+    expect(names.every((n) => n === "none"), "how-to animations").toBe(true);
+    await expect(page.locator(".howto-mark").first()).toHaveCSS("opacity", "1");
   });
 
   test("animates when motion is allowed", async ({ page }) => {
@@ -54,7 +52,7 @@ test.describe("how-to-play intro card", () => {
     await openDemo(page);
     await goTo(page, "Play");
     await orderUpButton(page).click();
-    expect(await page.locator(".intro-demo__tile").evaluate((el) => getComputedStyle(el).animationName)).not.toBe("none");
+    expect(await page.locator(".howto-mover").first().evaluate((el) => getComputedStyle(el).animationName)).not.toBe("none");
   });
 });
 
