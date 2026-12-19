@@ -18,6 +18,7 @@ Learnings: pixel-art mini-games web app to learn languages. App id: `learnings`.
 - Config: `.env.local` from `.env.example` (public values only); see the README, *Configuration*.
 
 ## Conventions
+- Default branch is `dev`: branch from `dev`, open PRs into `dev` (there is no `main`).
 - Conventional Commits, one topic per PR.
 - No new dependency without a reason in the PR.
 - *Example first*: before building a new system, show one concrete example (interface / data entry / flow) and wait for approval.

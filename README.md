@@ -148,7 +148,7 @@ More: rollout and ops in [docs/ops.md](docs/ops.md) · database in [supabase/REA
 
 ## Contributing
 
-1. Create a branch: `feat/<topic>` or `fix/<topic>`.
+1. Branch from `dev` (the default branch): `feat/<topic>` or `fix/<topic>`. Open the PR into `dev`.
 2. `npm test` passes and coverage does not drop.
 3. Commits follow Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`).
 4. Open a PR with a short description, and a screenshot for UI changes.

@@ -1,7 +1,7 @@
 # Contributing
 
 ## Workflow
-1. Branch from `main`: `feat/<topic>`, `fix/<topic>`, `docs/<topic>` or `chore/<topic>`.
+1. Branch from `dev` (the default branch): `feat/<topic>`, `fix/<topic>`, `docs/<topic>` or `chore/<topic>`. Open the PR into `dev`.
 2. Keep one topic per PR.
 3. Before pushing, run:
    ```sh
