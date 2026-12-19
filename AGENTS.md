@@ -1,15 +1,31 @@
-# Learnings — working rules
+# AGENTS.md
 
-Pixel-art mini-games web app to learn languages. App id: `learnings`. Stack: React 18 + Vite + TypeScript, Pebble
-(`shared-style-lib`), Hub kit (`hub/kit`) for sign-in, Supabase schema `learnings`, PixiJS for games, `ts-fsrs` for scheduling.
+Learnings: pixel-art mini-games web app to learn languages. App id: `learnings`. Live at https://learnings.tdouillard.fr/.
+
+## Commands
+- Install: `npm install` (git dependencies `hub` and `shared-style-lib`), then `npm run content:build` (generates the gitignored `public/content`)
+- Run: `npm run dev` (port 5173); without sign-in open `/?demo=1` (dev only, seeded data, `&role=admin|member`)
+- Test: `npm test` (Vitest with coverage; must pass before every commit), also `npm run typecheck`, `npm run lint` and `npm run content:validate`
+- E2E: `npm run test:e2e` (Playwright; starts its own servers on ports 5173 and 4173)
+- Lint / format: `npm run lint` (zero warnings) / `npm run format` (Prettier)
+- Build: `npm run build` (content + typecheck + Vite build)
+
+## Stack and layout
+- React 18 + Vite + TypeScript, Pebble (`shared-style-lib`), Hub kit (`hub/kit`) for sign-in, Supabase schema `learnings`
+  (`supabase/schema.sql`, rules in `supabase/README.md`), PixiJS for games, `ts-fsrs` for scheduling.
+- `src/` app; `src/games/` engine, mechanics and `themes/<theme>/<game>/`; `src/content/` zod schemas and generators;
+  `content/` YAML language content; `config/` tuning; `tools/` content, art and audio CLIs; `tests/unit` and `tests/e2e`.
+- Config: `.env.local` from `.env.example` (public values only); see the README, *Configuration*.
 
 ## Conventions
+- Conventional Commits, one topic per PR.
+- No new dependency without a reason in the PR.
 - *Example first*: before building a new system, show one concrete example (interface / data entry / flow) and wait for approval.
 - *Mockups for anything visual*: one self-contained `mockups/<topic>/index.html`, under ~200 lines, no dependencies, tokens in
   `:root`. Get approval before the real implementation.
 - Source files stay under 300 lines. No magic numbers: tuning lives in data/config.
-- Check licences before adding any third-party asset. No copyrighted likenesses (no Mario, no Dave the Diver characters, art or
-  music — inspiration is pacing and touch-friendly UX only).
+- Check licences before adding any third-party asset (record it in `THIRD_PARTY.md`). No copyrighted likenesses (no Mario,
+  no Dave the Diver characters, art or music — inspiration is pacing and touch-friendly UX only).
 - State plainly what is untested.
 
 ## Restrictions
@@ -22,5 +38,11 @@ Pixel-art mini-games web app to learn languages. App id: `learnings`. Stack: Rea
 - UI strings live in `src/i18n` (en, fr, de, nl); no hard-coded text in components.
 - Strict CSP: no inline scripts or styles in `index.html`.
 
-## Commands
-`npm run dev`, `npm run typecheck`, `npm run lint`, `npm test`, `npm run build`.
+## Don't
+- Don't remove the Hub badge from the README: it lists the repo on the Hub.
+- Don't commit secrets (`.env.local` is gitignored; only public values belong in the env files).
+- Don't commit generated output: `public/content/`, `dist/`, `coverage/`.
+
+## Verification
+- Before finishing: `npm run typecheck`, `npm run lint`, `npm test`.
+- After a UI change: refresh `screenshots/`.
