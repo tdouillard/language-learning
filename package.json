@@ -12,6 +12,7 @@
     "lint": "eslint . --max-warnings 0",
     "format": "prettier --write .",
     "test": "vitest run --coverage",
+    "test:ci": "vitest run --coverage --reporter=default --reporter=junit --outputFile.junit=junit.xml",
     "test:e2e": "playwright test",
     "art:pixelate": "tsx tools/art/pixelate.ts",
     "art:pack": "tsx tools/art/pack.ts",

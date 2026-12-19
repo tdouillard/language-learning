@@ -1,7 +1,8 @@
 # Learnings
 
 [![Hub](https://img.shields.io/badge/listed%20on-Hub-5b6cff)](https://tdouillard.github.io/hub/)
-[![codecov](https://codecov.io/gh/tdouillard/language-learning/graph/badge.svg)](https://codecov.io/gh/tdouillard/language-learning)
+[![tests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ftdouillard%2Flanguage-learning%2Fbadges%2Ftests.json)](https://github.com/tdouillard/language-learning/actions/workflows/ci.yml)
+[![coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ftdouillard%2Flanguage-learning%2Fbadges%2Fcoverage.json)](https://github.com/tdouillard/language-learning/actions/workflows/ci.yml)
 [![CI](https://github.com/tdouillard/language-learning/actions/workflows/ci.yml/badge.svg)](https://github.com/tdouillard/language-learning/actions/workflows/ci.yml)
 
 Pixel-art mini-games to learn languages, in the browser, on phone, tablet and desktop. Members of the Hub sign in with
