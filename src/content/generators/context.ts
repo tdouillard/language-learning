@@ -1,4 +1,4 @@
-import type { Concept, Language, LanguageBundle, Lexeme, Scalar } from "../types";
+import type { Concept, Dialogue, Language, LanguageBundle, Lexeme, Scalar } from "../types";
 import type { Rng } from "../../learning/types";
 
 /** Everything a generator needs. Built once per (target, source) course; generators stay pure. */
@@ -10,6 +10,10 @@ export interface GenContext {
   rng: Rng;
   /** Where built audio lives (public/assets/audio/<lang>/<concept>.ogg). */
   audioBase: string;
+  /** Set when the active lesson is a dialogue lesson: its shapes are generated from this dialogue first. */
+  dialogue?: Dialogue;
+  /** UI language for dialogue question prompts (en when unset). */
+  uiLang?: string;
 }
 
 export interface Entry {

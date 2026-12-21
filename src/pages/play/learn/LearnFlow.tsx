@@ -8,6 +8,7 @@ import type { LearnOutcome } from "../../../session/types";
 import { localized } from "../Home";
 import { tr } from "../tr";
 import { LearnCheck } from "./LearnCheck";
+import { DialogueView } from "./LearnDialogue";
 import { LearnStart, RuleView, WordView, declaredArticles } from "./LearnViews";
 import { meaningOf } from "./learnRefs";
 import type { LessonRef } from "./learnRefs";
@@ -25,9 +26,9 @@ interface Props {
   onDone: (outcome: LearnOutcome) => void;
 }
 
-/* The Learn step before a lesson's games: a start card, then word / rule / check cards, then onDone.
+/* The Learn step before a lesson's games: a start card, then word / rule / dialogue / check cards, then onDone.
    Step 0 is the start card; step k shows items[k - 1]. `reached` is the furthest step visited: every word card
-   up to it was shown. Each check keeps only its first answer. */
+   up to it was shown. Each concept check keeps only its first answer. */
 export function LearnFlow({ lang, lesson, items, source, target, onDone }: Props) {
   const targetCode = target.language.code;
   const articles = useMemo(() => declaredArticles(target.language), [target.language]);
@@ -41,6 +42,8 @@ export function LearnFlow({ lang, lesson, items, source, target, onDone }: Props
   const item = step > 0 ? items[step - 1] : undefined;
   const current = Math.max(step - 1, 0);
   const title = localized(lesson.title, lang);
+  const dialogue = items.find((i) => i.kind === "dialogue");
+  const questions = items.filter((i) => i.kind === "check" && i.type === "comprehension").length;
   const go = (n: number) => { player.stop(); setStep(n); setReached((r) => Math.max(r, n)); };
   const finish = () => onDone({
     shown: items.slice(0, reached).flatMap((i) => (i.kind === "word" ? [i.conceptId] : [])),
@@ -49,6 +52,7 @@ export function LearnFlow({ lang, lesson, items, source, target, onDone }: Props
   const next = () => (step >= total ? finish() : go(step + 1));
   const answer = (n: number) => (result: ItemResult) => setAnswers((prev) => (n in prev ? prev : { ...prev, [n]: result }));
   const listen = (audio: string, lemma: string) => () => void player.play({ url: audio, text: lemma, lang: targetCode });
+  const speak = (text: string) => void player.play({ text, lang: targetCode });
 
   return (
     <section className="pb-card pb-card--pad play-card learn" aria-label={tr("play.learn.region", lang, { title })}>
@@ -70,7 +74,11 @@ export function LearnFlow({ lang, lesson, items, source, target, onDone }: Props
       </header>
 
       {step === 0 && (
-        <LearnStart lang={lang} lesson={lesson} words={items.filter((i) => i.kind === "word").length} rules={items.filter((i) => i.kind === "rule").length} onStart={next} />
+        <LearnStart
+          lang={lang} lesson={lesson} words={items.filter((i) => i.kind === "word").length}
+          rules={items.filter((i) => i.kind === "rule").length}
+          dialogue={dialogue ? { questions } : undefined} onStart={next}
+        />
       )}
       {item?.kind === "word" && (
         <WordView
@@ -79,7 +87,10 @@ export function LearnFlow({ lang, lesson, items, source, target, onDone }: Props
         />
       )}
       {item?.kind === "rule" && <RuleView key={step} lang={lang} card={item} articles={articles} onNext={next} />}
-      {item?.kind === "check" && <LearnCheck key={step} lang={lang} card={item} onNext={next} onAnswer={answer(step)} />}
+      {item?.kind === "dialogue" && <DialogueView key={step} lang={lang} card={item} onListen={speak} onNext={next} />}
+      {item?.kind === "check" && (
+        <LearnCheck key={step} lang={lang} card={item} onNext={next} onAnswer={item.type === "comprehension" ? undefined : answer(step)} />
+      )}
     </section>
   );
 }

@@ -15,6 +15,7 @@
     "open": "Ouvert"
   },
   "mastery": "{pct} % maîtrisé",
+  "goal": "Objectif : {goal}",
   "free": {
     "title": "Jeu libre",
     "empty": "Aucun jeu n'est activé pour ce cours."
@@ -58,6 +59,17 @@
     "rules_other": "{n} règles",
     "newWord": "Nouveau mot",
     "newRule": "Règle de grammaire",
+    "newDialogue": "Dialogue",
+    "cast": {
+      "you": "Vous", "neighbour": "Voisine", "doctor": "Médecin", "receptionist": "Réceptionniste", "waiter": "Serveur",
+      "baker": "Boulanger", "friend": "Ami", "passerby": "Passant", "clerk": "Guichetier"
+    },
+    "showTranslation": "Voir la traduction",
+    "listenLine": "Écouter la réplique {n}",
+    "questions_one": "{n} question",
+    "questions_other": "{n} questions",
+    "dialogueSummary": "Vous lirez une courte conversation et répondrez à {questions}.",
+    "dialogueRead": "Vous lirez une courte conversation.",
     "examples": "Exemples",
     "articleLegend": "Bordures : {items}",
     "articleItem": "{style} = {article}",

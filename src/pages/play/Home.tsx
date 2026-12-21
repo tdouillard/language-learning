@@ -8,6 +8,17 @@ import { tr } from "./tr";
 export const localized = (l: Localized | undefined, lang: UiLang): string => l?.[lang] ?? l?.en ?? "";
 const PCT = 100;
 
+/** Consecutive path steps that share a unit, in path order. */
+function groupByUnit(path: PathStep[]): { unitId: string; steps: PathStep[] }[] {
+  const groups: { unitId: string; steps: PathStep[] }[] = [];
+  for (const step of path) {
+    const last = groups[groups.length - 1];
+    if (last && last.unitId === step.info.unitId) last.steps.push(step);
+    else groups.push({ unitId: step.info.unitId, steps: [step] });
+  }
+  return groups;
+}
+
 interface HomeProps {
   lang: UiLang;
   path: PathStep[];
@@ -26,16 +37,22 @@ export function Home({ lang, path, free, onStart, onFree }: HomeProps) {
 
       <section className="pb-card pb-card--pad" aria-labelledby="play-path">
         <h2 className="pb-card__title" id="play-path">{tr("play.path.title", lang)}</h2>
-        <ol className="play-path">
-          {path.map(({ info, status, mastery }) => (
-            <li key={info.id} className={`play-path__step play-path__step--${status}`} aria-current={status === "current" ? "step" : undefined}>
-              <span className="play-path__dot" aria-hidden="true">{status === "done" ? "✓" : status === "locked" ? "🔒" : "●"}</span>
-              <span className="play-path__name">{localized(info.lesson.title, lang) || info.id}</span>
-              <span className="pb-tag pb-tag--flat">{tr(`play.status.${status}`, lang)}</span>
-              <span className="pb-muted pb-small">{tr("play.mastery", lang, { pct: Math.round(mastery * PCT) })}</span>
-            </li>
-          ))}
-        </ol>
+        {groupByUnit(path).map(({ unitId, steps }) => (
+          <div key={unitId} className="play-unit">
+            <h3 className="pb-eyebrow">{localized(steps[0]!.info.unit.title, lang)}</h3>
+            {steps[0]!.info.unit.goal && <p className="pb-muted pb-small play-unit__goal">{tr("play.goal", lang, { goal: localized(steps[0]!.info.unit.goal, lang) })}</p>}
+            <ol className="play-path">
+              {steps.map(({ info, status, mastery }) => (
+                <li key={info.id} className={`play-path__step play-path__step--${status}`} aria-current={status === "current" ? "step" : undefined}>
+                  <span className="play-path__dot" aria-hidden="true">{status === "done" ? "✓" : status === "locked" ? "🔒" : "●"}</span>
+                  <span className="play-path__name">{localized(info.lesson.title, lang) || info.id}</span>
+                  <span className="pb-tag pb-tag--flat">{tr(`play.status.${status}`, lang)}</span>
+                  <span className="pb-muted pb-small">{tr("play.mastery", lang, { pct: Math.round(mastery * PCT) })}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
       </section>
 
       <section className="pb-card pb-card--pad" aria-labelledby="play-free">

@@ -5,12 +5,13 @@ import {
   AchievementsFileSchema,
   ConceptFileSchema,
   CurriculumSchema,
+  DialogueFileSchema,
   GrammarFileSchema,
   LanguageSchema,
   LexiconFileSchema,
   TranslatorSchema,
 } from "../../src/content/schemas";
-import type { Achievement, Concept, Curriculum, GrammarPoint, Language, Lexeme, Translator } from "../../src/content/types";
+import type { Achievement, Concept, Curriculum, Dialogue, GrammarPoint, Language, Lexeme, Translator } from "../../src/content/types";
 import { listDirs, listFiles, parseWith, readYaml, type Issue, type YamlFile } from "./io";
 
 /** A parsed record together with where it came from (for error messages). */
@@ -26,6 +27,8 @@ export interface LoadedLanguage {
   languageSrc: YamlFile | null;
   lexicon: Sourced<Lexeme>[];
   grammar: Sourced<GrammarPoint>[];
+  /** content/languages/<code>/dialogues/*.yaml; a missing folder means none. */
+  dialogues: Sourced<Dialogue>[];
   curriculum: Curriculum | null;
   curriculumSrc: YamlFile | null;
 }
@@ -81,6 +84,7 @@ export function loadContent(contentDir: string, displayRoot = path.dirname(conte
       language: languageSrc ? parseWith(languageSrc, LanguageSchema, issues) : null,
       lexicon: loadList<Lexeme>(yamlFiles(path.join(dir, "lexicon")), LexiconFileSchema, displayRoot, issues),
       grammar: loadList<GrammarPoint>(yamlFiles(path.join(dir, "grammar")), GrammarFileSchema, displayRoot, issues),
+      dialogues: loadList<Dialogue>(yamlFiles(path.join(dir, "dialogues")), DialogueFileSchema, displayRoot, issues),
       curriculumSrc,
       curriculum: curriculumSrc ? parseWith(curriculumSrc, CurriculumSchema, issues, { units: [] }) : null,
     };

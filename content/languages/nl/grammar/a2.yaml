@@ -1,0 +1,76 @@
+# Machine-written; needs native-speaker review before release.
+- id: nl.past.simple
+  cefr: A2
+  skill: conjugation
+  explain:
+    en: "Regular verbs add -te after a stem ending in t, k, f, s, ch or p, and -de otherwise: ik werkte, ik speelde. Common verbs are irregular: ik was, ik had, ik ging, ik kwam."
+    fr: "Les verbes réguliers ajoutent -te après un radical en t, k, f, s, ch ou p, et -de sinon : ik werkte, ik speelde. Les verbes courants sont irréguliers : ik was, ik had, ik ging, ik kwam."
+    de: "Regelmäßige Verben hängen -te an, wenn der Stamm auf t, k, f, s, ch oder p endet, sonst -de: ik werkte, ik speelde. Einige häufige Verben sind unregelmäßig: ik was, ik had, ik ging, ik kwam."
+    nl: "Regelmatige werkwoorden krijgen -te na een stam op t, k, f, s, ch of p, anders -de: ik werkte, ik speelde. Veel voorkomende werkwoorden zijn onregelmatig: ik was, ik had, ik ging, ik kwam."
+  generators: []
+- id: nl.verb.separable
+  cefr: A2
+  skill: order
+  explain:
+    en: "Some verbs have a prefix that moves to the end of a main clause: opbellen becomes Ik bel je morgen op. In the infinitive the prefix stays joined to the verb: opbellen."
+    fr: "Certains verbes ont un préfixe qui va à la fin de la proposition principale : opbellen devient Ik bel je morgen op. À l'infinitif, le préfixe reste collé au verbe : opbellen."
+    de: "Manche Verben haben eine Vorsilbe, die im Hauptsatz ans Ende wandert: opbellen wird zu Ik bel je morgen op. Im Infinitiv bleibt die Vorsilbe am Verb: opbellen."
+    nl: "Sommige werkwoorden hebben een voorvoegsel dat in de hoofdzin naar het eind gaat: opbellen wordt Ik bel je morgen op. In de infinitief zit het voorvoegsel aan het werkwoord vast: opbellen."
+  generators:
+    - shape: sequence
+- id: nl.adj.inflection
+  cefr: A2
+  skill: morphology
+  explain:
+    en: "Before a noun, an adjective takes -e: de grote hond, het grote huis, grote huizen. Only a singular het-word after een stays bare: een groot huis."
+    fr: "Devant un nom, l'adjectif prend -e : de grote hond, het grote huis, grote huizen. Seul un nom « het » au singulier précédé de « een » reste sans -e : een groot huis."
+    de: "Vor einem Nomen bekommt das Adjektiv -e: de grote hond, het grote huis, grote huizen. Nur ein het-Wort im Singular nach een bleibt ohne -e: een groot huis."
+    nl: "Een bijvoeglijk naamwoord voor een zelfstandig naamwoord krijgt -e: de grote hond, het grote huis, grote huizen. Alleen een het-woord in het enkelvoud na 'een' blijft zonder -e: een groot huis."
+  generators: []
+- id: nl.adj.comparative
+  cefr: A2
+  skill: morphology
+  explain:
+    en: "Add -er to compare (groter dan: Dit huis is groter dan dat) and -st for the most (het grootst). Some words are irregular: goed, beter, best; veel, meer, meest."
+    fr: "On ajoute -er pour comparer (groter dan : Dit huis is groter dan dat) et -st pour le plus (het grootst). Certains mots sont irréguliers : goed, beter, best ; veel, meer, meest."
+    de: "Der Komparativ bekommt -er (groter dan: Dit huis is groter dan dat), der Superlativ -st (het grootst). Manche Wörter sind unregelmäßig: goed, beter, best; veel, meer, meest."
+    nl: "Met -er vergelijk je (groter dan: Dit huis is groter dan dat), met -st kies je de grootste (het grootst). Sommige woorden zijn onregelmatig: goed, beter, best; veel, meer, meest."
+  generators: []
+- id: nl.er
+  cefr: A2
+  skill: grammar
+  explain:
+    en: "Er is and er zijn mean 'there is' and 'there are', and introduce something new: Er is een hond in de tuin. Er zijn twee katten. Er can also point to a place: Ik woon er."
+    fr: "« Er is » et « er zijn » signifient « il y a », et annoncent quelque chose de nouveau : Er is een hond in de tuin. Er zijn twee katten. « Er » peut aussi désigner un lieu : Ik woon er."
+    de: "„Er is“ und „er zijn“ bedeuten „es gibt“ bzw. „es sind“ und führen etwas Neues ein: Er is een hond in de tuin. Er zijn twee katten. „Er“ kann auch einen Ort meinen: Ik woon er."
+    nl: "Met 'er is' en 'er zijn' zeg je dat er iets bestaat of aanwezig is: Er is een hond in de tuin. Er zijn twee katten. 'Er' kan ook naar een plaats verwijzen: Ik woon er."
+  generators:
+    - shape: sequence
+- id: nl.pronoun.object
+  cefr: A2
+  skill: grammar
+  explain:
+    en: "Object pronouns come after the verb: Ik zie je (I see you), Ik geef hem een boek (I give him a book). In normal speech use me, je and ze; mij, jou and hen are for emphasis or follow a preposition: met mij."
+    fr: "Les pronoms objets viennent après le verbe : Ik zie je (je te vois), Ik geef hem een boek (je lui donne un livre). À l'oral, on dit me, je et ze ; mij, jou et hen servent à insister ou suivent une préposition : met mij."
+    de: "Objektpronomen stehen nach dem Verb: Ik zie je (ich sehe dich), Ik geef hem een boek (ich gebe ihm ein Buch). Im normalen Sprechen sagt man me, je und ze; mij, jou und hen stehen für Betonung oder nach einer Präposition: met mij."
+    nl: "Objectspronomen staan na het werkwoord: Ik zie je, Ik geef hem een boek. In de spreektaal zeg je me, je en ze; mij, jou en hen gebruik je voor nadruk of na een voorzetsel: met mij."
+  generators: []
+- id: nl.possessive
+  cefr: A2
+  skill: grammar
+  explain:
+    en: "Possessives go before the noun and do not change for gender: mijn hond, mijn huis, zijn boek, haar boek. Only ons changes, to onze before a de-word: onze hond, ons huis. Jouw (or je in speech) means 'your': jouw boek."
+    fr: "Les possessifs se placent devant le nom et ne changent pas selon le genre : mijn hond, mijn huis, zijn boek, haar boek. Seul ons devient onze devant un nom en « de » : onze hond, ons huis. Jouw (ou je à l'oral) veut dire « ton » : jouw boek."
+    de: "Possessivpronomen stehen vor dem Nomen und ändern sich nicht nach dem Genus: mijn hond, mijn huis, zijn boek, haar boek. Nur ons wird vor einem de-Wort zu onze: onze hond, ons huis. Jouw (oder je im Gespräch) heißt „dein“: jouw boek."
+    nl: "Bezittelijke voornaamwoorden staan voor het naamwoord en veranderen niet naar geslacht: mijn hond, mijn huis, zijn boek, haar boek. Alleen ons wordt onze voor een de-woord: onze hond, ons huis. Jouw of je in de spreektaal betekent 'van jou': jouw boek."
+  generators: []
+- id: nl.time.order
+  cefr: A2
+  skill: order
+  explain:
+    en: "When several details follow the verb, put time first, then manner, then place: Ik ga morgen met de trein naar school (I go to school by train tomorrow)."
+    fr: "Quand plusieurs compléments suivent le verbe, l'ordre est temps, manière, lieu : Ik ga morgen met de trein naar school."
+    de: "Stehen mehrere Angaben nach dem Verb, gilt die Reihenfolge Zeit, Art, Ort: Ik ga morgen met de trein naar school."
+    nl: "Als er meer bepalingen na het werkwoord komen, zet je ze in de volgorde tijd, manier, plaats: Ik ga morgen met de trein naar school."
+  generators:
+    - shape: sequence

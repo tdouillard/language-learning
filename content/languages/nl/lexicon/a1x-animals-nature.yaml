@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: animal.lion, lemma: "leeuw", features: { gender: common }, forms: { pl: "leeuwen" }, audio: auto, examples: [{ text: "De leeuw slaapt in de zon.", concepts: [animal.lion] }] }
+- { concept: animal.elephant, lemma: "olifant", features: { gender: common }, forms: { pl: "olifanten" }, audio: auto, examples: [{ text: "De olifant is heel groot.", concepts: [animal.elephant] }] }
+- { concept: animal.monkey, lemma: "aap", features: { gender: common }, forms: { pl: "apen" }, audio: auto, examples: [{ text: "De aap eet een banaan.", concepts: [animal.monkey] }] }
+- { concept: animal.frog, lemma: "kikker", features: { gender: common }, forms: { pl: "kikkers" }, audio: auto, examples: [{ text: "De kikker zit in de vijver.", concepts: [animal.frog] }] }
+- { concept: animal.snake, lemma: "slang", features: { gender: common }, forms: { pl: "slangen" }, audio: auto, examples: [{ text: "Een slang ligt op de weg.", concepts: [animal.snake] }] }
+- { concept: animal.butterfly, lemma: "vlinder", features: { gender: common }, forms: { pl: "vlinders" }, audio: auto, examples: [{ text: "De vlinder vliegt over de bloem.", concepts: [animal.butterfly] }] }
+- { concept: animal.bee, lemma: "bij", features: { gender: common }, forms: { pl: "bijen" }, audio: auto, examples: [{ text: "De bij zoemt in de tuin.", concepts: [animal.bee] }] }
+- { concept: animal.spider, lemma: "spin", features: { gender: common }, forms: { pl: "spinnen" }, audio: auto, examples: [{ text: "Er zit een spin in de badkamer.", concepts: [animal.spider] }] }
+- { concept: animal.tiger, lemma: "tijger", features: { gender: common }, forms: { pl: "tijgers" }, audio: auto, examples: [{ text: "De tijger loopt door het bos.", concepts: [animal.tiger] }] }
+- { concept: animal.goat, lemma: "geit", features: { gender: common }, forms: { pl: "geiten" }, audio: auto, examples: [{ text: "De geit eet gras.", concepts: [animal.goat] }] }
+- { concept: animal.owl, lemma: "uil", features: { gender: common }, forms: { pl: "uilen" }, audio: auto, examples: [{ text: "De uil zit in de boom.", concepts: [animal.owl] }] }
+- { concept: animal.wolf, lemma: "wolf", features: { gender: common }, forms: { pl: "wolven" }, audio: auto, examples: [{ text: "De wolf loopt in het bos.", concepts: [animal.wolf] }] }
+- { concept: nature.grass, lemma: "gras", features: { gender: neuter }, audio: auto, examples: [{ text: "Het gras is nat.", concepts: [nature.grass] }] }
+- { concept: nature.leaf, lemma: "blad", features: { gender: neuter }, forms: { pl: "bladeren" }, audio: auto, examples: [{ text: "Het blad is geel.", concepts: [nature.leaf] }] }
+- { concept: nature.lake, lemma: "meer", features: { gender: neuter }, forms: { pl: "meren" }, audio: auto, examples: [{ text: "We zwemmen in het meer.", concepts: [nature.lake] }] }
+- { concept: nature.hill, lemma: "heuvel", features: { gender: common }, forms: { pl: "heuvels" }, audio: auto, examples: [{ text: "De heuvel is hoog.", concepts: [nature.hill] }] }
+- { concept: nature.island, lemma: "eiland", features: { gender: neuter }, forms: { pl: "eilanden" }, audio: auto, examples: [{ text: "Het eiland ligt in zee.", concepts: [nature.island] }] }
+- { concept: nature.stone, lemma: "steen", features: { gender: common }, forms: { pl: "stenen" }, audio: auto, examples: [{ text: "Er ligt een steen op de weg.", concepts: [nature.stone] }] }
+- { concept: nature.sand, lemma: "zand", features: { gender: neuter }, audio: auto, examples: [{ text: "Het zand is warm in de zon.", concepts: [nature.sand] }] }
+- { concept: nature.storm, lemma: "storm", features: { gender: common }, forms: { pl: "stormen" }, audio: auto, examples: [{ text: "Er is een zware storm vannacht.", concepts: [nature.storm] }] }
+- { concept: nature.fog, lemma: "mist", features: { gender: common }, audio: auto, examples: [{ text: "Er hangt mist over het land.", concepts: [nature.fog] }] }
+- { concept: nature.thunder, lemma: "donder", features: { gender: common }, audio: auto, examples: [{ text: "Ik hoor de donder.", concepts: [nature.thunder] }] }
+- { concept: nature.ice, lemma: "ijs", features: { gender: neuter }, audio: auto, examples: [{ text: "Het meer ligt onder het ijs.", concepts: [nature.ice] }] }
+- { concept: nature.field, lemma: "veld", features: { gender: neuter }, forms: { pl: "velden" }, audio: auto, examples: [{ text: "De koeien staan in het veld.", concepts: [nature.field] }] }

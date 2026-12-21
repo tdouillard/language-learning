@@ -1,0 +1,21 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: person.cook, lemma: "Koch", features: { gender: m }, forms: { pl: "Köche" }, audio: auto, examples: [{ text: "Mein Onkel ist Koch in einem Restaurant.", concepts: [person.cook] }] }
+- { concept: person.farmer, lemma: "Bauer", features: { gender: m }, forms: { pl: "Bauern" }, audio: auto, examples: [{ text: "Der Bauer hat zwölf Kühe.", concepts: [person.farmer] }] }
+- { concept: person.police, lemma: "Polizist", features: { gender: m }, forms: { pl: "Polizisten" }, audio: auto, examples: [{ text: "Der Polizist hilft dem alten Mann.", concepts: [person.police] }] }
+- { concept: person.driver, lemma: "Fahrer", features: { gender: m }, forms: { pl: "Fahrer" }, audio: auto, examples: [{ text: "Der Fahrer wartet am Bus.", concepts: [person.driver] }] }
+- { concept: person.waiter, lemma: "Kellner", features: { gender: m }, forms: { pl: "Kellner" }, audio: auto, examples: [{ text: "Der Kellner bringt die Suppe.", concepts: [person.waiter] }] }
+- { concept: person.dentist, lemma: "Zahnarzt", features: { gender: m }, forms: { pl: "Zahnärzte" }, audio: auto, examples: [{ text: "Ich gehe zum Zahnarzt.", concepts: [person.dentist] }] }
+- { concept: person.pilot, lemma: "Pilot", features: { gender: m }, forms: { pl: "Piloten" }, audio: auto, examples: [{ text: "Der Pilot spricht über das Funkgerät.", concepts: [person.pilot] }] }
+- { concept: person.artist, lemma: "Künstler", features: { gender: m }, forms: { pl: "Künstler" }, audio: auto, examples: [{ text: "Mein Bruder ist Künstler.", concepts: [person.artist] }] }
+- { concept: person.nurse, lemma: "Krankenpfleger", features: { gender: m }, forms: { pl: "Krankenpfleger" }, audio: auto, examples: [{ text: "Der Krankenpfleger ist sehr freundlich.", concepts: [person.nurse] }] }
+- { concept: person.baker, lemma: "Bäcker", features: { gender: m }, forms: { pl: "Bäcker" }, audio: auto, examples: [{ text: "Der Bäcker verkauft frisches Brot.", concepts: [person.baker] }] }
+- { concept: hobby.sport, lemma: "Sport", features: { gender: m }, forms: { pl: "Sportarten" }, audio: auto, examples: [{ text: "Sport ist gesund.", concepts: [hobby.sport] }] }
+- { concept: hobby.football, lemma: "Fußball", features: { gender: m }, audio: auto, examples: [{ text: "Ich sehe gern Fußball.", concepts: [hobby.football] }] }
+- { concept: hobby.tennis, lemma: "Tennis", features: { gender: n }, audio: auto, examples: [{ text: "Am Sonntag spiele ich Tennis.", concepts: [hobby.tennis] }] }
+- { concept: hobby.basketball, lemma: "Basketball", features: { gender: m }, audio: auto, examples: [{ text: "Wir spielen Basketball in der Schule.", concepts: [hobby.basketball] }] }
+- { concept: hobby.match, lemma: "Spiel", features: { gender: n }, forms: { pl: "Spiele" }, audio: auto, examples: [{ text: "Das Spiel beginnt um drei Uhr.", concepts: [hobby.match] }] }
+- { concept: hobby.team, lemma: "Team", features: { gender: n }, forms: { pl: "Teams" }, audio: auto, examples: [{ text: "Unser Team gewinnt das Spiel.", concepts: [hobby.team] }] }
+- { concept: hobby.film, lemma: "Film", features: { gender: m }, forms: { pl: "Filme" }, audio: auto, examples: [{ text: "Wir sehen einen schönen Film.", concepts: [hobby.film] }] }
+- { concept: hobby.concert, lemma: "Konzert", features: { gender: n }, forms: { pl: "Konzerte" }, audio: auto, examples: [{ text: "Das Konzert ist heute Abend.", concepts: [hobby.concert] }] }
+- { concept: hobby.guitar, lemma: "Gitarre", features: { gender: f }, forms: { pl: "Gitarren" }, audio: auto, examples: [{ text: "Er spielt Gitarre.", concepts: [hobby.guitar] }] }
+- { concept: hobby.piano, lemma: "Klavier", features: { gender: n }, forms: { pl: "Klaviere" }, audio: auto, examples: [{ text: "Sie spielt Klavier im Wohnzimmer.", concepts: [hobby.piano] }] }

@@ -8,6 +8,7 @@ export interface LanguageStats {
   byFeature: Record<string, Record<string, number>>;
   grammarPoints: number;
   lessons: number;
+  dialogues: number;
 }
 
 /* Coverage per language / CEFR level / feature value. */
@@ -34,6 +35,7 @@ export function computeStats(c: LoadedContent): Record<string, LanguageStats> {
       byFeature,
       grammarPoints: L.grammar.length,
       lessons: L.curriculum?.units.reduce((n, u) => n + u.lessons.length, 0) ?? 0,
+      dialogues: L.dialogues.length,
     };
   }
   return out;
@@ -43,7 +45,7 @@ export function formatStats(stats: Record<string, LanguageStats>, conceptCount: 
   const lines = [`concepts: ${conceptCount}`];
   for (const [code, s] of Object.entries(stats)) {
     const pct = Math.round(s.conceptCoverage * 100);
-    lines.push(`\n${code}: ${s.lexemes} lexemes (${pct}% of concepts), ${s.grammarPoints} grammar points, ${s.lessons} lessons`);
+    lines.push(`\n${code}: ${s.lexemes} lexemes (${pct}% of concepts), ${s.grammarPoints} grammar points, ${s.lessons} lessons, ${s.dialogues} dialogues`);
     lines.push(`  CEFR: ${Object.entries(s.byCefr).map(([k, n]) => `${k}=${n}`).join(" ") || "-"}`);
     for (const [f, vals] of Object.entries(s.byFeature)) lines.push(`  ${f}: ${Object.entries(vals).map(([k, n]) => `${k}=${n}`).join(" ")}`);
   }

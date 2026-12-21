@@ -1,0 +1,51 @@
+# Machine-written; needs native-speaker review before release.
+- id: nl.dlg.weather-1
+  cefr: A1
+  title: { en: "Small talk about the weather", fr: "Parler de la météo", de: "Über das Wetter plaudern", nl: "Praten over het weer" }
+  cast: [you, neighbour]
+  concepts: [nature.sun, nature.rain, adj.warm, time.today, clothes.umbrella]
+  lines:
+    - { who: neighbour, text: "Wat een mooi weer vandaag!", translation: { en: "What lovely weather today!", fr: "Quel beau temps aujourd'hui !", de: "Was für schönes Wetter heute!", nl: "Wat een mooi weer vandaag!" } }
+    - { who: you, text: "Ja, de zon schijnt.", translation: { en: "Yes, the sun is shining.", fr: "Oui, le soleil brille.", de: "Ja, die Sonne scheint.", nl: "Ja, de zon schijnt." } }
+    - { who: neighbour, text: "Het is warm, hè?", translation: { en: "It's warm, isn't it?", fr: "Il fait chaud, n'est-ce pas ?", de: "Es ist warm, oder?", nl: "Het is warm, hè?" } }
+    - { who: you, text: "Ja, het is warm. Morgen regent het.", translation: { en: "Yes, it's warm. Tomorrow it will rain.", fr: "Oui, il fait chaud. Demain, il va pleuvoir.", de: "Ja, es ist warm. Morgen regnet es.", nl: "Ja, het is warm. Morgen regent het." } }
+    - { who: neighbour, text: "Oh nee! Ik heb geen paraplu.", translation: { en: "Oh no! I don't have an umbrella.", fr: "Oh non ! Je n'ai pas de parapluie.", de: "Oh nein! Ich habe keinen Regenschirm.", nl: "Oh nee! Ik heb geen paraplu." } }
+    - { who: you, text: "Ik heb er wel een.", translation: { en: "I have one, though.", fr: "Moi, j'en ai un.", de: "Ich habe aber einen.", nl: "Ik heb er wel een." } }
+  questions:
+    - { prompt: { en: "What is the weather like today?", fr: "Quel temps fait-il aujourd'hui ?", de: "Wie ist das Wetter heute?", nl: "Hoe is het weer vandaag?" }, options: ["mooi", "koud", "sneeuw"], answer: 0 }
+    - { prompt: { en: "What will the weather be like tomorrow?", fr: "Quel temps fera-t-il demain ?", de: "Wie wird das Wetter morgen?", nl: "Hoe wordt het weer morgen?" }, options: ["regen", "zon", "warm"], answer: 0 }
+
+- id: nl.dlg.doctor-1
+  cefr: A1
+  title: { en: "At the doctor's", fr: "Chez le médecin", de: "Beim Arzt", nl: "Bij de dokter" }
+  cast: [you, doctor]
+  concepts: [person.doctor, body.head, body.stomach, life.medicine, life.health]
+  lines:
+    - { who: doctor, text: "Goedemorgen. Wat is er aan de hand?", translation: { en: "Good morning. What's the matter?", fr: "Bonjour. Qu'est-ce qui ne va pas ?", de: "Guten Morgen. Was fehlt Ihnen?", nl: "Goedemorgen. Wat is er aan de hand?" } }
+    - { who: you, text: "Ik heb hoofdpijn. En mijn maag doet pijn.", translation: { en: "I have a headache. And my stomach hurts.", fr: "J'ai mal à la tête, et mon estomac me fait mal.", de: "Ich habe Kopfschmerzen. Und mein Magen tut weh.", nl: "Ik heb hoofdpijn. En mijn maag doet pijn." } }
+    - { who: doctor, text: "Sinds wanneer heeft u dat?", translation: { en: "Since when have you had this?", fr: "Depuis quand avez-vous cela ?", de: "Seit wann haben Sie das?", nl: "Sinds wanneer heeft u dat?" } }
+    - { who: you, text: "Sinds gisteren. Ik ben erg moe.", translation: { en: "Since yesterday. I'm very tired.", fr: "Depuis hier. J'ai très peu d'énergie.", de: "Seit gestern. Ich bin sehr müde.", nl: "Sinds gisteren. Ik ben erg moe." } }
+    - { who: doctor, text: "Ik geef u iets tegen de pijn.", translation: { en: "I'll give you something for the pain.", fr: "Je vais vous donner quelque chose contre la douleur.", de: "Ich gebe Ihnen etwas gegen die Schmerzen.", nl: "Ik geef u iets tegen de pijn." } }
+    - { who: you, text: "Dank u wel, dokter.", translation: { en: "Thank you, doctor.", fr: "Merci, docteur.", de: "Danke, Doktor.", nl: "Dank u wel, dokter." } }
+  questions:
+    - { prompt: { en: "What does the doctor give?", fr: "Que donne le médecin ?", de: "Was gibt der Arzt?", nl: "Wat geeft de dokter?" }, options: ["iets tegen de pijn", "koffie", "water"], answer: 0 }
+    - { prompt: { en: "Since when does the patient feel unwell?", fr: "Depuis quand le patient se sent-il mal ?", de: "Seit wann fühlt sich der Patient krank?", nl: "Sinds wanneer voelt de patiënt zich niet goed?" }, options: ["sinds gisteren", "sinds vandaag", "sinds maandag"], answer: 0 }
+
+- id: nl.dlg.appointment-1
+  cefr: A2
+  title: { en: "Making a doctor's appointment", fr: "Prendre rendez-vous chez le médecin", de: "Einen Arzttermin machen", nl: "Een afspraak maken bij de dokter" }
+  cast: [you, receptionist]
+  concepts: [person.doctor, time.morning, time.monday, time.tomorrow, verb.come, verb.can, verb.make]
+  lines:
+    - { who: you, text: "Goedemorgen. Ik wil graag een afspraak maken bij de dokter.", translation: { en: "Good morning. I'd like to make an appointment with the doctor.", fr: "Bonjour. Je voudrais prendre rendez-vous chez le médecin.", de: "Guten Morgen. Ich möchte einen Termin beim Arzt machen.", nl: "Goedemorgen. Ik wil graag een afspraak maken bij de dokter." } }
+    - { who: receptionist, text: "Natuurlijk. Wanneer kunt u komen?", translation: { en: "Of course. When can you come?", fr: "Bien sûr. Quand pouvez-vous venir ?", de: "Natürlich. Wann können Sie kommen?", nl: "Natuurlijk. Wanneer kunt u komen?" } }
+    - { who: you, text: "Kan ik morgen komen?", translation: { en: "Can I come tomorrow?", fr: "Est-ce que je peux venir demain ?", de: "Kann ich morgen kommen?", nl: "Kan ik morgen komen?" } }
+    - { who: receptionist, text: "Morgen is het druk. Maandag is er een plek vrij.", translation: { en: "Tomorrow is busy. There is a free slot on Monday.", fr: "Demain, c'est très chargé. Il y a une place libre lundi.", de: "Morgen ist es voll. Am Montag ist noch ein Termin frei.", nl: "Morgen is het druk. Maandag is er een plek vrij." } }
+    - { who: you, text: "Maandagochtend kan ik wel.", translation: { en: "Monday morning works for me.", fr: "Lundi matin, ça me va.", de: "Montagvormittag passt mir.", nl: "Maandagochtend kan ik wel." } }
+    - { who: receptionist, text: "Om half tien? Dan heeft de dokter tijd.", translation: { en: "Half past nine? Then the doctor has time.", fr: "À neuf heures et demie ? Alors le médecin a le temps.", de: "Um halb zehn? Dann hat der Arzt Zeit.", nl: "Om half tien? Dan heeft de dokter tijd." } }
+    - { who: you, text: "Ja, dat past goed. Moet ik iets meenemen?", translation: { en: "Yes, that's fine. Do I need to bring anything?", fr: "Oui, ça me va. Dois-je apporter quelque chose ?", de: "Ja, das passt. Muss ich etwas mitbringen?", nl: "Ja, dat past goed. Moet ik iets meenemen?" } }
+    - { who: receptionist, text: "Alleen uw verzekeringskaart, alstublieft.", translation: { en: "Only your health insurance card, please.", fr: "Seulement votre carte d'assurance maladie, s'il vous plaît.", de: "Nur Ihre Krankenversicherungskarte, bitte.", nl: "Alleen uw verzekeringskaart, alstublieft." } }
+    - { who: you, text: "Dank u wel. Tot maandag!", translation: { en: "Thank you. See you on Monday!", fr: "Merci. À lundi !", de: "Danke. Bis Montag!", nl: "Dank u wel. Tot maandag!" } }
+  questions:
+    - { prompt: { en: "On which day is the appointment?", fr: "Quel jour est le rendez-vous ?", de: "An welchem Tag ist der Termin?", nl: "Op welke dag is de afspraak?" }, options: ["maandag", "morgen", "vandaag"], answer: 0 }
+    - { prompt: { en: "What should the patient bring?", fr: "Qu'est-ce que le patient doit apporter ?", de: "Was soll der Patient mitbringen?", nl: "Wat moet de patiënt meenemen?" }, options: ["verzekeringskaart", "paspoort", "koffer"], answer: 0 }

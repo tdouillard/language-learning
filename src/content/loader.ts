@@ -3,6 +3,7 @@ import {
   AchievementsFileSchema,
   ConceptFileSchema,
   ContentIndexSchema,
+  DialogueFileSchema,
   CurriculumSchema,
   GrammarFileSchema,
   LanguageSchema,
@@ -74,13 +75,14 @@ export function createContentLoader(options: LoaderOptions = {}): ContentLoader 
       const entry = idx.languages.find((l) => l.code === code);
       if (!entry) throw new Error(`Unknown content language: ${code}`);
       const f = entry.files;
-      const [language, lexicon, grammar, curriculum] = await Promise.all([
+      const [language, lexicon, grammar, curriculum, dialogues] = await Promise.all([
         getJson(f.language, LanguageSchema, idx.hash),
         getJson(f.lexicon, LexiconFileSchema, idx.hash),
         getJson(f.grammar, GrammarFileSchema, idx.hash),
         getJson(f.curriculum, CurriculumSchema, idx.hash),
+        f.dialogues ? getJson(f.dialogues, DialogueFileSchema, idx.hash) : Promise.resolve([]),
       ]);
-      return { language, lexicon, grammar, curriculum };
+      return { language, lexicon, grammar, curriculum, dialogues };
     },
   };
 }

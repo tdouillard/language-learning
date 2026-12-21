@@ -1,0 +1,58 @@
+# Machine-written; needs native-speaker review before release.
+- { id: time.always, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.never, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.often, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.sometimes, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.again, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.already, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.still, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.soon, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.later, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.early, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.late, pos: adverb, tags: [time], cefr: A1 }
+- { id: time.then, pos: adverb, tags: [time], cefr: A1 }
+- { id: little.too, pos: adverb, tags: [little, function], cefr: A1 }
+- { id: little.maybe, pos: adverb, tags: [little, function], cefr: A1 }
+- { id: little.really, pos: adverb, tags: [little, function], cefr: A1 }
+- { id: little.only, pos: adverb, tags: [little, function], cefr: A1 }
+- { id: little.because, pos: adverb, tags: [little, function], cefr: A1 }
+- { id: little.if, pos: adverb, tags: [little, function], cefr: A1 }
+- { id: little.so, pos: adverb, tags: [little, function], cefr: A1 }
+- { id: little.from, pos: adverb, tags: [little, function], cefr: A1 }
+- { id: little.for, pos: adverb, tags: [little, function], cefr: A1 }
+- { id: little.above, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.between, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.behind, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.left, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.right, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.out, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.inside, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.outside, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.up, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.down, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.home, pos: adverb, tags: [little, place], cefr: A1 }
+- { id: little.together, pos: adverb, tags: [little, function], cefr: A1 }
+- { id: little.many, pos: adverb, tags: [little, quantity], cefr: A1 }
+- { id: little.much, pos: adverb, tags: [little, quantity], cefr: A1 }
+- { id: little.few, pos: adverb, tags: [little, quantity], cefr: A1 }
+- { id: little.some, pos: adverb, tags: [little, quantity], cefr: A1 }
+- { id: little.enough, pos: adverb, tags: [little, quantity], cefr: A1 }
+- { id: little.more, pos: adverb, tags: [little, quantity], cefr: A1 }
+- { id: little.every, pos: adverb, tags: [little, quantity], cefr: A1 }
+- { id: little.me, pos: pronoun, tags: [little, pronoun], cefr: A1 }
+- { id: little.you, pos: pronoun, tags: [little, pronoun], cefr: A1 }
+- { id: little.him, pos: pronoun, tags: [little, pronoun], cefr: A1 }
+- { id: little.her, pos: pronoun, tags: [little, pronoun], cefr: A1 }
+- { id: little.us, pos: pronoun, tags: [little, pronoun], cefr: A1 }
+- { id: little.them, pos: pronoun, tags: [little, pronoun], cefr: A1 }
+- { id: little.it, pos: pronoun, tags: [little, pronoun], cefr: A1 }
+- { id: little.this, pos: pronoun, tags: [little, pronoun], cefr: A1 }
+- { id: little.that, pos: pronoun, tags: [little, pronoun], cefr: A1 }
+- { id: little.which, pos: adverb, tags: [little, question], cefr: A1 }
+- { id: word.hi, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.goodnight, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.goodevening, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.excuseme, pos: interjection, tags: [word, phrase], cefr: A1 }
+- { id: word.welcome, pos: interjection, tags: [word, greeting], cefr: A1 }
+- { id: word.cheers, pos: interjection, tags: [word, phrase], cefr: A1 }
+- { id: word.okay, pos: interjection, tags: [word, phrase], cefr: A1 }

@@ -8,5 +8,8 @@
   "minStemChars": 2,
   "errorSpotSentences": 3,
   "minTagMembers": 2,
-  "maxTagBins": 3
+  "maxTagBins": 3,
+  "dialogueMinWords": 3,
+  "dialogueMaxWords": 8,
+  "dialogueClozeMinLetters": 4
 }

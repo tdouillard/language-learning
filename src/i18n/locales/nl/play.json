@@ -15,6 +15,7 @@
     "open": "Open"
   },
   "mastery": "{pct}% beheerst",
+  "goal": "Doel: {goal}",
   "free": {
     "title": "Vrij spelen",
     "empty": "Er is geen spel ingeschakeld voor deze cursus."
@@ -58,6 +59,17 @@
     "rules_other": "{n} regels",
     "newWord": "Nieuw woord",
     "newRule": "Grammaticaregel",
+    "newDialogue": "Gesprek",
+    "cast": {
+      "you": "Jij", "neighbour": "Buurvrouw", "doctor": "Dokter", "receptionist": "Receptionist", "waiter": "Ober",
+      "baker": "Bakker", "friend": "Vriend", "passerby": "Voorbijganger", "clerk": "Loketbediende"
+    },
+    "showTranslation": "Vertaling tonen",
+    "listenLine": "Luister naar regel {n}",
+    "questions_one": "{n} vraag",
+    "questions_other": "{n} vragen",
+    "dialogueSummary": "Je leest een kort gesprek en beantwoordt {questions}.",
+    "dialogueRead": "Je leest een kort gesprek.",
     "examples": "Voorbeelden",
     "articleLegend": "Randen: {items}",
     "articleItem": "{style} = {article}",

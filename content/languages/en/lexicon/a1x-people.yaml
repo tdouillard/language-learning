@@ -1,0 +1,21 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: person.cook, lemma: cook, features: { countable: true }, forms: { pl: cooks }, audio: auto, examples: [{ text: "My uncle is a cook in a restaurant.", concepts: [person.cook] }] }
+- { concept: person.farmer, lemma: farmer, features: { countable: true }, forms: { pl: farmers }, audio: auto, examples: [{ text: "The farmer has twelve cows.", concepts: [person.farmer] }] }
+- { concept: person.police, lemma: "police officer", features: { countable: true }, forms: { pl: "police officers" }, audio: auto, examples: [{ text: "The police officer helps the old man.", concepts: [person.police] }] }
+- { concept: person.driver, lemma: driver, features: { countable: true }, forms: { pl: drivers }, audio: auto, examples: [{ text: "The driver waits by the bus.", concepts: [person.driver] }] }
+- { concept: person.waiter, lemma: waiter, features: { countable: true }, forms: { pl: waiters }, audio: auto, examples: [{ text: "The waiter brings the soup.", concepts: [person.waiter] }] }
+- { concept: person.dentist, lemma: dentist, features: { countable: true }, forms: { pl: dentists }, audio: auto, examples: [{ text: "I go to the dentist.", concepts: [person.dentist] }] }
+- { concept: person.pilot, lemma: pilot, features: { countable: true }, forms: { pl: pilots }, audio: auto, examples: [{ text: "The pilot speaks on the radio.", concepts: [person.pilot] }] }
+- { concept: person.artist, lemma: artist, features: { countable: true }, forms: { pl: artists }, audio: auto, examples: [{ text: "My sister is a good artist.", concepts: [person.artist] }] }
+- { concept: person.nurse, lemma: nurse, features: { countable: true }, forms: { pl: nurses }, audio: auto, examples: [{ text: "The nurse is very friendly.", concepts: [person.nurse] }] }
+- { concept: person.baker, lemma: baker, features: { countable: true }, forms: { pl: bakers }, audio: auto, examples: [{ text: "The baker sells fresh bread.", concepts: [person.baker] }] }
+- { concept: hobby.sport, lemma: sport, features: { countable: false }, forms: { pl: sports }, audio: auto, examples: [{ text: "Sport is healthy.", concepts: [hobby.sport] }] }
+- { concept: hobby.football, lemma: football, features: { countable: false }, audio: auto, examples: [{ text: "I like to watch football.", concepts: [hobby.football] }] }
+- { concept: hobby.tennis, lemma: tennis, features: { countable: false }, audio: auto, examples: [{ text: "On Sunday I play tennis.", concepts: [hobby.tennis] }] }
+- { concept: hobby.basketball, lemma: basketball, features: { countable: false }, audio: auto, examples: [{ text: "We play basketball at school.", concepts: [hobby.basketball] }] }
+- { concept: hobby.match, lemma: match, features: { countable: true }, forms: { pl: matches }, audio: auto, examples: [{ text: "The match starts at three.", concepts: [hobby.match] }] }
+- { concept: hobby.team, lemma: team, features: { countable: true }, forms: { pl: teams }, audio: auto, examples: [{ text: "Our team wins the match.", concepts: [hobby.team] }] }
+- { concept: hobby.film, lemma: film, features: { countable: true }, forms: { pl: films }, audio: auto, examples: [{ text: "We watch a good film.", concepts: [hobby.film] }] }
+- { concept: hobby.concert, lemma: concert, features: { countable: true }, forms: { pl: concerts }, audio: auto, examples: [{ text: "The concert is tonight.", concepts: [hobby.concert] }] }
+- { concept: hobby.guitar, lemma: guitar, features: { countable: true }, forms: { pl: guitars }, audio: auto, examples: [{ text: "He plays the guitar.", concepts: [hobby.guitar] }] }
+- { concept: hobby.piano, lemma: piano, features: { countable: true }, forms: { pl: pianos }, audio: auto, examples: [{ text: "She plays the piano in the living room.", concepts: [hobby.piano] }] }

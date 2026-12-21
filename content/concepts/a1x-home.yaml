@@ -1,0 +1,29 @@
+# Machine-written; needs native-speaker review before release.
+- { id: home.floor, pos: noun, tags: [home], cefr: A1 }
+- { id: home.wall, pos: noun, tags: [home], cefr: A1 }
+- { id: home.roof, pos: noun, tags: [home], cefr: A1 }
+- { id: home.stairs, pos: noun, tags: [home], cefr: A1 }
+- { id: home.sofa, pos: noun, tags: [home], cefr: A1 }
+- { id: home.fridge, pos: noun, tags: [home, kitchen], cefr: A1 }
+- { id: home.oven, pos: noun, tags: [home, kitchen], cefr: A1 }
+- { id: home.shower, pos: noun, tags: [home, bathroom], cefr: A1 }
+- { id: home.toilet, pos: noun, tags: [home, bathroom], cefr: A1 }
+- { id: home.mirror, pos: noun, tags: [home, bathroom], cefr: A1 }
+- { id: home.pillow, pos: noun, tags: [home, bedroom], cefr: A1 }
+- { id: home.blanket, pos: noun, tags: [home, bedroom], cefr: A1 }
+- { id: home.towel, pos: noun, tags: [home, bathroom], cefr: A1 }
+- { id: home.toothbrush, pos: noun, tags: [home, bathroom], cefr: A1 }
+- { id: home.soap, pos: noun, tags: [home, bathroom], cefr: A1 }
+- { id: home.cupboard, pos: noun, tags: [home], cefr: A1 }
+- { id: home.livingroom, pos: noun, tags: [home], cefr: A1 }
+- { id: home.bedroom, pos: noun, tags: [home, bedroom], cefr: A1 }
+- { id: home.curtain, pos: noun, tags: [home], cefr: A1 }
+- { id: home.washingmachine, pos: noun, tags: [home], cefr: A1 }
+- { id: home.fork, pos: noun, tags: [home, kitchen], cefr: A1 }
+- { id: home.knife, pos: noun, tags: [home, kitchen], cefr: A1 }
+- { id: home.spoon, pos: noun, tags: [home, kitchen], cefr: A1 }
+- { id: home.plate, pos: noun, tags: [home, kitchen], cefr: A1 }
+- { id: home.glass, pos: noun, tags: [home, kitchen], cefr: A1 }
+- { id: home.cup, pos: noun, tags: [home, kitchen], cefr: A1 }
+- { id: home.pan, pos: noun, tags: [home, kitchen], cefr: A1 }
+- { id: home.bowl, pos: noun, tags: [home, kitchen], cefr: A1 }

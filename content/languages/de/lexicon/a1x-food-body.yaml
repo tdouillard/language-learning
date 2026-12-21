@@ -1,0 +1,33 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: food.pepper, lemma: "Pfeffer", features: { gender: m }, audio: auto, examples: [{ text: "Gib etwas Pfeffer dazu.", concepts: [food.pepper] }] }
+- { concept: food.oil, lemma: "Öl", features: { gender: n }, forms: { pl: "Öle" }, audio: auto, examples: [{ text: "Ich brate das Ei in Öl.", concepts: [food.oil] }] }
+- { concept: food.bean, lemma: "Bohne", features: { gender: f }, forms: { pl: "Bohnen" }, audio: auto, examples: [{ text: "Ich esse gern Bohnen mit Reis.", concepts: [food.bean] }] }
+- { concept: food.mushroom, lemma: "Pilz", features: { gender: m }, forms: { pl: "Pilze" }, audio: auto, examples: [{ text: "Die Pilze sind in der Suppe.", concepts: [food.mushroom] }] }
+- { concept: food.cucumber, lemma: "Gurke", features: { gender: f }, forms: { pl: "Gurken" }, audio: auto, examples: [{ text: "Die Gurke ist grün und kalt.", concepts: [food.cucumber] }] }
+- { concept: food.lettuce, lemma: "Salat", features: { gender: m }, forms: { pl: "Salate" }, audio: auto, examples: [{ text: "Auf meinem Teller liegt Salat.", concepts: [food.lettuce] }] }
+- { concept: food.vegetable, lemma: "Gemüse", features: { gender: n }, audio: auto, examples: [{ text: "Ich esse jeden Tag Gemüse.", concepts: [food.vegetable] }] }
+- { concept: food.fruit, lemma: "Obst", features: { gender: n }, audio: auto, examples: [{ text: "Obst ist gesund.", concepts: [food.fruit] }] }
+- { concept: food.wine, lemma: "Wein", features: { gender: m }, forms: { pl: "Weine" }, audio: auto, examples: [{ text: "Wir trinken ein Glas Rotwein.", concepts: [food.wine] }] }
+- { concept: food.grape, lemma: "Traube", features: { gender: f }, forms: { pl: "Trauben" }, audio: auto, examples: [{ text: "Die Trauben sind süß.", concepts: [food.grape] }] }
+- { concept: food.yoghurt, lemma: "Joghurt", features: { gender: m }, forms: { pl: "Joghurts" }, audio: auto, examples: [{ text: "Ich esse Joghurt mit Obst.", concepts: [food.yoghurt] }] }
+- { concept: food.lemonade, lemma: "Limonade", features: { gender: f }, forms: { pl: "Limonaden" }, audio: auto, examples: [{ text: "Ein Glas Limonade, bitte.", concepts: [food.lemonade] }] }
+- { concept: body.neck, lemma: "Hals", features: { gender: m }, forms: { pl: "Hälse" }, audio: auto, examples: [{ text: "Mein Hals tut weh.", concepts: [body.neck] }] }
+- { concept: body.shoulder, lemma: "Schulter", features: { gender: f }, forms: { pl: "Schultern" }, audio: auto, examples: [{ text: "Er legt die Hand auf meine Schulter.", concepts: [body.shoulder] }] }
+- { concept: body.knee, lemma: "Knie", features: { gender: n }, forms: { pl: "Knie" }, audio: auto, examples: [{ text: "Mein Knie ist verletzt.", concepts: [body.knee] }] }
+- { concept: body.elbow, lemma: "Ellbogen", features: { gender: m }, forms: { pl: "Ellbogen" }, audio: auto, examples: [{ text: "Ich stoße mir den Ellbogen.", concepts: [body.elbow] }] }
+- { concept: body.thumb, lemma: "Daumen", features: { gender: m }, forms: { pl: "Daumen" }, audio: auto, examples: [{ text: "Er zeigt mit dem Daumen nach oben.", concepts: [body.thumb] }] }
+- { concept: body.skin, lemma: "Haut", features: { gender: f }, forms: { pl: "Häute" }, audio: auto, examples: [{ text: "Meine Haut ist im Winter trocken.", concepts: [body.skin] }] }
+- { concept: body.chest, lemma: "Brust", features: { gender: f }, forms: { pl: "Brüste" }, audio: auto, examples: [{ text: "Ich habe Schmerzen in der Brust.", concepts: [body.chest] }] }
+- { concept: body.tongue, lemma: "Zunge", features: { gender: f }, forms: { pl: "Zungen" }, audio: auto, examples: [{ text: "Er streckt die Zunge heraus.", concepts: [body.tongue] }] }
+- { concept: body.lip, lemma: "Lippe", features: { gender: f }, forms: { pl: "Lippen" }, audio: auto, examples: [{ text: "Ihre Lippen sind rot.", concepts: [body.lip] }] }
+- { concept: body.bone, lemma: "Knochen", features: { gender: m }, forms: { pl: "Knochen" }, audio: auto, examples: [{ text: "Der Knochen ist gebrochen.", concepts: [body.bone] }] }
+- { concept: body.toe, lemma: "Zehe", features: { gender: f }, forms: { pl: "Zehen" }, audio: auto, examples: [{ text: "Ich stoße mir die Zehe am Stuhl.", concepts: [body.toe] }] }
+- { concept: body.cheek, lemma: "Wange", features: { gender: f }, forms: { pl: "Wangen" }, audio: auto, examples: [{ text: "Sie gibt mir einen Kuss auf die Wange.", concepts: [body.cheek] }] }
+- { concept: clothes.jeans, lemma: "Jeans", features: { gender: f }, audio: auto, examples: [{ text: "Ich trage meine blaue Jeans.", concepts: [clothes.jeans] }] }
+- { concept: clothes.sweater, lemma: "Pullover", features: { gender: m }, forms: { pl: "Pullover" }, audio: auto, examples: [{ text: "Es ist kalt, also ziehe ich einen Pullover an.", concepts: [clothes.sweater] }] }
+- { concept: clothes.belt, lemma: "Gürtel", features: { gender: m }, forms: { pl: "Gürtel" }, audio: auto, examples: [{ text: "Mein Gürtel ist zu lang.", concepts: [clothes.belt] }] }
+- { concept: clothes.gloves, lemma: "Handschuh", features: { gender: m }, forms: { pl: "Handschuhe" }, audio: auto, examples: [{ text: "Ich habe warme Handschuhe an.", concepts: [clothes.gloves] }] }
+- { concept: clothes.pyjamas, lemma: "Schlafanzug", features: { gender: m }, forms: { pl: "Schlafanzüge" }, audio: auto, examples: [{ text: "Ich trage meinen Schlafanzug im Bett.", concepts: [clothes.pyjamas] }] }
+- { concept: clothes.boot, lemma: "Stiefel", features: { gender: m }, forms: { pl: "Stiefel" }, audio: auto, examples: [{ text: "Meine Stiefel sind nass.", concepts: [clothes.boot] }] }
+- { concept: clothes.tie, lemma: "Krawatte", features: { gender: f }, forms: { pl: "Krawatten" }, audio: auto, examples: [{ text: "Er trägt eine schwarze Krawatte.", concepts: [clothes.tie] }] }
+- { concept: clothes.ring, lemma: "Ring", features: { gender: m }, forms: { pl: "Ringe" }, audio: auto, examples: [{ text: "Sie trägt einen goldenen Ring.", concepts: [clothes.ring] }] }

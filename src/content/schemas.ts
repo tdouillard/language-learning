@@ -108,23 +108,45 @@ export const LearnCardSchema = z.discriminatedUnion("card", [
       message: "a check card needs exactly one of `grammar` or `concepts`",
     }),
 ]);
+/* Dialogues: short conversations read in the Learn step; games are generated from their lines. */
+export const DialogueLineSchema = z.object({ who: id, text: z.string().min(1), translation: LocalizedSchema });
+export const DialogueQuestionSchema = z.object({
+  prompt: LocalizedSchema,
+  options: z.array(z.string().min(1)).min(2),
+  answer: z.number().int().nonnegative(),
+});
+export const DialogueSchema = z.object({
+  id,
+  cefr: CefrSchema,
+  title: LocalizedSchema,
+  cast: z.array(id).min(2),
+  concepts: z.array(id).default([]),
+  lines: z.array(DialogueLineSchema).min(2),
+  questions: z.array(DialogueQuestionSchema).default([]),
+});
+export const DialogueFileSchema = z.array(DialogueSchema);
+
 export const LessonSchema = z
   .object({
     id,
     title: LocalizedSchema.optional(),
     concepts: z.array(id).optional(),
     selector: SelectorSchema.optional(),
+    /** A dialogue lesson: its Learn step is the dialogue, and its games are generated from the dialogue's lines. */
+    dialogue: id.optional(),
     grammar: z.array(id).default([]),
     unlock: z.object({ after: z.string().nullable() }).default({ after: null }),
     learn: z.array(LearnCardSchema).optional(),
   })
-  .refine((l) => (l.concepts !== undefined) !== (l.selector !== undefined), {
-    message: "a lesson needs exactly one of `concepts` or `selector`",
+  .refine((l) => [l.concepts, l.selector, l.dialogue].filter((x) => x !== undefined).length === 1, {
+    message: "a lesson needs exactly one of `concepts`, `selector` or `dialogue`",
   });
 export const UnitSchema = z.object({
   id,
   cefr: CefrSchema,
   title: LocalizedSchema,
+  /** "Can do" statement for the unit, shown on the Learn start card and the Play path. */
+  goal: LocalizedSchema.optional(),
   lessons: z.array(LessonSchema),
 });
 export const CurriculumSchema = z.object({ units: z.array(UnitSchema).default([]) });
@@ -157,7 +179,7 @@ export const ContentIndexSchema = z.object({
     z.object({
       code,
       name: LocalizedSchema,
-      files: z.object({ language: z.string(), lexicon: z.string(), grammar: z.string(), curriculum: z.string() }),
+      files: z.object({ language: z.string(), lexicon: z.string(), grammar: z.string(), curriculum: z.string(), dialogues: z.string().optional() }),
     }),
   ),
 });

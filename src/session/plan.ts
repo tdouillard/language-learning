@@ -1,6 +1,7 @@
 import { createContext, generateItems } from "../content/generators";
 import type { GenContext } from "../content/generators";
-import type { Concept, Lesson, LanguageBundle } from "../content/types";
+import { findDialogue } from "../content/dialogues";
+import type { Concept, Lesson, LanguageBundle, Localized } from "../content/types";
 import { GAMES, isImplemented } from "../games/registry";
 import type { GameMeta } from "../games/types";
 import { learningConfig } from "../learning/config";
@@ -30,15 +31,26 @@ export interface PlanInput {
   games?: readonly GameMeta[];
   /** Which games can be launched; defaults to the implemented ones. */
   isPlayable?: (id: string) => boolean;
+  /** UI language for prompts generated from dialogues (en when unset). */
+  lang?: string;
 }
 
-export interface LessonInfo { id: string; unitId: string; lesson: Lesson; conceptIds: string[]; after: string | null }
+export interface LessonInfo {
+  id: string;
+  unitId: string;
+  /** The unit's title and "can do" goal, for the Play path. */
+  unit: { title: Localized; goal: Localized | undefined };
+  lesson: Lesson;
+  conceptIds: string[];
+  after: string | null;
+}
 
-/** Concept ids of a lesson: explicit list, or a selector over the concept catalogue; only words the target lexicon has. */
+/** Concept ids of a lesson: a dialogue's concepts, an explicit list, or a selector over the concept catalogue; only words the target lexicon has. */
 export function lessonConceptIds(lesson: Lesson, concepts: readonly Concept[], target: LanguageBundle): string[] {
   const have = new Set(target.lexicon.map((l) => l.concept));
   let ids: string[];
-  if (lesson.concepts) ids = lesson.concepts;
+  if (lesson.dialogue !== undefined) ids = findDialogue(target.dialogues, lesson.dialogue)?.concepts ?? [];
+  else if (lesson.concepts) ids = lesson.concepts;
   else {
     const s = lesson.selector!;
     ids = concepts
@@ -51,7 +63,10 @@ export function lessonConceptIds(lesson: Lesson, concepts: readonly Concept[], t
 
 export function lessonsOf(target: LanguageBundle, concepts: readonly Concept[]): LessonInfo[] {
   return target.curriculum.units.flatMap((u) =>
-    u.lessons.map((lesson) => ({ id: lesson.id, unitId: u.id, lesson, conceptIds: lessonConceptIds(lesson, concepts, target), after: lesson.unlock.after })),
+    u.lessons.map((lesson) => ({
+      id: lesson.id, unitId: u.id, unit: { title: u.title, goal: u.goal }, lesson,
+      conceptIds: lessonConceptIds(lesson, concepts, target), after: lesson.unlock.after,
+    })),
   );
 }
 
@@ -92,7 +107,9 @@ function prepare(input: PlanInput, size?: number): Prepared {
   const items = buildSessionPlan({ states: input.states, lessonItemIds: active?.conceptIds ?? [], now: input.now, rng, size });
   const have = new Set(input.target.lexicon.map((l) => l.concept));
   const planned = items.map((p) => p.itemId).filter((id) => have.has(id));
-  const ctx = createContext(input.target, input.source, input.concepts, rng);
+  const ctx: GenContext = { ...createContext(input.target, input.source, input.concepts, rng), uiLang: input.lang };
+  // A dialogue lesson feeds its games from its own lines and questions (see generators/dialogue.ts).
+  if (active?.lesson.dialogue !== undefined) ctx.dialogue = findDialogue(input.target.dialogues, active.lesson.dialogue);
   return {
     ctx, lessonId: active?.id ?? null, lesson: active?.lesson ?? null, planned,
     newIds: items.filter((p) => p.kind === "new").map((p) => p.itemId),

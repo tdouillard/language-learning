@@ -1,0 +1,29 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: time.january, lemma: "januari", features: { gender: common }, audio: auto, examples: [{ text: "In januari is het koud.", concepts: [time.january] }] }
+- { concept: time.february, lemma: "februari", features: { gender: common }, audio: auto, examples: [{ text: "In februari is het nog koud.", concepts: [time.february] }] }
+- { concept: time.march, lemma: "maart", features: { gender: common }, audio: auto, examples: [{ text: "In maart wordt het warmer.", concepts: [time.march] }] }
+- { concept: time.april, lemma: "april", features: { gender: common }, audio: auto, examples: [{ text: "In april regent het vaak.", concepts: [time.april] }] }
+- { concept: time.may, lemma: "mei", features: { gender: common }, audio: auto, examples: [{ text: "In mei is het warm.", concepts: [time.may] }] }
+- { concept: time.june, lemma: "juni", features: { gender: common }, audio: auto, examples: [{ text: "In juni gaan we op vakantie.", concepts: [time.june] }] }
+- { concept: time.july, lemma: "juli", features: { gender: common }, audio: auto, examples: [{ text: "In juli is het heel warm.", concepts: [time.july] }] }
+- { concept: time.august, lemma: "augustus", features: { gender: common }, audio: auto, examples: [{ text: "In augustus zijn we thuis.", concepts: [time.august] }] }
+- { concept: time.september, lemma: "september", features: { gender: common }, audio: auto, examples: [{ text: "In september begint de school.", concepts: [time.september] }] }
+- { concept: time.october, lemma: "oktober", features: { gender: common }, audio: auto, examples: [{ text: "In oktober waait het hard.", concepts: [time.october] }] }
+- { concept: time.november, lemma: "november", features: { gender: common }, audio: auto, examples: [{ text: "In november wordt het donker.", concepts: [time.november] }] }
+- { concept: time.december, lemma: "december", features: { gender: common }, audio: auto, examples: [{ text: "In december is het koud.", concepts: [time.december] }] }
+- { concept: time.second, lemma: "seconde", features: { gender: common }, forms: { pl: "seconden" }, audio: auto, examples: [{ text: "Wacht even, een seconde.", concepts: [time.second] }] }
+- { concept: time.midnight, lemma: "middernacht", features: { gender: common }, audio: auto, examples: [{ text: "Om middernacht slaap ik.", concepts: [time.midnight] }] }
+- { concept: thing.homework, lemma: "huiswerk", features: { gender: neuter }, audio: auto, examples: [{ text: "Ik maak mijn huiswerk.", concepts: [thing.homework] }] }
+- { concept: thing.test, lemma: "toets", features: { gender: common }, forms: { pl: "toetsen" }, audio: auto, examples: [{ text: "De toets is moeilijk.", concepts: [thing.test] }] }
+- { concept: thing.dictionary, lemma: "woordenboek", features: { gender: neuter }, forms: { pl: "woordenboeken" }, audio: auto, examples: [{ text: "Ik zoek het woord in het woordenboek.", concepts: [thing.dictionary] }] }
+- { concept: thing.notebook, lemma: "schrift", features: { gender: neuter }, forms: { pl: "schriften" }, audio: auto, examples: [{ text: "Mijn schrift is blauw.", concepts: [thing.notebook] }] }
+- { concept: thing.eraser, lemma: "gum", features: { gender: common }, forms: { pl: "gummen" }, audio: auto, examples: [{ text: "Heb je een gum voor mij?", concepts: [thing.eraser] }] }
+- { concept: thing.ruler, lemma: "liniaal", features: { gender: common }, forms: { pl: "linialen" }, audio: auto, examples: [{ text: "Ik meet het papier met een liniaal.", concepts: [thing.ruler] }] }
+- { concept: thing.calendar, lemma: "kalender", features: { gender: common }, forms: { pl: "kalenders" }, audio: auto, examples: [{ text: "De kalender hangt aan de muur.", concepts: [thing.calendar] }] }
+- { concept: thing.lesson, lemma: "les", features: { gender: common }, forms: { pl: "lessen" }, audio: auto, examples: [{ text: "De les begint om negen uur.", concepts: [thing.lesson] }] }
+- { concept: thing.box, lemma: "doos", features: { gender: common }, forms: { pl: "dozen" }, audio: auto, examples: [{ text: "De doos is zwaar.", concepts: [thing.box] }] }
+- { concept: thing.card, lemma: "kaart", features: { gender: common }, forms: { pl: "kaarten" }, audio: auto, examples: [{ text: "Ik betaal met mijn kaart.", concepts: [thing.card] }] }
+- { concept: thing.coin, lemma: "munt", features: { gender: common }, forms: { pl: "munten" }, audio: auto, examples: [{ text: "Ik heb een munt in mijn zak.", concepts: [thing.coin] }] }
+- { concept: thing.radio, lemma: "radio", features: { gender: common }, forms: { pl: "radio's" }, audio: auto, examples: [{ text: "De radio staat aan.", concepts: [thing.radio] }] }
+- { concept: thing.bottle, lemma: "fles", features: { gender: common }, forms: { pl: "flessen" }, audio: auto, examples: [{ text: "De fles is leeg.", concepts: [thing.bottle] }] }
+- { concept: thing.euro, lemma: "euro", features: { gender: common }, forms: { pl: "euro's" }, audio: auto, examples: [{ text: "Dat kost vijf euro.", concepts: [thing.euro] }] }

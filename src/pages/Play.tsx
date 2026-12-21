@@ -42,7 +42,7 @@ export function Play() {
   const runner = useSessionRunner({
     course: content.course ?? { target: "", source: "" }, target: content.target, source: content.source, concepts: content.concepts,
     store: env.store, prefs: { game: env.prefs, admin: env.admin, gameCount: env.gameCount }, weakness,
-    learnSeen: (lessonId) => hasSeenLearn(userKey, lessonId),
+    learnSeen: (lessonId) => hasSeenLearn(userKey, lessonId), lang,
   });
   const { state, game, begin } = runner;
   const reduced = env.reducedMotion ?? prefersReducedMotion();

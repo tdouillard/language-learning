@@ -37,11 +37,15 @@ export function buildContent(o: BuildOptions): BuildResult {
 
   const languages: ContentIndex["languages"] = [];
   for (const [code, L] of Object.entries(c.languages)) {
-    const files = { language: `${code}/language.json`, lexicon: `${code}/lexicon.json`, grammar: `${code}/grammar.json`, curriculum: `${code}/curriculum.json` };
+    const files = {
+      language: `${code}/language.json`, lexicon: `${code}/lexicon.json`, grammar: `${code}/grammar.json`,
+      curriculum: `${code}/curriculum.json`, dialogues: `${code}/dialogues.json`,
+    };
     outputs.set(files.language, L.language);
     outputs.set(files.lexicon, L.lexicon.map((x) => x.value));
     outputs.set(files.grammar, L.grammar.map((x) => x.value));
     outputs.set(files.curriculum, L.curriculum);
+    outputs.set(files.dialogues, L.dialogues.map((x) => x.value));
     languages.push({ code, name: L.language!.name, files });
   }
 

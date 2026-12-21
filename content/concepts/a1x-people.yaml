@@ -1,0 +1,21 @@
+# Machine-written; needs native-speaker review before release.
+- { id: person.cook, pos: noun, tags: [person, work], cefr: A1 }
+- { id: person.farmer, pos: noun, tags: [person, work], cefr: A1 }
+- { id: person.police, pos: noun, tags: [person, work], cefr: A1 }
+- { id: person.driver, pos: noun, tags: [person, work], cefr: A1 }
+- { id: person.waiter, pos: noun, tags: [person, work], cefr: A1 }
+- { id: person.dentist, pos: noun, tags: [person, work], cefr: A1 }
+- { id: person.pilot, pos: noun, tags: [person, work], cefr: A1 }
+- { id: person.artist, pos: noun, tags: [person, work], cefr: A1 }
+- { id: person.nurse, pos: noun, tags: [person, work], cefr: A1 }
+- { id: person.baker, pos: noun, tags: [person, work], cefr: A1 }
+- { id: hobby.sport, pos: noun, tags: [hobby, sport], cefr: A1 }
+- { id: hobby.football, pos: noun, tags: [hobby, sport], cefr: A1 }
+- { id: hobby.tennis, pos: noun, tags: [hobby, sport], cefr: A1 }
+- { id: hobby.basketball, pos: noun, tags: [hobby, sport], cefr: A1 }
+- { id: hobby.match, pos: noun, tags: [hobby, sport], cefr: A1 }
+- { id: hobby.team, pos: noun, tags: [hobby, sport], cefr: A1 }
+- { id: hobby.film, pos: noun, tags: [hobby, leisure], cefr: A1 }
+- { id: hobby.concert, pos: noun, tags: [hobby, leisure], cefr: A1 }
+- { id: hobby.guitar, pos: noun, tags: [hobby, music], cefr: A1 }
+- { id: hobby.piano, pos: noun, tags: [hobby, music], cefr: A1 }

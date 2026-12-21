@@ -1,0 +1,27 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: place.pharmacy, lemma: "apotheek", features: { gender: common }, forms: { pl: "apotheken" }, audio: auto, examples: [{ text: "De apotheek is open.", concepts: [place.pharmacy] }] }
+- { concept: place.post, lemma: "postkantoor", features: { gender: neuter }, forms: { pl: "postkantoren" }, audio: auto, examples: [{ text: "Het postkantoor is naast de bank.", concepts: [place.post] }] }
+- { concept: place.cafe, lemma: "café", features: { gender: neuter }, forms: { pl: "cafés" }, audio: auto, examples: [{ text: "We drinken koffie in een café.", concepts: [place.cafe] }] }
+- { concept: place.farm, lemma: "boerderij", features: { gender: common }, forms: { pl: "boerderijen" }, audio: auto, examples: [{ text: "Er staan koeien op de boerderij.", concepts: [place.farm] }] }
+- { concept: place.zoo, lemma: "dierentuin", features: { gender: common }, forms: { pl: "dierentuinen" }, audio: auto, examples: [{ text: "We gaan naar de dierentuin.", concepts: [place.zoo] }] }
+- { concept: place.stadium, lemma: "stadion", features: { gender: neuter }, forms: { pl: "stadions" }, audio: auto, examples: [{ text: "Het stadion is vol.", concepts: [place.stadium] }] }
+- { concept: place.bridge, lemma: "brug", features: { gender: common }, forms: { pl: "bruggen" }, audio: auto, examples: [{ text: "De brug is lang.", concepts: [place.bridge] }] }
+- { concept: place.pool, lemma: "zwembad", features: { gender: neuter }, forms: { pl: "zwembaden" }, audio: auto, examples: [{ text: "Het zwembad is warm.", concepts: [place.pool] }] }
+- { concept: place.hairdresser, lemma: "kapper", features: { gender: common }, forms: { pl: "kappers" }, audio: auto, examples: [{ text: "Ik ga naar de kapper.", concepts: [place.hairdresser] }] }
+- { concept: place.theatre, lemma: "theater", features: { gender: neuter }, forms: { pl: "theaters" }, audio: auto, examples: [{ text: "Het theater is groot.", concepts: [place.theatre] }] }
+- { concept: country.netherlands, lemma: "Nederland", features: { gender: neuter }, audio: auto, examples: [{ text: "Nederland is klein en plat.", concepts: [country.netherlands] }] }
+- { concept: country.belgium, lemma: "België", features: { gender: neuter }, audio: auto, examples: [{ text: "België ligt naast Nederland.", concepts: [country.belgium] }] }
+- { concept: country.germany, lemma: "Duitsland", features: { gender: neuter }, audio: auto, examples: [{ text: "Duitsland ligt naast Nederland.", concepts: [country.germany] }] }
+- { concept: country.france, lemma: "Frankrijk", features: { gender: neuter }, audio: auto, examples: [{ text: "Frankrijk is mooi.", concepts: [country.france] }] }
+- { concept: country.england, lemma: "Engeland", features: { gender: neuter }, audio: auto, examples: [{ text: "Engeland is groen.", concepts: [country.england] }] }
+- { concept: country.spain, lemma: "Spanje", features: { gender: neuter }, audio: auto, examples: [{ text: "In Spanje is het warm.", concepts: [country.spain] }] }
+- { concept: country.italy, lemma: "Italië", features: { gender: neuter }, audio: auto, examples: [{ text: "Italië is mooi.", concepts: [country.italy] }] }
+- { concept: country.china, lemma: "China", features: { gender: neuter }, audio: auto, examples: [{ text: "China is heel groot.", concepts: [country.china] }] }
+- { concept: country.turkey, lemma: "Turkije", features: { gender: neuter }, audio: auto, examples: [{ text: "Turkije is warm in de zomer.", concepts: [country.turkey] }] }
+- { concept: country.japan, lemma: "Japan", features: { gender: neuter }, audio: auto, examples: [{ text: "Japan is ver weg.", concepts: [country.japan] }] }
+- { concept: language.dutch, lemma: "nederlands", features: { gender: neuter }, audio: auto, examples: [{ text: "Ik spreek Nederlands.", concepts: [language.dutch] }] }
+- { concept: language.german, lemma: "duits", features: { gender: neuter }, audio: auto, examples: [{ text: "Duits is een moeilijke taal.", concepts: [language.german] }] }
+- { concept: language.english, lemma: "engels", features: { gender: neuter }, audio: auto, examples: [{ text: "Mijn zus leert Engels.", concepts: [language.english] }] }
+- { concept: language.french, lemma: "frans", features: { gender: neuter }, audio: auto, examples: [{ text: "Hij praat goed Frans.", concepts: [language.french] }] }
+- { concept: language.spanish, lemma: "spaans", features: { gender: neuter }, audio: auto, examples: [{ text: "Zij spreekt Spaans thuis.", concepts: [language.spanish] }] }
+- { concept: language.italian, lemma: "italiaans", features: { gender: neuter }, audio: auto, examples: [{ text: "Italiaans klinkt mooi.", concepts: [language.italian] }] }

@@ -1,0 +1,29 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: time.january, lemma: "Januar", features: { gender: m }, audio: auto, examples: [{ text: "Im Januar ist es kalt.", concepts: [time.january] }] }
+- { concept: time.february, lemma: "Februar", features: { gender: m }, audio: auto, examples: [{ text: "Im Februar ist es noch kalt.", concepts: [time.february] }] }
+- { concept: time.march, lemma: "März", features: { gender: m }, audio: auto, examples: [{ text: "Im März wird es wärmer.", concepts: [time.march] }] }
+- { concept: time.april, lemma: "April", features: { gender: m }, audio: auto, examples: [{ text: "Im April regnet es oft.", concepts: [time.april] }] }
+- { concept: time.may, lemma: "Mai", features: { gender: m }, audio: auto, examples: [{ text: "Im Mai ist es warm.", concepts: [time.may] }] }
+- { concept: time.june, lemma: "Juni", features: { gender: m }, audio: auto, examples: [{ text: "Im Juni fahren wir in Urlaub.", concepts: [time.june] }] }
+- { concept: time.july, lemma: "Juli", features: { gender: m }, audio: auto, examples: [{ text: "Im Juli ist es sehr heiß.", concepts: [time.july] }] }
+- { concept: time.august, lemma: "August", features: { gender: m }, audio: auto, examples: [{ text: "Im August sind wir zu Hause.", concepts: [time.august] }] }
+- { concept: time.september, lemma: "September", features: { gender: m }, audio: auto, examples: [{ text: "Im September beginnt die Schule.", concepts: [time.september] }] }
+- { concept: time.october, lemma: "Oktober", features: { gender: m }, audio: auto, examples: [{ text: "Im Oktober weht der Wind stark.", concepts: [time.october] }] }
+- { concept: time.november, lemma: "November", features: { gender: m }, audio: auto, examples: [{ text: "Im November wird es früh dunkel.", concepts: [time.november] }] }
+- { concept: time.december, lemma: "Dezember", features: { gender: m }, audio: auto, examples: [{ text: "Im Dezember ist es kalt.", concepts: [time.december] }] }
+- { concept: time.second, lemma: "Sekunde", features: { gender: f }, forms: { pl: "Sekunden" }, audio: auto, examples: [{ text: "Warte eine Sekunde, bitte.", concepts: [time.second] }] }
+- { concept: time.midnight, lemma: "Mitternacht", features: { gender: f }, audio: auto, examples: [{ text: "Um Mitternacht schlafe ich.", concepts: [time.midnight] }] }
+- { concept: thing.homework, lemma: "Hausaufgabe", features: { gender: f }, forms: { pl: "Hausaufgaben" }, audio: auto, examples: [{ text: "Ich mache meine Hausaufgaben.", concepts: [thing.homework] }] }
+- { concept: thing.test, lemma: "Test", features: { gender: m }, forms: { pl: "Tests" }, audio: auto, examples: [{ text: "Der Test ist schwer.", concepts: [thing.test] }] }
+- { concept: thing.dictionary, lemma: "Wörterbuch", features: { gender: n }, forms: { pl: "Wörterbücher" }, audio: auto, examples: [{ text: "Ich suche das Wort im Wörterbuch.", concepts: [thing.dictionary] }] }
+- { concept: thing.notebook, lemma: "Heft", features: { gender: n }, forms: { pl: "Hefte" }, audio: auto, examples: [{ text: "Mein Heft ist blau.", concepts: [thing.notebook] }] }
+- { concept: thing.eraser, lemma: "Radiergummi", features: { gender: m }, forms: { pl: "Radiergummis" }, audio: auto, examples: [{ text: "Hast du einen Radiergummi?", concepts: [thing.eraser] }] }
+- { concept: thing.ruler, lemma: "Lineal", features: { gender: n }, forms: { pl: "Lineale" }, audio: auto, examples: [{ text: "Ich messe mit dem Lineal.", concepts: [thing.ruler] }] }
+- { concept: thing.calendar, lemma: "Kalender", features: { gender: m }, forms: { pl: "Kalender" }, audio: auto, examples: [{ text: "Der Kalender hängt an der Wand.", concepts: [thing.calendar] }] }
+- { concept: thing.lesson, lemma: "Lektion", features: { gender: f }, forms: { pl: "Lektionen" }, audio: auto, examples: [{ text: "Die Lektion beginnt um neun Uhr.", concepts: [thing.lesson] }] }
+- { concept: thing.box, lemma: "Kiste", features: { gender: f }, forms: { pl: "Kisten" }, audio: auto, examples: [{ text: "Die Kiste ist schwer.", concepts: [thing.box] }] }
+- { concept: thing.card, lemma: "Karte", features: { gender: f }, forms: { pl: "Karten" }, audio: auto, examples: [{ text: "Ich bezahle mit meiner Karte.", concepts: [thing.card] }] }
+- { concept: thing.coin, lemma: "Münze", features: { gender: f }, forms: { pl: "Münzen" }, audio: auto, examples: [{ text: "Ich habe eine Münze in der Tasche.", concepts: [thing.coin] }] }
+- { concept: thing.radio, lemma: "Radio", features: { gender: n }, forms: { pl: "Radios" }, audio: auto, examples: [{ text: "Das Radio ist an.", concepts: [thing.radio] }] }
+- { concept: thing.bottle, lemma: "Flasche", features: { gender: f }, forms: { pl: "Flaschen" }, audio: auto, examples: [{ text: "Die Flasche ist leer.", concepts: [thing.bottle] }] }
+- { concept: thing.euro, lemma: "Euro", features: { gender: m }, forms: { pl: "Euro" }, audio: auto, examples: [{ text: "Das kostet fünf Euro.", concepts: [thing.euro] }] }

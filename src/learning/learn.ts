@@ -1,7 +1,9 @@
 import { articleFeature, articleFor, withArticle } from "../content/generators/context";
+import { findDialogue } from "../content/dialogues";
 import { matchesSelector } from "../content/selector";
-import type { Concept, GrammarPoint, LanguageBundle, LearnCard, Lesson, Lexeme, Localized } from "../content/types";
+import type { Concept, Dialogue, DialogueLine, GrammarPoint, LanguageBundle, LearnCard, Lesson, Lexeme, Localized } from "../content/types";
 import cfg from "./learn.config.json";
+import { dialogueCards } from "./learn-dialogue";
 
 /* Resolves a lesson's "Learn" step into ordered, display-ready cards. Pure: no UI text, no engine code per language. */
 
@@ -31,7 +33,25 @@ export interface CheckCard {
   options: string[];
   answer: number;
 }
-export type LearnItem = WordCard | RuleCard | CheckCard;
+/** A dialogue question: options are in the target language; answering it does not change scheduling (no concept). */
+export interface ComprehensionCard {
+  kind: "check";
+  type: "comprehension";
+  dialogueId: string;
+  prompt: Localized;
+  options: string[];
+  answer: number;
+}
+/** A whole dialogue, read line by line (chat style). `lines` keep their order. */
+export interface DialogueCard {
+  kind: "dialogue";
+  dialogueId: string;
+  title: Localized;
+  cast: string[];
+  lines: DialogueLine[];
+}
+export type LearnCheckCard = CheckCard | ComprehensionCard;
+export type LearnItem = WordCard | RuleCard | CheckCard | ComprehensionCard | DialogueCard;
 
 interface Ctx {
   code: string;
@@ -55,10 +75,11 @@ function makeCtx(target: LanguageBundle, concepts: readonly Concept[], audioBase
   };
 }
 
-/** Concept ids of the lesson that have a lexeme in the target language, in lesson order. */
+/** Concept ids of the lesson that have a lexeme in the target language, in lesson order (a dialogue's own concepts). */
 function lessonConceptIds(lesson: Lesson, ctx: Ctx, concepts: readonly Concept[]): string[] {
   const s = lesson.selector;
-  const pool = lesson.concepts ?? concepts.filter((c) => s && matchesSelector(c, s)).map((c) => c.id);
+  const dialogue = lesson.dialogue !== undefined ? findDialogue(ctx.target.dialogues, lesson.dialogue) : undefined;
+  const pool = dialogue?.concepts ?? lesson.concepts ?? concepts.filter((c) => s && matchesSelector(c, s)).map((c) => c.id);
   return pool.filter((id) => ctx.lexemes.has(id)).slice(0, s?.limit);
 }
 
@@ -157,6 +178,10 @@ function explicitCard(card: LearnCard, ctx: Ctx, ids: string[]): LearnItem[] {
 
 /** Resolved, ordered cards for a lesson's Learn step. Unresolvable entries are skipped (the validator reports them). */
 export function learnCards(lesson: Lesson, target: LanguageBundle, concepts: readonly Concept[], audioBase = "assets/audio"): LearnItem[] {
+  if (lesson.dialogue !== undefined) {
+    const dialogue: Dialogue | undefined = findDialogue(target.dialogues, lesson.dialogue);
+    return dialogue ? dialogueCards(dialogue) : [];
+  }
   const ctx = makeCtx(target, concepts, audioBase);
   const ids = lessonConceptIds(lesson, ctx, concepts);
   return lesson.learn ? lesson.learn.flatMap((card) => explicitCard(card, ctx, ids)) : derivedCards(lesson, ctx, ids);

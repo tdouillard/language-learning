@@ -1,0 +1,27 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: place.pharmacy, lemma: "Apotheke", features: { gender: f }, forms: { pl: "Apotheken" }, audio: auto, examples: [{ text: "Die Apotheke ist offen.", concepts: [place.pharmacy] }] }
+- { concept: place.post, lemma: "Postamt", features: { gender: n }, forms: { pl: "Postämter" }, audio: auto, examples: [{ text: "Das Postamt ist neben der Bank.", concepts: [place.post] }] }
+- { concept: place.cafe, lemma: "Café", features: { gender: n }, forms: { pl: "Cafés" }, audio: auto, examples: [{ text: "Wir trinken Kaffee im Café.", concepts: [place.cafe] }] }
+- { concept: place.farm, lemma: "Bauernhof", features: { gender: m }, forms: { pl: "Bauernhöfe" }, audio: auto, examples: [{ text: "Der Bauernhof hat viele Kühe.", concepts: [place.farm] }] }
+- { concept: place.zoo, lemma: "Zoo", features: { gender: m }, forms: { pl: "Zoos" }, audio: auto, examples: [{ text: "Wir gehen am Sonntag in den Zoo.", concepts: [place.zoo] }] }
+- { concept: place.stadium, lemma: "Stadion", features: { gender: n }, forms: { pl: "Stadien" }, audio: auto, examples: [{ text: "Das Stadion ist voll.", concepts: [place.stadium] }] }
+- { concept: place.bridge, lemma: "Brücke", features: { gender: f }, forms: { pl: "Brücken" }, audio: auto, examples: [{ text: "Die Brücke ist lang.", concepts: [place.bridge] }] }
+- { concept: place.pool, lemma: "Schwimmbad", features: { gender: n }, forms: { pl: "Schwimmbäder" }, audio: auto, examples: [{ text: "Das Schwimmbad ist warm.", concepts: [place.pool] }] }
+- { concept: place.hairdresser, lemma: "Friseur", features: { gender: m }, forms: { pl: "Friseure" }, audio: auto, examples: [{ text: "Ich gehe zum Friseur.", concepts: [place.hairdresser] }] }
+- { concept: place.theatre, lemma: "Theater", features: { gender: n }, forms: { pl: "Theater" }, audio: auto, examples: [{ text: "Das Theater ist groß.", concepts: [place.theatre] }] }
+- { concept: country.netherlands, lemma: "Niederlande", features: { gender: f }, audio: auto, examples: [{ text: "Die Niederlande sind flach.", concepts: [country.netherlands] }] }
+- { concept: country.belgium, lemma: "Belgien", features: { gender: n }, audio: auto, examples: [{ text: "Belgien ist klein.", concepts: [country.belgium] }] }
+- { concept: country.germany, lemma: "Deutschland", features: { gender: n }, audio: auto, examples: [{ text: "Deutschland ist groß.", concepts: [country.germany] }] }
+- { concept: country.france, lemma: "Frankreich", features: { gender: n }, audio: auto, examples: [{ text: "Frankreich ist schön.", concepts: [country.france] }] }
+- { concept: country.england, lemma: "England", features: { gender: n }, audio: auto, examples: [{ text: "England ist grün.", concepts: [country.england] }] }
+- { concept: country.spain, lemma: "Spanien", features: { gender: n }, audio: auto, examples: [{ text: "Spanien ist im Sommer heiß.", concepts: [country.spain] }] }
+- { concept: country.italy, lemma: "Italien", features: { gender: n }, audio: auto, examples: [{ text: "Italien ist sehr schön.", concepts: [country.italy] }] }
+- { concept: country.china, lemma: "China", features: { gender: n }, audio: auto, examples: [{ text: "China ist sehr groß.", concepts: [country.china] }] }
+- { concept: country.turkey, lemma: "Türkei", features: { gender: f }, audio: auto, examples: [{ text: "Die Türkei ist im Sommer warm.", concepts: [country.turkey] }] }
+- { concept: country.japan, lemma: "Japan", features: { gender: n }, audio: auto, examples: [{ text: "Japan ist weit weg.", concepts: [country.japan] }] }
+- { concept: language.dutch, lemma: "Niederländisch", features: { gender: n }, audio: auto, examples: [{ text: "Ich spreche Niederländisch.", concepts: [language.dutch] }] }
+- { concept: language.german, lemma: "Deutsch", features: { gender: n }, audio: auto, examples: [{ text: "Deutsch ist eine schwere Sprache.", concepts: [language.german] }] }
+- { concept: language.english, lemma: "Englisch", features: { gender: n }, audio: auto, examples: [{ text: "Meine Schwester lernt Englisch.", concepts: [language.english] }] }
+- { concept: language.french, lemma: "Französisch", features: { gender: n }, audio: auto, examples: [{ text: "Er spricht gut Französisch.", concepts: [language.french] }] }
+- { concept: language.spanish, lemma: "Spanisch", features: { gender: n }, audio: auto, examples: [{ text: "Sie spricht zu Hause Spanisch.", concepts: [language.spanish] }] }
+- { concept: language.italian, lemma: "Italienisch", features: { gender: n }, audio: auto, examples: [{ text: "Italienisch klingt schön.", concepts: [language.italian] }] }

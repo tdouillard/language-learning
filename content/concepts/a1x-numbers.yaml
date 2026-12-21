@@ -1,0 +1,17 @@
+# Machine-written; needs native-speaker review before release.
+- { id: number.fourteen, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.sixteen, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.seventeen, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.eighteen, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.nineteen, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.forty, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.sixty, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.seventy, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.eighty, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.ninety, pos: numeral, tags: [number], cefr: A1 }
+- { id: number.first, pos: numeral, tags: [number, ordinal], cefr: A1 }
+- { id: number.second, pos: numeral, tags: [number, ordinal], cefr: A1 }
+- { id: number.third, pos: numeral, tags: [number, ordinal], cefr: A1 }
+- { id: number.fourth, pos: numeral, tags: [number, ordinal], cefr: A1 }
+- { id: number.fifth, pos: numeral, tags: [number, ordinal], cefr: A1 }
+- { id: number.half, pos: numeral, tags: [number], cefr: A1 }

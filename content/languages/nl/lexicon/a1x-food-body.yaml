@@ -1,0 +1,33 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: food.pepper, lemma: "peper", features: { gender: common }, audio: auto, examples: [{ text: "Doe er wat peper bij.", concepts: [food.pepper] }] }
+- { concept: food.oil, lemma: "olie", features: { gender: common }, forms: { pl: "oliën" }, audio: auto, examples: [{ text: "Ik bak het ei in olie.", concepts: [food.oil] }] }
+- { concept: food.bean, lemma: "boon", features: { gender: common }, forms: { pl: "bonen" }, audio: auto, examples: [{ text: "Ik eet graag bonen met rijst.", concepts: [food.bean] }] }
+- { concept: food.mushroom, lemma: "champignon", features: { gender: common }, forms: { pl: "champignons" }, audio: auto, examples: [{ text: "De champignons zijn in de soep.", concepts: [food.mushroom] }] }
+- { concept: food.cucumber, lemma: "komkommer", features: { gender: common }, forms: { pl: "komkommers" }, audio: auto, examples: [{ text: "De komkommer is groen en koud.", concepts: [food.cucumber] }] }
+- { concept: food.lettuce, lemma: "sla", features: { gender: common }, audio: auto, examples: [{ text: "Er ligt sla op mijn bord.", concepts: [food.lettuce] }] }
+- { concept: food.vegetable, lemma: "groente", features: { gender: common }, forms: { pl: "groenten" }, audio: auto, examples: [{ text: "Ik eet elke dag groente.", concepts: [food.vegetable] }] }
+- { concept: food.fruit, lemma: "fruit", features: { gender: neuter }, audio: auto, examples: [{ text: "Fruit is gezond.", concepts: [food.fruit] }] }
+- { concept: food.wine, lemma: "wijn", features: { gender: common }, forms: { pl: "wijnen" }, audio: auto, examples: [{ text: "We drinken een glas rode wijn.", concepts: [food.wine] }] }
+- { concept: food.grape, lemma: "druif", features: { gender: common }, forms: { pl: "druiven" }, audio: auto, examples: [{ text: "De druiven zijn zoet.", concepts: [food.grape] }] }
+- { concept: food.yoghurt, lemma: "yoghurt", features: { gender: common }, audio: auto, examples: [{ text: "Ik eet yoghurt met fruit.", concepts: [food.yoghurt] }] }
+- { concept: food.lemonade, lemma: "limonade", features: { gender: common }, forms: { pl: "limonades" }, audio: auto, examples: [{ text: "Een glas limonade, alsjeblieft.", concepts: [food.lemonade] }] }
+- { concept: body.neck, lemma: "nek", features: { gender: common }, forms: { pl: "nekken" }, audio: auto, examples: [{ text: "Mijn nek doet pijn.", concepts: [body.neck] }] }
+- { concept: body.shoulder, lemma: "schouder", features: { gender: common }, forms: { pl: "schouders" }, audio: auto, examples: [{ text: "Hij legt zijn hand op mijn schouder.", concepts: [body.shoulder] }] }
+- { concept: body.knee, lemma: "knie", features: { gender: common }, forms: { pl: "knieën" }, audio: auto, examples: [{ text: "Mijn knie is bezeerd.", concepts: [body.knee] }] }
+- { concept: body.elbow, lemma: "elleboog", features: { gender: common }, forms: { pl: "ellebogen" }, audio: auto, examples: [{ text: "Ik stoot mijn elleboog.", concepts: [body.elbow] }] }
+- { concept: body.thumb, lemma: "duim", features: { gender: common }, forms: { pl: "duimen" }, audio: auto, examples: [{ text: "Hij steekt zijn duim omhoog.", concepts: [body.thumb] }] }
+- { concept: body.skin, lemma: "huid", features: { gender: common }, forms: { pl: "huiden" }, audio: auto, examples: [{ text: "Mijn huid is droog in de winter.", concepts: [body.skin] }] }
+- { concept: body.chest, lemma: "borst", features: { gender: common }, forms: { pl: "borsten" }, audio: auto, examples: [{ text: "Ik heb pijn op mijn borst.", concepts: [body.chest] }] }
+- { concept: body.tongue, lemma: "tong", features: { gender: common }, forms: { pl: "tongen" }, audio: auto, examples: [{ text: "Hij steekt zijn tong uit.", concepts: [body.tongue] }] }
+- { concept: body.lip, lemma: "lip", features: { gender: common }, forms: { pl: "lippen" }, audio: auto, examples: [{ text: "Haar lippen zijn rood.", concepts: [body.lip] }] }
+- { concept: body.bone, lemma: "bot", features: { gender: common }, forms: { pl: "botten" }, audio: auto, examples: [{ text: "Het bot is gebroken.", concepts: [body.bone] }] }
+- { concept: body.toe, lemma: "teen", features: { gender: common }, forms: { pl: "tenen" }, audio: auto, examples: [{ text: "Ik stoot mijn teen aan de stoel.", concepts: [body.toe] }] }
+- { concept: body.cheek, lemma: "wang", features: { gender: common }, forms: { pl: "wangen" }, audio: auto, examples: [{ text: "Zij geeft mij een kus op mijn wang.", concepts: [body.cheek] }] }
+- { concept: clothes.jeans, lemma: "spijkerbroek", features: { gender: common }, forms: { pl: "spijkerbroeken" }, audio: auto, examples: [{ text: "Ik draag mijn blauwe spijkerbroek.", concepts: [clothes.jeans] }] }
+- { concept: clothes.sweater, lemma: "trui", features: { gender: common }, forms: { pl: "truien" }, audio: auto, examples: [{ text: "Het is koud, dus ik trek een trui aan.", concepts: [clothes.sweater] }] }
+- { concept: clothes.belt, lemma: "riem", features: { gender: common }, forms: { pl: "riemen" }, audio: auto, examples: [{ text: "Mijn riem is te lang.", concepts: [clothes.belt] }] }
+- { concept: clothes.gloves, lemma: "handschoen", features: { gender: common }, forms: { pl: "handschoenen" }, audio: auto, examples: [{ text: "Ik heb warme handschoenen aan.", concepts: [clothes.gloves] }] }
+- { concept: clothes.pyjamas, lemma: "pyjama", features: { gender: common }, forms: { pl: "pyjama's" }, audio: auto, examples: [{ text: "Ik draag mijn pyjama in bed.", concepts: [clothes.pyjamas] }] }
+- { concept: clothes.boot, lemma: "laars", features: { gender: common }, forms: { pl: "laarzen" }, audio: auto, examples: [{ text: "Mijn laarzen zijn nat.", concepts: [clothes.boot] }] }
+- { concept: clothes.tie, lemma: "das", features: { gender: common }, forms: { pl: "dassen" }, audio: auto, examples: [{ text: "Hij draagt een zwarte das.", concepts: [clothes.tie] }] }
+- { concept: clothes.ring, lemma: "ring", features: { gender: common }, forms: { pl: "ringen" }, audio: auto, examples: [{ text: "Zij draagt een gouden ring.", concepts: [clothes.ring] }] }

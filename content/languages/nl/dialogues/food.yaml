@@ -1,0 +1,51 @@
+# Machine-written; needs native-speaker review before release.
+- id: nl.dlg.cafe-1
+  cefr: A1
+  title: { en: "Ordering a coffee", fr: "Commander un café", de: "Einen Kaffee bestellen", nl: "Een koffie bestellen" }
+  cast: [you, waiter]
+  concepts: [food.coffee, food.milk, food.sugar, word.please, word.thanks]
+  lines:
+    - { who: waiter, text: "Goedemiddag! Wat wilt u drinken?", translation: { en: "Good afternoon! What would you like to drink?", fr: "Bonjour ! Que voulez-vous boire ?", de: "Guten Tag! Was möchten Sie trinken?", nl: "Goedemiddag! Wat wilt u drinken?" } }
+    - { who: you, text: "Ik neem een koffie, alstublieft.", translation: { en: "I'll have a coffee, please.", fr: "Je prends un café, s'il vous plaît.", de: "Ich nehme einen Kaffee, bitte.", nl: "Ik neem een koffie, alstublieft." } }
+    - { who: waiter, text: "Met melk of zwart?", translation: { en: "With milk or black?", fr: "Avec du lait ou noir ?", de: "Mit Milch oder schwarz?", nl: "Met melk of zwart?" } }
+    - { who: you, text: "Met melk, graag.", translation: { en: "With milk, please.", fr: "Avec du lait, s'il vous plaît.", de: "Mit Milch, bitte.", nl: "Met melk, graag." } }
+    - { who: waiter, text: "Wilt u er suiker bij?", translation: { en: "Would you like sugar with it?", fr: "Vous voulez du sucre avec ?", de: "Möchten Sie Zucker dazu?", nl: "Wilt u er suiker bij?" } }
+    - { who: you, text: "Nee, dank u. Hoeveel kost het?", translation: { en: "No, thanks. How much is it?", fr: "Non, merci. Ça coûte combien ?", de: "Nein, danke. Was kostet das?", nl: "Nee, dank u. Hoeveel kost het?" } }
+  questions:
+    - { prompt: { en: "What does the customer order?", fr: "Que commande le client ?", de: "Was bestellt der Gast?", nl: "Wat bestelt de klant?" }, options: ["koffie", "thee", "melk"], answer: 0 }
+    - { prompt: { en: "How does the customer take the coffee?", fr: "Comment le client prend-il son café ?", de: "Wie trinkt der Gast den Kaffee?", nl: "Hoe drinkt de klant de koffie?" }, options: ["met melk", "met suiker", "zwart"], answer: 0 }
+
+- id: nl.dlg.bakery-1
+  cefr: A1
+  title: { en: "Buying bread at the bakery", fr: "Acheter du pain à la boulangerie", de: "Brot beim Bäcker kaufen", nl: "Brood kopen bij de bakker" }
+  cast: [you, baker]
+  concepts: [place.bakery, food.bread, food.cookie, thing.money, word.thanks]
+  lines:
+    - { who: baker, text: "Goedemorgen! Wat mag het zijn?", translation: { en: "Good morning! What can I get for you?", fr: "Bonjour ! Qu'est-ce que je vous mets ?", de: "Guten Morgen! Was darf es sein?", nl: "Goedemorgen! Wat mag het zijn?" } }
+    - { who: you, text: "Ik neem een brood, alstublieft.", translation: { en: "I'll have a loaf of bread, please.", fr: "Je prends un pain, s'il vous plaît.", de: "Ich nehme ein Brot, bitte.", nl: "Ik neem een brood, alstublieft." } }
+    - { who: baker, text: "Wit of bruin?", translation: { en: "White or brown?", fr: "Blanc ou complet ?", de: "Weiß oder braun?", nl: "Wit of bruin?" } }
+    - { who: you, text: "Bruin, alstublieft. En een koekje.", translation: { en: "Brown, please. And a cookie.", fr: "Complet, s'il vous plaît. Et un biscuit.", de: "Braun, bitte. Und ein Keks.", nl: "Bruin, alstublieft. En een koekje." } }
+    - { who: baker, text: "Dat is vier euro vijftig.", translation: { en: "That's four euros fifty.", fr: "Ça fait quatre euros cinquante.", de: "Das macht vier Euro fünfzig.", nl: "Dat is vier euro vijftig." } }
+    - { who: you, text: "Hier is het geld. Dank u wel.", translation: { en: "Here is the money. Thank you.", fr: "Voici l'argent. Merci beaucoup.", de: "Hier ist das Geld. Danke schön.", nl: "Hier is het geld. Dank u wel." } }
+  questions:
+    - { prompt: { en: "Which bread does the customer choose?", fr: "Quel pain le client choisit-il ?", de: "Welches Brot wählt der Kunde?", nl: "Welk brood kiest de klant?" }, options: ["bruin", "wit", "zwart"], answer: 0 }
+    - { prompt: { en: "How much is the bread?", fr: "Combien coûte le pain ?", de: "Wie viel kostet das Brot?", nl: "Hoeveel kost het brood?" }, options: ["vier euro vijftig", "twee euro", "tien euro"], answer: 0 }
+
+- id: nl.dlg.restaurant-1
+  cefr: A2
+  title: { en: "Ordering dinner and paying", fr: "Commander à dîner et payer", de: "Abendessen bestellen und bezahlen", nl: "Eten bestellen en betalen" }
+  cast: [you, waiter]
+  concepts: [place.restaurant, food.soup, food.fish, food.water, verb.pay, verb.want]
+  lines:
+    - { who: waiter, text: "Goedenavond! Heeft u gereserveerd?", translation: { en: "Good evening! Do you have a reservation?", fr: "Bonsoir ! Vous avez réservé ?", de: "Guten Abend! Haben Sie reserviert?", nl: "Goedenavond! Heeft u gereserveerd?" } }
+    - { who: you, text: "Nee, we hebben niet gereserveerd. Is er nog een tafel vrij?", translation: { en: "No, we didn't book. Is there still a table free?", fr: "Non, nous n'avons pas réservé. Il reste une table libre ?", de: "Nein, wir haben nicht reserviert. Ist noch ein Tisch frei?", nl: "Nee, we hebben niet gereserveerd. Is er nog een tafel vrij?" } }
+    - { who: waiter, text: "Ja, bij het raam. Mag ik u de kaart brengen?", translation: { en: "Yes, by the window. May I bring you the menu?", fr: "Oui, près de la fenêtre. Puis-je vous apporter la carte ?", de: "Ja, am Fenster. Darf ich Ihnen die Karte bringen?", nl: "Ja, bij het raam. Mag ik u de kaart brengen?" } }
+    - { who: you, text: "Ja, graag. Wat is de soep van vandaag?", translation: { en: "Yes, please. What is the soup of the day?", fr: "Oui, volontiers. Quelle est la soupe du jour ?", de: "Ja, gern. Was ist die Tagessuppe?", nl: "Ja, graag. Wat is de soep van vandaag?" } }
+    - { who: waiter, text: "Tomatensoep. En als hoofdgerecht hebben we vis.", translation: { en: "Tomato soup. For the main course we have fish.", fr: "Soupe de tomates. Comme plat principal, nous avons du poisson.", de: "Tomatensuppe. Als Hauptgericht haben wir Fisch.", nl: "Tomatensoep. En als hoofdgerecht hebben we vis." } }
+    - { who: you, text: "Ik wil graag de soep en de vis.", translation: { en: "I'd like the soup and the fish, please.", fr: "Je voudrais la soupe et le poisson, s'il vous plaît.", de: "Ich nehme die Suppe und den Fisch, bitte.", nl: "Ik wil graag de soep en de vis." } }
+    - { who: waiter, text: "Wilt u ook iets te drinken?", translation: { en: "Would you like something to drink too?", fr: "Vous voulez aussi quelque chose à boire ?", de: "Möchten Sie auch etwas trinken?", nl: "Wilt u ook iets te drinken?" } }
+    - { who: you, text: "Ja, een glas water, alstublieft. Kan ik straks betalen?", translation: { en: "Yes, a glass of water, please. Can I pay later?", fr: "Oui, un verre d'eau, s'il vous plaît. Je peux payer plus tard ?", de: "Ja, ein Glas Wasser, bitte. Kann ich später bezahlen?", nl: "Ja, een glas water, alstublieft. Kan ik straks betalen?" } }
+    - { who: waiter, text: "Natuurlijk. Ik breng de rekening zo.", translation: { en: "Of course. I'll bring the bill soon.", fr: "Bien sûr. J'apporte l'addition tout de suite.", de: "Natürlich. Ich bringe gleich die Rechnung.", nl: "Natuurlijk. Ik breng de rekening zo." } }
+  questions:
+    - { prompt: { en: "What does the guest order to drink?", fr: "Que boit le client ?", de: "Was bestellt der Gast zu trinken?", nl: "Wat bestelt de gast om te drinken?" }, options: ["water", "bier", "koffie"], answer: 0 }
+    - { prompt: { en: "What does the guest ask at the end?", fr: "Que demande le client à la fin ?", de: "Was fragt der Gast am Ende?", nl: "Wat vraagt de gast aan het eind?" }, options: ["betalen", "reserveren", "drinken"], answer: 0 }

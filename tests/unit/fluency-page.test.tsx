@@ -24,7 +24,7 @@ const raw = loadContent(path.resolve(__dirname, "../../content"));
 const concepts = raw.concepts.map((c) => c.value);
 const bundle = (code: string): LanguageBundle => {
   const l = raw.languages[code];
-  return { language: l.language!, lexicon: l.lexicon.map((x) => x.value), grammar: l.grammar.map((x) => x.value), curriculum: l.curriculum ?? { units: [] } };
+  return { language: l.language!, lexicon: l.lexicon.map((x) => x.value), grammar: l.grammar.map((x) => x.value), dialogues: l.dialogues.map((x) => x.value), curriculum: l.curriculum ?? { units: [] } };
 };
 const content: CourseContent = {
   course: { target: "de", source: "en" }, target: bundle("de"), source: bundle("en"), concepts, error: null, loading: false,
