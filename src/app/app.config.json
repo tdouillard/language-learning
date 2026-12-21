@@ -1,4 +1,18 @@
 {
   "gamesPerSession": { "short": 3, "normal": 4, "long": 5 },
-  "demo": { "userId": "demo-user", "displayName": "Demo", "storageKey": "learnings.demo" }
+  "demo": {
+    "userId": "demo-user",
+    "displayName": "Demo",
+    "storageKey": "learnings.demo",
+    "defaultCourse": { "target": "de", "source": "en" },
+    "cards": 6,
+    "achievements": 2,
+    "dayMs": 86400000,
+    "reviewState": 2,
+    "defaultReps": 2,
+    "defaultStability": 3,
+    "masteredStability": 30,
+    "masteredReps": 8,
+    "masteredLastReviewDaysAgo": 1
+  }
 }

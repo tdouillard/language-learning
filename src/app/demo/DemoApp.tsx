@@ -4,13 +4,17 @@ import type { UiLang } from "../../i18n";
 import type { MemoryRepo } from "../../services";
 import { AuthedApp } from "../AuthedApp";
 import config from "../app.config.json";
-import { seedDemoRepo } from "./seed";
+import { readDemoParams } from "./params";
+import { NO_REQUEST, seedDemoRepo } from "./seed";
 
 export default function DemoApp({ role, lang }: { role: string; lang: UiLang }) {
   const [repo, setRepo] = useState<MemoryRepo | null>(null);
   useEffect(() => {
     let live = true;
-    void seedDemoRepo().then((r) => live && setRepo(r));
+    // App.tsx already read the params (and stored them); reading again only picks up the course and lesson.
+    const params = readDemoParams();
+    const request = params ? { course: params.course, lesson: params.lesson } : NO_REQUEST;
+    void seedDemoRepo(request).then((r) => live && setRepo(r));
     return () => { live = false; };
   }, []);
   if (!repo) return <p className="pb-muted pb-view" role="status">…</p>;
