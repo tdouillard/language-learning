@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
-import { createContext, generateItems } from "../../src/content/generators";
+import { cardIdOf, createContext, generateItems } from "../../src/content/generators";
 import cfg from "../../src/content/generators/generators.config.json";
 import { dialogueCloze, dialogueComprehension, dialogueListen, dialogueSequence } from "../../src/content/generators/dialogue";
 import type { Concept, Dialogue, LanguageBundle } from "../../src/content/types";
@@ -54,9 +54,10 @@ describe("dialogue sequence", () => {
     expect(items[0].tokens.length).toBeLessThanOrEqual(cfg.dialogueMaxWords);
   });
 
-  it("items are attributed to the dialogue's concepts, round-robin", () => {
+  it("items belong to the dialogue's own card, not to its concepts", () => {
     const items = dialogueSequence(ctx(), DLG, 10);
-    expect(items.map((i) => i.id)).toEqual(["food.apple#dlg-order-0", "food.milk#dlg-order-1"]);
+    expect(items.map((i) => i.id)).toEqual(["t.dlg.cafe#dlg-order-0", "t.dlg.cafe#dlg-order-1"]);
+    expect(items.map((i) => cardIdOf(i.id))).toEqual([DLG.id, DLG.id]);
   });
 });
 

@@ -1,31 +1,32 @@
+# Forms machine-written; needs native-speaker review.
 # Generated once from a compact table; edit freely (this YAML is the source of truth).
-- { concept: adj.big, lemma: "groot", audio: auto, examples: [{ text: "Dat is groot.", concepts: [adj.big] }] }
-- { concept: adj.small, lemma: "klein", audio: auto, examples: [{ text: "Dat is klein.", concepts: [adj.small] }] }
-- { concept: adj.long, lemma: "lang", audio: auto, examples: [{ text: "Dat is lang.", concepts: [adj.long] }] }
-- { concept: adj.short, lemma: "kort", audio: auto, examples: [{ text: "Dat is kort.", concepts: [adj.short] }] }
-- { concept: adj.new, lemma: "nieuw", audio: auto, examples: [{ text: "Dat is nieuw.", concepts: [adj.new] }] }
-- { concept: adj.old, lemma: "oud", audio: auto, examples: [{ text: "Dat is oud.", concepts: [adj.old] }] }
-- { concept: adj.young, lemma: "jong", audio: auto, examples: [{ text: "Dat is jong.", concepts: [adj.young] }] }
-- { concept: adj.good, lemma: "goed", audio: auto, examples: [{ text: "Dat is goed.", concepts: [adj.good] }] }
-- { concept: adj.bad, lemma: "slecht", audio: auto, examples: [{ text: "Dat is slecht.", concepts: [adj.bad] }] }
-- { concept: adj.hot, lemma: "heet", audio: auto, examples: [{ text: "Dat is heet.", concepts: [adj.hot] }] }
-- { concept: adj.cold, lemma: "koud", audio: auto, examples: [{ text: "Dat is koud.", concepts: [adj.cold] }] }
-- { concept: adj.warm, lemma: "warm", audio: auto, examples: [{ text: "Dat is warm.", concepts: [adj.warm] }] }
-- { concept: adj.fast, lemma: "snel", audio: auto, examples: [{ text: "Dat is snel.", concepts: [adj.fast] }] }
-- { concept: adj.slow, lemma: "langzaam", audio: auto, examples: [{ text: "Dat is langzaam.", concepts: [adj.slow] }] }
-- { concept: adj.happy, lemma: "blij", audio: auto, examples: [{ text: "Ik ben blij.", concepts: [adj.happy] }] }
-- { concept: adj.sad, lemma: "verdrietig", audio: auto, examples: [{ text: "Ik ben verdrietig.", concepts: [adj.sad] }] }
+- { concept: adj.big, lemma: "groot", forms: { inflected: "grote", comparative: "groter", superlative: "grootst" }, audio: auto, examples: [{ text: "Dat is groot.", concepts: [adj.big] }] }
+- { concept: adj.small, lemma: "klein", forms: { inflected: "kleine", comparative: "kleiner", superlative: "kleinst" }, audio: auto, examples: [{ text: "Dat is klein.", concepts: [adj.small] }] }
+- { concept: adj.long, lemma: "lang", forms: { inflected: "lange", comparative: "langer", superlative: "langst" }, audio: auto, examples: [{ text: "Dat is lang.", concepts: [adj.long] }] }
+- { concept: adj.short, lemma: "kort", forms: { inflected: "korte", comparative: "korter", superlative: "kortst" }, audio: auto, examples: [{ text: "Dat is kort.", concepts: [adj.short] }] }
+- { concept: adj.new, lemma: "nieuw", forms: { inflected: "nieuwe", comparative: "nieuwer", superlative: "nieuwst" }, audio: auto, examples: [{ text: "Dat is nieuw.", concepts: [adj.new] }] }
+- { concept: adj.old, lemma: "oud", forms: { inflected: "oude", comparative: "ouder", superlative: "oudst" }, audio: auto, examples: [{ text: "Dat is oud.", concepts: [adj.old] }] }
+- { concept: adj.young, lemma: "jong", forms: { inflected: "jonge", comparative: "jonger", superlative: "jongst" }, audio: auto, examples: [{ text: "Dat is jong.", concepts: [adj.young] }] }
+- { concept: adj.good, lemma: "goed", forms: { inflected: "goede", comparative: "beter", superlative: "best" }, audio: auto, examples: [{ text: "Dat is goed.", concepts: [adj.good] }] }
+- { concept: adj.bad, lemma: "slecht", forms: { inflected: "slechte", comparative: "slechter", superlative: "slechtst" }, audio: auto, examples: [{ text: "Dat is slecht.", concepts: [adj.bad] }] }
+- { concept: adj.hot, lemma: "heet", forms: { inflected: "hete", comparative: "heter", superlative: "heetst" }, audio: auto, examples: [{ text: "Dat is heet.", concepts: [adj.hot] }] }
+- { concept: adj.cold, lemma: "koud", forms: { inflected: "koude", comparative: "kouder", superlative: "koudst" }, audio: auto, examples: [{ text: "Dat is koud.", concepts: [adj.cold] }] }
+- { concept: adj.warm, lemma: "warm", forms: { inflected: "warme", comparative: "warmer", superlative: "warmst" }, audio: auto, examples: [{ text: "Dat is warm.", concepts: [adj.warm] }] }
+- { concept: adj.fast, lemma: "snel", forms: { inflected: "snelle", comparative: "sneller", superlative: "snelst" }, audio: auto, examples: [{ text: "Dat is snel.", concepts: [adj.fast] }] }
+- { concept: adj.slow, lemma: "langzaam", forms: { inflected: "langzame", comparative: "langzamer", superlative: "langzaamst" }, audio: auto, examples: [{ text: "Dat is langzaam.", concepts: [adj.slow] }] }
+- { concept: adj.happy, lemma: "blij", forms: { inflected: "blije", comparative: "blijer", superlative: "blijst" }, audio: auto, examples: [{ text: "Ik ben blij.", concepts: [adj.happy] }] }
+- { concept: adj.sad, lemma: "verdrietig", forms: { inflected: "verdrietige", comparative: "verdrietiger", superlative: "verdrietigst" }, audio: auto, examples: [{ text: "Ik ben verdrietig.", concepts: [adj.sad] }] }
 - { concept: adj.tired, lemma: "moe", audio: auto, examples: [{ text: "Ik ben moe.", concepts: [adj.tired] }] }
-- { concept: adj.hungry, lemma: "hongerig", audio: auto, examples: [{ text: "Ik ben hongerig.", concepts: [adj.hungry] }] }
-- { concept: adj.beautiful, lemma: "mooi", audio: auto, examples: [{ text: "Dat is mooi.", concepts: [adj.beautiful] }] }
-- { concept: adj.ugly, lemma: "lelijk", audio: auto, examples: [{ text: "Dat is lelijk.", concepts: [adj.ugly] }] }
-- { concept: adj.easy, lemma: "makkelijk", audio: auto, examples: [{ text: "Dat is makkelijk.", concepts: [adj.easy] }] }
-- { concept: adj.difficult, lemma: "moeilijk", audio: auto, examples: [{ text: "Dat is moeilijk.", concepts: [adj.difficult] }] }
-- { concept: adj.cheap, lemma: "goedkoop", audio: auto, examples: [{ text: "Dat is goedkoop.", concepts: [adj.cheap] }] }
-- { concept: adj.expensive, lemma: "duur", audio: auto, examples: [{ text: "Dat is duur.", concepts: [adj.expensive] }] }
-- { concept: adj.full, lemma: "vol", audio: auto, examples: [{ text: "Dat is vol.", concepts: [adj.full] }] }
-- { concept: adj.empty, lemma: "leeg", audio: auto, examples: [{ text: "Dat is leeg.", concepts: [adj.empty] }] }
-- { concept: adj.clean, lemma: "schoon", audio: auto, examples: [{ text: "Dat is schoon.", concepts: [adj.clean] }] }
-- { concept: adj.dirty, lemma: "vies", audio: auto, examples: [{ text: "Dat is vies.", concepts: [adj.dirty] }] }
-- { concept: adj.strong, lemma: "sterk", audio: auto, examples: [{ text: "Dat is sterk.", concepts: [adj.strong] }] }
-- { concept: adj.heavy, lemma: "zwaar", audio: auto, examples: [{ text: "Dat is zwaar.", concepts: [adj.heavy] }] }
+- { concept: adj.hungry, lemma: "hongerig", forms: { inflected: "hongerige", comparative: "hongeriger", superlative: "hongerigst" }, audio: auto, examples: [{ text: "Ik ben hongerig.", concepts: [adj.hungry] }] }
+- { concept: adj.beautiful, lemma: "mooi", forms: { inflected: "mooie", comparative: "mooier", superlative: "mooist" }, audio: auto, examples: [{ text: "Dat is mooi.", concepts: [adj.beautiful] }] }
+- { concept: adj.ugly, lemma: "lelijk", forms: { inflected: "lelijke", comparative: "lelijker", superlative: "lelijkst" }, audio: auto, examples: [{ text: "Dat is lelijk.", concepts: [adj.ugly] }] }
+- { concept: adj.easy, lemma: "makkelijk", forms: { inflected: "makkelijke", comparative: "makkelijker", superlative: "makkelijkst" }, audio: auto, examples: [{ text: "Dat is makkelijk.", concepts: [adj.easy] }] }
+- { concept: adj.difficult, lemma: "moeilijk", forms: { inflected: "moeilijke", comparative: "moeilijker", superlative: "moeilijkst" }, audio: auto, examples: [{ text: "Dat is moeilijk.", concepts: [adj.difficult] }] }
+- { concept: adj.cheap, lemma: "goedkoop", forms: { inflected: "goedkope", comparative: "goedkoper", superlative: "goedkoopst" }, audio: auto, examples: [{ text: "Dat is goedkoop.", concepts: [adj.cheap] }] }
+- { concept: adj.expensive, lemma: "duur", forms: { inflected: "dure", comparative: "duurder", superlative: "duurst" }, audio: auto, examples: [{ text: "Dat is duur.", concepts: [adj.expensive] }] }
+- { concept: adj.full, lemma: "vol", forms: { inflected: "volle", comparative: "voller", superlative: "volst" }, audio: auto, examples: [{ text: "Dat is vol.", concepts: [adj.full] }] }
+- { concept: adj.empty, lemma: "leeg", forms: { inflected: "lege", comparative: "leger", superlative: "leegst" }, audio: auto, examples: [{ text: "Dat is leeg.", concepts: [adj.empty] }] }
+- { concept: adj.clean, lemma: "schoon", forms: { inflected: "schone", comparative: "schoner", superlative: "schoonst" }, audio: auto, examples: [{ text: "Dat is schoon.", concepts: [adj.clean] }] }
+- { concept: adj.dirty, lemma: "vies", forms: { inflected: "vieze", comparative: "viezer", superlative: "viest" }, audio: auto, examples: [{ text: "Dat is vies.", concepts: [adj.dirty] }] }
+- { concept: adj.strong, lemma: "sterk", forms: { inflected: "sterke", comparative: "sterker", superlative: "sterkst" }, audio: auto, examples: [{ text: "Dat is sterk.", concepts: [adj.strong] }] }
+- { concept: adj.heavy, lemma: "zwaar", forms: { inflected: "zware", comparative: "zwaarder", superlative: "zwaarst" }, audio: auto, examples: [{ text: "Dat is zwaar.", concepts: [adj.heavy] }] }

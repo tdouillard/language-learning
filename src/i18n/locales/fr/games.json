@@ -36,5 +36,28 @@
   "cefr": {
     "A0": "Débutant (A0)", "A1": "Élémentaire (A1)", "A2": "Pré-intermédiaire (A2)", "B1": "Intermédiaire (B1)",
     "B2": "Intermédiaire supérieur (B2)", "C1": "Avancé (C1)", "C2": "Maîtrise (C2)"
+  },
+  "forms": {
+    "pl": "pluriel",
+    "dim": "diminutif",
+    "sg.1": "1re personne du singulier",
+    "sg.2": "2e personne du singulier",
+    "sg.3": "3e personne du singulier",
+    "pl.1": "1re personne du pluriel",
+    "pl.2": "2e personne du pluriel",
+    "pl.3": "3e personne du pluriel",
+    "past": "passé",
+    "past.sg": "passé, singulier",
+    "past.pl": "passé, pluriel",
+    "past.sg.1": "passé, 1re personne du singulier",
+    "past.sg.2": "passé, 2e personne du singulier",
+    "past.sg.3": "passé, 3e personne du singulier",
+    "past.pl.1": "passé, 1re personne du pluriel",
+    "past.pl.2": "passé, 2e personne du pluriel",
+    "past.pl.3": "passé, 3e personne du pluriel",
+    "participle": "participe passé",
+    "inflected": "fléchi",
+    "comparative": "comparatif",
+    "superlative": "superlatif"
   }
 }

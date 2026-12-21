@@ -65,6 +65,7 @@
       "baker": "Baker", "friend": "Friend", "passerby": "Passerby", "clerk": "Clerk"
     },
     "showTranslation": "Show translation",
+    "hideTranslation": "Hide translation",
     "listenLine": "Listen to line {n}",
     "questions_one": "{n} question",
     "questions_other": "{n} questions",

@@ -1,11 +1,12 @@
+# Forms machine-written; needs native-speaker review.
 # Generated once from a compact table; edit freely (this YAML is the source of truth).
-- { concept: adj.busy, lemma: "beschäftigt", audio: auto, examples: [{ text: "Das ist beschäftigt.", concepts: [adj.busy] }] }
-- { concept: adj.free, lemma: "frei", audio: auto, examples: [{ text: "Das ist frei.", concepts: [adj.free] }] }
-- { concept: adj.ready, lemma: "fertig", audio: auto, examples: [{ text: "Das ist fertig.", concepts: [adj.ready] }] }
-- { concept: adj.friendly, lemma: "freundlich", audio: auto, examples: [{ text: "Das ist freundlich.", concepts: [adj.friendly] }] }
-- { concept: adj.interesting, lemma: "interessant", audio: auto, examples: [{ text: "Das ist interessant.", concepts: [adj.interesting] }] }
-- { concept: adj.boring, lemma: "langweilig", audio: auto, examples: [{ text: "Das ist langweilig.", concepts: [adj.boring] }] }
-- { concept: adj.dangerous, lemma: "gefährlich", audio: auto, examples: [{ text: "Das ist gefährlich.", concepts: [adj.dangerous] }] }
-- { concept: adj.important, lemma: "wichtig", audio: auto, examples: [{ text: "Das ist wichtig.", concepts: [adj.important] }] }
+- { concept: adj.busy, lemma: "beschäftigt", forms: { comparative: "beschäftigter", superlative: "am beschäftigtesten" }, audio: auto, examples: [{ text: "Das ist beschäftigt.", concepts: [adj.busy] }] }
+- { concept: adj.free, lemma: "frei", forms: { comparative: "freier", superlative: "am freiesten" }, audio: auto, examples: [{ text: "Das ist frei.", concepts: [adj.free] }] }
+- { concept: adj.ready, lemma: "fertig", forms: { comparative: "fertiger", superlative: "am fertigsten" }, audio: auto, examples: [{ text: "Das ist fertig.", concepts: [adj.ready] }] }
+- { concept: adj.friendly, lemma: "freundlich", forms: { comparative: "freundlicher", superlative: "am freundlichsten" }, audio: auto, examples: [{ text: "Das ist freundlich.", concepts: [adj.friendly] }] }
+- { concept: adj.interesting, lemma: "interessant", forms: { comparative: "interessanter", superlative: "am interessantesten" }, audio: auto, examples: [{ text: "Das ist interessant.", concepts: [adj.interesting] }] }
+- { concept: adj.boring, lemma: "langweilig", forms: { comparative: "langweiliger", superlative: "am langweiligsten" }, audio: auto, examples: [{ text: "Das ist langweilig.", concepts: [adj.boring] }] }
+- { concept: adj.dangerous, lemma: "gefährlich", forms: { comparative: "gefährlicher", superlative: "am gefährlichsten" }, audio: auto, examples: [{ text: "Das ist gefährlich.", concepts: [adj.dangerous] }] }
+- { concept: adj.important, lemma: "wichtig", forms: { comparative: "wichtiger", superlative: "am wichtigsten" }, audio: auto, examples: [{ text: "Das ist wichtig.", concepts: [adj.important] }] }
 - { concept: adj.possible, lemma: "möglich", audio: auto, examples: [{ text: "Das ist möglich.", concepts: [adj.possible] }] }
 - { concept: adj.different, lemma: "verschieden", audio: auto, examples: [{ text: "Das ist verschieden.", concepts: [adj.different] }] }

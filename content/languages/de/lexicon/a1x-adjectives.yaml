@@ -1,30 +1,31 @@
+# Forms machine-written; needs native-speaker review.
 # Machine-written; needs native-speaker review before release.
-- { concept: adj.high, lemma: "hoch", audio: auto, examples: [{ text: "Der Turm ist sehr hoch.", concepts: [adj.high] }] }
-- { concept: adj.low, lemma: "niedrig", audio: auto, examples: [{ text: "Der Stuhl ist niedrig.", concepts: [adj.low] }] }
-- { concept: adj.wide, lemma: "breit", audio: auto, examples: [{ text: "Die Straße ist breit.", concepts: [adj.wide] }] }
-- { concept: adj.narrow, lemma: "schmal", audio: auto, examples: [{ text: "Der Weg ist schmal.", concepts: [adj.narrow] }] }
-- { concept: adj.thin, lemma: "dünn", audio: auto, examples: [{ text: "Das Papier ist dünn.", concepts: [adj.thin] }] }
-- { concept: adj.light, lemma: "leicht", audio: auto, examples: [{ text: "Meine Tasche ist leicht.", concepts: [adj.light] }] }
-- { concept: adj.dark, lemma: "dunkel", audio: auto, examples: [{ text: "Die Nacht ist dunkel.", concepts: [adj.dark] }] }
-- { concept: adj.open, lemma: "offen", audio: auto, examples: [{ text: "Das Geschäft ist offen.", concepts: [adj.open] }] }
+- { concept: adj.high, lemma: "hoch", forms: { comparative: "höher", superlative: "am höchsten" }, audio: auto, examples: [{ text: "Der Turm ist sehr hoch.", concepts: [adj.high] }] }
+- { concept: adj.low, lemma: "niedrig", forms: { comparative: "niedriger", superlative: "am niedrigsten" }, audio: auto, examples: [{ text: "Der Stuhl ist niedrig.", concepts: [adj.low] }] }
+- { concept: adj.wide, lemma: "breit", forms: { comparative: "breiter", superlative: "am breitesten" }, audio: auto, examples: [{ text: "Die Straße ist breit.", concepts: [adj.wide] }] }
+- { concept: adj.narrow, lemma: "schmal", forms: { comparative: "schmaler", superlative: "am schmalsten" }, audio: auto, examples: [{ text: "Der Weg ist schmal.", concepts: [adj.narrow] }] }
+- { concept: adj.thin, lemma: "dünn", forms: { comparative: "dünner", superlative: "am dünnsten" }, audio: auto, examples: [{ text: "Das Papier ist dünn.", concepts: [adj.thin] }] }
+- { concept: adj.light, lemma: "leicht", forms: { comparative: "leichter", superlative: "am leichtesten" }, audio: auto, examples: [{ text: "Meine Tasche ist leicht.", concepts: [adj.light] }] }
+- { concept: adj.dark, lemma: "dunkel", forms: { comparative: "dunkler", superlative: "am dunkelsten" }, audio: auto, examples: [{ text: "Die Nacht ist dunkel.", concepts: [adj.dark] }] }
+- { concept: adj.open, lemma: "offen", forms: { comparative: "offener", superlative: "am offensten" }, audio: auto, examples: [{ text: "Das Geschäft ist offen.", concepts: [adj.open] }] }
 - { concept: adj.closed, lemma: "geschlossen", audio: auto, examples: [{ text: "Die Tür ist geschlossen.", concepts: [adj.closed] }] }
-- { concept: adj.rich, lemma: "reich", audio: auto, examples: [{ text: "Er ist sehr reich.", concepts: [adj.rich] }] }
-- { concept: adj.poor, lemma: "arm", audio: auto, examples: [{ text: "Das Dorf ist arm.", concepts: [adj.poor] }] }
-- { concept: adj.nice, lemma: "nett", audio: auto, examples: [{ text: "Sie ist sehr nett.", concepts: [adj.nice] }] }
-- { concept: adj.wet, lemma: "nass", audio: auto, examples: [{ text: "Meine Jacke ist nass.", concepts: [adj.wet] }] }
-- { concept: adj.dry, lemma: "trocken", audio: auto, examples: [{ text: "Das Holz ist trocken.", concepts: [adj.dry] }] }
-- { concept: adj.quiet, lemma: "leise", audio: auto, examples: [{ text: "Die Kinder sind heute leise.", concepts: [adj.quiet] }] }
-- { concept: adj.loud, lemma: "laut", audio: auto, examples: [{ text: "Die Musik ist sehr laut.", concepts: [adj.loud] }] }
-- { concept: adj.wrong, lemma: "falsch", audio: auto, examples: [{ text: "Die Antwort ist falsch.", concepts: [adj.wrong] }] }
-- { concept: adj.right, lemma: "richtig", audio: auto, examples: [{ text: "Die Antwort ist richtig.", concepts: [adj.right] }] }
-- { concept: adj.sick, lemma: "krank", audio: auto, examples: [{ text: "Mein Kind ist krank.", concepts: [adj.sick] }] }
-- { concept: adj.healthy, lemma: "gesund", audio: auto, examples: [{ text: "Gemüse ist gesund.", concepts: [adj.healthy] }] }
+- { concept: adj.rich, lemma: "reich", forms: { comparative: "reicher", superlative: "am reichsten" }, audio: auto, examples: [{ text: "Er ist sehr reich.", concepts: [adj.rich] }] }
+- { concept: adj.poor, lemma: "arm", forms: { comparative: "ärmer", superlative: "am ärmsten" }, audio: auto, examples: [{ text: "Das Dorf ist arm.", concepts: [adj.poor] }] }
+- { concept: adj.nice, lemma: "nett", forms: { comparative: "netter", superlative: "am nettesten" }, audio: auto, examples: [{ text: "Sie ist sehr nett.", concepts: [adj.nice] }] }
+- { concept: adj.wet, lemma: "nass", forms: { comparative: "nasser", superlative: "am nassesten" }, audio: auto, examples: [{ text: "Meine Jacke ist nass.", concepts: [adj.wet] }] }
+- { concept: adj.dry, lemma: "trocken", forms: { comparative: "trockener", superlative: "am trockensten" }, audio: auto, examples: [{ text: "Das Holz ist trocken.", concepts: [adj.dry] }] }
+- { concept: adj.quiet, lemma: "leise", forms: { comparative: "leiser", superlative: "am leisesten" }, audio: auto, examples: [{ text: "Die Kinder sind heute leise.", concepts: [adj.quiet] }] }
+- { concept: adj.loud, lemma: "laut", forms: { comparative: "lauter", superlative: "am lautesten" }, audio: auto, examples: [{ text: "Die Musik ist sehr laut.", concepts: [adj.loud] }] }
+- { concept: adj.wrong, lemma: "falsch", forms: { comparative: "falscher", superlative: "am falschesten" }, audio: auto, examples: [{ text: "Die Antwort ist falsch.", concepts: [adj.wrong] }] }
+- { concept: adj.right, lemma: "richtig", forms: { comparative: "richtiger", superlative: "am richtigsten" }, audio: auto, examples: [{ text: "Die Antwort ist richtig.", concepts: [adj.right] }] }
+- { concept: adj.sick, lemma: "krank", forms: { comparative: "kranker", superlative: "am kranksten" }, audio: auto, examples: [{ text: "Mein Kind ist krank.", concepts: [adj.sick] }] }
+- { concept: adj.healthy, lemma: "gesund", forms: { comparative: "gesünder", superlative: "am gesündesten" }, audio: auto, examples: [{ text: "Gemüse ist gesund.", concepts: [adj.healthy] }] }
 - { concept: adj.alone, lemma: "allein", audio: auto, examples: [{ text: "Ich bin heute allein zu Hause.", concepts: [adj.alone] }] }
-- { concept: adj.sure, lemma: "sicher", audio: auto, examples: [{ text: "Ich bin mir sicher.", concepts: [adj.sure] }] }
-- { concept: adj.funny, lemma: "lustig", audio: auto, examples: [{ text: "Die Geschichte ist sehr lustig.", concepts: [adj.funny] }] }
-- { concept: adj.sunny, lemma: "sonnig", audio: auto, examples: [{ text: "Heute ist es sonnig.", concepts: [adj.sunny] }] }
-- { concept: adj.cloudy, lemma: "bewölkt", audio: auto, examples: [{ text: "Der Himmel ist bewölkt.", concepts: [adj.cloudy] }] }
-- { concept: adj.windy, lemma: "windig", audio: auto, examples: [{ text: "Es ist sehr windig heute.", concepts: [adj.windy] }] }
-- { concept: adj.rainy, lemma: "regnerisch", audio: auto, examples: [{ text: "Es ist ein regnerischer Tag.", concepts: [adj.rainy] }] }
+- { concept: adj.sure, lemma: "sicher", forms: { comparative: "sicherer", superlative: "am sichersten" }, audio: auto, examples: [{ text: "Ich bin mir sicher.", concepts: [adj.sure] }] }
+- { concept: adj.funny, lemma: "lustig", forms: { comparative: "lustiger", superlative: "am lustigsten" }, audio: auto, examples: [{ text: "Die Geschichte ist sehr lustig.", concepts: [adj.funny] }] }
+- { concept: adj.sunny, lemma: "sonnig", forms: { comparative: "sonniger", superlative: "am sonnigsten" }, audio: auto, examples: [{ text: "Heute ist es sonnig.", concepts: [adj.sunny] }] }
+- { concept: adj.cloudy, lemma: "bewölkt", forms: { comparative: "bewölkter", superlative: "am bewölktesten" }, audio: auto, examples: [{ text: "Der Himmel ist bewölkt.", concepts: [adj.cloudy] }] }
+- { concept: adj.windy, lemma: "windig", forms: { comparative: "windiger", superlative: "am windigsten" }, audio: auto, examples: [{ text: "Es ist sehr windig heute.", concepts: [adj.windy] }] }
+- { concept: adj.rainy, lemma: "regnerisch", forms: { comparative: "regnerischer", superlative: "am regnerischsten" }, audio: auto, examples: [{ text: "Es ist ein regnerischer Tag.", concepts: [adj.rainy] }] }
 - { concept: adj.next, lemma: "nächst", audio: auto, examples: [{ text: "Der nächste Zug fährt um zehn Uhr.", concepts: [adj.next] }] }
-- { concept: adj.tasty, lemma: "lecker", audio: auto, examples: [{ text: "Die Suppe ist lecker.", concepts: [adj.tasty] }] }
+- { concept: adj.tasty, lemma: "lecker", forms: { comparative: "leckerer", superlative: "am leckersten" }, audio: auto, examples: [{ text: "Die Suppe ist lecker.", concepts: [adj.tasty] }] }

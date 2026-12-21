@@ -65,6 +65,7 @@
       "baker": "Bäcker", "friend": "Freund", "passerby": "Passant", "clerk": "Mitarbeiter"
     },
     "showTranslation": "Übersetzung anzeigen",
+    "hideTranslation": "Übersetzung ausblenden",
     "listenLine": "Zeile {n} anhören",
     "questions_one": "{n} Frage",
     "questions_other": "{n} Fragen",

@@ -19,16 +19,17 @@ const german = { articles: { definite: { m: { nom: "der", acc: "den" }, f: { nom
 const card: RuleCard = {
   kind: "rule",
   grammarId: "de.gender",
+  skill: "gender",
   explain: { en: "Nouns take der, die or das." },
   examples: ["der Apfel", "das Brot", "Brot"],
 };
 
-function mount(articles?: readonly string[]) {
+function mount(articles?: readonly string[], rule: RuleCard = card) {
   const host = document.createElement("div");
   document.body.appendChild(host);
   const root = createRoot(host);
   roots.push(root);
-  act(() => root.render(createElement(RuleView, { lang: "en", card, articles, onNext: vi.fn() })));
+  act(() => root.render(createElement(RuleView, { lang: "en", card: rule, articles, onNext: vi.fn() })));
   return host;
 }
 const chips = (host: HTMLElement) => [...host.querySelectorAll<HTMLElement>(".learn__chip")];
@@ -65,6 +66,13 @@ describe("rule card article chips", () => {
   it("keeps every chip neutral when the language's articles are not passed in", () => {
     const host = mount();
     expect(chips(host).every((c) => c.className === "learn__chip")).toBe(true);
+    expect(host.querySelector(".learn__legend")).toBeNull();
+  });
+
+  it("keeps a non-gender rule's chips neutral, with no legend, even when the articles are passed", () => {
+    const past: RuleCard = { kind: "rule", grammarId: "nl.past.simple", skill: "conjugation", explain: { en: "Past tense." }, examples: ["das Brot", "de appel"] };
+    const host = mount(declaredArticles(german), past);
+    expect(chips(host).map((c) => c.className)).toEqual(["learn__chip", "learn__chip"]);
     expect(host.querySelector(".learn__legend")).toBeNull();
   });
 });

@@ -104,7 +104,7 @@ export function categorizeByTag(ctx: GenContext, ids: readonly string[], limit: 
 
 interface Sentence { entry: Entry; text: string }
 
-function sentences(ctx: GenContext, ids: readonly string[]): Sentence[] {
+export function sentences(ctx: GenContext, ids: readonly string[]): Sentence[] {
   return entriesFor(ctx, ids).flatMap((entry) => entry.lexeme.examples.map((x) => ({ entry, text: x.text })));
 }
 
@@ -152,7 +152,8 @@ export function formBuildItems(ctx: GenContext, ids: readonly string[], limit: n
       const lemma = e.lexeme.lemma;
       while (i < lemma.length && i < form.length && lemma[i] === form[i]) i++;
       if (i < cfg.minStemChars || i >= form.length) continue;
-      out.push({ shape: "form-build", id: itemId(e.conceptId, `form-${key}`), prompt: `${lemma} (${key})`, parts: [form.slice(0, i), form.slice(i)], target: form });
+      const label = ctx.formLabel?.(key) ?? key;
+      out.push({ shape: "form-build", id: itemId(e.conceptId, `form-${key}`), prompt: `${lemma} (${label})`, parts: [form.slice(0, i), form.slice(i)], target: form });
       break;
     }
   }

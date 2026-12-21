@@ -10,5 +10,10 @@ articles:
   definite:   { sg: the, pl: the }
   indefinite: { sg: a, pl: null }   # "an" before vowel sounds; handled as a form rule in content
 pronouns: { sg.1: I, sg.2: you, sg.3: he, pl.1: we, pl.2: you, pl.3: they }
+# English past tense is one form (only "be" splits: was/were; the lexicon keeps "was").
+forms:
+  noun: [pl]
+  verb: [sg.1, sg.2, sg.3, pl.1, pl.2, pl.3, past, participle]
+  adjective: [comparative, superlative]
 wordOrder: { main: SVO, subordinate: SVO }
 tts: { piperVoice: en_US-ljspeech-medium }

@@ -4,12 +4,11 @@ import { itemId, placeAnswer, sample } from "./context";
 import type { GenContext } from "./context";
 import type { Dialogue, Localized } from "../types";
 
-/* Items generated from a dialogue lesson's own lines and questions. Each item is attributed to one of the
-   dialogue's concepts (round-robin), so results update real cards; a concept-less dialogue uses its own id. */
+/* Items generated from a dialogue lesson's own lines and questions. Every item belongs to the dialogue's own card
+   (`<dialogueId>#<variant>`), so its results update one FSRS card that shows the dialogue's progress. */
 
 export type DialogueGen = (ctx: GenContext, d: Dialogue, limit: number) => GameItem[];
 
-const cardOf = (d: Dialogue, i: number): string => (d.concepts.length ? d.concepts[i % d.concepts.length] : d.id);
 const words = (text: string): string[] => text.split(/\s+/).filter(Boolean);
 const PURE_WORD = /^\p{L}+$/u;
 const pick = (l: Localized, lang: string | undefined): string => (lang ? l[lang as keyof Localized] : undefined) ?? l.en;
@@ -20,7 +19,7 @@ export function dialogueSequence(_ctx: GenContext, d: Dialogue, limit: number): 
   d.lines.forEach((line, li) => {
     const tokens = words(line.text);
     if (out.length >= limit || tokens.length < cfg.dialogueMinWords || tokens.length > cfg.dialogueMaxWords) return;
-    out.push({ shape: "sequence", id: itemId(cardOf(d, li), `dlg-order-${li}`), tokens });
+    out.push({ shape: "sequence", id: itemId(d.id, `dlg-order-${li}`), tokens });
   });
   return out;
 }
@@ -40,7 +39,7 @@ export function dialogueCloze(ctx: GenContext, d: Dialogue, limit: number): Cloz
     if (wrong.length < cfg.clozeOptions - 1) return;
     const { options, answer } = placeAnswer(word, wrong, ctx.rng);
     out.push({
-      shape: "cloze", id: itemId(cardOf(d, li), `dlg-cloze-${li}`),
+      shape: "cloze", id: itemId(d.id, `dlg-cloze-${li}`),
       before: at > 0 ? `${tokens.slice(0, at).join(" ")} ` : "",
       after: at < tokens.length - 1 ? ` ${tokens.slice(at + 1).join(" ")}` : "",
       options, answer,
@@ -58,7 +57,7 @@ export function dialogueListen(ctx: GenContext, d: Dialogue, limit: number): Lis
     const wrong = sample(texts, cfg.listenOptions - 1, ctx.rng, (t) => t === line.text);
     if (wrong.length < cfg.listenOptions - 1) return;
     const { options, answer } = placeAnswer({ label: line.text }, wrong.map((label) => ({ label })), ctx.rng);
-    out.push({ shape: "listen-choose", id: itemId(cardOf(d, li), `dlg-listen-${li}`), text: line.text, options, answer });
+    out.push({ shape: "listen-choose", id: itemId(d.id, `dlg-listen-${li}`), text: line.text, options, answer });
   });
   return out;
 }
@@ -70,7 +69,7 @@ export function dialogueComprehension(ctx: GenContext, d: Dialogue, limit: numbe
     if (out.length >= limit) return;
     const others = q.options.filter((_, i) => i !== q.answer);
     const { options, answer } = placeAnswer(q.options[q.answer], others, ctx.rng);
-    out.push({ shape: "choice", id: itemId(cardOf(d, qi), `dlg-question-${qi}`), prompt: pick(q.prompt, ctx.uiLang), options, answer });
+    out.push({ shape: "choice", id: itemId(d.id, `dlg-question-${qi}`), prompt: pick(q.prompt, ctx.uiLang), options, answer });
   });
   return out;
 }

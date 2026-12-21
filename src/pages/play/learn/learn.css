@@ -26,12 +26,12 @@
 .learn__chip--art3 { color: var(--pb-bad); border-style: double; }
 .learn__legend { margin: 0; color: var(--pb-mute); }
 .learn__goal { margin: 0; color: var(--pb-mute); font-weight: 700; }
-/* Dialogue: a chat list; speakers alternate sides (start / end of the row). Tap targets are >= --pb-tap. */
+/* Dialogue: a chat list; the learner ("you") is on the right, others on the left. Tap targets are >= --pb-tap. */
 .learn__dialogue { justify-items: stretch; text-align: start; }
 .dlg { display: grid; gap: var(--pb-s3); margin: 0; padding: 0; list-style: none; }
 .dlg__line { max-width: 88%; display: grid; gap: var(--pb-s1); padding: var(--pb-s3) var(--pb-s4); border-radius: var(--pb-r2); background: var(--pb-bg-2); box-shadow: var(--pb-inset-sm); }
-.dlg__line--start { justify-self: start; }
-.dlg__line--end { justify-self: end; background: var(--pb-bg); box-shadow: var(--pb-raise-sm); }
+.dlg__line--left { justify-self: start; }
+.dlg__line--right { justify-self: end; background: var(--pb-accent-soft); box-shadow: var(--pb-raise-sm); }
 .dlg__who { color: var(--pb-mute); font-weight: 800; }
 .dlg__text { margin: 0; font-size: var(--pb-fs-lg); font-weight: 700; overflow-wrap: anywhere; }
 .dlg__actions { display: flex; flex-wrap: wrap; gap: var(--pb-s2); }

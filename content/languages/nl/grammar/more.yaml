@@ -1,6 +1,8 @@
+# Examples machine-written; needs native-speaker review.
 - id: nl.negation
   cefr: A1
   skill: grammar
+  examples: ["Ik kom niet.", "Ik heb geen hond."]
   explain:
     en: "'Niet' negates verbs and adjectives (Ik kom niet). 'Geen' negates nouns that take 'een' or no article (Ik heb geen hond)."
     fr: "« Niet » nie un verbe ou un adjectif (Ik kom niet). « Geen » nie un nom précédé de « een » ou sans article (Ik heb geen hond)."
@@ -10,6 +12,7 @@
 - id: nl.modal
   cefr: A1
   skill: grammar
+  examples: ["Ik kan zwemmen.", "Ik moet werken."]
   explain:
     en: "Modal verbs such as kunnen, moeten and willen take the second position. The main verb goes to the end as an infinitive: Ik kan zwemmen. Ik moet werken."
     fr: "Les verbes modaux comme kunnen, moeten et willen prennent la deuxième position. Le verbe principal part à la fin, à l'infinitif : Ik kan zwemmen. Ik moet werken."
@@ -20,6 +23,7 @@
 - id: nl.question
   cefr: A1
   skill: grammar
+  examples: ["Eet jij brood?", "Waar woon jij?"]
   explain:
     en: "Yes/no questions start with the verb: Eet jij brood? Question words (wat, wie, waar, wanneer, waarom, hoe) come first, then the verb: Waar woon jij? After the verb, jij does not add -t: Woon jij hier?"
     fr: "Les questions fermées commencent par le verbe : Eet jij brood ? Les mots interrogatifs (wat, wie, waar, wanneer, waarom, hoe) viennent en premier, puis le verbe : Waar woon jij ? Après le verbe, jij ne prend pas de -t : Woon jij hier ?"
@@ -30,6 +34,7 @@
 - id: nl.perfect
   cefr: A2
   skill: grammar
+  examples: ["Ik heb brood gegeten.", "Ik ben naar huis gegaan."]
   explain:
     en: "The perfect uses hebben (or zijn for movement and change) plus a past participle at the end: Ik heb brood gegeten. Ik ben naar huis gegaan. Most participles start with ge-."
     fr: "Le parfait utilise hebben (ou zijn pour le mouvement et le changement) et un participe passé à la fin : Ik heb brood gegeten. Ik ben naar huis gegaan. La plupart des participes commencent par ge-."
@@ -39,6 +44,7 @@
 - id: nl.subordinate
   cefr: B1
   skill: grammar
+  examples: ["Ik blijf thuis omdat ik moe ben.", "Ik weet dat hij morgen komt."]
   explain:
     en: "In subordinate clauses introduced by omdat, dat, als or of, the conjugated verb goes to the end: Ik blijf thuis omdat ik moe ben."
     fr: "Dans les subordonnées introduites par omdat, dat, als ou of, le verbe conjugué part à la fin : Ik blijf thuis omdat ik moe ben."

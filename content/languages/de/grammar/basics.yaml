@@ -1,6 +1,8 @@
+# Examples machine-written; needs native-speaker review.
 - id: de.number.plural
   cefr: A1
   skill: grammar
+  examples: ["Die Äpfel sind rot.", "Die Hunde spielen im Garten."]
   explain:
     en: "German plurals are irregular: many nouns add -e, -en or -n, and some change a vowel (Apfel, Äpfel). Always learn the plural together with the noun."
     fr: "Les pluriels allemands sont irréguliers : beaucoup de noms prennent -e, -en ou -n, et certains changent de voyelle (Apfel, Äpfel). Apprenez toujours le pluriel avec le nom."
@@ -12,6 +14,7 @@
 - id: de.case.basic
   cefr: A1
   skill: grammar
+  examples: ["Der Hund bellt.", "Ich sehe den Hund."]
   explain:
     en: "The subject is in the nominative (der Hund), the direct object in the accusative. Only the masculine article changes: der becomes den (Ich sehe den Hund)."
     fr: "Le sujet est au nominatif (der Hund), le complément d'objet direct à l'accusatif. Seul l'article masculin change : der devient den (Ich sehe den Hund)."
@@ -23,6 +26,7 @@
 - id: de.verb.position
   cefr: A1
   skill: grammar
+  examples: ["Ich esse Brot.", "Heute esse ich Brot."]
   explain:
     en: "In a main clause the conjugated verb is always the second element: Ich esse Brot. Heute esse ich Brot."
     fr: "Dans une proposition principale, le verbe conjugué est toujours en deuxième position : Ich esse Brot. Heute esse ich Brot."
@@ -33,6 +37,7 @@
 - id: de.verb.present
   cefr: A1
   skill: conjugation
+  examples: ["Ich spiele Fußball.", "Du isst Brot."]
   explain:
     en: "Present tense: take the stem and add -e, -st, -t, -en, -t, -en. Strong verbs such as essen and lesen change the vowel for du and er/sie/es (du isst)."
     fr: "Présent : prenez le radical et ajoutez -e, -st, -t, -en, -t, -en. Les verbes forts comme essen et lesen changent de voyelle pour du et er/sie/es (du isst)."

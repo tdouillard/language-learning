@@ -65,6 +65,7 @@
       "baker": "Bakker", "friend": "Vriend", "passerby": "Voorbijganger", "clerk": "Loketbediende"
     },
     "showTranslation": "Vertaling tonen",
+    "hideTranslation": "Vertaling verbergen",
     "listenLine": "Luister naar regel {n}",
     "questions_one": "{n} vraag",
     "questions_other": "{n} vragen",

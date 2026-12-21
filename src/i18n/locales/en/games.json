@@ -36,5 +36,28 @@
   "cefr": {
     "A0": "Beginner (A0)", "A1": "Elementary (A1)", "A2": "Pre-intermediate (A2)", "B1": "Intermediate (B1)",
     "B2": "Upper intermediate (B2)", "C1": "Advanced (C1)", "C2": "Proficient (C2)"
+  },
+  "forms": {
+    "pl": "plural",
+    "dim": "diminutive",
+    "sg.1": "1st person singular",
+    "sg.2": "2nd person singular",
+    "sg.3": "3rd person singular",
+    "pl.1": "1st person plural",
+    "pl.2": "2nd person plural",
+    "pl.3": "3rd person plural",
+    "past": "past",
+    "past.sg": "past, singular",
+    "past.pl": "past, plural",
+    "past.sg.1": "past, 1st person singular",
+    "past.sg.2": "past, 2nd person singular",
+    "past.sg.3": "past, 3rd person singular",
+    "past.pl.1": "past, 1st person plural",
+    "past.pl.2": "past, 2nd person plural",
+    "past.pl.3": "past, 3rd person plural",
+    "participle": "past participle",
+    "inflected": "inflected",
+    "comparative": "comparative",
+    "superlative": "superlative"
   }
 }

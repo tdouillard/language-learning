@@ -1,4 +1,6 @@
-import { articleFeature, articleFor, withArticle } from "../content/generators/context";
+import { articleFeature, articleFor, createContext, withArticle } from "../content/generators/context";
+import type { GenContext } from "../content/generators/context";
+import { illustrations } from "../content/generators/points";
 import { findDialogue } from "../content/dialogues";
 import { matchesSelector } from "../content/selector";
 import type { Concept, Dialogue, DialogueLine, GrammarPoint, LanguageBundle, LearnCard, Lesson, Lexeme, Localized } from "../content/types";
@@ -19,6 +21,8 @@ export interface WordCard {
 export interface RuleCard {
   kind: "rule";
   grammarId: string;
+  /** The grammar point's skill. Only a "gender" rule marks its examples' articles (see RuleView). */
+  skill: string;
   explain: Localized;
   examples: string[];
 }
@@ -60,6 +64,8 @@ interface Ctx {
   lexemes: Map<string, Lexeme>;
   concepts: Map<string, Concept>;
   grammar: Map<string, GrammarPoint>;
+  /** Generator context for grammar illustrations; they never sample, so its rng is inert. */
+  gen: GenContext;
 }
 
 const one = <T>(x: T | null): T[] => (x ? [x] : []);
@@ -72,6 +78,7 @@ function makeCtx(target: LanguageBundle, concepts: readonly Concept[], audioBase
     lexemes: new Map(target.lexicon.map((l) => [l.concept, l])),
     concepts: new Map(concepts.map((c) => [c.id, c])),
     grammar: new Map(target.grammar.map((g) => [g.id, g])),
+    gen: createContext(target, null, concepts, () => 0, audioBase),
   };
 }
 
@@ -102,7 +109,7 @@ function wordCard(ctx: Ctx, id: string): WordCard | null {
 
 function ruleCard(ctx: Ctx, grammarId: string, examples: string[]): RuleCard | null {
   const g = ctx.grammar.get(grammarId);
-  return g ? { kind: "rule", grammarId, explain: g.explain, examples } : null;
+  return g ? { kind: "rule", grammarId, skill: g.skill, explain: g.explain, examples } : null;
 }
 
 const hasArticle = (ctx: Ctx, id: string): boolean => {
@@ -150,14 +157,18 @@ function grammarCheck(ctx: Ctx, grammarId: string, ids: string[]): CheckCard | n
   return (noun !== undefined ? articleCheck(ctx, noun) : null) ?? pictureCheck(ctx, ids[0] ?? "", ids);
 }
 
-/** Example sentences from the lesson's own lexicon entries, used when a derived rule card has none. */
-const exampleTexts = (ctx: Ctx, ids: string[]): string[] =>
-  ids.flatMap((id) => ctx.lexemes.get(id)?.examples.map((e) => e.text) ?? []).slice(0, cfg.maxRuleExamples);
+/** A derived rule's examples: the point's own `examples`, else sentences its generators illustrate. Never lexicon sentences. */
+function ruleExamples(ctx: Ctx, grammarId: string, ids: string[]): string[] {
+  const g = ctx.grammar.get(grammarId);
+  if (!g) return [];
+  const own = g.examples?.length ? g.examples : illustrations(ctx.gen, g, ids, cfg.maxRuleExamples);
+  return own.slice(0, cfg.maxRuleExamples);
+}
 
 /** Lessons without `learn` get: first new words, a rule per grammar id, a check per grammar id. */
 function derivedCards(lesson: Lesson, ctx: Ctx, ids: string[]): LearnItem[] {
   const words = ids.slice(0, cfg.maxNewWords).flatMap((id) => one(wordCard(ctx, id)));
-  const rules = lesson.grammar.flatMap((g) => one(ruleCard(ctx, g, exampleTexts(ctx, ids))));
+  const rules = lesson.grammar.flatMap((g) => one(ruleCard(ctx, g, ruleExamples(ctx, g, ids))));
   const checks = lesson.grammar.flatMap((g) => one(grammarCheck(ctx, g, ids)));
   return [...words, ...rules, ...checks];
 }

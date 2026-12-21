@@ -5,7 +5,7 @@ import type { Root } from "react-dom/client";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { LanguageBundle } from "../../src/content/types";
 import type { DialogueCard, LearnItem } from "../../src/learning/learn";
-import { DialogueView, speakerLabel } from "../../src/pages/play/learn/LearnDialogue";
+import { DialogueView, sideOf, speakerLabel } from "../../src/pages/play/learn/LearnDialogue";
 import { LearnFlow } from "../../src/pages/play/learn/LearnFlow";
 import type { LessonRef } from "../../src/pages/play/learn/learnRefs";
 
@@ -55,15 +55,34 @@ function click(el: Element | null): void {
 }
 
 describe("DialogueView", () => {
-  it("renders one row per line with the speaker label and alternating sides", () => {
+  it("renders one row per line with the speaker label; the learner ('you') is on the right, others on the left", () => {
     const host = render(() => createElement(DialogueView, { lang: "en", card, onListen: vi.fn(), onNext: vi.fn() }));
     const rows = host.querySelectorAll(".dlg__line");
     expect(rows).toHaveLength(3);
-    expect(rows[0].className).toContain("dlg__line--start");
-    expect(rows[1].className).toContain("dlg__line--end");
-    expect(rows[2].className).toContain("dlg__line--start");
+    expect(rows[0].className).toContain("dlg__line--left");
+    expect(rows[1].className).toContain("dlg__line--right");
+    expect(rows[2].className).toContain("dlg__line--left");
     expect(host.textContent).toContain("Waiter");
     expect(host.textContent).toContain("Een koffie, alstublieft.");
+  });
+
+  it("without a 'you' in the cast, alternates left and right by cast order", () => {
+    const noYou: DialogueCard = { ...card, cast: ["waiter", "baker"], lines: [
+      { who: "waiter", text: "Hallo.", translation: { en: "Hello." } },
+      { who: "baker", text: "Dag.", translation: { en: "Hi." } },
+      { who: "waiter", text: "Goedemorgen.", translation: { en: "Good morning." } },
+    ] };
+    const host = render(() => createElement(DialogueView, { lang: "en", card: noYou, onListen: vi.fn(), onNext: vi.fn() }));
+    const rows = host.querySelectorAll(".dlg__line");
+    expect(rows[0].className).toContain("dlg__line--left");
+    expect(rows[1].className).toContain("dlg__line--right");
+    expect(rows[2].className).toContain("dlg__line--left");
+  });
+
+  it("sideOf puts only the 'you' cast id on the right when it is in the cast", () => {
+    expect(sideOf(["waiter", "you"], "you")).toBe("right");
+    expect(sideOf(["waiter", "you"], "waiter")).toBe("left");
+    expect(sideOf(["you", "waiter"], "you")).toBe("right");
   });
 
   it("hides translations until 'Show translation' is pressed, then reveals that line's translation", () => {
@@ -71,10 +90,17 @@ describe("DialogueView", () => {
     expect(host.textContent).not.toContain("Good afternoon!");
     const toggle = host.querySelector<HTMLButtonElement>("button[aria-expanded]")!;
     expect(toggle.getAttribute("aria-expanded")).toBe("false");
+    expect(toggle.textContent).toContain("Show translation");
     click(toggle);
     expect(toggle.getAttribute("aria-expanded")).toBe("true");
+    expect(toggle.textContent).toContain("Hide translation");
+    expect(toggle.textContent).not.toContain("Show translation");
     expect(host.textContent).toContain("Good afternoon!");
     expect(host.textContent).not.toContain("A coffee, please.");
+    click(toggle);
+    expect(toggle.getAttribute("aria-expanded")).toBe("false");
+    expect(toggle.textContent).toContain("Show translation");
+    expect(host.textContent).not.toContain("Good afternoon!");
   });
 
   it("uses the UI language for translations, falling back to English", () => {

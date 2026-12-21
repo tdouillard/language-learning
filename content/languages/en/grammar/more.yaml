@@ -1,6 +1,8 @@
+# Examples machine-written; needs native-speaker review.
 - id: en.negation
   cefr: A1
   skill: grammar
+  examples: ["I do not like tea.", "He is not here."]
   explain:
     en: "Negate with do/does + not before the base verb: I do not (don't) like tea. She does not (doesn't) work. With be, just add not: He is not here."
     fr: "On nie avec do/does + not devant le verbe à l'infinitif : I do not (don't) like tea. She does not (doesn't) work. Avec be, on ajoute simplement not : He is not here."
@@ -10,6 +12,7 @@
 - id: en.question
   cefr: A1
   skill: grammar
+  examples: ["Do you like tea?", "Where do you live?"]
   explain:
     en: "Questions use do/does before the subject: Do you like tea? Does he work? With be, swap subject and verb: Are you tired? Question words come first: Where do you live?"
     fr: "Les questions utilisent do/does devant le sujet : Do you like tea ? Does he work ? Avec be, on inverse sujet et verbe : Are you tired ? Les mots interrogatifs viennent en premier : Where do you live ?"
@@ -20,6 +23,7 @@
 - id: en.possessive
   cefr: A1
   skill: grammar
+  examples: ["This is my dog.", "That is Anna's cat."]
   explain:
     en: "my, your, his, her, its, our and their come before a noun: my dog. For an owner, add 's: Anna's cat."
     fr: "my, your, his, her, its, our et their se placent devant un nom : my dog. Pour un possesseur, ajoutez 's : Anna's cat."
@@ -29,6 +33,7 @@
 - id: en.modal
   cefr: A1
   skill: grammar
+  examples: ["She can swim.", "We must go."]
   explain:
     en: "Can and must are followed by the base verb, without -s and without 'to': She can swim. We must go."
     fr: "Can et must sont suivis du verbe à l'infinitif, sans -s et sans « to » : She can swim. We must go."
@@ -39,6 +44,7 @@
 - id: en.there
   cefr: A1
   skill: grammar
+  examples: ["There is a cat in the garden.", "There are two cats."]
   explain:
     en: "Use 'there is' with one thing and 'there are' with several: There is a cat in the garden. There are two cats."
     fr: "Utilisez « there is » pour une chose et « there are » pour plusieurs : There is a cat in the garden. There are two cats."
@@ -48,6 +54,7 @@
 - id: en.past.simple
   cefr: A2
   skill: grammar
+  examples: ["I played football yesterday.", "Did you go to school?"]
   explain:
     en: "Regular verbs add -ed in the past (played). Irregular verbs change: go, went; eat, ate; see, saw. Questions and negatives use did + base verb: Did you go? I didn't go."
     fr: "Les verbes réguliers ajoutent -ed au passé (played). Les verbes irréguliers changent : go, went ; eat, ate ; see, saw. Questions et négations utilisent did + infinitif : Did you go ? I didn't go."
@@ -57,6 +64,7 @@
 - id: en.present.perfect
   cefr: B1
   skill: grammar
+  examples: ["I have seen it.", "She has lived here for years."]
   explain:
     en: "Use have/has + past participle for experiences and for results that matter now: I have seen it. She has lived here for years."
     fr: "Utilisez have/has + participe passé pour des expériences et des résultats qui comptent maintenant : I have seen it. She has lived here for years."

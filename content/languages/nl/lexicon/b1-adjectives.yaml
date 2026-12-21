@@ -1,9 +1,10 @@
+# Forms machine-written; needs native-speaker review.
 # Generated once from a compact table; edit freely (this YAML is the source of truth).
 - { concept: adj.independent, lemma: "onafhankelijk", audio: auto, examples: [{ text: "Dat is onafhankelijk.", concepts: [adj.independent] }] }
-- { concept: adj.responsible, lemma: "verantwoordelijk", audio: auto, examples: [{ text: "Dat is verantwoordelijk.", concepts: [adj.responsible] }] }
+- { concept: adj.responsible, lemma: "verantwoordelijk", forms: { inflected: "verantwoordelijke", comparative: "verantwoordelijker", superlative: "verantwoordelijkst" }, audio: auto, examples: [{ text: "Dat is verantwoordelijk.", concepts: [adj.responsible] }] }
 - { concept: adj.necessary, lemma: "noodzakelijk", audio: auto, examples: [{ text: "Dat is noodzakelijk.", concepts: [adj.necessary] }] }
-- { concept: adj.successful, lemma: "succesvol", audio: auto, examples: [{ text: "Dat is succesvol.", concepts: [adj.successful] }] }
-- { concept: adj.flexible, lemma: "flexibel", audio: auto, examples: [{ text: "Dat is flexibel.", concepts: [adj.flexible] }] }
-- { concept: adj.modern, lemma: "modern", audio: auto, examples: [{ text: "Dat is modern.", concepts: [adj.modern] }] }
+- { concept: adj.successful, lemma: "succesvol", forms: { inflected: "succesvolle", comparative: "succesvoller", superlative: "succesvolst" }, audio: auto, examples: [{ text: "Dat is succesvol.", concepts: [adj.successful] }] }
+- { concept: adj.flexible, lemma: "flexibel", forms: { inflected: "flexibele", comparative: "flexibeler", superlative: "flexibelst" }, audio: auto, examples: [{ text: "Dat is flexibel.", concepts: [adj.flexible] }] }
+- { concept: adj.modern, lemma: "modern", forms: { inflected: "moderne", comparative: "moderner", superlative: "modernst" }, audio: auto, examples: [{ text: "Dat is modern.", concepts: [adj.modern] }] }
 - { concept: adj.typical, lemma: "typisch", audio: auto, examples: [{ text: "Dat is typisch.", concepts: [adj.typical] }] }
-- { concept: adj.popular, lemma: "populair", audio: auto, examples: [{ text: "Dat is populair.", concepts: [adj.popular] }] }
+- { concept: adj.popular, lemma: "populair", forms: { inflected: "populaire", comparative: "populairder", superlative: "populairst" }, audio: auto, examples: [{ text: "Dat is populair.", concepts: [adj.popular] }] }

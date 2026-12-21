@@ -4,9 +4,10 @@ import os from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { LessonSchema } from "../../src/content/schemas";
-import type { LanguageBundle, Lesson } from "../../src/content/types";
+import type { GrammarPoint, LanguageBundle, Lesson } from "../../src/content/types";
 import cfg from "../../src/learning/learn.config.json";
 import { learnCards } from "../../src/learning/learn";
+import type { LearnItem, RuleCard } from "../../src/learning/learn";
 import { loadContent } from "../../tools/content/load";
 import { validateContent } from "../../tools/content/validate";
 
@@ -83,6 +84,41 @@ describe("derived defaults (lesson without learn)", () => {
     const synthetic: Lesson = { ...base, id: "s", selector: { tags: ["food"], cefr: "A1", limit: 2 } };
     const words = learnCards(synthetic, bundle("nl"), concepts).filter((c) => c.kind === "word");
     expect(words).toHaveLength(2);
+  });
+});
+
+describe("rule card examples", () => {
+  const point = (over: Partial<GrammarPoint>): GrammarPoint => ({ id: "test.point", cefr: "A1", skill: "grammar", explain: { en: "A test rule." }, generators: [], ...over });
+  const withPoint = (code: string, p: GrammarPoint): LanguageBundle => ({ ...bundle(code), grammar: [...bundle(code).grammar, p] });
+  const lessonFor = (grammar: string): Lesson => ({ ...base, id: "r", concepts: ["food.apple", "food.bread"], grammar: [grammar] });
+  const ruleOf = (cards: LearnItem[]) => cards.find((c): c is RuleCard => c.kind === "rule");
+  const lexiconSentences = (code: string) => bundle(code).lexicon.flatMap((l) => l.examples.map((e) => e.text));
+
+  it("uses the grammar point's own examples, never the lesson's lexicon sentences", () => {
+    const rule = ruleOf(learnCards(lessonFor("nl.past.simple"), bundle("nl"), concepts));
+    expect(rule).toMatchObject({ grammarId: "nl.past.simple", skill: "conjugation", examples: ["Gisteren werkte ik thuis.", "Wij speelden in de tuin."] });
+    expect(lexiconSentences("nl").length).toBeGreaterThan(0);
+    expect(rule?.examples.some((t) => lexiconSentences("nl").includes(t))).toBe(false);
+  });
+
+  it("the past-tense lesson nl.u28.l2 shows past-tense examples and no article chips", () => {
+    const rule = ruleOf(learnCards(lesson("nl", "nl.u28.l2"), bundle("nl"), concepts));
+    expect(rule?.examples).toEqual(["Gisteren werkte ik thuis.", "Wij speelden in de tuin."]);
+  });
+
+  it("without examples or illustrating generators the card has no examples, even when lexicon sentences exist", () => {
+    const cards = learnCards(lessonFor("test.bare"), withPoint("nl", point({ id: "test.bare" })), concepts);
+    expect(ruleOf(cards)?.examples).toEqual([]);
+  });
+
+  it("falls back to the sentences a generator declares, capped at maxRuleExamples", () => {
+    const declared = point({ id: "test.declared", generators: [{ shape: "sequence", sentences: ["Ik woon in een grote stad.", "Zij werkt thuis.", "Hij eet."] }] });
+    expect(ruleOf(learnCards(lessonFor("test.declared"), withPoint("nl", declared), concepts))?.examples).toEqual(["Ik woon in een grote stad.", "Zij werkt thuis."]);
+  });
+
+  it("fills a paradigm cloze frame with its answer and drops the trailing hint", () => {
+    const filled = point({ id: "test.filled", generators: [{ shape: "cloze", paradigm: "objectPronouns", cell: "sg.2", frame: "Ik zie ___ elke dag. (jij)" }] });
+    expect(ruleOf(learnCards(lessonFor("test.filled"), withPoint("nl", filled), concepts))?.examples).toEqual(["Ik zie je elke dag."]);
   });
 });
 

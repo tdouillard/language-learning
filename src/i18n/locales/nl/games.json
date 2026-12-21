@@ -36,5 +36,28 @@
   "cefr": {
     "A0": "Beginner (A0)", "A1": "Basis (A1)", "A2": "Voortgezet basis (A2)", "B1": "Gemiddeld (B1)",
     "B2": "Hoger gemiddeld (B2)", "C1": "Gevorderd (C1)", "C2": "Vloeiend (C2)"
+  },
+  "forms": {
+    "pl": "meervoud",
+    "dim": "verkleinwoord",
+    "sg.1": "1e persoon enkelvoud",
+    "sg.2": "2e persoon enkelvoud",
+    "sg.3": "3e persoon enkelvoud",
+    "pl.1": "1e persoon meervoud",
+    "pl.2": "2e persoon meervoud",
+    "pl.3": "3e persoon meervoud",
+    "past": "verleden tijd",
+    "past.sg": "verleden tijd, enkelvoud",
+    "past.pl": "verleden tijd, meervoud",
+    "past.sg.1": "verleden tijd, 1e persoon enkelvoud",
+    "past.sg.2": "verleden tijd, 2e persoon enkelvoud",
+    "past.sg.3": "verleden tijd, 3e persoon enkelvoud",
+    "past.pl.1": "verleden tijd, 1e persoon meervoud",
+    "past.pl.2": "verleden tijd, 2e persoon meervoud",
+    "past.pl.3": "verleden tijd, 3e persoon meervoud",
+    "participle": "voltooid deelwoord",
+    "inflected": "verbogen",
+    "comparative": "vergrotende trap",
+    "superlative": "overtreffende trap"
   }
 }

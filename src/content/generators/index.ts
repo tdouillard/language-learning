@@ -1,6 +1,7 @@
 import type { GameItem, GameMeta } from "../../games/types";
-import type { Language } from "../types";
+import type { GrammarPoint, Language } from "../types";
 import type { GenContext } from "./context";
+import { grammarItems } from "./points";
 import { caseChoice } from "./case";
 import { conjugationChoice } from "./conjugation";
 import { categorizeByFeature, categorizeByTag, clozeItems, errorSpotItems, formBuildItems, sequenceItems } from "./grammar";
@@ -56,19 +57,44 @@ const DIALOGUE_GENS: Partial<Record<string, DialogueGen>> = {
   choice: dialogueComprehension,
 };
 
+const itemLimit = (meta: GameMeta, count?: number): number =>
+  Math.min(meta.maxItems, Math.max(meta.minItems, count ?? meta.minItems));
+
+/** Vocabulary items of one shape (dialogue lines first in a dialogue lesson); no minimum applied. */
+function vocabItems(meta: GameMeta, ctx: GenContext, conceptIds: readonly string[], limit: number): GameItem[] {
+  const dialogueGen = ctx.dialogue ? DIALOGUE_GENS[meta.itemShape] : undefined;
+  const items: GameItem[] = dialogueGen && ctx.dialogue ? dialogueGen(ctx, ctx.dialogue, limit) : [];
+  if (items.length > 0) return items;
+  const gen = pickGenerator(meta);
+  return gen ? gen(ctx, conceptIds, limit) : [];
+}
+
 /**
  * Items for one game, drawn from `conceptIds` in order (callers put due/new words first).
  * Returns [] when the language lacks the required features or yields fewer than the game's minimum.
  */
 export function generateItems(meta: GameMeta, ctx: GenContext, conceptIds: readonly string[], count?: number): GameItem[] {
   if (!meetsRequirements(meta, ctx.target.language)) return [];
-  const limit = Math.min(meta.maxItems, Math.max(meta.minItems, count ?? meta.minItems));
-  const dialogueGen = ctx.dialogue ? DIALOGUE_GENS[meta.itemShape] : undefined;
-  let items: GameItem[] = dialogueGen && ctx.dialogue ? dialogueGen(ctx, ctx.dialogue, limit) : [];
-  if (items.length === 0) {
-    const gen = pickGenerator(meta);
-    items = gen ? gen(ctx, conceptIds, limit) : [];
-  }
+  const items = vocabItems(meta, ctx, conceptIds, itemLimit(meta, count));
+  return items.length >= meta.minItems ? items : [];
+}
+
+/**
+ * Items for one game of a lesson: the lesson's grammar points first (their declared generators of this shape),
+ * then vocabulary items of the same shape. Same contract as generateItems.
+ */
+export function generateLessonItems(
+  meta: GameMeta,
+  ctx: GenContext,
+  conceptIds: readonly string[],
+  grammar: readonly GrammarPoint[],
+  count?: number,
+): GameItem[] {
+  if (!meetsRequirements(meta, ctx.target.language)) return [];
+  const limit = itemLimit(meta, count);
+  const fromGrammar = grammarItems(ctx, grammar, meta.itemShape, conceptIds, limit);
+  const rest = limit - fromGrammar.length;
+  const items = [...fromGrammar, ...(rest > 0 ? vocabItems(meta, ctx, conceptIds, rest) : [])];
   return items.length >= meta.minItems ? items : [];
 }
 

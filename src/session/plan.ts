@@ -1,7 +1,9 @@
-import { createContext, generateItems } from "../content/generators";
+import { createContext, generateLessonItems } from "../content/generators";
 import type { GenContext } from "../content/generators";
+import { feedsItems } from "../content/generators/points";
 import { findDialogue } from "../content/dialogues";
-import type { Concept, Lesson, LanguageBundle, Localized } from "../content/types";
+import type { Concept, GrammarPoint, Lesson, LanguageBundle, Localized } from "../content/types";
+import { formLabeller } from "./form-labels";
 import { GAMES, isImplemented } from "../games/registry";
 import type { GameMeta } from "../games/types";
 import { learningConfig } from "../learning/config";
@@ -42,8 +44,13 @@ export interface LessonInfo {
   unit: { title: Localized; goal: Localized | undefined };
   lesson: Lesson;
   conceptIds: string[];
+  /** Cards whose mastery opens the game tiers (see gateIdsOf). */
+  gateIds: string[];
   after: string | null;
 }
+
+/** The target language's word ids: the only ids that count as new words in a session summary. */
+export const wordIdsOf = (target: LanguageBundle): Set<string> => new Set(target.lexicon.map((l) => l.concept));
 
 /** Concept ids of a lesson: a dialogue's concepts, an explicit list, or a selector over the concept catalogue; only words the target lexicon has. */
 export function lessonConceptIds(lesson: Lesson, concepts: readonly Concept[], target: LanguageBundle): string[] {
@@ -61,12 +68,27 @@ export function lessonConceptIds(lesson: Lesson, concepts: readonly Concept[], t
   return ids.filter((id) => have.has(id));
 }
 
+/**
+ * Card ids whose mastery opens a lesson's game tiers. A dialogue or grammar lesson is gated by its own cards: the
+ * dialogue, and the grammar points its games can feed. Its concepts are not used, since earlier lessons usually taught
+ * them already. A lesson with no such card (a plain word lesson, or grammar nothing can practise yet) is gated by its concepts.
+ */
+export function gateIdsOf(lesson: Lesson, conceptIds: readonly string[], target: LanguageBundle): string[] {
+  const dialogue = lesson.dialogue !== undefined ? findDialogue(target.dialogues, lesson.dialogue) : undefined;
+  const grammar = target.grammar.filter((g) => lesson.grammar.includes(g.id) && g.generators.some(feedsItems)).map((g) => g.id);
+  const own = [...(dialogue ? [dialogue.id] : []), ...grammar];
+  return own.length ? own : [...conceptIds];
+}
+
 export function lessonsOf(target: LanguageBundle, concepts: readonly Concept[]): LessonInfo[] {
   return target.curriculum.units.flatMap((u) =>
-    u.lessons.map((lesson) => ({
-      id: lesson.id, unitId: u.id, unit: { title: u.title, goal: u.goal }, lesson,
-      conceptIds: lessonConceptIds(lesson, concepts, target), after: lesson.unlock.after,
-    })),
+    u.lessons.map((lesson) => {
+      const conceptIds = lessonConceptIds(lesson, concepts, target);
+      return {
+        id: lesson.id, unitId: u.id, unit: { title: u.title, goal: u.goal }, lesson, conceptIds,
+        gateIds: gateIdsOf(lesson, conceptIds, target), after: lesson.unlock.after,
+      };
+    }),
   );
 }
 
@@ -97,7 +119,11 @@ function knownPool(planned: string[], lessons: readonly LessonInfo[], active: Le
   return [...new Set([...planned, ...(active?.conceptIds ?? []), ...passed])];
 }
 
-interface Prepared { ctx: GenContext; lessonId: string | null; lesson: Lesson | null; planned: string[]; newIds: string[]; pool: string[]; tiers: string[] }
+interface Prepared {
+  ctx: GenContext; lessonId: string | null; lesson: Lesson | null; planned: string[]; newIds: string[]; pool: string[]; tiers: string[];
+  /** The active lesson's grammar points: their declared generators feed games of matching shape. */
+  grammar: GrammarPoint[];
+}
 
 function prepare(input: PlanInput, size?: number): Prepared {
   const rng = seededRng(input.seed);
@@ -107,19 +133,23 @@ function prepare(input: PlanInput, size?: number): Prepared {
   const items = buildSessionPlan({ states: input.states, lessonItemIds: active?.conceptIds ?? [], now: input.now, rng, size });
   const have = new Set(input.target.lexicon.map((l) => l.concept));
   const planned = items.map((p) => p.itemId).filter((id) => have.has(id));
-  const ctx: GenContext = { ...createContext(input.target, input.source, input.concepts, rng), uiLang: input.lang };
+  const ctx: GenContext = {
+    ...createContext(input.target, input.source, input.concepts, rng), uiLang: input.lang, formLabel: formLabeller(input.lang),
+  };
   // A dialogue lesson feeds its games from its own lines and questions (see generators/dialogue.ts).
   if (active?.lesson.dialogue !== undefined) ctx.dialogue = findDialogue(input.target.dialogues, active.lesson.dialogue);
+  const grammar = (active?.lesson.grammar ?? []).flatMap((id) => input.target.grammar.filter((g) => g.id === id));
   return {
     ctx, lessonId: active?.id ?? null, lesson: active?.lesson ?? null, planned,
     newIds: items.filter((p) => p.kind === "new").map((p) => p.itemId),
     pool: knownPool(planned, lessons, active),
-    tiers: allowedTiers(lessonMastery(active?.conceptIds ?? [], input.states)),
+    tiers: allowedTiers(lessonMastery(active?.gateIds ?? [], input.states)),
+    grammar,
   };
 }
 
 const build = (meta: GameMeta, p: Prepared): PlannedGame | null => {
-  const items = generateItems(meta, p.ctx, p.pool, p.planned.length);
+  const items = generateLessonItems(meta, p.ctx, p.pool, p.grammar, p.planned.length);
   return items.length ? { meta, items } : null;
 };
 
@@ -169,7 +199,7 @@ export function freePlayGames(input: PlanInput): GameMeta[] {
     !!input.prefs.admin?.disabledGames.includes(g.id) || !!input.prefs.admin?.disabledThemes.includes(g.theme);
   const playable = input.isPlayable ?? isImplemented;
   // Availability only: ask for each game's minimum number of items, not a full session's worth.
-  const feedable = (g: GameMeta) => generateItems(g, p.ctx, p.pool, 0).length > 0;
+  const feedable = (g: GameMeta) => generateLessonItems(g, p.ctx, p.pool, p.grammar, 0).length > 0;
   // Free play is the learner's explicit choice: not tier-gated (only recommended sessions are), still known words only.
   return (input.games ?? GAMES).filter((g) => !off(g) && playable(g.id) && feedable(g));
 }

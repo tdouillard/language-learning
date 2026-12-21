@@ -1,11 +1,12 @@
+# Forms machine-written; needs native-speaker review.
 # Generated once from a compact table; edit freely (this YAML is the source of truth).
-- { concept: adj.busy, lemma: "druk", audio: auto, examples: [{ text: "Dat is druk.", concepts: [adj.busy] }] }
-- { concept: adj.free, lemma: "vrij", audio: auto, examples: [{ text: "Dat is vrij.", concepts: [adj.free] }] }
-- { concept: adj.ready, lemma: "klaar", audio: auto, examples: [{ text: "Dat is klaar.", concepts: [adj.ready] }] }
-- { concept: adj.friendly, lemma: "vriendelijk", audio: auto, examples: [{ text: "Dat is vriendelijk.", concepts: [adj.friendly] }] }
-- { concept: adj.interesting, lemma: "interessant", audio: auto, examples: [{ text: "Dat is interessant.", concepts: [adj.interesting] }] }
-- { concept: adj.boring, lemma: "saai", audio: auto, examples: [{ text: "Dat is saai.", concepts: [adj.boring] }] }
-- { concept: adj.dangerous, lemma: "gevaarlijk", audio: auto, examples: [{ text: "Dat is gevaarlijk.", concepts: [adj.dangerous] }] }
-- { concept: adj.important, lemma: "belangrijk", audio: auto, examples: [{ text: "Dat is belangrijk.", concepts: [adj.important] }] }
-- { concept: adj.possible, lemma: "mogelijk", audio: auto, examples: [{ text: "Dat is mogelijk.", concepts: [adj.possible] }] }
-- { concept: adj.different, lemma: "verschillend", audio: auto, examples: [{ text: "Dat is verschillend.", concepts: [adj.different] }] }
+- { concept: adj.busy, lemma: "druk", forms: { inflected: "drukke", comparative: "drukker", superlative: "drukst" }, audio: auto, examples: [{ text: "Dat is druk.", concepts: [adj.busy] }] }
+- { concept: adj.free, lemma: "vrij", forms: { inflected: "vrije", comparative: "vrijer", superlative: "vrijst" }, audio: auto, examples: [{ text: "Dat is vrij.", concepts: [adj.free] }] }
+- { concept: adj.ready, lemma: "klaar", forms: { inflected: "klare", comparative: "klaarder", superlative: "klaarst" }, audio: auto, examples: [{ text: "Dat is klaar.", concepts: [adj.ready] }] }
+- { concept: adj.friendly, lemma: "vriendelijk", forms: { inflected: "vriendelijke", comparative: "vriendelijker", superlative: "vriendelijkst" }, audio: auto, examples: [{ text: "Dat is vriendelijk.", concepts: [adj.friendly] }] }
+- { concept: adj.interesting, lemma: "interessant", forms: { inflected: "interessante", comparative: "interessanter", superlative: "interessantst" }, audio: auto, examples: [{ text: "Dat is interessant.", concepts: [adj.interesting] }] }
+- { concept: adj.boring, lemma: "saai", forms: { inflected: "saaie", comparative: "saaier", superlative: "saaist" }, audio: auto, examples: [{ text: "Dat is saai.", concepts: [adj.boring] }] }
+- { concept: adj.dangerous, lemma: "gevaarlijk", forms: { inflected: "gevaarlijke", comparative: "gevaarlijker", superlative: "gevaarlijkst" }, audio: auto, examples: [{ text: "Dat is gevaarlijk.", concepts: [adj.dangerous] }] }
+- { concept: adj.important, lemma: "belangrijk", forms: { inflected: "belangrijke", comparative: "belangrijker", superlative: "belangrijkst" }, audio: auto, examples: [{ text: "Dat is belangrijk.", concepts: [adj.important] }] }
+- { concept: adj.possible, lemma: "mogelijk", forms: { inflected: "mogelijke" }, audio: auto, examples: [{ text: "Dat is mogelijk.", concepts: [adj.possible] }] }
+- { concept: adj.different, lemma: "verschillend", forms: { inflected: "verschillende" }, audio: auto, examples: [{ text: "Dat is verschillend.", concepts: [adj.different] }] }

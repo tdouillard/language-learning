@@ -36,5 +36,28 @@
   "cefr": {
     "A0": "Anfänger (A0)", "A1": "Grundlagen (A1)", "A2": "Grundstufe (A2)", "B1": "Mittelstufe (B1)",
     "B2": "Obere Mittelstufe (B2)", "C1": "Fortgeschritten (C1)", "C2": "Exzellent (C2)"
+  },
+  "forms": {
+    "pl": "Plural",
+    "dim": "Diminutiv",
+    "sg.1": "1. Person Singular",
+    "sg.2": "2. Person Singular",
+    "sg.3": "3. Person Singular",
+    "pl.1": "1. Person Plural",
+    "pl.2": "2. Person Plural",
+    "pl.3": "3. Person Plural",
+    "past": "Präteritum",
+    "past.sg": "Präteritum, Singular",
+    "past.pl": "Präteritum, Plural",
+    "past.sg.1": "Präteritum, 1. Person Singular",
+    "past.sg.2": "Präteritum, 2. Person Singular",
+    "past.sg.3": "Präteritum, 3. Person Singular",
+    "past.pl.1": "Präteritum, 1. Person Plural",
+    "past.pl.2": "Präteritum, 2. Person Plural",
+    "past.pl.3": "Präteritum, 3. Person Plural",
+    "participle": "Partizip II",
+    "inflected": "flektiert",
+    "comparative": "Komparativ",
+    "superlative": "Superlativ"
   }
 }

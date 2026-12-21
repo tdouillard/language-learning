@@ -1,6 +1,8 @@
+# Examples machine-written; needs native-speaker review.
 - id: nl.gender.basic
   cefr: A1
   skill: gender
+  examples: ["de appel", "het brood"]
   explain:
     en: "Dutch nouns are either common (article 'de') or neuter (article 'het'). Plurals always use 'de'. Learn each noun with its article."
     fr: "Les noms néerlandais sont soit communs (article « de »), soit neutres (article « het »). Le pluriel utilise toujours « de ». Apprenez chaque nom avec son article."

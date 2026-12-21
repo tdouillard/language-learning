@@ -10,5 +10,13 @@ articles:
   definite:   { common: de, neuter: het, pl: de }
   indefinite: { common: een, neuter: een, pl: null }
 pronouns: { sg.1: ik, sg.2: jij, sg.3: hij/zij/het, pl.1: wij, pl.2: jullie, pl.3: zij }
+# Lexeme form cells per part of speech (checked by content:validate). Past tense has no person split in Dutch: sg/pl.
+forms:
+  noun: [pl, dim]
+  verb: [sg.1, sg.2, sg.3, pl.1, pl.2, pl.3, past.sg, past.pl, participle]
+  adjective: [inflected, comparative, superlative]
+paradigms:
+  objectPronouns: { sg.1: me, sg.2: je, sg.3: hem, pl.1: ons, pl.2: jullie, pl.3: ze }
+  possessives: { sg.1: mijn, sg.2: jouw, sg.3: zijn, pl.1: ons, pl.2: jullie, pl.3: hun }
 wordOrder: { main: V2, subordinate: verb-final }
 tts: { piperVoice: nl_NL-mls-medium }

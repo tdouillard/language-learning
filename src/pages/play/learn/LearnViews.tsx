@@ -96,19 +96,23 @@ export function articleIndex(chip: string, articles: readonly string[]): number 
 
 const chipClass = (i: number): string => (i < 0 ? "learn__chip" : `learn__chip learn__chip--art ${styleAt(i).cls}`);
 
+/** Only a rule of this skill is about articles; its examples are the nouns the learner must learn with their article. */
+const ARTICLE_SKILL = "gender";
+
 interface RuleProps {
   lang: UiLang;
   card: RuleCard;
-  /** The target language's declared articles (see declaredArticles). Without them every chip stays neutral. */
+  /** The target language's declared articles (see declaredArticles). Used by gender rules only; other rules stay neutral. */
   articles?: readonly string[];
   onNext: () => void;
 }
 
 export function RuleView({ lang, card, articles = [], onNext }: RuleProps) {
-  const marks = card.examples.map((e) => articleIndex(e, articles));
+  const chipArticles = card.skill === ARTICLE_SKILL ? articles : [];
+  const marks = card.examples.map((e) => articleIndex(e, chipArticles));
   const shown = [...new Set(marks.filter((i) => i >= 0))];
   const legend = shown
-    .map((i) => tr("play.learn.articleItem", lang, { style: tr(`play.learn.borders.${styleAt(i).border}`, lang), article: articles[i] ?? "" }))
+    .map((i) => tr("play.learn.articleItem", lang, { style: tr(`play.learn.borders.${styleAt(i).border}`, lang), article: chipArticles[i] ?? "" }))
     .join(LEGEND_SEP);
   return (
     <div className="learn__body">

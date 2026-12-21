@@ -25,7 +25,7 @@ const source: LanguageBundle = {
 const lesson: LessonRef = { n: 1, title: { en: "Food" } };
 const items: LearnItem[] = [
   { kind: "word", conceptId: "food.apple", lemma: "appel", display: "de appel" },
-  { kind: "rule", grammarId: "nl.gender.basic", explain: { en: "Dutch nouns take de or het." }, examples: ["de appel"] },
+  { kind: "rule", grammarId: "nl.gender.basic", skill: "gender", explain: { en: "Dutch nouns take de or het." }, examples: ["de appel"] },
   { kind: "check", type: "article", conceptId: "food.apple", lemma: "appel", options: ["de", "het"], answer: 0 },
 ];
 
@@ -42,7 +42,7 @@ const german: LanguageBundle = {
     articles: { definite: { m: { nom: "der", acc: "den" }, f: { nom: "die", acc: "die" }, n: { nom: "das", acc: "das" } } },
   } as unknown as LanguageBundle["language"],
 };
-const germanRule: LearnItem = { kind: "rule", grammarId: "de.gender", explain: { en: "Nouns take der, die or das." }, examples: ["der Apfel", "das Brot"] };
+const germanRule: LearnItem = { kind: "rule", grammarId: "de.gender", skill: "gender", explain: { en: "Nouns take der, die or das." }, examples: ["der Apfel", "das Brot"] };
 
 function mount(onDone = vi.fn(), target: LanguageBundle = dutch, learnItems: LearnItem[] = items) {
   const host = document.createElement("div");

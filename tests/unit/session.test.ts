@@ -6,8 +6,9 @@ import type { GameResult } from "../../src/games/types";
 import type { GamePrefs } from "../../src/learning/recommender";
 import type { LanguageBundle } from "../../src/content/types";
 import { finalizeSession, initialRunnerState, runnerReducer } from "../../src/session/machine";
+import { noLearn } from "../../src/session/types";
 import { createMemoryStore } from "../../src/session/memoryStore";
-import { freePlayGames, lessonPath, lessonsOf, planFreePlay, planSession } from "../../src/session/plan";
+import { freePlayGames, lessonPath, lessonsOf, planFreePlay, planSession, wordIdsOf } from "../../src/session/plan";
 import type { PlanInput } from "../../src/session/plan";
 import { collapseByCard } from "../../src/session/results";
 import { loadContent } from "../../tools/content/load";
@@ -80,8 +81,10 @@ describe("free play and lesson path", () => {
   });
 });
 
+const words = wordIdsOf(bundle("de"));
+
 function planCard() {
-  const r = finalizeSession({}, planSession(input()), [result("order-up", ["food.apple#listen"])], now, now);
+  const r = finalizeSession({}, planSession(input()), [result("order-up", ["food.apple#listen"])], now, now, noLearn, words);
   return r.updatedStates["food.apple"];
 }
 
@@ -89,7 +92,7 @@ describe("results and finalize", () => {
   it("collapses duplicate cards across games and updates FSRS state", () => {
     const rs = [result("a", ["food.apple#listen", "food.milk#pair"]), result("b", ["food.apple#bin-gender"], false)];
     expect(collapseByCard(rs).find((o) => o.cardId === "food.apple")?.correct).toBe(false);
-    const rec = finalizeSession({}, planSession(input()), rs, now, new Date(now.getTime() + 90000));
+    const rec = finalizeSession({}, planSession(input()), rs, now, new Date(now.getTime() + 90000), noLearn, words);
     expect(Object.keys(rec.updatedStates).sort()).toEqual(["food.apple", "food.milk"]);
     expect(rec.updatedStates["food.milk"].reps).toBe(1);
     expect(rec.summary).toMatchObject({ newWords: 1, correct: 2, total: 3, durationMs: 90000 });
@@ -97,8 +100,8 @@ describe("results and finalize", () => {
     expect(rec.summary.xp).toBeGreaterThan(0);
   });
   it("does not count already-known cards as new words", () => {
-    const first = finalizeSession({}, planSession(input()), [result("a", ["food.milk#x"])], now, now);
-    const again = finalizeSession(first.updatedStates, planSession(input()), [result("a", ["food.milk#x"])], now, now);
+    const first = finalizeSession({}, planSession(input()), [result("a", ["food.milk#x"])], now, now, noLearn, words);
+    const again = finalizeSession(first.updatedStates, planSession(input()), [result("a", ["food.milk#x"])], now, now, noLearn, words);
     expect(again.summary.newWords).toBe(0);
   });
 });
@@ -120,7 +123,7 @@ describe("runner machine + store", () => {
       s = runnerReducer(s, { type: "next" });
     }
     expect(s.phase).toBe("result"); // last game: the hook finalizes instead of advancing
-    const rec = finalizeSession({}, plan, s.results, now, new Date(now.getTime() + 1000));
+    const rec = finalizeSession({}, plan, s.results, now, new Date(now.getTime() + 1000), noLearn, words);
     await store.saveSession(course, rec);
     expect(store.records).toHaveLength(1);
     const states = await store.loadStates(course);

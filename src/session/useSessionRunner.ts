@@ -2,7 +2,7 @@ import { useCallback, useMemo, useReducer, useRef } from "react";
 import type { Concept, LanguageBundle } from "../content/types";
 import type { GameMeta, GameResult } from "../games/types";
 import { finalizeSession, initialRunnerState, isLastGame, runnerReducer, withoutSeenLearn } from "./machine";
-import { planFreePlay, planSession } from "./plan";
+import { planFreePlay, planSession, wordIdsOf } from "./plan";
 import type { PlanInput } from "./plan";
 import type { Course, LearnOutcome, SessionPrefs, SessionStore } from "./types";
 
@@ -61,7 +61,8 @@ export function useSessionRunner(o: RunnerOptions) {
     if (!state.plan || !state.startedAt) return;
     if (!isLastGame(state)) return dispatch({ type: "next" });
     const cur = optsRef.current;
-    const record = finalizeSession(statesRef.current, state.plan, state.results, state.startedAt, (cur.now ?? (() => new Date()))(), state.learn);
+    const words = cur.target ? wordIdsOf(cur.target) : new Set<string>();
+    const record = finalizeSession(statesRef.current, state.plan, state.results, state.startedAt, (cur.now ?? (() => new Date()))(), state.learn, words);
     saveError.current = null;
     try {
       await cur.store.saveSession(cur.course, record);

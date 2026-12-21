@@ -1,48 +1,49 @@
+# Forms machine-written; needs native-speaker review.
 - concept: verb.be
   lemma: be
   features: { irregular: true }
-  forms: { sg.1: am, sg.2: are, sg.3: is, pl.1: are, pl.2: are, pl.3: are }
+  forms: { sg.1: am, sg.2: are, sg.3: is, pl.1: are, pl.2: are, pl.3: are, past: "was", participle: "been" }
 - concept: verb.have
   lemma: have
   features: { irregular: true }
-  forms: { sg.1: have, sg.2: have, sg.3: has, pl.1: have, pl.2: have, pl.3: have }
+  forms: { sg.1: have, sg.2: have, sg.3: has, pl.1: have, pl.2: have, pl.3: have, past: "had", participle: "had" }
 - concept: verb.go
   lemma: go
   features: { irregular: false }
-  forms: { sg.1: go, sg.2: go, sg.3: goes, pl.1: go, pl.2: go, pl.3: go }
+  forms: { sg.1: go, sg.2: go, sg.3: goes, pl.1: go, pl.2: go, pl.3: go, past: "went", participle: "gone" }
 - concept: verb.come
   lemma: come
   features: { irregular: false }
-  forms: { sg.1: come, sg.2: come, sg.3: comes, pl.1: come, pl.2: come, pl.3: come }
+  forms: { sg.1: come, sg.2: come, sg.3: comes, pl.1: come, pl.2: come, pl.3: come, past: "came", participle: "come" }
 - concept: verb.eat
   lemma: eat
   features: { irregular: false }
-  forms: { sg.1: eat, sg.2: eat, sg.3: eats, pl.1: eat, pl.2: eat, pl.3: eat }
+  forms: { sg.1: eat, sg.2: eat, sg.3: eats, pl.1: eat, pl.2: eat, pl.3: eat, past: "ate", participle: "eaten" }
 - concept: verb.drink
   lemma: drink
   features: { irregular: false }
-  forms: { sg.1: drink, sg.2: drink, sg.3: drinks, pl.1: drink, pl.2: drink, pl.3: drink }
+  forms: { sg.1: drink, sg.2: drink, sg.3: drinks, pl.1: drink, pl.2: drink, pl.3: drink, past: "drank", participle: "drunk" }
 - concept: verb.see
   lemma: see
   features: { irregular: true }
-  forms: { sg.1: see, sg.2: see, sg.3: sees, pl.1: see, pl.2: see, pl.3: see }
+  forms: { sg.1: see, sg.2: see, sg.3: sees, pl.1: see, pl.2: see, pl.3: see, past: "saw", participle: "seen" }
 - concept: verb.want
   lemma: want
   features: { irregular: false }
-  forms: { sg.1: want, sg.2: want, sg.3: wants, pl.1: want, pl.2: want, pl.3: want }
+  forms: { sg.1: want, sg.2: want, sg.3: wants, pl.1: want, pl.2: want, pl.3: want, past: "wanted", participle: "wanted" }
 - concept: verb.play
   lemma: play
   features: { irregular: false }
-  forms: { sg.1: play, sg.2: play, sg.3: plays, pl.1: play, pl.2: play, pl.3: play }
+  forms: { sg.1: play, sg.2: play, sg.3: plays, pl.1: play, pl.2: play, pl.3: play, past: "played", participle: "played" }
 - concept: verb.sleep
   lemma: sleep
   features: { irregular: true }
-  forms: { sg.1: sleep, sg.2: sleep, sg.3: sleeps, pl.1: sleep, pl.2: sleep, pl.3: sleep }
+  forms: { sg.1: sleep, sg.2: sleep, sg.3: sleeps, pl.1: sleep, pl.2: sleep, pl.3: sleep, past: "slept", participle: "slept" }
 - concept: verb.live
   lemma: live
   features: { irregular: false }
-  forms: { sg.1: live, sg.2: live, sg.3: lives, pl.1: live, pl.2: live, pl.3: live }
+  forms: { sg.1: live, sg.2: live, sg.3: lives, pl.1: live, pl.2: live, pl.3: live, past: "lived", participle: "lived" }
 - concept: verb.read
   lemma: read
   features: { irregular: true }
-  forms: { sg.1: read, sg.2: read, sg.3: reads, pl.1: read, pl.2: read, pl.3: read }
+  forms: { sg.1: read, sg.2: read, sg.3: reads, pl.1: read, pl.2: read, pl.3: read, past: "read", participle: "read" }

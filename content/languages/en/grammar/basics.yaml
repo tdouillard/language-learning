@@ -1,6 +1,8 @@
+# Examples machine-written; needs native-speaker review.
 - id: en.article.basic
   cefr: A1
   skill: grammar
+  examples: ["I have a dog.", "She eats an apple."]
   explain:
     en: "Use 'a' before a consonant sound (a dog) and 'an' before a vowel sound (an apple). Use 'the' for a specific thing. Plurals take no 'a' (dogs)."
     fr: "Utilisez « a » devant un son consonne (a dog) et « an » devant un son voyelle (an apple). « The » désigne une chose précise. Le pluriel n'a pas de « a » (dogs)."
@@ -10,6 +12,7 @@
 - id: en.number.plural
   cefr: A1
   skill: grammar
+  examples: ["Two cats sleep here.", "The children play outside."]
   explain:
     en: "Most plurals add -s (cat, cats) or -es after s, x, ch, sh (fox, foxes). A few are irregular: child, children; mouse, mice; sheep, sheep."
     fr: "La plupart des pluriels ajoutent -s (cat, cats) ou -es après s, x, ch, sh (fox, foxes). Quelques-uns sont irréguliers : child, children ; mouse, mice ; sheep, sheep."
@@ -21,6 +24,7 @@
 - id: en.verb.present
   cefr: A1
   skill: conjugation
+  examples: ["He plays football.", "She reads every day."]
   explain:
     en: "In the present simple only he/she/it changes: add -s (he plays, she reads). Be and have are irregular: I am, he is, he has."
     fr: "Au présent simple, seul he/she/it change : ajoutez -s (he plays, she reads). Be et have sont irréguliers : I am, he is, he has."

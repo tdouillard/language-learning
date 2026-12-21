@@ -1,31 +1,32 @@
+# Forms machine-written; needs native-speaker review.
 # Generated once from a compact table; edit freely (this YAML is the source of truth).
-- { concept: adj.big, lemma: "big", audio: auto, examples: [{ text: "That is big.", concepts: [adj.big] }] }
-- { concept: adj.small, lemma: "small", audio: auto, examples: [{ text: "That is small.", concepts: [adj.small] }] }
-- { concept: adj.long, lemma: "long", audio: auto, examples: [{ text: "That is long.", concepts: [adj.long] }] }
-- { concept: adj.short, lemma: "short", audio: auto, examples: [{ text: "That is short.", concepts: [adj.short] }] }
-- { concept: adj.new, lemma: "new", audio: auto, examples: [{ text: "That is new.", concepts: [adj.new] }] }
-- { concept: adj.old, lemma: "old", audio: auto, examples: [{ text: "That is old.", concepts: [adj.old] }] }
-- { concept: adj.young, lemma: "young", audio: auto, examples: [{ text: "That is young.", concepts: [adj.young] }] }
-- { concept: adj.good, lemma: "good", audio: auto, examples: [{ text: "That is good.", concepts: [adj.good] }] }
-- { concept: adj.bad, lemma: "bad", audio: auto, examples: [{ text: "That is bad.", concepts: [adj.bad] }] }
-- { concept: adj.hot, lemma: "hot", audio: auto, examples: [{ text: "That is hot.", concepts: [adj.hot] }] }
-- { concept: adj.cold, lemma: "cold", audio: auto, examples: [{ text: "That is cold.", concepts: [adj.cold] }] }
-- { concept: adj.warm, lemma: "warm", audio: auto, examples: [{ text: "That is warm.", concepts: [adj.warm] }] }
-- { concept: adj.fast, lemma: "fast", audio: auto, examples: [{ text: "That is fast.", concepts: [adj.fast] }] }
-- { concept: adj.slow, lemma: "slow", audio: auto, examples: [{ text: "That is slow.", concepts: [adj.slow] }] }
-- { concept: adj.happy, lemma: "happy", audio: auto, examples: [{ text: "I am happy.", concepts: [adj.happy] }] }
-- { concept: adj.sad, lemma: "sad", audio: auto, examples: [{ text: "I am sad.", concepts: [adj.sad] }] }
-- { concept: adj.tired, lemma: "tired", audio: auto, examples: [{ text: "I am tired.", concepts: [adj.tired] }] }
-- { concept: adj.hungry, lemma: "hungry", audio: auto, examples: [{ text: "I am hungry.", concepts: [adj.hungry] }] }
-- { concept: adj.beautiful, lemma: "beautiful", audio: auto, examples: [{ text: "That is beautiful.", concepts: [adj.beautiful] }] }
-- { concept: adj.ugly, lemma: "ugly", audio: auto, examples: [{ text: "That is ugly.", concepts: [adj.ugly] }] }
-- { concept: adj.easy, lemma: "easy", audio: auto, examples: [{ text: "That is easy.", concepts: [adj.easy] }] }
-- { concept: adj.difficult, lemma: "difficult", audio: auto, examples: [{ text: "That is difficult.", concepts: [adj.difficult] }] }
-- { concept: adj.cheap, lemma: "cheap", audio: auto, examples: [{ text: "That is cheap.", concepts: [adj.cheap] }] }
-- { concept: adj.expensive, lemma: "expensive", audio: auto, examples: [{ text: "That is expensive.", concepts: [adj.expensive] }] }
-- { concept: adj.full, lemma: "full", audio: auto, examples: [{ text: "That is full.", concepts: [adj.full] }] }
-- { concept: adj.empty, lemma: "empty", audio: auto, examples: [{ text: "That is empty.", concepts: [adj.empty] }] }
-- { concept: adj.clean, lemma: "clean", audio: auto, examples: [{ text: "That is clean.", concepts: [adj.clean] }] }
-- { concept: adj.dirty, lemma: "dirty", audio: auto, examples: [{ text: "That is dirty.", concepts: [adj.dirty] }] }
-- { concept: adj.strong, lemma: "strong", audio: auto, examples: [{ text: "That is strong.", concepts: [adj.strong] }] }
-- { concept: adj.heavy, lemma: "heavy", audio: auto, examples: [{ text: "That is heavy.", concepts: [adj.heavy] }] }
+- { concept: adj.big, lemma: "big", forms: { comparative: "bigger", superlative: "biggest" }, audio: auto, examples: [{ text: "That is big.", concepts: [adj.big] }] }
+- { concept: adj.small, lemma: "small", forms: { comparative: "smaller", superlative: "smallest" }, audio: auto, examples: [{ text: "That is small.", concepts: [adj.small] }] }
+- { concept: adj.long, lemma: "long", forms: { comparative: "longer", superlative: "longest" }, audio: auto, examples: [{ text: "That is long.", concepts: [adj.long] }] }
+- { concept: adj.short, lemma: "short", forms: { comparative: "shorter", superlative: "shortest" }, audio: auto, examples: [{ text: "That is short.", concepts: [adj.short] }] }
+- { concept: adj.new, lemma: "new", forms: { comparative: "newer", superlative: "newest" }, audio: auto, examples: [{ text: "That is new.", concepts: [adj.new] }] }
+- { concept: adj.old, lemma: "old", forms: { comparative: "older", superlative: "oldest" }, audio: auto, examples: [{ text: "That is old.", concepts: [adj.old] }] }
+- { concept: adj.young, lemma: "young", forms: { comparative: "younger", superlative: "youngest" }, audio: auto, examples: [{ text: "That is young.", concepts: [adj.young] }] }
+- { concept: adj.good, lemma: "good", forms: { comparative: "better", superlative: "best" }, audio: auto, examples: [{ text: "That is good.", concepts: [adj.good] }] }
+- { concept: adj.bad, lemma: "bad", forms: { comparative: "worse", superlative: "worst" }, audio: auto, examples: [{ text: "That is bad.", concepts: [adj.bad] }] }
+- { concept: adj.hot, lemma: "hot", forms: { comparative: "hotter", superlative: "hottest" }, audio: auto, examples: [{ text: "That is hot.", concepts: [adj.hot] }] }
+- { concept: adj.cold, lemma: "cold", forms: { comparative: "colder", superlative: "coldest" }, audio: auto, examples: [{ text: "That is cold.", concepts: [adj.cold] }] }
+- { concept: adj.warm, lemma: "warm", forms: { comparative: "warmer", superlative: "warmest" }, audio: auto, examples: [{ text: "That is warm.", concepts: [adj.warm] }] }
+- { concept: adj.fast, lemma: "fast", forms: { comparative: "faster", superlative: "fastest" }, audio: auto, examples: [{ text: "That is fast.", concepts: [adj.fast] }] }
+- { concept: adj.slow, lemma: "slow", forms: { comparative: "slower", superlative: "slowest" }, audio: auto, examples: [{ text: "That is slow.", concepts: [adj.slow] }] }
+- { concept: adj.happy, lemma: "happy", forms: { comparative: "happier", superlative: "happiest" }, audio: auto, examples: [{ text: "I am happy.", concepts: [adj.happy] }] }
+- { concept: adj.sad, lemma: "sad", forms: { comparative: "sadder", superlative: "saddest" }, audio: auto, examples: [{ text: "I am sad.", concepts: [adj.sad] }] }
+- { concept: adj.tired, lemma: "tired", forms: { comparative: "more tired", superlative: "most tired" }, audio: auto, examples: [{ text: "I am tired.", concepts: [adj.tired] }] }
+- { concept: adj.hungry, lemma: "hungry", forms: { comparative: "hungrier", superlative: "hungriest" }, audio: auto, examples: [{ text: "I am hungry.", concepts: [adj.hungry] }] }
+- { concept: adj.beautiful, lemma: "beautiful", forms: { comparative: "more beautiful", superlative: "most beautiful" }, audio: auto, examples: [{ text: "That is beautiful.", concepts: [adj.beautiful] }] }
+- { concept: adj.ugly, lemma: "ugly", forms: { comparative: "uglier", superlative: "ugliest" }, audio: auto, examples: [{ text: "That is ugly.", concepts: [adj.ugly] }] }
+- { concept: adj.easy, lemma: "easy", forms: { comparative: "easier", superlative: "easiest" }, audio: auto, examples: [{ text: "That is easy.", concepts: [adj.easy] }] }
+- { concept: adj.difficult, lemma: "difficult", forms: { comparative: "more difficult", superlative: "most difficult" }, audio: auto, examples: [{ text: "That is difficult.", concepts: [adj.difficult] }] }
+- { concept: adj.cheap, lemma: "cheap", forms: { comparative: "cheaper", superlative: "cheapest" }, audio: auto, examples: [{ text: "That is cheap.", concepts: [adj.cheap] }] }
+- { concept: adj.expensive, lemma: "expensive", forms: { comparative: "more expensive", superlative: "most expensive" }, audio: auto, examples: [{ text: "That is expensive.", concepts: [adj.expensive] }] }
+- { concept: adj.full, lemma: "full", forms: { comparative: "fuller", superlative: "fullest" }, audio: auto, examples: [{ text: "That is full.", concepts: [adj.full] }] }
+- { concept: adj.empty, lemma: "empty", forms: { comparative: "emptier", superlative: "emptiest" }, audio: auto, examples: [{ text: "That is empty.", concepts: [adj.empty] }] }
+- { concept: adj.clean, lemma: "clean", forms: { comparative: "cleaner", superlative: "cleanest" }, audio: auto, examples: [{ text: "That is clean.", concepts: [adj.clean] }] }
+- { concept: adj.dirty, lemma: "dirty", forms: { comparative: "dirtier", superlative: "dirtiest" }, audio: auto, examples: [{ text: "That is dirty.", concepts: [adj.dirty] }] }
+- { concept: adj.strong, lemma: "strong", forms: { comparative: "stronger", superlative: "strongest" }, audio: auto, examples: [{ text: "That is strong.", concepts: [adj.strong] }] }
+- { concept: adj.heavy, lemma: "heavy", forms: { comparative: "heavier", superlative: "heaviest" }, audio: auto, examples: [{ text: "That is heavy.", concepts: [adj.heavy] }] }

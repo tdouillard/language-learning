@@ -62,19 +62,21 @@ export function applyLearn(
 }
 
 /**
- * Summary counts over game items and check answers. A new word is a concept unknown before the session that was
- * shown in the Learn step or answered correctly; each word counts once, however many times it appeared.
+ * Summary counts over game items and check answers. A new word is a target-language word (`words`: concept ids of the
+ * lexicon) unknown before the session that was shown in the Learn step or answered correctly; each word counts once.
+ * Grammar and dialogue cards count for accuracy and total, but are not words.
  */
 export function summarize(
   states: Record<string, CardState>,
   results: readonly GameResult[],
-  extras: { startedAt: Date; endedAt: Date; learn?: LearnOutcome },
+  extras: { startedAt: Date; endedAt: Date; learn?: LearnOutcome; words: ReadonlySet<string> },
 ): SessionSummary {
   const checks = extras.learn?.checks ?? [];
   const items = [...results.flatMap((r) => r.itemResults), ...checks];
   const correct = items.filter((i) => i.correct).length;
   const answeredNew = collapseItems(items).filter((o) => o.correct).map((o) => o.cardId);
-  const newWordIds = [...new Set([...(extras.learn?.shown ?? []), ...answeredNew])].filter((id) => !(id in states));
+  const newWordIds = [...new Set([...(extras.learn?.shown ?? []), ...answeredNew])]
+    .filter((id) => !(id in states) && extras.words.has(id));
   const xp = correct * cfg.xpPerCorrect + newWordIds.length * cfg.xpPerNewWord + results.length * cfg.xpPerGame;
   return {
     xp, newWords: newWordIds.length, newWordIds, correct, total: items.length,

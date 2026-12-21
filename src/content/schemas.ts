@@ -55,6 +55,10 @@ export const LanguageSchema = z.object({
     .default({}),
   /** Subject pronouns by paradigm cell, keyed like verb forms (e.g. "sg.1": ich). Used by conjugation drills. */
   pronouns: z.record(z.string(), z.string()).optional(),
+  /** Form cells a lexeme of each part of speech may carry; a lexeme's `forms` keys must be listed here (e.g. verb: [past.sg]). */
+  forms: z.record(z.string(), z.array(z.string().min(1)).min(1)).optional(),
+  /** Other word sets by cell, e.g. objectPronouns: { sg.2: je }; grammar generators answer from them. */
+  paradigms: z.record(z.string(), z.record(z.string(), z.string().min(1))).optional(),
   wordOrder: z.object({ main: z.string(), subordinate: z.string() }).optional(),
   tts: z.object({ piperVoice: z.string().optional() }).default({}),
 });
@@ -82,12 +86,27 @@ export const GeneratorSchema = z.object({
     })
     .optional(),
   template: z.string().optional(),
+  /** Form cell the answer is: a declared form of source.pos, or "lemma" (the citation form). Used with `frame`. */
+  form: z.string().min(1).optional(),
+  /** Sentence with exactly one "___" blank, which the answer fills. */
+  frame: z.string().min(1).optional(),
+  /** Paradigm (language.paradigms, or `pronouns`) and cell that answer a `frame` (instead of `form`). */
+  paradigm: z.string().min(1).optional(),
+  cell: z.string().min(1).optional(),
+  /** Paradigms the wrong options come from (default: the answer's own paradigm). */
+  distract: z.array(z.string().min(1)).optional(),
+  /** Sentences for sequence items, each in correct word order. */
+  sentences: z.array(z.string().min(1)).optional(),
+  /** Regex that lexeme examples of the learner's known words must match; they become sequence items. */
+  match: z.string().min(1).optional(),
 });
 export const GrammarPointSchema = z.object({
   id,
   cefr: CefrSchema,
   skill: z.string().min(1),
   explain: LocalizedSchema,
+  /** Target-language sentences that illustrate the rule; a derived Learn rule card shows them (learning/learn.ts). */
+  examples: z.array(z.string().min(1)).optional(),
   generators: z.array(GeneratorSchema).default([]),
 });
 export const GrammarFileSchema = z.array(GrammarPointSchema);

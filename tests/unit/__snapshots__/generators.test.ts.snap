@@ -35,8 +35,8 @@ exports[`snapshots per language (seed 7) > de article choice and error-spot 2`] 
     "id": "food.apple#error",
     "sentences": [
       "Den Apfel ist frisch.",
-      "Die Seife riecht gut.",
-      "Die Lampe ist rosa.",
+      "Er sagt den Flug ab.",
+      "Die Firma hat hundert Mitarbeiter.",
     ],
     "shape": "error-spot",
     "wrong": 0,
@@ -44,9 +44,9 @@ exports[`snapshots per language (seed 7) > de article choice and error-spot 2`] 
   {
     "id": "food.bread#error",
     "sentences": [
-      "Die Brot ist warm.",
-      "Hier ist der Saft.",
-      "Hier ist der Mann.",
+      "Einer Brot ist warm.",
+      "Schweinefleisch ist hier günstig.",
+      "Das ist ein Geheimnis, erzähl es nicht.",
     ],
     "shape": "error-spot",
     "wrong": 0,
@@ -76,42 +76,42 @@ exports[`snapshots per language (seed 7) > de/boss-typer 1`] = `
 exports[`snapshots per language (seed 7) > de/order-up 1`] = `
 [
   {
-    "answer": 2,
+    "answer": 1,
     "audio": "assets/audio/de/food.apple.ogg",
     "id": "food.apple#listen",
     "options": [
       {
         "image": undefined,
-        "label": "team",
-      },
-      {
-        "image": undefined,
-        "label": "homework",
+        "label": "omelette",
       },
       {
         "image": "food/apple",
         "label": "apple",
+      },
+      {
+        "image": undefined,
+        "label": "breakfast",
       },
     ],
     "shape": "listen-choose",
     "text": "der Apfel",
   },
   {
-    "answer": 2,
+    "answer": 0,
     "audio": "assets/audio/de/food.bread.ogg",
     "id": "food.bread#listen",
     "options": [
       {
-        "image": undefined,
-        "label": "kitchen",
-      },
-      {
-        "image": undefined,
-        "label": "eraser",
-      },
-      {
         "image": "food/bread",
         "label": "bread",
+      },
+      {
+        "image": undefined,
+        "label": "relationship",
+      },
+      {
+        "image": undefined,
+        "label": "broom",
       },
     ],
     "shape": "listen-choose",
@@ -123,27 +123,27 @@ exports[`snapshots per language (seed 7) > de/order-up 1`] = `
 exports[`snapshots per language (seed 7) > de/pixel-blaster 1`] = `
 [
   {
-    "answer": 3,
+    "answer": 2,
     "audio": "assets/audio/de/food.apple.ogg",
     "id": "food.apple#translate",
     "options": [
-      "das Team",
-      "die Hausaufgabe",
-      "das Glas",
+      "das Omelett",
+      "das Frühstück",
       "der Apfel",
+      "die Schokolade",
     ],
     "prompt": "apple",
     "shape": "choice",
   },
   {
-    "answer": 2,
+    "answer": 0,
     "audio": "assets/audio/de/food.bread.ogg",
     "id": "food.bread#translate",
     "options": [
-      "die Küche",
-      "der Radiergummi",
       "das Brot",
-      "der Preis",
+      "die Beziehung",
+      "der Besen",
+      "das Fieber",
     ],
     "prompt": "bread",
     "shape": "choice",
@@ -155,25 +155,25 @@ exports[`snapshots per language (seed 7) > de/speech-bubble 1`] = `
 [
   {
     "after": " ist frisch.",
-    "answer": 2,
+    "answer": 1,
     "before": "Der ",
     "id": "food.apple#cloze",
     "options": [
-      "Team",
-      "Hausaufgabe",
+      "Omelett",
       "Apfel",
+      "Frühstück",
     ],
     "shape": "cloze",
   },
   {
     "after": " ist warm.",
-    "answer": 2,
+    "answer": 0,
     "before": "Das ",
     "id": "food.bread#cloze",
     "options": [
-      "Küche",
-      "Radiergummi",
       "Brot",
+      "Beziehung",
+      "Besen",
     ],
     "shape": "cloze",
   },
@@ -246,42 +246,42 @@ exports[`snapshots per language (seed 7) > en/boss-typer 1`] = `
 exports[`snapshots per language (seed 7) > en/order-up 1`] = `
 [
   {
-    "answer": 2,
+    "answer": 1,
     "audio": "assets/audio/en/food.apple.ogg",
     "id": "food.apple#listen",
     "options": [
       {
         "image": undefined,
-        "label": "Team",
-      },
-      {
-        "image": undefined,
-        "label": "Hausaufgabe",
+        "label": "Omelett",
       },
       {
         "image": "food/apple",
         "label": "Apfel",
+      },
+      {
+        "image": undefined,
+        "label": "Frühstück",
       },
     ],
     "shape": "listen-choose",
     "text": "apple",
   },
   {
-    "answer": 2,
+    "answer": 0,
     "audio": "assets/audio/en/food.bread.ogg",
     "id": "food.bread#listen",
     "options": [
       {
-        "image": undefined,
-        "label": "Küche",
-      },
-      {
-        "image": undefined,
-        "label": "Radiergummi",
-      },
-      {
         "image": "food/bread",
         "label": "Brot",
+      },
+      {
+        "image": undefined,
+        "label": "Beziehung",
+      },
+      {
+        "image": undefined,
+        "label": "Besen",
       },
     ],
     "shape": "listen-choose",
@@ -293,27 +293,27 @@ exports[`snapshots per language (seed 7) > en/order-up 1`] = `
 exports[`snapshots per language (seed 7) > en/pixel-blaster 1`] = `
 [
   {
-    "answer": 3,
+    "answer": 2,
     "audio": "assets/audio/en/food.apple.ogg",
     "id": "food.apple#translate",
     "options": [
-      "team",
-      "homework",
-      "glass",
+      "omelette",
+      "breakfast",
       "apple",
+      "chocolate",
     ],
     "prompt": "Apfel",
     "shape": "choice",
   },
   {
-    "answer": 2,
+    "answer": 0,
     "audio": "assets/audio/en/food.bread.ogg",
     "id": "food.bread#translate",
     "options": [
-      "kitchen",
-      "eraser",
       "bread",
-      "price",
+      "relationship",
+      "broom",
+      "fever",
     ],
     "prompt": "Brot",
     "shape": "choice",
@@ -325,25 +325,25 @@ exports[`snapshots per language (seed 7) > en/speech-bubble 1`] = `
 [
   {
     "after": " is fresh.",
-    "answer": 2,
+    "answer": 1,
     "before": "The ",
     "id": "food.apple#cloze",
     "options": [
-      "team",
-      "homework",
+      "omelette",
       "apple",
+      "breakfast",
     ],
     "shape": "cloze",
   },
   {
     "after": " is warm.",
-    "answer": 2,
+    "answer": 0,
     "before": "The ",
     "id": "food.bread#cloze",
     "options": [
-      "kitchen",
-      "eraser",
       "bread",
+      "relationship",
+      "broom",
     ],
     "shape": "cloze",
   },
@@ -416,42 +416,42 @@ exports[`snapshots per language (seed 7) > nl/boss-typer 1`] = `
 exports[`snapshots per language (seed 7) > nl/order-up 1`] = `
 [
   {
-    "answer": 2,
+    "answer": 1,
     "audio": "assets/audio/nl/food.apple.ogg",
     "id": "food.apple#listen",
     "options": [
       {
         "image": undefined,
-        "label": "team",
-      },
-      {
-        "image": undefined,
-        "label": "homework",
+        "label": "omelette",
       },
       {
         "image": "food/apple",
         "label": "apple",
+      },
+      {
+        "image": undefined,
+        "label": "breakfast",
       },
     ],
     "shape": "listen-choose",
     "text": "de appel",
   },
   {
-    "answer": 2,
+    "answer": 0,
     "audio": "assets/audio/nl/food.bread.ogg",
     "id": "food.bread#listen",
     "options": [
       {
-        "image": undefined,
-        "label": "kitchen",
-      },
-      {
-        "image": undefined,
-        "label": "eraser",
-      },
-      {
         "image": "food/bread",
         "label": "bread",
+      },
+      {
+        "image": undefined,
+        "label": "relationship",
+      },
+      {
+        "image": undefined,
+        "label": "broom",
       },
     ],
     "shape": "listen-choose",
@@ -463,27 +463,27 @@ exports[`snapshots per language (seed 7) > nl/order-up 1`] = `
 exports[`snapshots per language (seed 7) > nl/pixel-blaster 1`] = `
 [
   {
-    "answer": 3,
+    "answer": 2,
     "audio": "assets/audio/nl/food.apple.ogg",
     "id": "food.apple#translate",
     "options": [
-      "het team",
-      "het huiswerk",
-      "het glas",
+      "de omelet",
+      "het ontbijt",
       "de appel",
+      "de chocolade",
     ],
     "prompt": "apple",
     "shape": "choice",
   },
   {
-    "answer": 2,
+    "answer": 0,
     "audio": "assets/audio/nl/food.bread.ogg",
     "id": "food.bread#translate",
     "options": [
-      "de keuken",
-      "de gum",
       "het brood",
-      "de prijs",
+      "de relatie",
+      "de bezem",
+      "de koorts",
     ],
     "prompt": "bread",
     "shape": "choice",
@@ -495,25 +495,25 @@ exports[`snapshots per language (seed 7) > nl/speech-bubble 1`] = `
 [
   {
     "after": " is vers.",
-    "answer": 2,
+    "answer": 1,
     "before": "De ",
     "id": "food.apple#cloze",
     "options": [
-      "team",
-      "huiswerk",
+      "omelet",
       "appel",
+      "ontbijt",
     ],
     "shape": "cloze",
   },
   {
     "after": " is warm.",
-    "answer": 2,
+    "answer": 0,
     "before": "Het ",
     "id": "food.bread#cloze",
     "options": [
-      "keuken",
-      "gum",
       "brood",
+      "relatie",
+      "bezem",
     ],
     "shape": "cloze",
   },

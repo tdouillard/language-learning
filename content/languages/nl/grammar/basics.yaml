@@ -1,6 +1,8 @@
+# Examples machine-written; needs native-speaker review.
 - id: nl.number.plural
   cefr: A1
   skill: grammar
+  examples: ["Twee katten spelen in de tuin.", "De honden slapen op de bank."]
   explain:
     en: "Most Dutch plurals add -en (hond, honden) or -s (tafel, tafels). Spelling adjusts: huis becomes huizen, vis becomes vissen."
     fr: "La plupart des pluriels néerlandais ajoutent -en (hond, honden) ou -s (tafel, tafels). L'orthographe s'adapte : huis devient huizen, vis devient vissen."
@@ -12,6 +14,7 @@
 - id: nl.diminutive
   cefr: A1
   skill: grammar
+  examples: ["Het huisje is klein.", "Het boekje ligt op tafel."]
   explain:
     en: "Add -je (or -tje, -etje, -pje) to make a word smaller or cuter: huis, huisje. A diminutive is always a het-word: het huisje."
     fr: "Ajoutez -je (ou -tje, -etje, -pje) pour rendre un mot plus petit ou mignon : huis, huisje. Un diminutif est toujours un mot en « het » : het huisje."
@@ -21,6 +24,7 @@
 - id: nl.verb.present
   cefr: A1
   skill: conjugation
+  examples: ["Ik woon in Amsterdam.", "Hij woont in Utrecht."]
   explain:
     en: "Present tense: ik takes the bare stem (ik woon); jij, hij and zij add -t (hij woont); plural forms use the infinitive (wij wonen)."
     fr: "Présent : ik prend le radical seul (ik woon) ; jij, hij et zij ajoutent -t (hij woont) ; le pluriel utilise l'infinitif (wij wonen)."
@@ -31,6 +35,7 @@
 - id: nl.verb.position
   cefr: A1
   skill: grammar
+  examples: ["Ik eet brood.", "Vandaag eet ik brood."]
   explain:
     en: "In a main clause the conjugated verb is the second element: Ik eet brood. Vandaag eet ik brood."
     fr: "Dans une proposition principale, le verbe conjugué est en deuxième position : Ik eet brood. Vandaag eet ik brood."

@@ -5,6 +5,7 @@ import { matchesSelector } from "../../src/content/selector";
 import type { Concept, LearnCard, Lexeme } from "../../src/content/types";
 import { formatIssue, type Issue, type YamlFile } from "./io";
 import { loadContent, type LoadedContent, type LoadedLanguage, type Sourced } from "./load";
+import { examplesMatching, formKeyProblems, generatorProblems } from "./validateForms";
 
 export interface ValidateOptions {
   contentDir: string;
@@ -61,6 +62,7 @@ function checkLexicon(code: string, L: LoadedLanguage, concepts: Map<string, Con
       for (const c of ex.concepts) if (!concepts.has(c)) at(["examples"], `example '${ex.text}' references unknown concept '${c}'`);
     }
     if (lang) {
+      for (const msg of formKeyProblems(lx.forms, concept?.pos, lang)) at(["forms"], msg);
       for (const [k, v] of Object.entries(lx.features)) {
         const f = lang.features[k];
         if (!f) at(["features", k], `feature '${k}' is not declared in languages/${code}/language.yaml`);
@@ -88,13 +90,18 @@ function checkGrammar(code: string, L: LoadedLanguage, concepts: Map<string, Con
       if (!g.explain[ui]) out.at("warning", it, [it.index, "explain"], `grammar '${g.id}' has no '${ui}' explanation (falls back to en)`);
     }
     g.generators.forEach((gen, gi) => {
+      if (L.language) for (const msg of generatorProblems(gen, L.language)) out.at("error", it, [it.index, "generators", gi], msg);
+      if (gen.match !== undefined && examplesMatching(gen.match, L.lexicon.flatMap((l) => l.value.examples.map((x) => x.text))) === 0) {
+        out.at("warning", it, [it.index, "generators", gi, "match"], `match of '${g.id}' matches no lexeme example in '${code}'`);
+      }
       const src = gen.source;
       if (!src) return;
       const feat = src.feature ? L.language?.features[src.feature] : undefined;
       if (src.feature && L.language && !feat) out.at("error", it, [it.index, "generators", gi, "source", "feature"], `feature '${src.feature}' is not declared in languages/${code}/language.yaml`);
       const n = L.lexicon.filter((l) => {
         const c = concepts.get(l.value.concept);
-        return c && (!src.pos || c.pos === src.pos) && (!src.cefr || c.cefr === src.cefr) && (!src.tags || src.tags.every((t) => c.tags.includes(t))) && (!src.feature || l.value.features[src.feature] !== undefined);
+        return c && (!src.pos || c.pos === src.pos) && (!src.cefr || c.cefr === src.cefr) && (!src.tags || src.tags.every((t) => c.tags.includes(t))) && (!src.feature || l.value.features[src.feature] !== undefined)
+          && (!gen.form || gen.form === "lemma" || l.value.forms[gen.form] !== undefined);
       }).length;
       const p = [it.index, "generators", gi, "source"];
       if (n === 0) out.at("error", it, p, `generator source of '${g.id}' matches no lexeme`);

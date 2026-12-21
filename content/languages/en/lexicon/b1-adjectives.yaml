@@ -1,9 +1,10 @@
+# Forms machine-written; needs native-speaker review.
 # Generated once from a compact table; edit freely (this YAML is the source of truth).
-- { concept: adj.independent, lemma: "independent", audio: auto, examples: [{ text: "That is independent.", concepts: [adj.independent] }] }
-- { concept: adj.responsible, lemma: "responsible", audio: auto, examples: [{ text: "That is responsible.", concepts: [adj.responsible] }] }
+- { concept: adj.independent, lemma: "independent", forms: { comparative: "more independent", superlative: "most independent" }, audio: auto, examples: [{ text: "That is independent.", concepts: [adj.independent] }] }
+- { concept: adj.responsible, lemma: "responsible", forms: { comparative: "more responsible", superlative: "most responsible" }, audio: auto, examples: [{ text: "That is responsible.", concepts: [adj.responsible] }] }
 - { concept: adj.necessary, lemma: "necessary", audio: auto, examples: [{ text: "That is necessary.", concepts: [adj.necessary] }] }
-- { concept: adj.successful, lemma: "successful", audio: auto, examples: [{ text: "That is successful.", concepts: [adj.successful] }] }
-- { concept: adj.flexible, lemma: "flexible", audio: auto, examples: [{ text: "That is flexible.", concepts: [adj.flexible] }] }
-- { concept: adj.modern, lemma: "modern", audio: auto, examples: [{ text: "That is modern.", concepts: [adj.modern] }] }
+- { concept: adj.successful, lemma: "successful", forms: { comparative: "more successful", superlative: "most successful" }, audio: auto, examples: [{ text: "That is successful.", concepts: [adj.successful] }] }
+- { concept: adj.flexible, lemma: "flexible", forms: { comparative: "more flexible", superlative: "most flexible" }, audio: auto, examples: [{ text: "That is flexible.", concepts: [adj.flexible] }] }
+- { concept: adj.modern, lemma: "modern", forms: { comparative: "more modern", superlative: "most modern" }, audio: auto, examples: [{ text: "That is modern.", concepts: [adj.modern] }] }
 - { concept: adj.typical, lemma: "typical", audio: auto, examples: [{ text: "That is typical.", concepts: [adj.typical] }] }
-- { concept: adj.popular, lemma: "popular", audio: auto, examples: [{ text: "That is popular.", concepts: [adj.popular] }] }
+- { concept: adj.popular, lemma: "popular", forms: { comparative: "more popular", superlative: "most popular" }, audio: auto, examples: [{ text: "That is popular.", concepts: [adj.popular] }] }

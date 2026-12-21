@@ -1,36 +1,37 @@
+# Forms machine-written; needs native-speaker review.
 - concept: verb.be
   lemma: zijn
-  forms: { sg.1: ben, sg.2: bent, sg.3: is, pl.1: zijn, pl.2: zijn, pl.3: zijn }
+  forms: { sg.1: ben, sg.2: bent, sg.3: is, pl.1: zijn, pl.2: zijn, pl.3: zijn, past.sg: "was", past.pl: "waren", participle: "geweest" }
 - concept: verb.have
   lemma: hebben
-  forms: { sg.1: heb, sg.2: hebt, sg.3: heeft, pl.1: hebben, pl.2: hebben, pl.3: hebben }
+  forms: { sg.1: heb, sg.2: hebt, sg.3: heeft, pl.1: hebben, pl.2: hebben, pl.3: hebben, past.sg: "had", past.pl: "hadden", participle: "gehad" }
 - concept: verb.go
   lemma: gaan
-  forms: { sg.1: ga, sg.2: gaat, sg.3: gaat, pl.1: gaan, pl.2: gaan, pl.3: gaan }
+  forms: { sg.1: ga, sg.2: gaat, sg.3: gaat, pl.1: gaan, pl.2: gaan, pl.3: gaan, past.sg: "ging", past.pl: "gingen", participle: "gegaan" }
 - concept: verb.come
   lemma: komen
-  forms: { sg.1: kom, sg.2: komt, sg.3: komt, pl.1: komen, pl.2: komen, pl.3: komen }
+  forms: { sg.1: kom, sg.2: komt, sg.3: komt, pl.1: komen, pl.2: komen, pl.3: komen, past.sg: "kwam", past.pl: "kwamen", participle: "gekomen" }
 - concept: verb.eat
   lemma: eten
-  forms: { sg.1: eet, sg.2: eet, sg.3: eet, pl.1: eten, pl.2: eten, pl.3: eten }
+  forms: { sg.1: eet, sg.2: eet, sg.3: eet, pl.1: eten, pl.2: eten, pl.3: eten, past.sg: "at", past.pl: "aten", participle: "gegeten" }
 - concept: verb.drink
   lemma: drinken
-  forms: { sg.1: drink, sg.2: drinkt, sg.3: drinkt, pl.1: drinken, pl.2: drinken, pl.3: drinken }
+  forms: { sg.1: drink, sg.2: drinkt, sg.3: drinkt, pl.1: drinken, pl.2: drinken, pl.3: drinken, past.sg: "dronk", past.pl: "dronken", participle: "gedronken" }
 - concept: verb.see
   lemma: zien
-  forms: { sg.1: zie, sg.2: ziet, sg.3: ziet, pl.1: zien, pl.2: zien, pl.3: zien }
+  forms: { sg.1: zie, sg.2: ziet, sg.3: ziet, pl.1: zien, pl.2: zien, pl.3: zien, past.sg: "zag", past.pl: "zagen", participle: "gezien" }
 - concept: verb.want
   lemma: willen
-  forms: { sg.1: wil, sg.2: wilt, sg.3: wil, pl.1: willen, pl.2: willen, pl.3: willen }
+  forms: { sg.1: wil, sg.2: wilt, sg.3: wil, pl.1: willen, pl.2: willen, pl.3: willen, past.sg: "wilde", past.pl: "wilden", participle: "gewild" }
 - concept: verb.play
   lemma: spelen
-  forms: { sg.1: speel, sg.2: speelt, sg.3: speelt, pl.1: spelen, pl.2: spelen, pl.3: spelen }
+  forms: { sg.1: speel, sg.2: speelt, sg.3: speelt, pl.1: spelen, pl.2: spelen, pl.3: spelen, past.sg: "speelde", past.pl: "speelden", participle: "gespeeld" }
 - concept: verb.sleep
   lemma: slapen
-  forms: { sg.1: slaap, sg.2: slaapt, sg.3: slaapt, pl.1: slapen, pl.2: slapen, pl.3: slapen }
+  forms: { sg.1: slaap, sg.2: slaapt, sg.3: slaapt, pl.1: slapen, pl.2: slapen, pl.3: slapen, past.sg: "sliep", past.pl: "sliepen", participle: "geslapen" }
 - concept: verb.live
   lemma: wonen
-  forms: { sg.1: woon, sg.2: woont, sg.3: woont, pl.1: wonen, pl.2: wonen, pl.3: wonen }
+  forms: { sg.1: woon, sg.2: woont, sg.3: woont, pl.1: wonen, pl.2: wonen, pl.3: wonen, past.sg: "woonde", past.pl: "woonden", participle: "gewoond" }
 - concept: verb.read
   lemma: lezen
-  forms: { sg.1: lees, sg.2: leest, sg.3: leest, pl.1: lezen, pl.2: lezen, pl.3: lezen }
+  forms: { sg.1: lees, sg.2: leest, sg.3: leest, pl.1: lezen, pl.2: lezen, pl.3: lezen, past.sg: "las", past.pl: "lazen", participle: "gelezen" }

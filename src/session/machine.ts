@@ -67,6 +67,7 @@ export const isLastGame = (s: RunnerState): boolean => !!s.plan && s.index + 1 >
 /**
  * Pure end-of-session step: FSRS updates for touched cards, summary and the record the store persists.
  * The Learn step comes first in time, so its updates are applied before the games' (which see them).
+ * `words` are the target language's word ids: only those count as new words in the summary.
  */
 export function finalizeSession(
   states: Record<string, CardState>,
@@ -75,10 +76,11 @@ export function finalizeSession(
   startedAt: Date,
   endedAt: Date,
   learn: LearnOutcome = noLearn,
+  words: ReadonlySet<string> = new Set(),
 ): SessionRecord {
   const learned = applyLearn(states, learn, endedAt);
   const updatedStates = { ...learned, ...applyResults({ ...states, ...learned }, results, endedAt) };
-  const summary = summarize(states, results, { startedAt, endedAt, learn });
+  const summary = summarize(states, results, { startedAt, endedAt, learn, words });
   return {
     startedAt: startedAt.toISOString(), endedAt: endedAt.toISOString(), mode: plan.mode, lessonId: plan.lessonId,
     summary, results: [...results], updatedStates,

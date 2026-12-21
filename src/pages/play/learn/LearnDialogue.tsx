@@ -4,9 +4,11 @@ import type { UiLang } from "../../../i18n";
 import type { DialogueCard } from "../../../learning/learn";
 import { localized } from "../Home";
 import { tr } from "../tr";
+import { YOU_SPEAKER_ID } from "./dialogueConfig";
 
-/* A short conversation as a chat: one row per line, speakers alternate sides by their cast order.
-   Each line has Listen (speech) and a translation toggle; the translation is hidden until asked for. */
+/* A short conversation as a chat: the learner ("you") on the right, other speakers on the left.
+   Without a "you" in the cast, sides alternate by cast order. Each line has Listen (speech) and a
+   translation toggle; the translation is hidden until asked for. */
 
 interface Props {
   lang: UiLang;
@@ -23,11 +25,15 @@ export function speakerLabel(who: string, lang: UiLang): string {
   return label === key ? who.charAt(0).toUpperCase() + who.slice(1) : label;
 }
 
-/* Sides by cast order: the first speaker starts, the next one ends, and so on. */
-const SIDES = ["start", "end"] as const;
-const sideOf = (cast: readonly string[], who: string): (typeof SIDES)[number] => SIDES[Math.max(cast.indexOf(who), 0) % SIDES.length]!;
+type Side = "left" | "right";
 
-interface LineProps { lang: UiLang; line: DialogueLine; index: number; side: (typeof SIDES)[number]; onListen: (text: string) => void }
+/** "you" goes right; with no "you" in the cast, the first speaker is left and the next one right, and so on. */
+export function sideOf(cast: readonly string[], who: string): Side {
+  if (cast.includes(YOU_SPEAKER_ID)) return who === YOU_SPEAKER_ID ? "right" : "left";
+  return Math.max(cast.indexOf(who), 0) % 2 === 0 ? "left" : "right";
+}
+
+interface LineProps { lang: UiLang; line: DialogueLine; index: number; side: Side; onListen: (text: string) => void }
 
 function DialogueLine({ lang, line, index, side, onListen }: LineProps) {
   const [open, setOpen] = useState(false);
@@ -47,7 +53,7 @@ function DialogueLine({ lang, line, index, side, onListen }: LineProps) {
           type="button" className="dlg__btn" aria-expanded={open} aria-controls={translationId}
           onClick={() => setOpen((v) => !v)}
         >
-          {tr("play.learn.showTranslation", lang)}
+          {open ? tr("play.learn.hideTranslation", lang) : tr("play.learn.showTranslation", lang)}
         </button>
       </div>
       {open && <p id={translationId} className="dlg__translation pb-muted">{localized(line.translation, lang)}</p>}

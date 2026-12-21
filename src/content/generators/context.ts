@@ -14,6 +14,8 @@ export interface GenContext {
   dialogue?: Dialogue;
   /** UI language for dialogue question prompts (en when unset). */
   uiLang?: string;
+  /** Reader-facing label of a form cell ("past.sg" -> "past, singular"); the raw key when unset. */
+  formLabel?: (key: string) => string;
 }
 
 export interface Entry {

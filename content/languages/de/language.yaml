@@ -18,5 +18,10 @@ articles:
     f:  { nom: eine,  acc: eine,  dat: einer, gen: einer }
     n:  { nom: ein,   acc: ein,   dat: einem, gen: eines }
 pronouns: { sg.1: ich, sg.2: du, sg.3: er/sie/es, pl.1: wir, pl.2: ihr, pl.3: sie }
+# Präteritum is person-specific in German (past.sg.1 … past.pl.3); participle is the Partizip II.
+forms:
+  noun: [pl]
+  verb: [sg.1, sg.2, sg.3, pl.1, pl.2, pl.3, past.sg.1, past.sg.2, past.sg.3, past.pl.1, past.pl.2, past.pl.3, participle]
+  adjective: [comparative, superlative]
 wordOrder: { main: V2, subordinate: verb-final }
 tts: { piperVoice: de_DE-mls-medium }

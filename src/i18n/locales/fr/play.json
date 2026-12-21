@@ -65,6 +65,7 @@
       "baker": "Boulanger", "friend": "Ami", "passerby": "Passant", "clerk": "Guichetier"
     },
     "showTranslation": "Voir la traduction",
+    "hideTranslation": "Masquer la traduction",
     "listenLine": "Écouter la réplique {n}",
     "questions_one": "{n} question",
     "questions_other": "{n} questions",
