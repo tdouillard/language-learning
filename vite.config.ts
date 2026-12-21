@@ -58,6 +58,13 @@ export default defineConfig(({ mode }) => {
     test: {
       environment: "jsdom",
       include: ["tests/unit/**/*.test.ts", "tests/unit/**/*.test.tsx"],
+      // Coverage instrumentation slows the React page tests; the 5 s default timed out on loaded machines.
+      testTimeout: 15_000,
+      coverage: {
+        provider: "v8",
+        reporter: ["text-summary", "lcov"],
+        include: ["src/**", "tools/**"],
+      },
     },
   };
 });

@@ -46,7 +46,7 @@ the library's), and whether `core-db` is the right environment. Name and descrip
 - Platform SQL applied (`ciam.sql`, `shared.sql`, `admin.sql`): `npm run db:setup` in `infra/` (needs `.env`).
 - Wildcard CNAME, verified zone and GitHub verified domain exist (`infra/README.md` section 7): no DNS step per app.
 - GitHub repository `tdouillard/learnings` created (public, as the other apps, so it has environments) with Pages source =
-  GitHub Actions, and the `core-db` environment limited to the `main` branch.
+  GitHub Actions, and the `core-db` environment limited to the `dev` branch.
 
 ## 3. Rollout
 
@@ -67,7 +67,7 @@ cd ../hub && npm test                                # then commit hub/apps.json
 - Environment `core-db` secrets: `SUPABASE_DB_HOST`, `SUPABASE_DB_USER`, `SUPABASE_DB_PASSWORD`.
 - Repository secret `SHARED_DEPS_TOKEN`: fine-grained PAT owned by tdouillard, Contents + Pull requests (read/write) on this
   repository, the hub and shared-style-lib.
-- Push `main`: `ci.yml`, then `db.yml` (applies `supabase/schema.sql`), `deploy-pages.yml`.
+- Push `dev`: `ci.yml`, then `db.yml` (applies `supabase/schema.sql`), `deploy-pages.yml`.
 
 ## 5. Order that works
 1. Registry entry + `app:add` (creates the `ciam.apps` row and exposes the schema).

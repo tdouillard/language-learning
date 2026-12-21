@@ -2,7 +2,7 @@ name: ci
 
 on:
   push:
-    branches: [main]
+    branches: [dev]
   pull_request:
 
 permissions:
@@ -16,6 +16,8 @@ jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: write # the test-badges step pushes the badges branch on a push to dev
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -27,7 +29,12 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm run lint
-      - run: npm test
+      - run: npm run test:ci
+      - uses: tdouillard/hub/.github/actions/test-badges@dev
+        if: always()
+        with:
+          junit: junit.xml
+          lcov: coverage/lcov.info
       - name: Validate content
         run: |
           if node -e "process.exit(require('./package.json').scripts?.['content:validate'] ? 0 : 1)"; then

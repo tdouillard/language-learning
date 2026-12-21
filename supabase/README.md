@@ -23,7 +23,7 @@ Tables `learnings_profiles`, `learnings_courses`, `learnings_item_states` (FSRS 
    an error otherwise).
 2. The app is in `infra/apps.json` with `"schema": "learnings"`, and `npm run rollout -- app:add learnings` has run
    (it exposes the schema to the API). See `docs/ops.md`.
-3. `.github/workflows/db.yml` runs `psql --single-transaction -f supabase/schema.sql` on a push to `main` that touches
+3. `.github/workflows/db.yml` runs `psql --single-transaction -f supabase/schema.sql` on a push to `dev` that touches
    `supabase/**`, or manually (Actions > db > Run workflow). It reads `SUPABASE_DB_HOST`, `SUPABASE_DB_USER` and
    `SUPABASE_DB_PASSWORD` from the `core-db` GitHub environment.
 
