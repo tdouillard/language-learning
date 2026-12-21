@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https://*.supabase.co https://hub.tdouillard.fr https://huggingface.co https://cdn-lfs.huggingface.co https://*.hf.co; object-src 'none'; base-uri 'self'; form-action 'self'"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://stats.tdouillard.fr; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https://*.supabase.co https://hub.tdouillard.fr https://huggingface.co https://cdn-lfs.huggingface.co https://*.hf.co; object-src 'none'; base-uri 'self'; form-action 'self'"
     />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
@@ -13,6 +13,7 @@
     <title>Learnings</title>
     <!-- The Hub kit's theme boot: sets data-theme on <html> before the first paint. Must come before the CSS. -->
     <script src="/vendor/hub-kit/theme-boot.js"></script>
+    <script src="https://stats.tdouillard.fr/s.js" data-site="learnings" defer></script>
   </head>
   <body class="pb-page">
     <div id="root"></div>
