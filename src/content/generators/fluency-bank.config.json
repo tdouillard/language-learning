@@ -18,6 +18,7 @@
   "hardBonus": 1,
   "easyOptions": 2,
   "hardOptions": 4,
+  "distractorCandidates": 40,
   "maxFeatureOptions": 4,
   "spotOptions": 3,
   "spotTries": 4

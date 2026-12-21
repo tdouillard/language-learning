@@ -99,6 +99,24 @@ export function sample<T>(pool: readonly T[], n: number, rng: Rng, except?: (x: 
   return arr.slice(0, n);
 }
 
+/**
+ * Same contract as `sample` (up to `n` unique items, not `except`, uniform), but O(n + skipped) instead of
+ * O(pool): it shuffles virtually and only touches the positions it draws. Use it on large pools with small `n`.
+ * Returns fewer than `n` items when the pool runs out; a small pool is fine.
+ */
+export function sampleSparse<T>(pool: readonly T[], n: number, rng: Rng, except?: (x: T) => boolean): T[] {
+  const moved = new Map<number, number>(); // position -> pool index, only for positions that were swapped
+  const at = (p: number) => moved.get(p) ?? p;
+  const out: T[] = [];
+  for (let left = pool.length; left > 0 && out.length < n; left--) {
+    const p = Math.floor(rng() * left);
+    const item = pool[at(p)];
+    moved.set(p, at(left - 1));
+    if (!except?.(item)) out.push(item);
+  }
+  return out;
+}
+
 /** Put `correct` among `distractors` at a random position; returns options and the answer index. */
 export function placeAnswer<T>(correct: T, distractors: readonly T[], rng: Rng): { options: T[]; answer: number } {
   const options = [...distractors];

@@ -1,7 +1,7 @@
 import { learningConfig } from "../../learning/config";
 import type { Rng } from "../../learning/types";
 import cfg from "./fluency-bank.config.json";
-import { articleFeature, articleFor, audioUrl, entriesFor, placeAnswer, sample } from "./context";
+import { articleFeature, articleFor, audioUrl, entriesFor, placeAnswer, sample, sampleSparse } from "./context";
 import type { Entry, GenContext } from "./context";
 import { corrupt } from "./grammar";
 import type { Scalar } from "../types";
@@ -58,13 +58,24 @@ function levelOf(e: Entry, kind: QuestionKind, v: Variant): number {
 }
 
 const tagsOf = (e: Entry) => e.concept?.tags ?? [];
-const similarity = (a: Entry, b: Entry) =>
-  tagsOf(a).filter((t) => tagsOf(b).includes(t)).length + (a.concept?.pos === b.concept?.pos ? 1 : 0);
+/** Tag sets are built once per entry (the bank reuses the same Entry objects for every question). */
+const tagSets = new WeakMap<Entry, ReadonlySet<string>>();
+const tagSetOf = (e: Entry): ReadonlySet<string> => {
+  let set = tagSets.get(e);
+  if (!set) { set = new Set(tagsOf(e)); tagSets.set(e, set); }
+  return set;
+};
+const similarity = (a: Entry, b: Entry) => {
+  const bTags = tagSetOf(b);
+  let shared = 0;
+  for (const t of tagsOf(a)) if (bTags.has(t)) shared += 1;
+  return shared + (a.concept?.pos === b.concept?.pos ? 1 : 0);
+};
 
-/** Easy: unlike words. Hard: the most confusable words. Never the answer itself. */
+/** Easy: unlike words. Hard: the most confusable words. Never the answer itself. Ranks only a bounded random candidate set. */
 function distractors(pool: Entry[], e: Entry, v: Variant, rng: Rng): Entry[] {
   const n = (v === "easy" ? cfg.easyOptions : cfg.hardOptions) - 1;
-  const others = sample(pool, pool.length, rng, (x) => x.conceptId === e.conceptId);
+  const others = sampleSparse(pool, cfg.distractorCandidates, rng, (x) => x.conceptId === e.conceptId);
   const dir = v === "hard" ? -1 : 1;
   return others.sort((a, b) => dir * (similarity(e, a) - similarity(e, b))).slice(0, n);
 }
@@ -116,19 +127,36 @@ function listening(ctx: GenContext, pool: Entry[], out: Out): void {
   }
 }
 
-const WORD = "\\p{L}\\p{M}";
+const WORD_BEFORE = /[\p{L}\p{M}]$/u;
+const WORD_AFTER = /^[\p{L}\p{M}]/u;
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/**
+ * First whole-word, case-insensitive occurrence of `lemma` in `text`. Boundaries are checked on the
+ * neighbouring characters: a regex with a Unicode class per lemma costs far more to compile than to run.
+ */
+function wholeWord(text: string, lemma: string): { index: number; match: string } | null {
+  const re = new RegExp(escape(lemma), "giu");
+  for (let m = re.exec(text); m; m = re.exec(text)) {
+    const end = m.index + m[0].length;
+    if (!WORD_BEFORE.test(text.slice(0, m.index)) && !WORD_AFTER.test(text.slice(end))) {
+      return { index: m.index, match: m[0] };
+    }
+    re.lastIndex = m.index + 1;
+  }
+  return null;
+}
 
 function reading(ctx: GenContext, pool: Entry[], out: Out): void {
   for (const e of pool) {
     for (const x of e.lexeme.examples) {
-      const m = new RegExp(`(^|[^${WORD}])(${escape(e.lexeme.lemma)})(?=[^${WORD}]|$)`, "iu").exec(x.text);
+      const hit = wholeWord(x.text, e.lexeme.lemma);
       for (const v of variantsFor(pool)) {
         const ds = distractors(pool, e, v, ctx.rng);
-        if (m) {
-          const start = m.index + m[1].length;
-          const gapped = `${x.text.slice(0, start)}____${x.text.slice(start + m[2].length)}`;
-          choiceQuestion(out, e, "reading", "cloze", v, m[2], ds.map((d) => d.lexeme.lemma), ctx.rng, { prompt: gapped });
+        if (hit) {
+          const { index, match } = hit;
+          const gapped = `${x.text.slice(0, index)}____${x.text.slice(index + match.length)}`;
+          choiceQuestion(out, e, "reading", "cloze", v, match, ds.map((d) => d.lexeme.lemma), ctx.rng, { prompt: gapped });
         }
         choiceQuestion(out, e, "reading", "read-word", v, meaning(e), ds.map(meaning), ctx.rng, { prompt: x.text, word: e.lexeme.lemma });
       }
@@ -166,10 +194,18 @@ function grammar(ctx: GenContext, pool: Entry[], out: Out): void {
 
 /** "Plural of Apfel?" from the declared forms of the lexicon (key = whatever the content calls the form). */
 function formQuestions(ctx: GenContext, pool: Entry[], out: Out): void {
+  const formsByKey = new Map<string, string[]>();
+  for (const x of pool) {
+    for (const [key, form] of Object.entries(x.lexeme.forms)) {
+      if (!form) continue;
+      const list = formsByKey.get(key) ?? [];
+      list.push(form);
+      formsByKey.set(key, list);
+    }
+  }
   for (const e of pool) {
     for (const [key, form] of Object.entries(e.lexeme.forms)) {
-      const wrong = pool.map((x) => x.lexeme.forms[key]).filter((x): x is string => !!x && x !== form);
-      const ds = sample(wrong, cfg.hardOptions - 1, ctx.rng);
+      const ds = sampleSparse(formsByKey.get(key) ?? [], cfg.hardOptions - 1, ctx.rng, (x) => x === form);
       const q = { prompt: `${e.lexeme.lemma} (${key})`, feature: `${ctx.target.language.code}.forms`, featureName: "forms" };
       choiceQuestion(out, e, "grammar", "form", "plain", form, ds, ctx.rng, q);
       break;
