@@ -15,6 +15,7 @@
     "open": "Open"
   },
   "mastery": "{pct}% mastered",
+  "goal": "Goal: {goal}",
   "free": {
     "title": "Free play",
     "empty": "No games are enabled for this course."
@@ -58,6 +59,17 @@
     "rules_other": "{n} rules",
     "newWord": "New word",
     "newRule": "Grammar rule",
+    "newDialogue": "Conversation",
+    "cast": {
+      "you": "You", "neighbour": "Neighbour", "doctor": "Doctor", "receptionist": "Receptionist", "waiter": "Waiter",
+      "baker": "Baker", "friend": "Friend", "passerby": "Passerby", "clerk": "Clerk"
+    },
+    "showTranslation": "Show translation",
+    "listenLine": "Listen to line {n}",
+    "questions_one": "{n} question",
+    "questions_other": "{n} questions",
+    "dialogueSummary": "You'll read a short conversation and answer {questions}.",
+    "dialogueRead": "You'll read a short conversation.",
     "examples": "Examples",
     "articleLegend": "Borders: {items}",
     "articleItem": "{style} = {article}",

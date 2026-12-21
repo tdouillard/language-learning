@@ -121,11 +121,30 @@ function checkLearn(code: string, cards: LearnCard[], p: PropertyKey[], src: { s
   });
 }
 
+/* Dialogues: unique ids; every speaker line names a cast member; answers point into their options; concepts exist. */
+function checkDialogues(L: LoadedLanguage, concepts: Map<string, Concept>, out: Collector) {
+  dupes(L.dialogues, (d) => d.id, "dialogue id", out);
+  for (const it of L.dialogues) {
+    const d = it.value;
+    const at = (p: PropertyKey[], m: string) => out.at("error", it, [it.index, ...p], m);
+    d.lines.forEach((line, li) => {
+      if (!d.cast.includes(line.who)) at(["lines", li, "who"], `speaker '${line.who}' is not in cast [${d.cast.join(", ")}]`);
+    });
+    d.questions.forEach((q, qi) => {
+      if (q.answer >= q.options.length) at(["questions", qi, "answer"], `answer ${q.answer} is out of range (${q.options.length} options)`);
+    });
+    d.concepts.forEach((c, ci) => {
+      if (!concepts.has(c)) at(["concepts", ci], `unknown concept '${c}'`);
+    });
+  }
+}
+
 function checkCurriculum(code: string, L: LoadedLanguage, concepts: Map<string, Concept>, out: Collector) {
   if (!L.curriculum || !L.curriculumSrc) return;
   const src = { src: L.curriculumSrc };
   const withLexeme = new Set(L.lexicon.map((l) => l.value.concept));
   const grammarIds = new Set(L.grammar.map((g) => g.value.id));
+  const dialogueIds = new Set(L.dialogues.map((d) => d.value.id));
   const lessonIds = new Map<string, number[]>();
   const ids = new Set<string>();
   const all: { id: string; after: string | null; p: PropertyKey[] }[] = [];
@@ -146,6 +165,7 @@ function checkCurriculum(code: string, L: LoadedLanguage, concepts: Map<string, 
         const hits = [...concepts.values()].filter((c) => withLexeme.has(c.id) && matchesSelector(c, l.selector!));
         if (!hits.length) out.at("error", src, [...p, "selector"], `selector of lesson '${l.id}' matches no concept that has a '${code}' lexeme`);
       }
+      if (l.dialogue !== undefined && !dialogueIds.has(l.dialogue)) out.at("error", src, [...p, "dialogue"], `unknown dialogue '${l.dialogue}'`);
       for (const [gi, g] of l.grammar.entries()) if (!grammarIds.has(g)) out.at("error", src, [...p, "grammar", gi], `unknown grammar point '${g}'`);
       if (l.learn) checkLearn(code, l.learn, p, src, { concepts, withLexeme, grammarIds }, out);
     });
@@ -198,6 +218,7 @@ export function validateContent(o: ValidateOptions): Report {
     if (L.language && L.language.code !== code) out.at("error", { src: L.languageSrc! }, ["code"], `code '${L.language.code}' does not match folder '${code}'`);
     checkLexicon(code, L, concepts, o, out);
     checkGrammar(code, L, concepts, minItems, out);
+    checkDialogues(L, concepts, out);
     checkCurriculum(code, L, concepts, out);
   }
   if (content.translator) {

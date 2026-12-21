@@ -4,6 +4,8 @@ import type { GenContext } from "./context";
 import { caseChoice } from "./case";
 import { conjugationChoice } from "./conjugation";
 import { categorizeByFeature, categorizeByTag, clozeItems, errorSpotItems, formBuildItems, sequenceItems } from "./grammar";
+import { dialogueCloze, dialogueComprehension, dialogueListen, dialogueSequence } from "./dialogue";
+import type { DialogueGen } from "./dialogue";
 import { articleChoice, listenChoose, spellItems, translationChoice, wordPairs } from "./vocab";
 
 export { cardIdOf, createContext } from "./context";
@@ -46,16 +48,27 @@ function pickGenerator(meta: GameMeta): Gen | null {
   }
 }
 
+/** Shapes a dialogue lesson feeds from its own lines; other shapes (and an empty result) use the word generators. */
+const DIALOGUE_GENS: Partial<Record<string, DialogueGen>> = {
+  sequence: dialogueSequence,
+  cloze: dialogueCloze,
+  "listen-choose": dialogueListen,
+  choice: dialogueComprehension,
+};
+
 /**
  * Items for one game, drawn from `conceptIds` in order (callers put due/new words first).
  * Returns [] when the language lacks the required features or yields fewer than the game's minimum.
  */
 export function generateItems(meta: GameMeta, ctx: GenContext, conceptIds: readonly string[], count?: number): GameItem[] {
   if (!meetsRequirements(meta, ctx.target.language)) return [];
-  const gen = pickGenerator(meta);
-  if (!gen) return [];
   const limit = Math.min(meta.maxItems, Math.max(meta.minItems, count ?? meta.minItems));
-  const items = gen(ctx, conceptIds, limit);
+  const dialogueGen = ctx.dialogue ? DIALOGUE_GENS[meta.itemShape] : undefined;
+  let items: GameItem[] = dialogueGen && ctx.dialogue ? dialogueGen(ctx, ctx.dialogue, limit) : [];
+  if (items.length === 0) {
+    const gen = pickGenerator(meta);
+    items = gen ? gen(ctx, conceptIds, limit) : [];
+  }
   return items.length >= meta.minItems ? items : [];
 }
 

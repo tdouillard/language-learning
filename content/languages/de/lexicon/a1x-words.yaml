@@ -1,0 +1,58 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: time.always, lemma: "immer", audio: auto, examples: [{ text: "Ich trinke immer Kaffee.", concepts: [time.always] }] }
+- { concept: time.never, lemma: "nie", audio: auto, examples: [{ text: "Ich esse nie Fleisch.", concepts: [time.never] }] }
+- { concept: time.often, lemma: "oft", audio: auto, examples: [{ text: "Wir gehen oft in den Park.", concepts: [time.often] }] }
+- { concept: time.sometimes, lemma: "manchmal", audio: auto, examples: [{ text: "Manchmal regnet es hier.", concepts: [time.sometimes] }] }
+- { concept: time.again, lemma: "wieder", audio: auto, examples: [{ text: "Ich sehe dich morgen wieder.", concepts: [time.again] }] }
+- { concept: time.already, lemma: "schon", audio: auto, examples: [{ text: "Ich bin schon zu Hause.", concepts: [time.already] }] }
+- { concept: time.still, lemma: "noch", audio: auto, examples: [{ text: "Er schläft noch.", concepts: [time.still] }] }
+- { concept: time.soon, lemma: "bald", audio: auto, examples: [{ text: "Wir sehen uns bald.", concepts: [time.soon] }] }
+- { concept: time.later, lemma: "später", audio: auto, examples: [{ text: "Ich rufe dich später an.", concepts: [time.later] }] }
+- { concept: time.early, lemma: "früh", audio: auto, examples: [{ text: "Ich stehe früh auf.", concepts: [time.early] }] }
+- { concept: time.late, lemma: "spät", audio: auto, examples: [{ text: "Er kommt spät nach Hause.", concepts: [time.late] }] }
+- { concept: time.then, lemma: "dann", audio: auto, examples: [{ text: "Zuerst essen wir, dann spielen wir.", concepts: [time.then] }] }
+- { concept: little.too, lemma: "zu", audio: auto, examples: [{ text: "Das ist zu teuer.", concepts: [little.too] }] }
+- { concept: little.maybe, lemma: "vielleicht", audio: auto, examples: [{ text: "Vielleicht regnet es morgen.", concepts: [little.maybe] }] }
+- { concept: little.really, lemma: "wirklich", audio: auto, examples: [{ text: "Das ist wirklich schön.", concepts: [little.really] }] }
+- { concept: little.only, lemma: "nur", audio: auto, examples: [{ text: "Ich habe nur einen Stift.", concepts: [little.only] }] }
+- { concept: little.because, lemma: "weil", audio: auto, examples: [{ text: "Ich bin froh, weil das Wochenende ist.", concepts: [little.because] }] }
+- { concept: little.if, lemma: "wenn", audio: auto, examples: [{ text: "Wenn es regnet, bleibe ich zu Hause.", concepts: [little.if] }] }
+- { concept: little.so, lemma: "also", audio: auto, examples: [{ text: "Ich bin müde, also gehe ich schlafen.", concepts: [little.so] }] }
+- { concept: little.from, lemma: "von", audio: auto, examples: [{ text: "Dieses Geschenk ist von meiner Schwester.", concepts: [little.from] }] }
+- { concept: little.for, lemma: "für", audio: auto, examples: [{ text: "Das ist für dich.", concepts: [little.for] }] }
+- { concept: little.above, lemma: "über", audio: auto, examples: [{ text: "Die Lampe hängt über dem Tisch.", concepts: [little.above] }] }
+- { concept: little.between, lemma: "zwischen", audio: auto, examples: [{ text: "Die Katze sitzt zwischen den Stühlen.", concepts: [little.between] }] }
+- { concept: little.behind, lemma: "hinter", audio: auto, examples: [{ text: "Der Garten ist hinter dem Haus.", concepts: [little.behind] }] }
+- { concept: little.left, lemma: "links", audio: auto, examples: [{ text: "Der Sessel steht links.", concepts: [little.left] }] }
+- { concept: little.right, lemma: "rechts", audio: auto, examples: [{ text: "Das Buch liegt rechts.", concepts: [little.right] }] }
+- { concept: little.out, lemma: "aus", audio: auto, examples: [{ text: "Er kommt aus dem Haus.", concepts: [little.out] }] }
+- { concept: little.inside, lemma: "drinnen", audio: auto, examples: [{ text: "Es ist drinnen warm.", concepts: [little.inside] }] }
+- { concept: little.outside, lemma: "draußen", audio: auto, examples: [{ text: "Draußen regnet es.", concepts: [little.outside] }] }
+- { concept: little.up, lemma: "nach oben", audio: auto, examples: [{ text: "Der Ballon fliegt nach oben.", concepts: [little.up] }] }
+- { concept: little.down, lemma: "nach unten", audio: auto, examples: [{ text: "Der Ball fällt nach unten.", concepts: [little.down] }] }
+- { concept: little.home, lemma: "zu Hause", audio: auto, examples: [{ text: "Ich bin zu Hause.", concepts: [little.home] }] }
+- { concept: little.together, lemma: "zusammen", audio: auto, examples: [{ text: "Wir essen zusammen.", concepts: [little.together] }] }
+- { concept: little.many, lemma: "viele", audio: auto, examples: [{ text: "Viele Leute kommen zur Party.", concepts: [little.many] }] }
+- { concept: little.much, lemma: "viel", audio: auto, examples: [{ text: "Ich habe nicht viel Zeit.", concepts: [little.much] }] }
+- { concept: little.few, lemma: "wenige", audio: auto, examples: [{ text: "Es gibt nur wenige Stühle.", concepts: [little.few] }] }
+- { concept: little.some, lemma: "einige", audio: auto, examples: [{ text: "Einige Leute lesen jeden Tag.", concepts: [little.some] }] }
+- { concept: little.enough, lemma: "genug", audio: auto, examples: [{ text: "Ich habe genug Geld.", concepts: [little.enough] }] }
+- { concept: little.more, lemma: "mehr", audio: auto, examples: [{ text: "Ich möchte mehr Wasser.", concepts: [little.more] }] }
+- { concept: little.every, lemma: "jeder", audio: auto, examples: [{ text: "Jeden Tag trinke ich Kaffee.", concepts: [little.every] }] }
+- { concept: little.me, lemma: "mich", audio: auto, examples: [{ text: "Der Hund sieht mich.", concepts: [little.me] }] }
+- { concept: little.you, lemma: "dich", audio: auto, examples: [{ text: "Ich sehe dich morgen.", concepts: [little.you] }] }
+- { concept: little.him, lemma: "ihn", audio: auto, examples: [{ text: "Ich sehe ihn in der Stadt.", concepts: [little.him] }] }
+- { concept: little.her, lemma: "sie", audio: auto, examples: [{ text: "Ich sehe sie in der Schule.", concepts: [little.her] }] }
+- { concept: little.us, lemma: "uns", audio: auto, examples: [{ text: "Komm mit uns mit.", concepts: [little.us] }] }
+- { concept: little.them, lemma: "sie", audio: auto, examples: [{ text: "Die Kinder sind hier, ich sehe sie.", concepts: [little.them] }] }
+- { concept: little.it, lemma: "es", audio: auto, examples: [{ text: "Ich sehe es dort drüben.", concepts: [little.it] }] }
+- { concept: little.this, lemma: "dies", audio: auto, examples: [{ text: "Dies ist mein Haus.", concepts: [little.this] }] }
+- { concept: little.that, lemma: "das", audio: auto, examples: [{ text: "Das ist schön.", concepts: [little.that] }] }
+- { concept: little.which, lemma: "welche", audio: auto, examples: [{ text: "Welche Farbe ist das?", concepts: [little.which] }] }
+- { concept: word.hi, lemma: "hi", audio: auto, examples: [{ text: "Hi, wie geht's?", concepts: [word.hi] }] }
+- { concept: word.goodnight, lemma: "gute Nacht", audio: auto, examples: [{ text: "Gute Nacht, schlaf gut!", concepts: [word.goodnight] }] }
+- { concept: word.goodevening, lemma: "guten Abend", audio: auto, examples: [{ text: "Guten Abend, Frau Berg.", concepts: [word.goodevening] }] }
+- { concept: word.excuseme, lemma: "Entschuldigung", audio: auto, examples: [{ text: "Entschuldigung, wo ist der Bahnhof?", concepts: [word.excuseme] }] }
+- { concept: word.welcome, lemma: "willkommen", audio: auto, examples: [{ text: "Willkommen bei uns!", concepts: [word.welcome] }] }
+- { concept: word.cheers, lemma: "prost", audio: auto, examples: [{ text: "Prost! Auf dich.", concepts: [word.cheers] }] }
+- { concept: word.okay, lemma: "okay", audio: auto, examples: [{ text: "Okay, ich komme gleich.", concepts: [word.okay] }] }

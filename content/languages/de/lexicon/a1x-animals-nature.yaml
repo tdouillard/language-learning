@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: animal.lion, lemma: "Löwe", features: { gender: m }, forms: { pl: "Löwen" }, audio: auto, examples: [{ text: "Der Löwe schläft in der Sonne.", concepts: [animal.lion] }] }
+- { concept: animal.elephant, lemma: "Elefant", features: { gender: m }, forms: { pl: "Elefanten" }, audio: auto, examples: [{ text: "Der Elefant ist sehr groß.", concepts: [animal.elephant] }] }
+- { concept: animal.monkey, lemma: "Affe", features: { gender: m }, forms: { pl: "Affen" }, audio: auto, examples: [{ text: "Der Affe isst eine Banane.", concepts: [animal.monkey] }] }
+- { concept: animal.frog, lemma: "Frosch", features: { gender: m }, forms: { pl: "Frösche" }, audio: auto, examples: [{ text: "Der Frosch sitzt im Teich.", concepts: [animal.frog] }] }
+- { concept: animal.snake, lemma: "Schlange", features: { gender: f }, forms: { pl: "Schlangen" }, audio: auto, examples: [{ text: "Eine Schlange liegt auf dem Weg.", concepts: [animal.snake] }] }
+- { concept: animal.butterfly, lemma: "Schmetterling", features: { gender: m }, forms: { pl: "Schmetterlinge" }, audio: auto, examples: [{ text: "Der Schmetterling fliegt über die Blume.", concepts: [animal.butterfly] }] }
+- { concept: animal.bee, lemma: "Biene", features: { gender: f }, forms: { pl: "Bienen" }, audio: auto, examples: [{ text: "Die Biene summt im Garten.", concepts: [animal.bee] }] }
+- { concept: animal.spider, lemma: "Spinne", features: { gender: f }, forms: { pl: "Spinnen" }, audio: auto, examples: [{ text: "Im Bad sitzt eine Spinne.", concepts: [animal.spider] }] }
+- { concept: animal.tiger, lemma: "Tiger", features: { gender: m }, forms: { pl: "Tiger" }, audio: auto, examples: [{ text: "Der Tiger geht durch den Wald.", concepts: [animal.tiger] }] }
+- { concept: animal.goat, lemma: "Ziege", features: { gender: f }, forms: { pl: "Ziegen" }, audio: auto, examples: [{ text: "Die Ziege frisst Gras.", concepts: [animal.goat] }] }
+- { concept: animal.owl, lemma: "Eule", features: { gender: f }, forms: { pl: "Eulen" }, audio: auto, examples: [{ text: "Die Eule sitzt im Baum.", concepts: [animal.owl] }] }
+- { concept: animal.wolf, lemma: "Wolf", features: { gender: m }, forms: { pl: "Wölfe" }, audio: auto, examples: [{ text: "Der Wolf läuft durch den Wald.", concepts: [animal.wolf] }] }
+- { concept: nature.grass, lemma: "Gras", features: { gender: n }, audio: auto, examples: [{ text: "Das Gras ist nass.", concepts: [nature.grass] }] }
+- { concept: nature.leaf, lemma: "Blatt", features: { gender: n }, forms: { pl: "Blätter" }, audio: auto, examples: [{ text: "Das Blatt ist gelb.", concepts: [nature.leaf] }] }
+- { concept: nature.lake, lemma: "See", features: { gender: m }, forms: { pl: "Seen" }, audio: auto, examples: [{ text: "Wir schwimmen im See.", concepts: [nature.lake] }] }
+- { concept: nature.hill, lemma: "Hügel", features: { gender: m }, forms: { pl: "Hügel" }, audio: auto, examples: [{ text: "Der Hügel ist hoch.", concepts: [nature.hill] }] }
+- { concept: nature.island, lemma: "Insel", features: { gender: f }, forms: { pl: "Inseln" }, audio: auto, examples: [{ text: "Die Insel liegt im Meer.", concepts: [nature.island] }] }
+- { concept: nature.stone, lemma: "Stein", features: { gender: m }, forms: { pl: "Steine" }, audio: auto, examples: [{ text: "Auf dem Weg liegt ein Stein.", concepts: [nature.stone] }] }
+- { concept: nature.sand, lemma: "Sand", features: { gender: m }, audio: auto, examples: [{ text: "Der Sand ist warm in der Sonne.", concepts: [nature.sand] }] }
+- { concept: nature.storm, lemma: "Sturm", features: { gender: m }, forms: { pl: "Stürme" }, audio: auto, examples: [{ text: "Heute Nacht gibt es einen starken Sturm.", concepts: [nature.storm] }] }
+- { concept: nature.fog, lemma: "Nebel", features: { gender: m }, audio: auto, examples: [{ text: "Über dem Land liegt Nebel.", concepts: [nature.fog] }] }
+- { concept: nature.thunder, lemma: "Donner", features: { gender: m }, audio: auto, examples: [{ text: "Ich höre den Donner.", concepts: [nature.thunder] }] }
+- { concept: nature.ice, lemma: "Eis", features: { gender: n }, audio: auto, examples: [{ text: "Der See ist mit Eis bedeckt.", concepts: [nature.ice] }] }
+- { concept: nature.field, lemma: "Feld", features: { gender: n }, forms: { pl: "Felder" }, audio: auto, examples: [{ text: "Die Kühe stehen auf dem Feld.", concepts: [nature.field] }] }

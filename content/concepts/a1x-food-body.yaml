@@ -1,0 +1,33 @@
+# Machine-written; needs native-speaker review before release.
+- { id: food.pepper, pos: noun, tags: [food], cefr: A1 }
+- { id: food.oil, pos: noun, tags: [food], cefr: A1 }
+- { id: food.bean, pos: noun, tags: [food], cefr: A1 }
+- { id: food.mushroom, pos: noun, tags: [food], cefr: A1 }
+- { id: food.cucumber, pos: noun, tags: [food], cefr: A1 }
+- { id: food.lettuce, pos: noun, tags: [food], cefr: A1 }
+- { id: food.vegetable, pos: noun, tags: [food], cefr: A1 }
+- { id: food.fruit, pos: noun, tags: [food], cefr: A1 }
+- { id: food.wine, pos: noun, tags: [food, drink], cefr: A1 }
+- { id: food.grape, pos: noun, tags: [food], cefr: A1 }
+- { id: food.yoghurt, pos: noun, tags: [food], cefr: A1 }
+- { id: food.lemonade, pos: noun, tags: [food, drink], cefr: A1 }
+- { id: body.neck, pos: noun, tags: [body], cefr: A1 }
+- { id: body.shoulder, pos: noun, tags: [body], cefr: A1 }
+- { id: body.knee, pos: noun, tags: [body], cefr: A1 }
+- { id: body.elbow, pos: noun, tags: [body], cefr: A1 }
+- { id: body.thumb, pos: noun, tags: [body], cefr: A1 }
+- { id: body.skin, pos: noun, tags: [body], cefr: A1 }
+- { id: body.chest, pos: noun, tags: [body], cefr: A1 }
+- { id: body.tongue, pos: noun, tags: [body], cefr: A1 }
+- { id: body.lip, pos: noun, tags: [body], cefr: A1 }
+- { id: body.bone, pos: noun, tags: [body], cefr: A1 }
+- { id: body.toe, pos: noun, tags: [body], cefr: A1 }
+- { id: body.cheek, pos: noun, tags: [body], cefr: A1 }
+- { id: clothes.jeans, pos: noun, tags: [clothes], cefr: A1 }
+- { id: clothes.sweater, pos: noun, tags: [clothes], cefr: A1 }
+- { id: clothes.belt, pos: noun, tags: [clothes], cefr: A1 }
+- { id: clothes.gloves, pos: noun, tags: [clothes], cefr: A1 }
+- { id: clothes.pyjamas, pos: noun, tags: [clothes], cefr: A1 }
+- { id: clothes.boot, pos: noun, tags: [clothes], cefr: A1 }
+- { id: clothes.tie, pos: noun, tags: [clothes], cefr: A1 }
+- { id: clothes.ring, pos: noun, tags: [clothes], cefr: A1 }

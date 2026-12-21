@@ -1,0 +1,33 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: food.pepper, lemma: pepper, features: { countable: false }, audio: auto, examples: [{ text: "Add a little pepper.", concepts: [food.pepper] }] }
+- { concept: food.oil, lemma: oil, features: { countable: false }, audio: auto, examples: [{ text: "I fry the egg in oil.", concepts: [food.oil] }] }
+- { concept: food.bean, lemma: bean, features: { countable: true }, forms: { pl: beans }, audio: auto, examples: [{ text: "I like beans with rice.", concepts: [food.bean] }] }
+- { concept: food.mushroom, lemma: mushroom, features: { countable: true }, forms: { pl: mushrooms }, audio: auto, examples: [{ text: "The mushrooms are in the soup.", concepts: [food.mushroom] }] }
+- { concept: food.cucumber, lemma: cucumber, features: { countable: true }, forms: { pl: cucumbers }, audio: auto, examples: [{ text: "The cucumber is green and cold.", concepts: [food.cucumber] }] }
+- { concept: food.lettuce, lemma: lettuce, features: { countable: false }, audio: auto, examples: [{ text: "There is lettuce on my plate.", concepts: [food.lettuce] }] }
+- { concept: food.vegetable, lemma: vegetable, features: { countable: true }, forms: { pl: vegetables }, audio: auto, examples: [{ text: "I eat vegetables every day.", concepts: [food.vegetable] }] }
+- { concept: food.fruit, lemma: fruit, features: { countable: false }, audio: auto, examples: [{ text: "Fruit is healthy.", concepts: [food.fruit] }] }
+- { concept: food.wine, lemma: wine, features: { countable: false }, audio: auto, examples: [{ text: "We drink a glass of red wine.", concepts: [food.wine] }] }
+- { concept: food.grape, lemma: grape, features: { countable: true }, forms: { pl: grapes }, audio: auto, examples: [{ text: "The grapes are sweet.", concepts: [food.grape] }] }
+- { concept: food.yoghurt, lemma: yoghurt, features: { countable: false }, audio: auto, examples: [{ text: "I eat yoghurt with fruit.", concepts: [food.yoghurt] }] }
+- { concept: food.lemonade, lemma: lemonade, features: { countable: false }, audio: auto, examples: [{ text: "A glass of lemonade, please.", concepts: [food.lemonade] }] }
+- { concept: body.neck, lemma: neck, features: { countable: true }, forms: { pl: necks }, audio: auto, examples: [{ text: "My neck hurts.", concepts: [body.neck] }] }
+- { concept: body.shoulder, lemma: shoulder, features: { countable: true }, forms: { pl: shoulders }, audio: auto, examples: [{ text: "He puts his hand on my shoulder.", concepts: [body.shoulder] }] }
+- { concept: body.knee, lemma: knee, features: { countable: true }, forms: { pl: knees }, audio: auto, examples: [{ text: "My knee is sore.", concepts: [body.knee] }] }
+- { concept: body.elbow, lemma: elbow, features: { countable: true }, forms: { pl: elbows }, audio: auto, examples: [{ text: "I hit my elbow.", concepts: [body.elbow] }] }
+- { concept: body.thumb, lemma: thumb, features: { countable: true }, forms: { pl: thumbs }, audio: auto, examples: [{ text: "He gives a thumbs up.", concepts: [body.thumb] }] }
+- { concept: body.skin, lemma: skin, features: { countable: false }, audio: auto, examples: [{ text: "My skin is dry in winter.", concepts: [body.skin] }] }
+- { concept: body.chest, lemma: chest, features: { countable: true }, forms: { pl: chests }, audio: auto, examples: [{ text: "I have a pain in my chest.", concepts: [body.chest] }] }
+- { concept: body.tongue, lemma: tongue, features: { countable: true }, forms: { pl: tongues }, audio: auto, examples: [{ text: "He sticks out his tongue.", concepts: [body.tongue] }] }
+- { concept: body.lip, lemma: lip, features: { countable: true }, forms: { pl: lips }, audio: auto, examples: [{ text: "Her lips are red.", concepts: [body.lip] }] }
+- { concept: body.bone, lemma: bone, features: { countable: true }, forms: { pl: bones }, audio: auto, examples: [{ text: "The bone is broken.", concepts: [body.bone] }] }
+- { concept: body.toe, lemma: toe, features: { countable: true }, forms: { pl: toes }, audio: auto, examples: [{ text: "I hit my toe on the chair.", concepts: [body.toe] }] }
+- { concept: body.cheek, lemma: cheek, features: { countable: true }, forms: { pl: cheeks }, audio: auto, examples: [{ text: "She kisses me on the cheek.", concepts: [body.cheek] }] }
+- { concept: clothes.jeans, lemma: jeans, features: { countable: false }, audio: auto, examples: [{ text: "I wear my blue jeans.", concepts: [clothes.jeans] }] }
+- { concept: clothes.sweater, lemma: sweater, features: { countable: true }, forms: { pl: sweaters }, audio: auto, examples: [{ text: "It is cold, so I put on a sweater.", concepts: [clothes.sweater] }] }
+- { concept: clothes.belt, lemma: belt, features: { countable: true }, forms: { pl: belts }, audio: auto, examples: [{ text: "My belt is too long.", concepts: [clothes.belt] }] }
+- { concept: clothes.gloves, lemma: gloves, features: { countable: false }, audio: auto, examples: [{ text: "I wear warm gloves.", concepts: [clothes.gloves] }] }
+- { concept: clothes.pyjamas, lemma: pyjamas, features: { countable: false }, audio: auto, examples: [{ text: "I wear my pyjamas in bed.", concepts: [clothes.pyjamas] }] }
+- { concept: clothes.boot, lemma: boot, features: { countable: true }, forms: { pl: boots }, audio: auto, examples: [{ text: "My boots are wet.", concepts: [clothes.boot] }] }
+- { concept: clothes.tie, lemma: tie, features: { countable: true }, forms: { pl: ties }, audio: auto, examples: [{ text: "He wears a black tie.", concepts: [clothes.tie] }] }
+- { concept: clothes.ring, lemma: ring, features: { countable: true }, forms: { pl: rings }, audio: auto, examples: [{ text: "She wears a gold ring.", concepts: [clothes.ring] }] }

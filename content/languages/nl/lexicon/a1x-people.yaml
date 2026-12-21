@@ -1,0 +1,21 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: person.cook, lemma: "kok", features: { gender: common }, forms: { pl: "koks" }, audio: auto, examples: [{ text: "Mijn oom is kok in een restaurant.", concepts: [person.cook] }] }
+- { concept: person.farmer, lemma: "boer", features: { gender: common }, forms: { pl: "boeren" }, audio: auto, examples: [{ text: "De boer heeft twaalf koeien.", concepts: [person.farmer] }] }
+- { concept: person.police, lemma: "agent", features: { gender: common }, forms: { pl: "agenten" }, audio: auto, examples: [{ text: "De agent helpt de oude man.", concepts: [person.police] }] }
+- { concept: person.driver, lemma: "chauffeur", features: { gender: common }, forms: { pl: "chauffeurs" }, audio: auto, examples: [{ text: "De chauffeur wacht bij de bus.", concepts: [person.driver] }] }
+- { concept: person.waiter, lemma: "ober", features: { gender: common }, forms: { pl: "obers" }, audio: auto, examples: [{ text: "De ober brengt de soep.", concepts: [person.waiter] }] }
+- { concept: person.dentist, lemma: "tandarts", features: { gender: common }, forms: { pl: "tandartsen" }, audio: auto, examples: [{ text: "Ik ga naar de tandarts.", concepts: [person.dentist] }] }
+- { concept: person.pilot, lemma: "piloot", features: { gender: common }, forms: { pl: "piloten" }, audio: auto, examples: [{ text: "De piloot praat via de radio.", concepts: [person.pilot] }] }
+- { concept: person.artist, lemma: "kunstenaar", features: { gender: common }, forms: { pl: "kunstenaars" }, audio: auto, examples: [{ text: "Mijn zus is een goede kunstenaar.", concepts: [person.artist] }] }
+- { concept: person.nurse, lemma: "verpleegkundige", features: { gender: common }, forms: { pl: "verpleegkundigen" }, audio: auto, examples: [{ text: "De verpleegkundige is vriendelijk.", concepts: [person.nurse] }] }
+- { concept: person.baker, lemma: "bakker", features: { gender: common }, forms: { pl: "bakkers" }, audio: auto, examples: [{ text: "De bakker verkoopt vers brood.", concepts: [person.baker] }] }
+- { concept: hobby.sport, lemma: "sport", features: { gender: common }, forms: { pl: "sporten" }, audio: auto, examples: [{ text: "Sport is gezond.", concepts: [hobby.sport] }] }
+- { concept: hobby.football, lemma: "voetbal", features: { gender: neuter }, audio: auto, examples: [{ text: "Ik kijk graag naar voetbal.", concepts: [hobby.football] }] }
+- { concept: hobby.tennis, lemma: "tennis", features: { gender: neuter }, audio: auto, examples: [{ text: "Op zondag speel ik tennis.", concepts: [hobby.tennis] }] }
+- { concept: hobby.basketball, lemma: "basketbal", features: { gender: neuter }, audio: auto, examples: [{ text: "Wij spelen basketbal op school.", concepts: [hobby.basketball] }] }
+- { concept: hobby.match, lemma: "wedstrijd", features: { gender: common }, forms: { pl: "wedstrijden" }, audio: auto, examples: [{ text: "De wedstrijd begint om drie uur.", concepts: [hobby.match] }] }
+- { concept: hobby.team, lemma: "team", features: { gender: neuter }, forms: { pl: "teams" }, audio: auto, examples: [{ text: "Ons team wint de wedstrijd.", concepts: [hobby.team] }] }
+- { concept: hobby.film, lemma: "film", features: { gender: common }, forms: { pl: "films" }, audio: auto, examples: [{ text: "We kijken een leuke film.", concepts: [hobby.film] }] }
+- { concept: hobby.concert, lemma: "concert", features: { gender: neuter }, forms: { pl: "concerten" }, audio: auto, examples: [{ text: "Het concert is vanavond.", concepts: [hobby.concert] }] }
+- { concept: hobby.guitar, lemma: "gitaar", features: { gender: common }, forms: { pl: "gitaren" }, audio: auto, examples: [{ text: "Hij speelt gitaar.", concepts: [hobby.guitar] }] }
+- { concept: hobby.piano, lemma: "piano", features: { gender: common }, forms: { pl: "piano's" }, audio: auto, examples: [{ text: "Zij speelt piano in de woonkamer.", concepts: [hobby.piano] }] }

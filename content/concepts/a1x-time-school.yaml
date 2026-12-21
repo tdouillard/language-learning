@@ -1,0 +1,29 @@
+# Machine-written; needs native-speaker review before release.
+- { id: time.january, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.february, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.march, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.april, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.may, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.june, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.july, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.august, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.september, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.october, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.november, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.december, pos: noun, tags: [time, month], cefr: A1 }
+- { id: time.second, pos: noun, tags: [time], cefr: A1 }
+- { id: time.midnight, pos: noun, tags: [time], cefr: A1 }
+- { id: thing.homework, pos: noun, tags: [school], cefr: A1 }
+- { id: thing.test, pos: noun, tags: [school], cefr: A1 }
+- { id: thing.dictionary, pos: noun, tags: [school], cefr: A1 }
+- { id: thing.notebook, pos: noun, tags: [school], cefr: A1 }
+- { id: thing.eraser, pos: noun, tags: [school], cefr: A1 }
+- { id: thing.ruler, pos: noun, tags: [school], cefr: A1 }
+- { id: thing.calendar, pos: noun, tags: [school], cefr: A1 }
+- { id: thing.lesson, pos: noun, tags: [school], cefr: A1 }
+- { id: thing.box, pos: noun, tags: [thing], cefr: A1 }
+- { id: thing.card, pos: noun, tags: [money], cefr: A1 }
+- { id: thing.coin, pos: noun, tags: [money], cefr: A1 }
+- { id: thing.radio, pos: noun, tags: [thing], cefr: A1 }
+- { id: thing.bottle, pos: noun, tags: [thing], cefr: A1 }
+- { id: thing.euro, pos: noun, tags: [money], cefr: A1 }

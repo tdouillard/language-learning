@@ -20,6 +20,8 @@ export interface RunnerOptions {
   seed?: () => number;
   /** True when the learner has already been taught this lesson (its Learn cards are then skipped). */
   learnSeen?: (lessonId: string) => boolean;
+  /** UI language, for dialogue question prompts in generated games. */
+  lang?: string;
 }
 
 /** React wrapper around the pure session machine; persistence goes through the injected store. */
@@ -40,6 +42,7 @@ export function useSessionRunner(o: RunnerOptions) {
       const input: PlanInput = {
         target: cur.target, source: cur.source, concepts: cur.concepts, states, recentGameIds: recent, prefs: cur.prefs,
         now: (cur.now ?? (() => new Date()))(), seed: (cur.seed ?? Date.now)(), weakness: cur.weakness, games: cur.games, isPlayable: cur.isPlayable,
+        lang: cur.lang,
       };
       const plan = gameId ? planFreePlay(input, gameId) : withoutSeenLearn(planSession(input), cur.learnSeen);
       if (!plan) dispatch({ type: "fail", message: "no-items" });

@@ -1,0 +1,29 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: home.floor, lemma: floor, features: { countable: true }, forms: { pl: floors }, audio: auto, examples: [{ text: "The floor is clean.", concepts: [home.floor] }] }
+- { concept: home.wall, lemma: wall, features: { countable: true }, forms: { pl: walls }, audio: auto, examples: [{ text: "The wall is white.", concepts: [home.wall] }] }
+- { concept: home.roof, lemma: roof, features: { countable: true }, forms: { pl: roofs }, audio: auto, examples: [{ text: "The roof is red.", concepts: [home.roof] }] }
+- { concept: home.stairs, lemma: stairs, features: { countable: true }, audio: auto, examples: [{ text: "The stairs are steep.", concepts: [home.stairs] }] }
+- { concept: home.sofa, lemma: sofa, features: { countable: true }, forms: { pl: sofas }, audio: auto, examples: [{ text: "The sofa is very comfortable.", concepts: [home.sofa] }] }
+- { concept: home.fridge, lemma: fridge, features: { countable: true }, forms: { pl: fridges }, audio: auto, examples: [{ text: "The milk is in the fridge.", concepts: [home.fridge] }] }
+- { concept: home.oven, lemma: oven, features: { countable: true }, forms: { pl: ovens }, audio: auto, examples: [{ text: "The oven is hot.", concepts: [home.oven] }] }
+- { concept: home.shower, lemma: shower, features: { countable: true }, forms: { pl: showers }, audio: auto, examples: [{ text: "I take a shower every morning.", concepts: [home.shower] }] }
+- { concept: home.toilet, lemma: toilet, features: { countable: true }, forms: { pl: toilets }, audio: auto, examples: [{ text: "The toilet is upstairs.", concepts: [home.toilet] }] }
+- { concept: home.mirror, lemma: mirror, features: { countable: true }, forms: { pl: mirrors }, audio: auto, examples: [{ text: "The mirror is on the wall.", concepts: [home.mirror] }] }
+- { concept: home.pillow, lemma: pillow, features: { countable: true }, forms: { pl: pillows }, audio: auto, examples: [{ text: "The pillow is soft.", concepts: [home.pillow] }] }
+- { concept: home.blanket, lemma: blanket, features: { countable: true }, forms: { pl: blankets }, audio: auto, examples: [{ text: "I need a warm blanket.", concepts: [home.blanket] }] }
+- { concept: home.towel, lemma: towel, features: { countable: true }, forms: { pl: towels }, audio: auto, examples: [{ text: "The towel is wet.", concepts: [home.towel] }] }
+- { concept: home.toothbrush, lemma: toothbrush, features: { countable: true }, forms: { pl: toothbrushes }, audio: auto, examples: [{ text: "My toothbrush is blue.", concepts: [home.toothbrush] }] }
+- { concept: home.soap, lemma: soap, features: { countable: false }, audio: auto, examples: [{ text: "The soap smells nice.", concepts: [home.soap] }] }
+- { concept: home.cupboard, lemma: cupboard, features: { countable: true }, forms: { pl: cupboards }, audio: auto, examples: [{ text: "The plates are in the cupboard.", concepts: [home.cupboard] }] }
+- { concept: home.livingroom, lemma: "living room", features: { countable: true }, forms: { pl: "living rooms" }, audio: auto, examples: [{ text: "We sit in the living room.", concepts: [home.livingroom] }] }
+- { concept: home.bedroom, lemma: bedroom, features: { countable: true }, forms: { pl: bedrooms }, audio: auto, examples: [{ text: "My bedroom is small.", concepts: [home.bedroom] }] }
+- { concept: home.curtain, lemma: curtain, features: { countable: true }, forms: { pl: curtains }, audio: auto, examples: [{ text: "The curtain is blue.", concepts: [home.curtain] }] }
+- { concept: home.washingmachine, lemma: "washing machine", features: { countable: true }, forms: { pl: "washing machines" }, audio: auto, examples: [{ text: "The washing machine is loud.", concepts: [home.washingmachine] }] }
+- { concept: home.fork, lemma: fork, features: { countable: true }, forms: { pl: forks }, audio: auto, examples: [{ text: "Pass me the fork, please.", concepts: [home.fork] }] }
+- { concept: home.knife, lemma: knife, features: { countable: true }, forms: { pl: knives }, audio: auto, examples: [{ text: "The knife is sharp.", concepts: [home.knife] }] }
+- { concept: home.spoon, lemma: spoon, features: { countable: true }, forms: { pl: spoons }, audio: auto, examples: [{ text: "I eat soup with a spoon.", concepts: [home.spoon] }] }
+- { concept: home.plate, lemma: plate, features: { countable: true }, forms: { pl: plates }, audio: auto, examples: [{ text: "The plate is empty.", concepts: [home.plate] }] }
+- { concept: home.glass, lemma: glass, features: { countable: true }, forms: { pl: glasses }, audio: auto, examples: [{ text: "I drink water from a glass.", concepts: [home.glass] }] }
+- { concept: home.cup, lemma: cup, features: { countable: true }, forms: { pl: cups }, audio: auto, examples: [{ text: "The cup is hot.", concepts: [home.cup] }] }
+- { concept: home.pan, lemma: "frying pan", features: { countable: true }, forms: { pl: "frying pans" }, audio: auto, examples: [{ text: "The egg is in the frying pan.", concepts: [home.pan] }] }
+- { concept: home.bowl, lemma: bowl, features: { countable: true }, forms: { pl: bowls }, audio: auto, examples: [{ text: "The bowl is full.", concepts: [home.bowl] }] }

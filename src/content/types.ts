@@ -4,6 +4,9 @@ import type {
   ConceptSchema,
   ContentIndexSchema,
   CurriculumSchema,
+  DialogueLineSchema,
+  DialogueQuestionSchema,
+  DialogueSchema,
   FeatureSchema,
   GeneratorSchema,
   GrammarPointSchema,
@@ -31,6 +34,9 @@ export type Lesson = z.infer<typeof LessonSchema>;
 export type LearnCard = z.infer<typeof LearnCardSchema>;
 export type Unit = z.infer<typeof UnitSchema>;
 export type Curriculum = z.infer<typeof CurriculumSchema>;
+export type Dialogue = z.infer<typeof DialogueSchema>;
+export type DialogueLine = z.infer<typeof DialogueLineSchema>;
+export type DialogueQuestion = z.infer<typeof DialogueQuestionSchema>;
 export type Achievement = z.infer<typeof AchievementSchema>;
 export type Translator = z.infer<typeof TranslatorSchema>;
 export type ContentIndex = z.infer<typeof ContentIndexSchema>;
@@ -41,4 +47,5 @@ export interface LanguageBundle {
   lexicon: Lexeme[];
   grammar: GrammarPoint[];
   curriculum: Curriculum;
+  dialogues: Dialogue[];
 }

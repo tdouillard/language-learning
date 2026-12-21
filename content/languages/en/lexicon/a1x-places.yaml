@@ -1,0 +1,27 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: place.pharmacy, lemma: pharmacy, features: { countable: true }, forms: { pl: pharmacies }, audio: auto, examples: [{ text: "The pharmacy is open.", concepts: [place.pharmacy] }] }
+- { concept: place.post, lemma: "post office", features: { countable: true }, forms: { pl: "post offices" }, audio: auto, examples: [{ text: "The post office is next to the bank.", concepts: [place.post] }] }
+- { concept: place.cafe, lemma: cafe, features: { countable: true }, forms: { pl: cafes }, audio: auto, examples: [{ text: "We drink coffee in a cafe.", concepts: [place.cafe] }] }
+- { concept: place.farm, lemma: farm, features: { countable: true }, forms: { pl: farms }, audio: auto, examples: [{ text: "The farm has many cows.", concepts: [place.farm] }] }
+- { concept: place.zoo, lemma: zoo, features: { countable: true }, forms: { pl: zoos }, audio: auto, examples: [{ text: "We go to the zoo on Sunday.", concepts: [place.zoo] }] }
+- { concept: place.stadium, lemma: stadium, features: { countable: true }, forms: { pl: stadiums }, audio: auto, examples: [{ text: "The stadium is full.", concepts: [place.stadium] }] }
+- { concept: place.bridge, lemma: bridge, features: { countable: true }, forms: { pl: bridges }, audio: auto, examples: [{ text: "The bridge is long.", concepts: [place.bridge] }] }
+- { concept: place.pool, lemma: "swimming pool", features: { countable: true }, forms: { pl: "swimming pools" }, audio: auto, examples: [{ text: "The swimming pool is warm.", concepts: [place.pool] }] }
+- { concept: place.hairdresser, lemma: hairdresser, features: { countable: true }, forms: { pl: hairdressers }, audio: auto, examples: [{ text: "I go to the hairdresser.", concepts: [place.hairdresser] }] }
+- { concept: place.theatre, lemma: theatre, features: { countable: true }, forms: { pl: theatres }, audio: auto, examples: [{ text: "The theatre is big.", concepts: [place.theatre] }] }
+- { concept: country.netherlands, lemma: "the Netherlands", features: { countable: false }, audio: auto, examples: [{ text: "The Netherlands is flat.", concepts: [country.netherlands] }] }
+- { concept: country.belgium, lemma: Belgium, features: { countable: false }, audio: auto, examples: [{ text: "Belgium is small.", concepts: [country.belgium] }] }
+- { concept: country.germany, lemma: Germany, features: { countable: false }, audio: auto, examples: [{ text: "Germany is big.", concepts: [country.germany] }] }
+- { concept: country.france, lemma: France, features: { countable: false }, audio: auto, examples: [{ text: "France is beautiful.", concepts: [country.france] }] }
+- { concept: country.england, lemma: England, features: { countable: false }, audio: auto, examples: [{ text: "England is green.", concepts: [country.england] }] }
+- { concept: country.spain, lemma: Spain, features: { countable: false }, audio: auto, examples: [{ text: "Spain is hot in summer.", concepts: [country.spain] }] }
+- { concept: country.italy, lemma: Italy, features: { countable: false }, audio: auto, examples: [{ text: "Italy is beautiful.", concepts: [country.italy] }] }
+- { concept: country.china, lemma: China, features: { countable: false }, audio: auto, examples: [{ text: "China is very big.", concepts: [country.china] }] }
+- { concept: country.turkey, lemma: Turkey, features: { countable: false }, audio: auto, examples: [{ text: "Turkey is hot in summer.", concepts: [country.turkey] }] }
+- { concept: country.japan, lemma: Japan, features: { countable: false }, audio: auto, examples: [{ text: "Japan is far away.", concepts: [country.japan] }] }
+- { concept: language.dutch, lemma: Dutch, features: { countable: false }, audio: auto, examples: [{ text: "I speak Dutch.", concepts: [language.dutch] }] }
+- { concept: language.german, lemma: German, features: { countable: false }, audio: auto, examples: [{ text: "German is a hard language.", concepts: [language.german] }] }
+- { concept: language.english, lemma: English, features: { countable: false }, audio: auto, examples: [{ text: "My sister learns English.", concepts: [language.english] }] }
+- { concept: language.french, lemma: French, features: { countable: false }, audio: auto, examples: [{ text: "He speaks French well.", concepts: [language.french] }] }
+- { concept: language.spanish, lemma: Spanish, features: { countable: false }, audio: auto, examples: [{ text: "She speaks Spanish at home.", concepts: [language.spanish] }] }
+- { concept: language.italian, lemma: Italian, features: { countable: false }, audio: auto, examples: [{ text: "Italian sounds beautiful.", concepts: [language.italian] }] }

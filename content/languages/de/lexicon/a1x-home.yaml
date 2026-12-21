@@ -1,0 +1,29 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: home.floor, lemma: "Boden", features: { gender: m }, forms: { pl: "Böden" }, audio: auto, examples: [{ text: "Der Boden ist sauber.", concepts: [home.floor] }] }
+- { concept: home.wall, lemma: "Wand", features: { gender: f }, forms: { pl: "Wände" }, audio: auto, examples: [{ text: "Die Wand ist weiß.", concepts: [home.wall] }] }
+- { concept: home.roof, lemma: "Dach", features: { gender: n }, forms: { pl: "Dächer" }, audio: auto, examples: [{ text: "Das Dach ist rot.", concepts: [home.roof] }] }
+- { concept: home.stairs, lemma: "Treppe", features: { gender: f }, forms: { pl: "Treppen" }, audio: auto, examples: [{ text: "Die Treppe ist steil.", concepts: [home.stairs] }] }
+- { concept: home.sofa, lemma: "Sofa", features: { gender: n }, forms: { pl: "Sofas" }, audio: auto, examples: [{ text: "Das Sofa ist bequem.", concepts: [home.sofa] }] }
+- { concept: home.fridge, lemma: "Kühlschrank", features: { gender: m }, forms: { pl: "Kühlschränke" }, audio: auto, examples: [{ text: "Die Milch ist im Kühlschrank.", concepts: [home.fridge] }] }
+- { concept: home.oven, lemma: "Ofen", features: { gender: m }, forms: { pl: "Öfen" }, audio: auto, examples: [{ text: "Der Ofen ist heiß.", concepts: [home.oven] }] }
+- { concept: home.shower, lemma: "Dusche", features: { gender: f }, forms: { pl: "Duschen" }, audio: auto, examples: [{ text: "Die Dusche ist neu.", concepts: [home.shower] }] }
+- { concept: home.toilet, lemma: "Toilette", features: { gender: f }, forms: { pl: "Toiletten" }, audio: auto, examples: [{ text: "Die Toilette ist links.", concepts: [home.toilet] }] }
+- { concept: home.mirror, lemma: "Spiegel", features: { gender: m }, forms: { pl: "Spiegel" }, audio: auto, examples: [{ text: "Der Spiegel hängt an der Wand.", concepts: [home.mirror] }] }
+- { concept: home.pillow, lemma: "Kissen", features: { gender: n }, forms: { pl: "Kissen" }, audio: auto, examples: [{ text: "Das Kissen ist weich.", concepts: [home.pillow] }] }
+- { concept: home.blanket, lemma: "Decke", features: { gender: f }, forms: { pl: "Decken" }, audio: auto, examples: [{ text: "Ich brauche eine warme Decke.", concepts: [home.blanket] }] }
+- { concept: home.towel, lemma: "Handtuch", features: { gender: n }, forms: { pl: "Handtücher" }, audio: auto, examples: [{ text: "Das Handtuch ist nass.", concepts: [home.towel] }] }
+- { concept: home.toothbrush, lemma: "Zahnbürste", features: { gender: f }, forms: { pl: "Zahnbürsten" }, audio: auto, examples: [{ text: "Meine Zahnbürste ist blau.", concepts: [home.toothbrush] }] }
+- { concept: home.soap, lemma: "Seife", features: { gender: f }, forms: { pl: "Seifen" }, audio: auto, examples: [{ text: "Die Seife riecht gut.", concepts: [home.soap] }] }
+- { concept: home.cupboard, lemma: "Schrank", features: { gender: m }, forms: { pl: "Schränke" }, audio: auto, examples: [{ text: "Die Teller sind im Schrank.", concepts: [home.cupboard] }] }
+- { concept: home.livingroom, lemma: "Wohnzimmer", features: { gender: n }, forms: { pl: "Wohnzimmer" }, audio: auto, examples: [{ text: "Wir sitzen im Wohnzimmer.", concepts: [home.livingroom] }] }
+- { concept: home.bedroom, lemma: "Schlafzimmer", features: { gender: n }, forms: { pl: "Schlafzimmer" }, audio: auto, examples: [{ text: "Mein Schlafzimmer ist klein.", concepts: [home.bedroom] }] }
+- { concept: home.curtain, lemma: "Vorhang", features: { gender: m }, forms: { pl: "Vorhänge" }, audio: auto, examples: [{ text: "Der Vorhang ist blau.", concepts: [home.curtain] }] }
+- { concept: home.washingmachine, lemma: "Waschmaschine", features: { gender: f }, forms: { pl: "Waschmaschinen" }, audio: auto, examples: [{ text: "Die Waschmaschine ist laut.", concepts: [home.washingmachine] }] }
+- { concept: home.fork, lemma: "Gabel", features: { gender: f }, forms: { pl: "Gabeln" }, audio: auto, examples: [{ text: "Gib mir bitte die Gabel.", concepts: [home.fork] }] }
+- { concept: home.knife, lemma: "Messer", features: { gender: n }, forms: { pl: "Messer" }, audio: auto, examples: [{ text: "Das Messer ist scharf.", concepts: [home.knife] }] }
+- { concept: home.spoon, lemma: "Löffel", features: { gender: m }, forms: { pl: "Löffel" }, audio: auto, examples: [{ text: "Ich esse Suppe mit dem Löffel.", concepts: [home.spoon] }] }
+- { concept: home.plate, lemma: "Teller", features: { gender: m }, forms: { pl: "Teller" }, audio: auto, examples: [{ text: "Der Teller ist leer.", concepts: [home.plate] }] }
+- { concept: home.glass, lemma: "Glas", features: { gender: n }, forms: { pl: "Gläser" }, audio: auto, examples: [{ text: "Ich trinke Wasser aus einem Glas.", concepts: [home.glass] }] }
+- { concept: home.cup, lemma: "Tasse", features: { gender: f }, forms: { pl: "Tassen" }, audio: auto, examples: [{ text: "Die Tasse ist heiß.", concepts: [home.cup] }] }
+- { concept: home.pan, lemma: "Pfanne", features: { gender: f }, forms: { pl: "Pfannen" }, audio: auto, examples: [{ text: "Das Ei brät in der Pfanne.", concepts: [home.pan] }] }
+- { concept: home.bowl, lemma: "Schüssel", features: { gender: f }, forms: { pl: "Schüsseln" }, audio: auto, examples: [{ text: "Die Schüssel ist voll.", concepts: [home.bowl] }] }

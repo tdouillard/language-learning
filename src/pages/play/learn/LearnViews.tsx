@@ -9,16 +9,28 @@ import type { LessonRef } from "./learnRefs";
 
 /* The non-check cards of the Learn step. Each one has a single primary action. */
 
-interface StartProps { lang: UiLang; lesson: LessonRef; words: number; rules: number; onStart: () => void }
+interface StartProps {
+  lang: UiLang;
+  lesson: LessonRef;
+  words: number;
+  rules: number;
+  /** A dialogue lesson's Learn step: its summary names the questions instead of words and rules. */
+  dialogue?: { questions: number };
+  onStart: () => void;
+}
 
-export function LearnStart({ lang, lesson, words, rules, onStart }: StartProps) {
+export function LearnStart({ lang, lesson, words, rules, dialogue, onStart }: StartProps) {
+  const summary = dialogue
+    ? dialogue.questions > 0
+      ? tr("play.learn.dialogueSummary", lang, { questions: t("play.learn.questions", { n: dialogue.questions }, lang) })
+      : tr("play.learn.dialogueRead", lang)
+    : tr("play.learn.summary", lang, { words: t("play.learn.words", { n: words }, lang), rules: t("play.learn.rules", { n: rules }, lang) });
   return (
     <div className="learn__body">
       <p className="pb-eyebrow">{tr("play.learn.lesson", lang, { n: lesson.n })}</p>
       <h2 className="pb-card__title learn__title">{localized(lesson.title, lang)}</h2>
-      <p className="pb-muted">
-        {tr("play.learn.summary", lang, { words: t("play.learn.words", { n: words }, lang), rules: t("play.learn.rules", { n: rules }, lang) })}
-      </p>
+      {lesson.goal && <p className="learn__goal">{tr("play.goal", lang, { goal: localized(lesson.goal, lang) })}</p>}
+      <p className="pb-muted">{summary}</p>
       <button type="button" className="pb-btn pb-btn--primary pb-btn--lg pb-btn--block" onClick={onStart}>
         {tr("play.learn.start", lang)}
       </button>

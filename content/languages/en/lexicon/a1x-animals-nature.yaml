@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: animal.lion, lemma: lion, features: { countable: true }, forms: { pl: lions }, audio: auto, examples: [{ text: "The lion sleeps in the sun.", concepts: [animal.lion] }] }
+- { concept: animal.elephant, lemma: elephant, features: { countable: true }, forms: { pl: elephants }, audio: auto, examples: [{ text: "The elephant is very big.", concepts: [animal.elephant] }] }
+- { concept: animal.monkey, lemma: monkey, features: { countable: true }, forms: { pl: monkeys }, audio: auto, examples: [{ text: "The monkey eats a banana.", concepts: [animal.monkey] }] }
+- { concept: animal.frog, lemma: frog, features: { countable: true }, forms: { pl: frogs }, audio: auto, examples: [{ text: "The frog sits in the pond.", concepts: [animal.frog] }] }
+- { concept: animal.snake, lemma: snake, features: { countable: true }, forms: { pl: snakes }, audio: auto, examples: [{ text: "A snake lies on the road.", concepts: [animal.snake] }] }
+- { concept: animal.butterfly, lemma: butterfly, features: { countable: true }, forms: { pl: butterflies }, audio: auto, examples: [{ text: "The butterfly flies over the flower.", concepts: [animal.butterfly] }] }
+- { concept: animal.bee, lemma: bee, features: { countable: true }, forms: { pl: bees }, audio: auto, examples: [{ text: "The bee buzzes in the garden.", concepts: [animal.bee] }] }
+- { concept: animal.spider, lemma: spider, features: { countable: true }, forms: { pl: spiders }, audio: auto, examples: [{ text: "There is a spider in the bathroom.", concepts: [animal.spider] }] }
+- { concept: animal.tiger, lemma: tiger, features: { countable: true }, forms: { pl: tigers }, audio: auto, examples: [{ text: "The tiger walks through the forest.", concepts: [animal.tiger] }] }
+- { concept: animal.goat, lemma: goat, features: { countable: true }, forms: { pl: goats }, audio: auto, examples: [{ text: "The goat eats grass.", concepts: [animal.goat] }] }
+- { concept: animal.owl, lemma: owl, features: { countable: true }, forms: { pl: owls }, audio: auto, examples: [{ text: "The owl sits in the tree.", concepts: [animal.owl] }] }
+- { concept: animal.wolf, lemma: wolf, features: { countable: true }, forms: { pl: wolves }, audio: auto, examples: [{ text: "The wolf walks in the forest.", concepts: [animal.wolf] }] }
+- { concept: nature.grass, lemma: grass, features: { countable: false }, audio: auto, examples: [{ text: "The grass is wet.", concepts: [nature.grass] }] }
+- { concept: nature.leaf, lemma: leaf, features: { countable: true }, forms: { pl: leaves }, audio: auto, examples: [{ text: "The leaf is yellow.", concepts: [nature.leaf] }] }
+- { concept: nature.lake, lemma: lake, features: { countable: true }, forms: { pl: lakes }, audio: auto, examples: [{ text: "We swim in the lake.", concepts: [nature.lake] }] }
+- { concept: nature.hill, lemma: hill, features: { countable: true }, forms: { pl: hills }, audio: auto, examples: [{ text: "The hill is high.", concepts: [nature.hill] }] }
+- { concept: nature.island, lemma: island, features: { countable: true }, forms: { pl: islands }, audio: auto, examples: [{ text: "The island is in the sea.", concepts: [nature.island] }] }
+- { concept: nature.stone, lemma: stone, features: { countable: true }, forms: { pl: stones }, audio: auto, examples: [{ text: "There is a stone on the path.", concepts: [nature.stone] }] }
+- { concept: nature.sand, lemma: sand, features: { countable: false }, audio: auto, examples: [{ text: "The sand is warm in the sun.", concepts: [nature.sand] }] }
+- { concept: nature.storm, lemma: storm, features: { countable: true }, forms: { pl: storms }, audio: auto, examples: [{ text: "There is a heavy storm tonight.", concepts: [nature.storm] }] }
+- { concept: nature.fog, lemma: fog, features: { countable: false }, audio: auto, examples: [{ text: "There is fog over the land.", concepts: [nature.fog] }] }
+- { concept: nature.thunder, lemma: thunder, features: { countable: false }, audio: auto, examples: [{ text: "I hear the thunder.", concepts: [nature.thunder] }] }
+- { concept: nature.ice, lemma: ice, features: { countable: false }, audio: auto, examples: [{ text: "The lake is covered in ice.", concepts: [nature.ice] }] }
+- { concept: nature.field, lemma: field, features: { countable: true }, forms: { pl: fields }, audio: auto, examples: [{ text: "The cows are in the field.", concepts: [nature.field] }] }

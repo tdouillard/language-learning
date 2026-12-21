@@ -1,0 +1,17 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: number.fourteen, lemma: "vierzehn", audio: auto, examples: [{ text: "Mein Sohn ist vierzehn Jahre alt.", concepts: [number.fourteen] }] }
+- { concept: number.sixteen, lemma: "sechzehn", audio: auto, examples: [{ text: "Sie ist sechzehn Jahre alt.", concepts: [number.sixteen] }] }
+- { concept: number.seventeen, lemma: "siebzehn", audio: auto, examples: [{ text: "Es gibt siebzehn Stühle.", concepts: [number.seventeen] }] }
+- { concept: number.eighteen, lemma: "achtzehn", audio: auto, examples: [{ text: "Er wird heute achtzehn.", concepts: [number.eighteen] }] }
+- { concept: number.nineteen, lemma: "neunzehn", audio: auto, examples: [{ text: "Es kostet neunzehn Euro.", concepts: [number.nineteen] }] }
+- { concept: number.forty, lemma: "vierzig", audio: auto, examples: [{ text: "Mein Vater ist vierzig Jahre alt.", concepts: [number.forty] }] }
+- { concept: number.sixty, lemma: "sechzig", audio: auto, examples: [{ text: "Meine Tante ist sechzig Jahre alt.", concepts: [number.sixty] }] }
+- { concept: number.seventy, lemma: "siebzig", audio: auto, examples: [{ text: "Meine Oma ist siebzig.", concepts: [number.seventy] }] }
+- { concept: number.eighty, lemma: "achtzig", audio: auto, examples: [{ text: "Das Haus ist achtzig Jahre alt.", concepts: [number.eighty] }] }
+- { concept: number.ninety, lemma: "neunzig", audio: auto, examples: [{ text: "Das Auto fährt neunzig.", concepts: [number.ninety] }] }
+- { concept: number.first, lemma: "erste", audio: auto, examples: [{ text: "Das ist das erste Mal.", concepts: [number.first] }] }
+- { concept: number.second, lemma: "zweite", audio: auto, examples: [{ text: "Das ist das zweite Mal.", concepts: [number.second] }] }
+- { concept: number.third, lemma: "dritte", audio: auto, examples: [{ text: "Ich wohne im dritten Stock.", concepts: [number.third] }] }
+- { concept: number.fourth, lemma: "vierte", audio: auto, examples: [{ text: "Heute ist der vierte Tag.", concepts: [number.fourth] }] }
+- { concept: number.fifth, lemma: "fünfte", audio: auto, examples: [{ text: "Mein Geburtstag ist am fünften.", concepts: [number.fifth] }] }
+- { concept: number.half, lemma: "halb", audio: auto, examples: [{ text: "Es ist halb drei.", concepts: [number.half] }] }

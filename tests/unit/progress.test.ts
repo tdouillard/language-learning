@@ -35,6 +35,7 @@ const de: LanguageBundle = {
     { concept: "c", lemma: "Katze", features: { gender: "f" }, forms: {}, examples: [] },
   ],
   grammar: [],
+  dialogues: [],
   curriculum: { units: [{ id: "u1", cefr: "A1", title: { en: "U" }, lessons: [
     { id: "l1", concepts: ["a", "b"], grammar: [], unlock: { after: null } },
     { id: "l2", concepts: ["c"], grammar: [], unlock: { after: "l1" } },

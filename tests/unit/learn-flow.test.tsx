@@ -19,6 +19,7 @@ const source: LanguageBundle = {
   language: { code: "en", name: { en: "English" }, script: "latin", tts: {}, features: {}, articles: {} },
   lexicon: [{ concept: "food.apple", lemma: "apple", features: {}, forms: {}, examples: [] }],
   grammar: [],
+  dialogues: [],
   curriculum: { units: [] },
 };
 const lesson: LessonRef = { n: 1, title: { en: "Food" } };

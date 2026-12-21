@@ -1,0 +1,27 @@
+# Machine-written; needs native-speaker review before release.
+- { id: place.pharmacy, pos: noun, tags: [place, shopping], cefr: A1 }
+- { id: place.post, pos: noun, tags: [place, shopping], cefr: A1 }
+- { id: place.cafe, pos: noun, tags: [place, food], cefr: A1 }
+- { id: place.farm, pos: noun, tags: [place, nature], cefr: A1 }
+- { id: place.zoo, pos: noun, tags: [place, leisure], cefr: A1 }
+- { id: place.stadium, pos: noun, tags: [place, sport], cefr: A1 }
+- { id: place.bridge, pos: noun, tags: [place, town], cefr: A1 }
+- { id: place.pool, pos: noun, tags: [place, sport], cefr: A1 }
+- { id: place.hairdresser, pos: noun, tags: [place, shopping], cefr: A1 }
+- { id: place.theatre, pos: noun, tags: [place, leisure], cefr: A1 }
+- { id: country.netherlands, pos: noun, tags: [country], cefr: A1 }
+- { id: country.belgium, pos: noun, tags: [country], cefr: A1 }
+- { id: country.germany, pos: noun, tags: [country], cefr: A1 }
+- { id: country.france, pos: noun, tags: [country], cefr: A1 }
+- { id: country.england, pos: noun, tags: [country], cefr: A1 }
+- { id: country.spain, pos: noun, tags: [country], cefr: A1 }
+- { id: country.italy, pos: noun, tags: [country], cefr: A1 }
+- { id: country.china, pos: noun, tags: [country], cefr: A1 }
+- { id: country.turkey, pos: noun, tags: [country], cefr: A1 }
+- { id: country.japan, pos: noun, tags: [country], cefr: A1 }
+- { id: language.dutch, pos: noun, tags: [language], cefr: A1 }
+- { id: language.german, pos: noun, tags: [language], cefr: A1 }
+- { id: language.english, pos: noun, tags: [language], cefr: A1 }
+- { id: language.french, pos: noun, tags: [language], cefr: A1 }
+- { id: language.spanish, pos: noun, tags: [language], cefr: A1 }
+- { id: language.italian, pos: noun, tags: [language], cefr: A1 }

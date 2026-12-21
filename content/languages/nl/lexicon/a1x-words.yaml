@@ -1,0 +1,58 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: time.always, lemma: "altijd", audio: auto, examples: [{ text: "Ik drink altijd koffie.", concepts: [time.always] }] }
+- { concept: time.never, lemma: "nooit", audio: auto, examples: [{ text: "Ik eet nooit vlees.", concepts: [time.never] }] }
+- { concept: time.often, lemma: "vaak", audio: auto, examples: [{ text: "We gaan vaak naar het park.", concepts: [time.often] }] }
+- { concept: time.sometimes, lemma: "soms", audio: auto, examples: [{ text: "Soms regent het hier.", concepts: [time.sometimes] }] }
+- { concept: time.again, lemma: "weer", audio: auto, examples: [{ text: "Ik zie je morgen weer.", concepts: [time.again] }] }
+- { concept: time.already, lemma: "al", audio: auto, examples: [{ text: "Ik ben al thuis.", concepts: [time.already] }] }
+- { concept: time.still, lemma: "nog", audio: auto, examples: [{ text: "Hij slaapt nog.", concepts: [time.still] }] }
+- { concept: time.soon, lemma: "binnenkort", audio: auto, examples: [{ text: "Wij zien elkaar binnenkort.", concepts: [time.soon] }] }
+- { concept: time.later, lemma: "later", audio: auto, examples: [{ text: "Ik bel je later.", concepts: [time.later] }] }
+- { concept: time.early, lemma: "vroeg", audio: auto, examples: [{ text: "Ik sta vroeg op.", concepts: [time.early] }] }
+- { concept: time.late, lemma: "laat", audio: auto, examples: [{ text: "Hij komt laat thuis.", concepts: [time.late] }] }
+- { concept: time.then, lemma: "dan", audio: auto, examples: [{ text: "Eerst eten we, dan spelen we.", concepts: [time.then] }] }
+- { concept: little.too, lemma: "te", audio: auto, examples: [{ text: "Dat is te duur.", concepts: [little.too] }] }
+- { concept: little.maybe, lemma: "misschien", audio: auto, examples: [{ text: "Misschien regent het morgen.", concepts: [little.maybe] }] }
+- { concept: little.really, lemma: "echt", audio: auto, examples: [{ text: "Dat is echt mooi.", concepts: [little.really] }] }
+- { concept: little.only, lemma: "alleen", audio: auto, examples: [{ text: "Ik heb alleen een pen.", concepts: [little.only] }] }
+- { concept: little.because, lemma: "omdat", audio: auto, examples: [{ text: "Ik ben blij, omdat het weekend is.", concepts: [little.because] }] }
+- { concept: little.if, lemma: "als", audio: auto, examples: [{ text: "Als het regent, blijf ik thuis.", concepts: [little.if] }] }
+- { concept: little.so, lemma: "dus", audio: auto, examples: [{ text: "Ik ben moe, dus ik ga slapen.", concepts: [little.so] }] }
+- { concept: little.from, lemma: "van", audio: auto, examples: [{ text: "Dit cadeau is van mijn zus.", concepts: [little.from] }] }
+- { concept: little.for, lemma: "voor", audio: auto, examples: [{ text: "Dit is voor jou.", concepts: [little.for] }] }
+- { concept: little.above, lemma: "boven", audio: auto, examples: [{ text: "De lamp hangt boven de tafel.", concepts: [little.above] }] }
+- { concept: little.between, lemma: "tussen", audio: auto, examples: [{ text: "De kat zit tussen de stoelen.", concepts: [little.between] }] }
+- { concept: little.behind, lemma: "achter", audio: auto, examples: [{ text: "De tuin ligt achter het huis.", concepts: [little.behind] }] }
+- { concept: little.left, lemma: "links", audio: auto, examples: [{ text: "De stoel staat links.", concepts: [little.left] }] }
+- { concept: little.right, lemma: "rechts", audio: auto, examples: [{ text: "Het boek ligt rechts.", concepts: [little.right] }] }
+- { concept: little.out, lemma: "uit", audio: auto, examples: [{ text: "Hij komt uit het huis.", concepts: [little.out] }] }
+- { concept: little.inside, lemma: "binnen", audio: auto, examples: [{ text: "Het is warm binnen.", concepts: [little.inside] }] }
+- { concept: little.outside, lemma: "buiten", audio: auto, examples: [{ text: "Het regent buiten.", concepts: [little.outside] }] }
+- { concept: little.up, lemma: "omhoog", audio: auto, examples: [{ text: "De ballon gaat omhoog.", concepts: [little.up] }] }
+- { concept: little.down, lemma: "omlaag", audio: auto, examples: [{ text: "De bal valt omlaag.", concepts: [little.down] }] }
+- { concept: little.home, lemma: "thuis", audio: auto, examples: [{ text: "Ik ben thuis.", concepts: [little.home] }] }
+- { concept: little.together, lemma: "samen", audio: auto, examples: [{ text: "Wij eten samen.", concepts: [little.together] }] }
+- { concept: little.many, lemma: "veel", audio: auto, examples: [{ text: "Er zijn veel mensen.", concepts: [little.many] }] }
+- { concept: little.much, lemma: "veel", audio: auto, examples: [{ text: "Ik heb niet veel tijd.", concepts: [little.much] }] }
+- { concept: little.few, lemma: "weinig", audio: auto, examples: [{ text: "Er zijn weinig stoelen.", concepts: [little.few] }] }
+- { concept: little.some, lemma: "sommige", audio: auto, examples: [{ text: "Sommige mensen lezen veel.", concepts: [little.some] }] }
+- { concept: little.enough, lemma: "genoeg", audio: auto, examples: [{ text: "Ik heb genoeg geld.", concepts: [little.enough] }] }
+- { concept: little.more, lemma: "meer", audio: auto, examples: [{ text: "Ik wil meer water.", concepts: [little.more] }] }
+- { concept: little.every, lemma: "elke", audio: auto, examples: [{ text: "Elke dag drink ik koffie.", concepts: [little.every] }] }
+- { concept: little.me, lemma: "mij", audio: auto, examples: [{ text: "Geef het aan mij.", concepts: [little.me] }] }
+- { concept: little.you, lemma: "jou", audio: auto, examples: [{ text: "Ik zie jou morgen.", concepts: [little.you] }] }
+- { concept: little.him, lemma: "hem", audio: auto, examples: [{ text: "Ik zie hem in de stad.", concepts: [little.him] }] }
+- { concept: little.her, lemma: "haar", audio: auto, examples: [{ text: "Ik zie haar bij de school.", concepts: [little.her] }] }
+- { concept: little.us, lemma: "ons", audio: auto, examples: [{ text: "Kom met ons mee.", concepts: [little.us] }] }
+- { concept: little.them, lemma: "hen", audio: auto, examples: [{ text: "Ik zie hen op het plein.", concepts: [little.them] }] }
+- { concept: little.it, lemma: "het", audio: auto, examples: [{ text: "Ik zie het daar.", concepts: [little.it] }] }
+- { concept: little.this, lemma: "dit", audio: auto, examples: [{ text: "Dit is mijn huis.", concepts: [little.this] }] }
+- { concept: little.that, lemma: "dat", audio: auto, examples: [{ text: "Dat is mooi.", concepts: [little.that] }] }
+- { concept: little.which, lemma: "welke", audio: auto, examples: [{ text: "Welke kleur heeft het?", concepts: [little.which] }] }
+- { concept: word.hi, lemma: "hoi", audio: auto, examples: [{ text: "Hoi, hoe gaat het?", concepts: [word.hi] }] }
+- { concept: word.goodnight, lemma: "goedenacht", audio: auto, examples: [{ text: "Goedenacht, slaap lekker!", concepts: [word.goodnight] }] }
+- { concept: word.goodevening, lemma: "goedenavond", audio: auto, examples: [{ text: "Goedenavond, meneer.", concepts: [word.goodevening] }] }
+- { concept: word.excuseme, lemma: "pardon", audio: auto, examples: [{ text: "Pardon, waar is het station?", concepts: [word.excuseme] }] }
+- { concept: word.welcome, lemma: "welkom", audio: auto, examples: [{ text: "Welkom bij ons huis!", concepts: [word.welcome] }] }
+- { concept: word.cheers, lemma: "proost", audio: auto, examples: [{ text: "Proost! Op jou.", concepts: [word.cheers] }] }
+- { concept: word.okay, lemma: "oké", audio: auto, examples: [{ text: "Oké, ik kom eraan.", concepts: [word.okay] }] }

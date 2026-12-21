@@ -1,0 +1,53 @@
+# Machine-written; needs native-speaker review before release.
+- id: nl.dlg.greet-1
+  cefr: A1
+  title: { en: "Meeting the neighbour", fr: "Rencontrer la voisine", de: "Die Nachbarin kennenlernen", nl: "Kennismaken met de buurvrouw" }
+  cast: [you, neighbour]
+  concepts: [word.hello, verb.be, verb.live, thing.name, word.thanks]
+  lines:
+    - { who: neighbour, text: "Hoi! Ik ben Lisa. Ik woon hiernaast.", translation: { en: "Hi! I'm Lisa. I live next door.", fr: "Salut ! Je suis Lisa. J'habite à côté.", de: "Hallo! Ich bin Lisa. Ich wohne nebenan.", nl: "Hoi! Ik ben Lisa. Ik woon hiernaast." } }
+    - { who: you, text: "Hoi Lisa, ik ben Tom.", translation: { en: "Hi Lisa, I'm Tom.", fr: "Salut Lisa, je suis Tom.", de: "Hallo Lisa, ich bin Tom.", nl: "Hoi Lisa, ik ben Tom." } }
+    - { who: neighbour, text: "Leuk je te ontmoeten. Kom je uit Engeland?", translation: { en: "Nice to meet you. Are you from England?", fr: "Ça me fait plaisir de te rencontrer. Tu viens d'Angleterre ?", de: "Schön, dich kennenzulernen. Kommst du aus England?", nl: "Leuk je te ontmoeten. Kom je uit Engeland?" } }
+    - { who: you, text: "Nee, ik kom uit België.", translation: { en: "No, I'm from Belgium.", fr: "Non, je viens de Belgique.", de: "Nein, ich komme aus Belgien.", nl: "Nee, ik kom uit België." } }
+    - { who: neighbour, text: "Welkom in de buurt, Tom!", translation: { en: "Welcome to the neighbourhood, Tom!", fr: "Bienvenue dans le quartier, Tom !", de: "Willkommen in der Nachbarschaft, Tom!", nl: "Welkom in de buurt, Tom!" } }
+    - { who: you, text: "Dank je wel, Lisa!", translation: { en: "Thanks, Lisa!", fr: "Merci, Lisa !", de: "Danke, Lisa!", nl: "Dank je wel, Lisa!" } }
+  questions:
+    - { prompt: { en: "What is the neighbour's name?", fr: "Comment s'appelle la voisine ?", de: "Wie heißt die Nachbarin?", nl: "Hoe heet de buurvrouw?" }, options: ["Tom", "Lisa", "Engeland"], answer: 1 }
+    - { prompt: { en: "Where is Tom from?", fr: "D'où vient Tom ?", de: "Woher kommt Tom?", nl: "Waar komt Tom vandaan?" }, options: ["Engeland", "België", "Duitsland"], answer: 1 }
+
+- id: nl.dlg.family-1
+  cefr: A2
+  title: { en: "Talking about family", fr: "Parler de la famille", de: "Über die Familie sprechen", nl: "Praten over de familie" }
+  cast: [you, friend]
+  concepts: [family.family, family.father, family.mother, family.sister, family.brother, life.weekend]
+  lines:
+    - { who: friend, text: "Hoe was je weekend? Heb je iets leuks gedaan?", translation: { en: "How was your weekend? Did you do anything fun?", fr: "Comment s'est passé ton week-end ? Tu as fait quelque chose de sympa ?", de: "Wie war dein Wochenende? Hast du etwas Schönes gemacht?", nl: "Hoe was je weekend? Heb je iets leuks gedaan?" } }
+    - { who: you, text: "Ja, ik ben met mijn familie naar het strand geweest.", translation: { en: "Yes, I went to the beach with my family.", fr: "Oui, j'ai passé la journée à la plage avec ma famille.", de: "Ja, ich bin mit meiner Familie an den Strand gefahren.", nl: "Ja, ik ben met mijn familie naar het strand geweest." } }
+    - { who: friend, text: "Leuk! Is je zus ook meegegaan?", translation: { en: "Nice! Did your sister come along too?", fr: "Super ! Ta sœur est venue aussi ?", de: "Schön! Ist deine Schwester auch mitgekommen?", nl: "Leuk! Is je zus ook meegegaan?" } }
+    - { who: you, text: "Ja, mijn zus wel. Mijn broer niet, hij heeft gewerkt.", translation: { en: "Yes, my sister did. My brother didn't; he was working.", fr: "Oui, ma sœur oui. Mon frère non : il a travaillé.", de: "Ja, meine Schwester schon. Mein Bruder nicht, er hat gearbeitet.", nl: "Ja, mijn zus wel. Mijn broer niet, hij heeft gewerkt." } }
+    - { who: friend, text: "En hoe gaat het met je moeder?", translation: { en: "And how is your mother doing?", fr: "Et comment va ta mère ?", de: "Und wie geht es deiner Mutter?", nl: "En hoe gaat het met je moeder?" } }
+    - { who: you, text: "Goed! Ze heeft een nieuwe baan gekregen.", translation: { en: "Good! She got a new job.", fr: "Très bien ! Elle a trouvé un nouveau travail.", de: "Gut! Sie hat einen neuen Job bekommen.", nl: "Goed! Ze heeft een nieuwe baan gekregen." } }
+    - { who: friend, text: "Wat leuk! En je vader?", translation: { en: "How nice! And your father?", fr: "Super ! Et ton père ?", de: "Schön! Und dein Vater?", nl: "Wat leuk! En je vader?" } }
+    - { who: you, text: "Hij is met pensioen. Hij heeft nu veel tijd.", translation: { en: "He has retired. He has a lot of time now.", fr: "Il est à la retraite. Il a beaucoup de temps maintenant.", de: "Er ist in Rente. Er hat jetzt viel Zeit.", nl: "Hij is met pensioen. Hij heeft nu veel tijd." } }
+  questions:
+    - { prompt: { en: "Where did the family go?", fr: "Où la famille est-elle allée ?", de: "Wohin ist die Familie gefahren?", nl: "Waar is de familie naartoe geweest?" }, options: ["naar het strand", "naar het station", "naar huis"], answer: 0 }
+    - { prompt: { en: "What news is there about the mother?", fr: "Quelle nouvelle y a-t-il au sujet de la mère ?", de: "Was gibt es Neues von der Mutter?", nl: "Wat is er nieuws over moeder?" }, options: ["een nieuwe baan", "een nieuw huis", "een nieuwe auto"], answer: 0 }
+
+- id: nl.dlg.plans-1
+  cefr: A2
+  title: { en: "Phoning to make plans", fr: "Téléphoner pour se voir", de: "Anrufen und etwas verabreden", nl: "Bellen om iets af te spreken" }
+  cast: [you, friend]
+  concepts: [thing.phone, time.saturday, place.cinema, verb.go, verb.meet, verb.want]
+  lines:
+    - { who: you, text: "Hoi Sanne, met Tom. Heb je zaterdag tijd?", translation: { en: "Hi Sanne, it's Tom. Do you have time on Saturday?", fr: "Salut Sanne, c'est Tom. Tu as du temps samedi ?", de: "Hi Sanne, hier ist Tom. Hast du am Samstag Zeit?", nl: "Hoi Sanne, met Tom. Heb je zaterdag tijd?" } }
+    - { who: friend, text: "Ja, ik heb tijd. Wat wil je doen?", translation: { en: "Yes, I have time. What do you want to do?", fr: "Oui, j'ai du temps. Qu'est-ce que tu veux faire ?", de: "Ja, ich habe Zeit. Was möchtest du machen?", nl: "Ja, ik heb tijd. Wat wil je doen?" } }
+    - { who: you, text: "Zullen we naar de bioscoop gaan?", translation: { en: "Shall we go to the cinema?", fr: "On va au cinéma ?", de: "Sollen wir ins Kino gehen?", nl: "Zullen we naar de bioscoop gaan?" } }
+    - { who: friend, text: "Leuk! Welke film wil je zien?", translation: { en: "Nice! Which film do you want to see?", fr: "Super ! Quel film veux-tu voir ?", de: "Schön! Welchen Film möchtest du sehen?", nl: "Leuk! Welke film wil je zien?" } }
+    - { who: you, text: "Ik wil graag die nieuwe komedie zien.", translation: { en: "I'd like to see that new comedy.", fr: "J'aimerais voir la nouvelle comédie.", de: "Ich würde gern die neue Komödie sehen.", nl: "Ik wil graag die nieuwe komedie zien." } }
+    - { who: friend, text: "Oké. Hoe laat begint hij?", translation: { en: "OK. What time does it start?", fr: "D'accord. À quelle heure elle commence ?", de: "Okay. Wann fängt er an?", nl: "Oké. Hoe laat begint hij?" } }
+    - { who: you, text: "Om acht uur. Kunnen we om half acht bij de bioscoop afspreken?", translation: { en: "At eight o'clock. Can we meet at the cinema at half past seven?", fr: "À vingt heures. On peut se retrouver au cinéma à dix-neuf heures trente ?", de: "Um acht Uhr. Können wir uns um halb acht am Kino treffen?", nl: "Om acht uur. Kunnen we om half acht bij de bioscoop afspreken?" } }
+    - { who: friend, text: "Prima. Ik kom met de fiets.", translation: { en: "Great. I'll come by bike.", fr: "Parfait, j'y vais à vélo.", de: "Gut, ich komme mit dem Fahrrad.", nl: "Prima. Ik kom met de fiets." } }
+    - { who: you, text: "Tot zaterdag! Dag Sanne.", translation: { en: "See you Saturday! Bye Sanne.", fr: "À samedi ! Salut Sanne.", de: "Bis Samstag! Tschüss Sanne.", nl: "Tot zaterdag! Dag Sanne." } }
+  questions:
+    - { prompt: { en: "On which day do they plan to meet?", fr: "Quel jour veulent-ils se voir ?", de: "An welchem Tag wollen sie sich treffen?", nl: "Op welke dag willen ze afspreken?" }, options: ["zaterdag", "maandag", "zondag"], answer: 0 }
+    - { prompt: { en: "What time does the film start?", fr: "À quelle heure commence le film ?", de: "Wann fängt der Film an?", nl: "Hoe laat begint de film?" }, options: ["acht uur", "half acht", "zeven uur"], answer: 0 }

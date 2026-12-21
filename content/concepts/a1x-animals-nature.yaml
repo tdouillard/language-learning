@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: animal.lion, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.elephant, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.monkey, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.frog, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.snake, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.butterfly, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.bee, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.spider, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.tiger, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.goat, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.owl, pos: noun, tags: [animal], cefr: A1 }
+- { id: animal.wolf, pos: noun, tags: [animal], cefr: A1 }
+- { id: nature.grass, pos: noun, tags: [nature], cefr: A1 }
+- { id: nature.leaf, pos: noun, tags: [nature], cefr: A1 }
+- { id: nature.lake, pos: noun, tags: [nature], cefr: A1 }
+- { id: nature.hill, pos: noun, tags: [nature], cefr: A1 }
+- { id: nature.island, pos: noun, tags: [nature], cefr: A1 }
+- { id: nature.stone, pos: noun, tags: [nature], cefr: A1 }
+- { id: nature.sand, pos: noun, tags: [nature], cefr: A1 }
+- { id: nature.storm, pos: noun, tags: [nature, weather], cefr: A1 }
+- { id: nature.fog, pos: noun, tags: [nature, weather], cefr: A1 }
+- { id: nature.thunder, pos: noun, tags: [nature, weather], cefr: A1 }
+- { id: nature.ice, pos: noun, tags: [nature, weather], cefr: A1 }
+- { id: nature.field, pos: noun, tags: [nature], cefr: A1 }

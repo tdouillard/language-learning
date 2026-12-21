@@ -1,0 +1,29 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: time.january, lemma: January, features: { countable: true }, audio: auto, examples: [{ text: "In January it is cold.", concepts: [time.january] }] }
+- { concept: time.february, lemma: February, features: { countable: true }, audio: auto, examples: [{ text: "In February it is still cold.", concepts: [time.february] }] }
+- { concept: time.march, lemma: March, features: { countable: true }, audio: auto, examples: [{ text: "In March it gets warmer.", concepts: [time.march] }] }
+- { concept: time.april, lemma: April, features: { countable: true }, audio: auto, examples: [{ text: "In April it often rains.", concepts: [time.april] }] }
+- { concept: time.may, lemma: May, features: { countable: true }, audio: auto, examples: [{ text: "In May it is warm.", concepts: [time.may] }] }
+- { concept: time.june, lemma: June, features: { countable: true }, audio: auto, examples: [{ text: "In June we go on holiday.", concepts: [time.june] }] }
+- { concept: time.july, lemma: July, features: { countable: true }, audio: auto, examples: [{ text: "In July it is very hot.", concepts: [time.july] }] }
+- { concept: time.august, lemma: August, features: { countable: true }, audio: auto, examples: [{ text: "In August we are at home.", concepts: [time.august] }] }
+- { concept: time.september, lemma: September, features: { countable: true }, audio: auto, examples: [{ text: "In September school starts.", concepts: [time.september] }] }
+- { concept: time.october, lemma: October, features: { countable: true }, audio: auto, examples: [{ text: "In October the wind blows hard.", concepts: [time.october] }] }
+- { concept: time.november, lemma: November, features: { countable: true }, audio: auto, examples: [{ text: "In November it gets dark early.", concepts: [time.november] }] }
+- { concept: time.december, lemma: December, features: { countable: true }, audio: auto, examples: [{ text: "In December it is cold.", concepts: [time.december] }] }
+- { concept: time.second, lemma: second, features: { countable: true }, forms: { pl: seconds }, audio: auto, examples: [{ text: "Wait a second, please.", concepts: [time.second] }] }
+- { concept: time.midnight, lemma: midnight, features: { countable: false }, audio: auto, examples: [{ text: "I go to sleep at midnight.", concepts: [time.midnight] }] }
+- { concept: thing.homework, lemma: homework, features: { countable: false }, audio: auto, examples: [{ text: "I do my homework.", concepts: [thing.homework] }] }
+- { concept: thing.test, lemma: test, features: { countable: true }, forms: { pl: tests }, audio: auto, examples: [{ text: "The test is hard.", concepts: [thing.test] }] }
+- { concept: thing.dictionary, lemma: dictionary, features: { countable: true }, forms: { pl: dictionaries }, audio: auto, examples: [{ text: "I look up the word in the dictionary.", concepts: [thing.dictionary] }] }
+- { concept: thing.notebook, lemma: notebook, features: { countable: true }, forms: { pl: notebooks }, audio: auto, examples: [{ text: "My notebook is blue.", concepts: [thing.notebook] }] }
+- { concept: thing.eraser, lemma: eraser, features: { countable: true }, forms: { pl: erasers }, audio: auto, examples: [{ text: "Do you have an eraser?", concepts: [thing.eraser] }] }
+- { concept: thing.ruler, lemma: ruler, features: { countable: true }, forms: { pl: rulers }, audio: auto, examples: [{ text: "I measure the paper with a ruler.", concepts: [thing.ruler] }] }
+- { concept: thing.calendar, lemma: calendar, features: { countable: true }, forms: { pl: calendars }, audio: auto, examples: [{ text: "The calendar is on the wall.", concepts: [thing.calendar] }] }
+- { concept: thing.lesson, lemma: lesson, features: { countable: true }, forms: { pl: lessons }, audio: auto, examples: [{ text: "The lesson starts at nine.", concepts: [thing.lesson] }] }
+- { concept: thing.box, lemma: box, features: { countable: true }, forms: { pl: boxes }, audio: auto, examples: [{ text: "The box is heavy.", concepts: [thing.box] }] }
+- { concept: thing.card, lemma: card, features: { countable: true }, forms: { pl: cards }, audio: auto, examples: [{ text: "I pay with my card.", concepts: [thing.card] }] }
+- { concept: thing.coin, lemma: coin, features: { countable: true }, forms: { pl: coins }, audio: auto, examples: [{ text: "I have a coin in my pocket.", concepts: [thing.coin] }] }
+- { concept: thing.radio, lemma: radio, features: { countable: true }, forms: { pl: radios }, audio: auto, examples: [{ text: "The radio is on.", concepts: [thing.radio] }] }
+- { concept: thing.bottle, lemma: bottle, features: { countable: true }, forms: { pl: bottles }, audio: auto, examples: [{ text: "The bottle is empty.", concepts: [thing.bottle] }] }
+- { concept: thing.euro, lemma: euro, features: { countable: true }, forms: { pl: euros }, audio: auto, examples: [{ text: "That costs five euros.", concepts: [thing.euro] }] }

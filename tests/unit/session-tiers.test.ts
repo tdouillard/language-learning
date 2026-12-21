@@ -16,7 +16,7 @@ const content = loadContent(path.resolve(__dirname, "../../content"));
 const concepts = content.concepts.map((c) => c.value);
 const bundle = (code: string): LanguageBundle => {
   const l = content.languages[code];
-  return { language: l.language!, lexicon: l.lexicon.map((x) => x.value), grammar: l.grammar.map((x) => x.value), curriculum: l.curriculum! };
+  return { language: l.language!, lexicon: l.lexicon.map((x) => x.value), grammar: l.grammar.map((x) => x.value), dialogues: l.dialogues.map((x) => x.value), curriculum: l.curriculum! };
 };
 const game: GamePrefs = { mode: "recommended", preferredMechanics: [], preferredSkills: [], disabledThemes: [], disabledGames: [] };
 const now = new Date("2026-01-10T10:00:00Z");

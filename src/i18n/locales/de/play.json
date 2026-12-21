@@ -15,6 +15,7 @@
     "open": "Offen"
   },
   "mastery": "{pct} % gemeistert",
+  "goal": "Ziel: {goal}",
   "free": {
     "title": "Freies Spiel",
     "empty": "Für diesen Kurs ist kein Spiel aktiviert."
@@ -58,6 +59,17 @@
     "rules_other": "{n} Regeln",
     "newWord": "Neues Wort",
     "newRule": "Grammatikregel",
+    "newDialogue": "Gespräch",
+    "cast": {
+      "you": "Du", "neighbour": "Nachbarin", "doctor": "Arzt", "receptionist": "Rezeptionist", "waiter": "Kellner",
+      "baker": "Bäcker", "friend": "Freund", "passerby": "Passant", "clerk": "Mitarbeiter"
+    },
+    "showTranslation": "Übersetzung anzeigen",
+    "listenLine": "Zeile {n} anhören",
+    "questions_one": "{n} Frage",
+    "questions_other": "{n} Fragen",
+    "dialogueSummary": "Du liest ein kurzes Gespräch und beantwortest {questions}.",
+    "dialogueRead": "Du liest ein kurzes Gespräch.",
     "examples": "Beispiele",
     "articleLegend": "Rahmen: {items}",
     "articleItem": "{style} = {article}",

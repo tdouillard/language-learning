@@ -1,0 +1,29 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: home.floor, lemma: "vloer", features: { gender: common }, forms: { pl: "vloeren" }, audio: auto, examples: [{ text: "De vloer is schoon.", concepts: [home.floor] }] }
+- { concept: home.wall, lemma: "muur", features: { gender: common }, forms: { pl: "muren" }, audio: auto, examples: [{ text: "De muur is wit.", concepts: [home.wall] }] }
+- { concept: home.roof, lemma: "dak", features: { gender: neuter }, forms: { pl: "daken" }, audio: auto, examples: [{ text: "Het dak is rood.", concepts: [home.roof] }] }
+- { concept: home.stairs, lemma: "trap", features: { gender: common }, forms: { pl: "trappen" }, audio: auto, examples: [{ text: "De trap is steil.", concepts: [home.stairs] }] }
+- { concept: home.sofa, lemma: "bank", features: { gender: common }, forms: { pl: "banken" }, audio: auto, examples: [{ text: "We zitten op de bank.", concepts: [home.sofa] }] }
+- { concept: home.fridge, lemma: "koelkast", features: { gender: common }, forms: { pl: "koelkasten" }, audio: auto, examples: [{ text: "De melk staat in de koelkast.", concepts: [home.fridge] }] }
+- { concept: home.oven, lemma: "oven", features: { gender: common }, forms: { pl: "ovens" }, audio: auto, examples: [{ text: "De oven is heet.", concepts: [home.oven] }] }
+- { concept: home.shower, lemma: "douche", features: { gender: common }, forms: { pl: "douches" }, audio: auto, examples: [{ text: "Ik neem een douche.", concepts: [home.shower] }] }
+- { concept: home.toilet, lemma: "toilet", features: { gender: neuter }, forms: { pl: "toiletten" }, audio: auto, examples: [{ text: "Het toilet is schoon.", concepts: [home.toilet] }] }
+- { concept: home.mirror, lemma: "spiegel", features: { gender: common }, forms: { pl: "spiegels" }, audio: auto, examples: [{ text: "De spiegel hangt aan de muur.", concepts: [home.mirror] }] }
+- { concept: home.pillow, lemma: "kussen", features: { gender: neuter }, forms: { pl: "kussens" }, audio: auto, examples: [{ text: "Het kussen is zacht.", concepts: [home.pillow] }] }
+- { concept: home.blanket, lemma: "deken", features: { gender: common }, forms: { pl: "dekens" }, audio: auto, examples: [{ text: "Ik heb een warme deken nodig.", concepts: [home.blanket] }] }
+- { concept: home.towel, lemma: "handdoek", features: { gender: common }, forms: { pl: "handdoeken" }, audio: auto, examples: [{ text: "De handdoek is nat.", concepts: [home.towel] }] }
+- { concept: home.toothbrush, lemma: "tandenborstel", features: { gender: common }, forms: { pl: "tandenborstels" }, audio: auto, examples: [{ text: "Mijn tandenborstel is blauw.", concepts: [home.toothbrush] }] }
+- { concept: home.soap, lemma: "zeep", features: { gender: common }, forms: { pl: "zepen" }, audio: auto, examples: [{ text: "De zeep ruikt lekker.", concepts: [home.soap] }] }
+- { concept: home.cupboard, lemma: "kast", features: { gender: common }, forms: { pl: "kasten" }, audio: auto, examples: [{ text: "De borden staan in de kast.", concepts: [home.cupboard] }] }
+- { concept: home.livingroom, lemma: "woonkamer", features: { gender: common }, forms: { pl: "woonkamers" }, audio: auto, examples: [{ text: "We zitten in de woonkamer.", concepts: [home.livingroom] }] }
+- { concept: home.bedroom, lemma: "slaapkamer", features: { gender: common }, forms: { pl: "slaapkamers" }, audio: auto, examples: [{ text: "Mijn slaapkamer is klein.", concepts: [home.bedroom] }] }
+- { concept: home.curtain, lemma: "gordijn", features: { gender: neuter }, forms: { pl: "gordijnen" }, audio: auto, examples: [{ text: "Het gordijn is blauw.", concepts: [home.curtain] }] }
+- { concept: home.washingmachine, lemma: "wasmachine", features: { gender: common }, forms: { pl: "wasmachines" }, audio: auto, examples: [{ text: "De wasmachine is nieuw.", concepts: [home.washingmachine] }] }
+- { concept: home.fork, lemma: "vork", features: { gender: common }, forms: { pl: "vorken" }, audio: auto, examples: [{ text: "Geef mij de vork, alsjeblieft.", concepts: [home.fork] }] }
+- { concept: home.knife, lemma: "mes", features: { gender: neuter }, forms: { pl: "messen" }, audio: auto, examples: [{ text: "Het mes is scherp.", concepts: [home.knife] }] }
+- { concept: home.spoon, lemma: "lepel", features: { gender: common }, forms: { pl: "lepels" }, audio: auto, examples: [{ text: "Ik eet soep met een lepel.", concepts: [home.spoon] }] }
+- { concept: home.plate, lemma: "bord", features: { gender: neuter }, forms: { pl: "borden" }, audio: auto, examples: [{ text: "Het bord is leeg.", concepts: [home.plate] }] }
+- { concept: home.glass, lemma: "glas", features: { gender: neuter }, forms: { pl: "glazen" }, audio: auto, examples: [{ text: "Ik drink water uit een glas.", concepts: [home.glass] }] }
+- { concept: home.cup, lemma: "kopje", features: { gender: neuter }, forms: { pl: "kopjes" }, audio: auto, examples: [{ text: "Het kopje is warm.", concepts: [home.cup] }] }
+- { concept: home.pan, lemma: "koekenpan", features: { gender: common }, forms: { pl: "koekenpannen" }, audio: auto, examples: [{ text: "Het ei zit in de koekenpan.", concepts: [home.pan] }] }
+- { concept: home.bowl, lemma: "kom", features: { gender: common }, forms: { pl: "kommen" }, audio: auto, examples: [{ text: "Er zit soep in de kom.", concepts: [home.bowl] }] }

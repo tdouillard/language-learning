@@ -17,7 +17,7 @@ function bundle(code: string): LanguageBundle {
     language: l.language!,
     lexicon: l.lexicon.map((x) => x.value),
     grammar: l.grammar.map((x) => x.value),
-    curriculum: l.curriculum ?? { units: [] },
+    dialogues: l.dialogues.map((x) => x.value), curriculum: l.curriculum ?? { units: [] },
   };
 }
 const bank = (target: string, source: string, seed = 3) =>

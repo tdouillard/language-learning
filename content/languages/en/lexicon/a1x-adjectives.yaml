@@ -1,0 +1,30 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: adj.high, lemma: "high", audio: auto, examples: [{ text: "The tower is very high.", concepts: [adj.high] }] }
+- { concept: adj.low, lemma: "low", audio: auto, examples: [{ text: "The chair is low.", concepts: [adj.low] }] }
+- { concept: adj.wide, lemma: "wide", audio: auto, examples: [{ text: "The road is wide.", concepts: [adj.wide] }] }
+- { concept: adj.narrow, lemma: "narrow", audio: auto, examples: [{ text: "The path is narrow.", concepts: [adj.narrow] }] }
+- { concept: adj.thin, lemma: "thin", audio: auto, examples: [{ text: "That paper is thin.", concepts: [adj.thin] }] }
+- { concept: adj.light, lemma: "light", audio: auto, examples: [{ text: "My bag is light.", concepts: [adj.light] }] }
+- { concept: adj.dark, lemma: "dark", audio: auto, examples: [{ text: "The night is dark.", concepts: [adj.dark] }] }
+- { concept: adj.open, lemma: "open", audio: auto, examples: [{ text: "The shop is open.", concepts: [adj.open] }] }
+- { concept: adj.closed, lemma: "closed", audio: auto, examples: [{ text: "The door is closed.", concepts: [adj.closed] }] }
+- { concept: adj.rich, lemma: "rich", audio: auto, examples: [{ text: "He is very rich.", concepts: [adj.rich] }] }
+- { concept: adj.poor, lemma: "poor", audio: auto, examples: [{ text: "The village is poor.", concepts: [adj.poor] }] }
+- { concept: adj.nice, lemma: "nice", audio: auto, examples: [{ text: "She is very nice.", concepts: [adj.nice] }] }
+- { concept: adj.wet, lemma: "wet", audio: auto, examples: [{ text: "My coat is wet.", concepts: [adj.wet] }] }
+- { concept: adj.dry, lemma: "dry", audio: auto, examples: [{ text: "The wood is dry.", concepts: [adj.dry] }] }
+- { concept: adj.quiet, lemma: "quiet", audio: auto, examples: [{ text: "The room is very quiet.", concepts: [adj.quiet] }] }
+- { concept: adj.loud, lemma: "loud", audio: auto, examples: [{ text: "The music is very loud.", concepts: [adj.loud] }] }
+- { concept: adj.wrong, lemma: "wrong", audio: auto, examples: [{ text: "The answer is wrong.", concepts: [adj.wrong] }] }
+- { concept: adj.right, lemma: "right", audio: auto, examples: [{ text: "The answer is right.", concepts: [adj.right] }] }
+- { concept: adj.sick, lemma: "sick", audio: auto, examples: [{ text: "My child is sick.", concepts: [adj.sick] }] }
+- { concept: adj.healthy, lemma: "healthy", audio: auto, examples: [{ text: "Vegetables are healthy.", concepts: [adj.healthy] }] }
+- { concept: adj.alone, lemma: "alone", audio: auto, examples: [{ text: "I am home alone today.", concepts: [adj.alone] }] }
+- { concept: adj.sure, lemma: "sure", audio: auto, examples: [{ text: "I am sure of it.", concepts: [adj.sure] }] }
+- { concept: adj.funny, lemma: "funny", audio: auto, examples: [{ text: "The story is very funny.", concepts: [adj.funny] }] }
+- { concept: adj.sunny, lemma: "sunny", audio: auto, examples: [{ text: "It is sunny today.", concepts: [adj.sunny] }] }
+- { concept: adj.cloudy, lemma: "cloudy", audio: auto, examples: [{ text: "The sky is cloudy.", concepts: [adj.cloudy] }] }
+- { concept: adj.windy, lemma: "windy", audio: auto, examples: [{ text: "It is very windy on the beach.", concepts: [adj.windy] }] }
+- { concept: adj.rainy, lemma: "rainy", audio: auto, examples: [{ text: "It is a rainy day.", concepts: [adj.rainy] }] }
+- { concept: adj.next, lemma: "next", audio: auto, examples: [{ text: "The next train leaves at ten.", concepts: [adj.next] }] }
+- { concept: adj.tasty, lemma: "tasty", audio: auto, examples: [{ text: "The soup is very tasty.", concepts: [adj.tasty] }] }

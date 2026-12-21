@@ -23,6 +23,7 @@ const de: LanguageBundle = {
     { concept: "b", lemma: "Brot", features: {}, forms: {}, examples: [] },
   ],
   grammar: [],
+  dialogues: [],
   curriculum: { units: [{ id: "u1", cefr: "A1", title: { en: "U" }, lessons: [
     { id: "l1", title: { en: "Basics" }, concepts: ["a"], grammar: [], unlock: { after: null } },
     { id: "l2", title: { en: "More" }, concepts: ["b"], grammar: [], unlock: { after: "l1" } },

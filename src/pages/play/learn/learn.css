@@ -25,6 +25,21 @@
 .learn__chip--art2 { color: var(--pb-ok); border-style: dotted; }
 .learn__chip--art3 { color: var(--pb-bad); border-style: double; }
 .learn__legend { margin: 0; color: var(--pb-mute); }
+.learn__goal { margin: 0; color: var(--pb-mute); font-weight: 700; }
+/* Dialogue: a chat list; speakers alternate sides (start / end of the row). Tap targets are >= --pb-tap. */
+.learn__dialogue { justify-items: stretch; text-align: start; }
+.dlg { display: grid; gap: var(--pb-s3); margin: 0; padding: 0; list-style: none; }
+.dlg__line { max-width: 88%; display: grid; gap: var(--pb-s1); padding: var(--pb-s3) var(--pb-s4); border-radius: var(--pb-r2); background: var(--pb-bg-2); box-shadow: var(--pb-inset-sm); }
+.dlg__line--start { justify-self: start; }
+.dlg__line--end { justify-self: end; background: var(--pb-bg); box-shadow: var(--pb-raise-sm); }
+.dlg__who { color: var(--pb-mute); font-weight: 800; }
+.dlg__text { margin: 0; font-size: var(--pb-fs-lg); font-weight: 700; overflow-wrap: anywhere; }
+.dlg__actions { display: flex; flex-wrap: wrap; gap: var(--pb-s2); }
+.dlg__btn {
+  min-height: var(--pb-tap); min-width: var(--pb-tap); padding: 0 var(--pb-s3); border: 0; border-radius: var(--pb-r1);
+  background: var(--pb-bg); box-shadow: var(--pb-raise-sm); color: var(--pb-text); font: inherit; font-size: var(--pb-fs-sm, inherit); font-weight: 700; cursor: pointer;
+}
+.dlg__translation { margin: 0; }
 .learn__question { margin: 0; font-size: var(--pb-fs-lg); font-weight: 800; }
 .learn__opts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--pb-s3); width: 100%; }
 .learn__opt {

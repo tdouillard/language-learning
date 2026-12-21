@@ -1,0 +1,54 @@
+# Machine-written; needs native-speaker review before release.
+- id: nl.dlg.ask-way-1
+  cefr: A1
+  title: { en: "Asking the way to the station", fr: "Demander le chemin de la gare", de: "Nach dem Weg zum Bahnhof fragen", nl: "De weg naar het station vragen" }
+  cast: [you, passerby]
+  concepts: [place.station, question.where, verb.go, word.thanks]
+  lines:
+    - { who: you, text: "Pardon, waar is het station?", translation: { en: "Excuse me, where is the station?", fr: "Pardon, où est la gare ?", de: "Entschuldigung, wo ist der Bahnhof?", nl: "Pardon, waar is het station?" } }
+    - { who: passerby, text: "Het station? Dat is hier vlakbij.", translation: { en: "The station? It's close by here.", fr: "La gare ? C'est tout près d'ici.", de: "Der Bahnhof? Der ist ganz in der Nähe.", nl: "Het station? Dat is hier vlakbij." } }
+    - { who: passerby, text: "U gaat hier rechtdoor. Dan gaat u links.", translation: { en: "Go straight on here. Then go left.", fr: "Vous allez tout droit ici. Ensuite, vous tournez à gauche.", de: "Sie gehen hier geradeaus. Dann gehen Sie links.", nl: "U gaat hier rechtdoor. Dan gaat u links." } }
+    - { who: you, text: "Rechtdoor, en dan links?", translation: { en: "Straight on, and then left?", fr: "Tout droit, puis à gauche ?", de: "Geradeaus und dann links?", nl: "Rechtdoor, en dan links?" } }
+    - { who: passerby, text: "Ja, precies. Het station is op de hoek.", translation: { en: "Yes, exactly. The station is on the corner.", fr: "Oui, exactement. La gare est au coin de la rue.", de: "Ja, genau. Der Bahnhof ist an der Ecke.", nl: "Ja, precies. Het station is op de hoek." } }
+    - { who: you, text: "Dank u wel!", translation: { en: "Thank you very much!", fr: "Merci beaucoup !", de: "Vielen Dank!", nl: "Dank u wel!" } }
+  questions:
+    - { prompt: { en: "What does the passerby say first?", fr: "Que dit d'abord la personne ?", de: "Was sagt die Person zuerst?", nl: "Wat zegt de voorbijganger eerst?" }, options: ["rechtdoor", "links", "terug"], answer: 0 }
+    - { prompt: { en: "Where is the station?", fr: "Où est la gare ?", de: "Wo ist der Bahnhof?", nl: "Waar is het station?" }, options: ["op de hoek", "bij de bank", "in de stad"], answer: 0 }
+
+- id: nl.dlg.hotel-1
+  cefr: A2
+  title: { en: "Checking in at a hotel", fr: "S'enregistrer à l'hôtel", de: "Im Hotel einchecken", nl: "Inchecken bij het hotel" }
+  cast: [you, receptionist]
+  concepts: [place.hotel, travel.passport, travel.luggage, food.breakfast, verb.have, verb.can]
+  lines:
+    - { who: you, text: "Goedenavond. Ik heb een kamer gereserveerd op naam van Jansen.", translation: { en: "Good evening. I have a room booked under the name Jansen.", fr: "Bonsoir. J'ai réservé une chambre au nom de Jansen.", de: "Guten Abend. Ich habe ein Zimmer auf den Namen Jansen reserviert.", nl: "Goedenavond. Ik heb een kamer gereserveerd op naam van Jansen." } }
+    - { who: receptionist, text: "Goedenavond. Mag ik uw paspoort zien?", translation: { en: "Good evening. May I see your passport?", fr: "Bonsoir. Puis-je voir votre passeport ?", de: "Guten Abend. Darf ich Ihren Reisepass sehen?", nl: "Goedenavond. Mag ik uw paspoort zien?" } }
+    - { who: you, text: "Alstublieft. Hoe laat is het ontbijt?", translation: { en: "Here you are. What time is breakfast?", fr: "Voilà. À quelle heure est le petit-déjeuner ?", de: "Bitte schön. Wann gibt es Frühstück?", nl: "Alstublieft. Hoe laat is het ontbijt?" } }
+    - { who: receptionist, text: "Het ontbijt is van zeven tot tien uur.", translation: { en: "Breakfast is from seven to ten o'clock.", fr: "Le petit-déjeuner est de sept heures à dix heures.", de: "Das Frühstück gibt es von sieben bis zehn Uhr.", nl: "Het ontbijt is van zeven tot tien uur." } }
+    - { who: you, text: "Kan ik mijn koffer hier even laten?", translation: { en: "Can I leave my suitcase here for a moment?", fr: "Est-ce que je peux laisser ma valise ici un moment ?", de: "Kann ich meinen Koffer kurz hier lassen?", nl: "Kan ik mijn koffer hier even laten?" } }
+    - { who: receptionist, text: "Natuurlijk. Uw kamer is op de tweede verdieping. Er is ook een lift.", translation: { en: "Of course. Your room is on the second floor. There is also a lift.", fr: "Bien sûr. Votre chambre est au deuxième étage. Il y a aussi un ascenseur.", de: "Natürlich. Ihr Zimmer ist im zweiten Stock. Es gibt auch einen Aufzug.", nl: "Natuurlijk. Uw kamer is op de tweede verdieping. Er is ook een lift." } }
+    - { who: you, text: "Hoe laat moet ik uitchecken?", translation: { en: "What time do I have to check out?", fr: "À quelle heure dois-je quitter la chambre ?", de: "Wann muss ich auschecken?", nl: "Hoe laat moet ik uitchecken?" } }
+    - { who: receptionist, text: "Uiterlijk om elf uur.", translation: { en: "No later than eleven o'clock.", fr: "Au plus tard à onze heures.", de: "Spätestens um elf Uhr.", nl: "Uiterlijk om elf uur." } }
+  questions:
+    - { prompt: { en: "What does the receptionist ask to see?", fr: "Que demande à voir la réceptionniste ?", de: "Was möchte die Rezeptionistin sehen?", nl: "Wat wil de receptionist zien?" }, options: ["paspoort", "koffer", "ontbijt"], answer: 0 }
+    - { prompt: { en: "When must the guest check out?", fr: "À quelle heure le client doit-il quitter l'hôtel ?", de: "Wann muss der Gast auschecken?", nl: "Wanneer moet de gast uitchecken?" }, options: ["uiterlijk om elf uur", "om tien uur", "om zeven uur"], answer: 0 }
+
+- id: nl.dlg.ticket-1
+  cefr: A2
+  title: { en: "Buying a train ticket", fr: "Acheter un billet de train", de: "Eine Zugfahrkarte kaufen", nl: "Een treinkaartje kopen" }
+  cast: [you, clerk]
+  concepts: [transport.train, transport.ticket, place.station, verb.buy, verb.want, thing.money]
+  lines:
+    - { who: you, text: "Goedemiddag. Ik wil graag een kaartje naar Utrecht.", translation: { en: "Good afternoon. I'd like a ticket to Utrecht, please.", fr: "Bonjour. Je voudrais un billet pour Utrecht, s'il vous plaît.", de: "Guten Tag. Ich möchte bitte eine Fahrkarte nach Utrecht.", nl: "Goedemiddag. Ik wil graag een kaartje naar Utrecht." } }
+    - { who: clerk, text: "Enkele reis of retour?", translation: { en: "Single or return?", fr: "Aller simple ou aller-retour ?", de: "Einfach oder hin und zurück?", nl: "Enkele reis of retour?" } }
+    - { who: you, text: "Retour, alstublieft.", translation: { en: "Return, please.", fr: "Aller-retour, s'il vous plaît.", de: "Hin und zurück, bitte.", nl: "Retour, alstublieft." } }
+    - { who: clerk, text: "Wanneer wilt u reizen?", translation: { en: "When do you want to travel?", fr: "Quand voulez-vous voyager ?", de: "Wann möchten Sie reisen?", nl: "Wanneer wilt u reizen?" } }
+    - { who: you, text: "Vandaag om tien uur, als het kan.", translation: { en: "Today at ten o'clock, if possible.", fr: "Aujourd'hui à dix heures, si c'est possible.", de: "Heute um zehn Uhr, wenn es geht.", nl: "Vandaag om tien uur, als het kan." } }
+    - { who: clerk, text: "Dat kan. Er is een trein om tien over tien.", translation: { en: "That's possible. There is a train at ten past ten.", fr: "C'est possible. Il y a un train à dix heures dix.", de: "Das geht. Es gibt einen Zug um zehn nach zehn.", nl: "Dat kan. Er is een trein om tien over tien." } }
+    - { who: you, text: "Hoeveel kost dat?", translation: { en: "How much is that?", fr: "Ça coûte combien ?", de: "Was kostet das?", nl: "Hoeveel kost dat?" } }
+    - { who: clerk, text: "Dat is zeventien euro vijftig.", translation: { en: "That's seventeen euros fifty.", fr: "Ça fait dix-sept euros cinquante.", de: "Das macht siebzehn Euro fünfzig.", nl: "Dat is zeventien euro vijftig." } }
+    - { who: you, text: "Kan ik met pin betalen?", translation: { en: "Can I pay by card?", fr: "Est-ce que je peux payer par carte ?", de: "Kann ich mit Karte bezahlen?", nl: "Kan ik met pin betalen?" } }
+    - { who: clerk, text: "Ja, dat kan. Uw trein vertrekt van spoor drie.", translation: { en: "Yes, of course. Your train leaves from platform three.", fr: "Oui, bien sûr. Votre train part de la voie trois.", de: "Ja, natürlich. Ihr Zug fährt von Gleis drei.", nl: "Ja, dat kan. Uw trein vertrekt van spoor drie." } }
+  questions:
+    - { prompt: { en: "How much is the ticket?", fr: "Combien coûte le billet ?", de: "Wie viel kostet die Fahrkarte?", nl: "Hoeveel kost het kaartje?" }, options: ["zeventien euro vijftig", "zeven euro vijftig", "zeventig euro"], answer: 0 }
+    - { prompt: { en: "Which platform does the train leave from?", fr: "De quelle voie part le train ?", de: "Von welchem Gleis fährt der Zug?", nl: "Van welk spoor vertrekt de trein?" }, options: ["spoor drie", "spoor tien", "spoor één"], answer: 0 }
