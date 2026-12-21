@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: town.townhall, lemma: "Rathaus", features: { gender: n }, forms: { pl: "Rathäuser" }, audio: auto, examples: [{ text: "Das Rathaus liegt neben der Kirche.", concepts: [town.townhall] }] }
+- { concept: town.policestation, lemma: "Polizeiwache", features: { gender: f }, forms: { pl: "Polizeiwachen" }, audio: auto, examples: [{ text: "Ich muss zur Polizeiwache und Anzeige erstatten.", concepts: [town.policestation] }] }
+- { concept: town.firestation, lemma: "Feuerwache", features: { gender: f }, forms: { pl: "Feuerwachen" }, audio: auto, examples: [{ text: "Die Feuerwache ist ganz in unserer Nähe.", concepts: [town.firestation] }] }
+- { concept: town.square, lemma: "Platz", features: { gender: m }, forms: { pl: "Plätze" }, audio: auto, examples: [{ text: "Auf dem Platz ist samstags Markt.", concepts: [town.square] }] }
+- { concept: town.tower, lemma: "Turm", features: { gender: m }, forms: { pl: "Türme" }, audio: auto, examples: [{ text: "Der Turm ist etwa hundert Meter hoch.", concepts: [town.tower] }] }
+- { concept: town.castle, lemma: "Burg", features: { gender: f }, forms: { pl: "Burgen" }, audio: auto, examples: [{ text: "Die Burg ist für Besucher geöffnet.", concepts: [town.castle] }] }
+- { concept: town.fountain, lemma: "Brunnen", features: { gender: m }, forms: { pl: "Brunnen" }, audio: auto, examples: [{ text: "Kinder spielen am Brunnen.", concepts: [town.fountain] }] }
+- { concept: town.bench, lemma: "Bank", features: { gender: f }, forms: { pl: "Bänke" }, audio: auto, examples: [{ text: "Wir setzen uns kurz auf die Bank.", concepts: [town.bench] }] }
+- { concept: town.statue, lemma: "Statue", features: { gender: f }, forms: { pl: "Statuen" }, audio: auto, examples: [{ text: "Die Statue steht mitten auf dem Platz.", concepts: [town.statue] }] }
+- { concept: town.permit, lemma: "Genehmigung", features: { gender: f }, forms: { pl: "Genehmigungen" }, audio: auto, examples: [{ text: "Für die Terrasse braucht man eine Genehmigung.", concepts: [town.permit] }] }
+- { concept: town.registration, lemma: "Anmeldung", features: { gender: f }, forms: { pl: "Anmeldungen" }, audio: auto, examples: [{ text: "Die Anmeldung bei der Stadt ist Pflicht.", concepts: [town.registration] }] }
+- { concept: town.form, lemma: "Formular", features: { gender: n }, forms: { pl: "Formulare" }, audio: auto, examples: [{ text: "Füllen Sie das Formular mit einem Stift aus.", concepts: [town.form] }] }
+- { concept: town.tax, lemma: "Steuer", features: { gender: f }, forms: { pl: "Steuern" }, audio: auto, examples: [{ text: "Die Steuer auf Autos ist hoch.", concepts: [town.tax] }] }
+- { concept: town.council, lemma: "Gemeinderat", features: { gender: m }, forms: { pl: "Gemeinderäte" }, audio: auto, examples: [{ text: "Der Gemeinderat tagt am Dienstag.", concepts: [town.council] }] }
+- { concept: town.mayor, lemma: "Bürgermeister", features: { gender: m }, forms: { pl: "Bürgermeister" }, audio: auto, examples: [{ text: "Der Bürgermeister eröffnet den neuen Park.", concepts: [town.mayor] }] }
+- { concept: town.resident, lemma: "Einwohner", features: { gender: m }, forms: { pl: "Einwohner" }, audio: auto, examples: [{ text: "Die Einwohner des Viertels sind zufrieden.", concepts: [town.resident] }] }
+- { concept: town.noise, lemma: "Lärm", features: { gender: m }, audio: auto, examples: [{ text: "Der Lärm vom Verkehr ist laut.", concepts: [town.noise] }] }
+- { concept: town.bin, lemma: "Mülleimer", features: { gender: m }, forms: { pl: "Mülleimer" }, audio: auto, examples: [{ text: "Wirf das Papier in den Mülleimer.", concepts: [town.bin] }] }
+- { concept: town.lamppost, lemma: "Laterne", features: { gender: f }, forms: { pl: "Laternen" }, audio: auto, examples: [{ text: "An der Laterne hängt ein Schild.", concepts: [town.lamppost] }] }
+- { concept: town.crowd, lemma: "Menge", features: { gender: f }, forms: { pl: "Mengen" }, audio: auto, examples: [{ text: "Vor der Tür steht eine große Menge.", concepts: [town.crowd] }] }
+- { concept: town.busstop, lemma: "Haltestelle", features: { gender: f }, forms: { pl: "Haltestellen" }, audio: auto, examples: [{ text: "Die Haltestelle ist auf der anderen Straßenseite.", concepts: [town.busstop] }] }
+- { concept: town.entrance, lemma: "Eingang", features: { gender: m }, forms: { pl: "Eingänge" }, audio: auto, examples: [{ text: "Der Eingang ist auf der Rückseite.", concepts: [town.entrance] }] }
+- { concept: town.complaint, lemma: "Beschwerde", features: { gender: f }, forms: { pl: "Beschwerden" }, audio: auto, examples: [{ text: "Ich habe eine Beschwerde wegen des Lärms.", concepts: [town.complaint] }] }
+- { concept: town.district, lemma: "Viertel", features: { gender: n }, forms: { pl: "Viertel" }, audio: auto, examples: [{ text: "Unser neues Haus liegt in einem ruhigen Viertel.", concepts: [town.district] }] }

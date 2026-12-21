@@ -1,0 +1,14 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: everyday.candle, lemma: candle, features: { countable: true }, forms: { pl: candles }, audio: auto, examples: [{ text: "We light a candle at dinner.", concepts: [everyday.candle] }] }
+- { concept: everyday.tape, lemma: tape, features: { countable: true }, forms: { pl: tapes }, audio: auto, examples: [{ text: "Seal the box with tape.", concepts: [everyday.tape] }] }
+- { concept: everyday.rope, lemma: rope, features: { countable: true }, forms: { pl: ropes }, audio: auto, examples: [{ text: "The rope is strong enough for the boat.", concepts: [everyday.rope] }] }
+- { concept: everyday.hammer, lemma: hammer, features: { countable: true }, forms: { pl: hammers }, audio: auto, examples: [{ text: "Take the hammer and hit the nail in.", concepts: [everyday.hammer] }] }
+- { concept: everyday.screwdriver, lemma: screwdriver, features: { countable: true }, forms: { pl: screwdrivers }, audio: auto, examples: [{ text: "I tighten the screw with a screwdriver.", concepts: [everyday.screwdriver] }] }
+- { concept: everyday.nail, lemma: nail, features: { countable: true }, forms: { pl: nails }, audio: auto, examples: [{ text: "The nail is crooked in the wall.", concepts: [everyday.nail] }] }
+- { concept: everyday.torch, lemma: torch, features: { countable: true }, forms: { pl: torches }, audio: auto, examples: [{ text: "Take a torch with you into the tent.", concepts: [everyday.torch] }] }
+- { concept: everyday.brush, lemma: brush, features: { countable: true }, forms: { pl: brushes }, audio: auto, examples: [{ text: "My brush is in the bathroom.", concepts: [everyday.brush] }] }
+- { concept: everyday.comb, lemma: comb, features: { countable: true }, forms: { pl: combs }, audio: auto, examples: [{ text: "I comb my hair with a comb.", concepts: [everyday.comb] }] }
+- { concept: everyday.razor, lemma: razor, features: { countable: true }, forms: { pl: razors }, audio: auto, examples: [{ text: "The razor belongs to my father.", concepts: [everyday.razor] }] }
+- { concept: everyday.shampoo, lemma: shampoo, features: { countable: true }, forms: { pl: shampoos }, audio: auto, examples: [{ text: "This shampoo smells of apple.", concepts: [everyday.shampoo] }] }
+- { concept: everyday.toiletpaper, lemma: "toilet paper", features: { countable: false }, audio: auto, examples: [{ text: "There is no toilet paper left.", concepts: [everyday.toiletpaper] }] }
+- { concept: everyday.glue, lemma: glue, features: { countable: false }, audio: auto, examples: [{ text: "I use glue to stick the photo on.", concepts: [everyday.glue] }] }

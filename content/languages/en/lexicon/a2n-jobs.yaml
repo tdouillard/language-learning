@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: person.engineer, lemma: engineer, features: { countable: true }, forms: { pl: engineers }, audio: auto, examples: [{ text: "My brother is an engineer at a construction company.", concepts: [person.engineer] }] }
+- { concept: person.lawyer, lemma: lawyer, features: { countable: true }, forms: { pl: lawyers }, audio: auto, examples: [{ text: "The lawyer helps me with the contract.", concepts: [person.lawyer] }] }
+- { concept: person.secretary, lemma: secretary, features: { countable: true }, forms: { pl: secretaries }, audio: auto, examples: [{ text: "The secretary makes the appointments.", concepts: [person.secretary] }] }
+- { concept: person.electrician, lemma: electrician, features: { countable: true }, forms: { pl: electricians }, audio: auto, examples: [{ text: "The electrician fixes the light in the hallway.", concepts: [person.electrician] }] }
+- { concept: person.plumber, lemma: plumber, features: { countable: true }, forms: { pl: plumbers }, audio: auto, examples: [{ text: "The plumber is coming tomorrow to fix the tap.", concepts: [person.plumber] }] }
+- { concept: person.painter, lemma: painter, features: { countable: true }, forms: { pl: painters }, audio: auto, examples: [{ text: "The painter paints the wall white.", concepts: [person.painter] }] }
+- { concept: person.journalist, lemma: journalist, features: { countable: true }, forms: { pl: journalists }, audio: auto, examples: [{ text: "The journalist writes an article about the weather.", concepts: [person.journalist] }] }
+- { concept: person.accountant, lemma: accountant, features: { countable: true }, forms: { pl: accountants }, audio: auto, examples: [{ text: "The accountant checks the figures.", concepts: [person.accountant] }] }
+- { concept: person.architect, lemma: architect, features: { countable: true }, forms: { pl: architects }, audio: auto, examples: [{ text: "The architect draws our new house.", concepts: [person.architect] }] }
+- { concept: person.firefighter, lemma: firefighter, features: { countable: true }, forms: { pl: firefighters }, audio: auto, examples: [{ text: "The firefighter puts out the fire.", concepts: [person.firefighter] }] }
+- { concept: person.builder, lemma: builder, features: { countable: true }, forms: { pl: builders }, audio: auto, examples: [{ text: "The builders start work at seven o'clock.", concepts: [person.builder] }] }
+- { concept: person.vet, lemma: vet, features: { countable: true }, forms: { pl: vets }, audio: auto, examples: [{ text: "The vet examines my dog.", concepts: [person.vet] }] }
+- { concept: person.scientist, lemma: scientist, features: { countable: true }, forms: { pl: scientists }, audio: auto, examples: [{ text: "The scientist does research on water.", concepts: [person.scientist] }] }
+- { concept: person.judge, lemma: judge, features: { countable: true }, forms: { pl: judges }, audio: auto, examples: [{ text: "The judge announces the verdict.", concepts: [person.judge] }] }
+- { concept: person.soldier, lemma: soldier, features: { countable: true }, forms: { pl: soldiers }, audio: auto, examples: [{ text: "The soldier stands at the gate.", concepts: [person.soldier] }] }
+- { concept: person.priest, lemma: priest, features: { countable: true }, forms: { pl: priests }, audio: auto, examples: [{ text: "The priest preaches in the church.", concepts: [person.priest] }] }
+- { concept: person.actor, lemma: actor, features: { countable: true }, forms: { pl: actors }, audio: auto, examples: [{ text: "The actor plays the lead role in the film.", concepts: [person.actor] }] }
+- { concept: person.singer, lemma: singer, features: { countable: true }, forms: { pl: singers }, audio: auto, examples: [{ text: "The singer sings a beautiful song.", concepts: [person.singer] }] }
+- { concept: person.photographer, lemma: photographer, features: { countable: true }, forms: { pl: photographers }, audio: auto, examples: [{ text: "The photographer takes pictures at the wedding.", concepts: [person.photographer] }] }
+- { concept: person.programmer, lemma: programmer, features: { countable: true }, forms: { pl: programmers }, audio: auto, examples: [{ text: "The programmer builds a new app.", concepts: [person.programmer] }] }
+- { concept: person.cleaner, lemma: cleaner, features: { countable: true }, forms: { pl: cleaners }, audio: auto, examples: [{ text: "The cleaner comes every Friday.", concepts: [person.cleaner] }] }
+- { concept: person.guard, lemma: guard, features: { countable: true }, forms: { pl: guards }, audio: auto, examples: [{ text: "The guard checks the entrance.", concepts: [person.guard] }] }
+- { concept: person.receptionist, lemma: receptionist, features: { countable: true }, forms: { pl: receptionists }, audio: auto, examples: [{ text: "The receptionist answers the phone.", concepts: [person.receptionist] }] }
+- { concept: person.tailor, lemma: tailor, features: { countable: true }, forms: { pl: tailors }, audio: auto, examples: [{ text: "The tailor alters the jacket.", concepts: [person.tailor] }] }

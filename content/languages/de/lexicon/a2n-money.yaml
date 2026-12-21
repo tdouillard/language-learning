@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: money.budget, lemma: "Budget", features: { gender: n }, forms: { pl: "Budgets" }, audio: auto, examples: [{ text: "Mein Budget für diesen Monat ist klein.", concepts: [money.budget] }] }
+- { concept: money.interest, lemma: "Zins", features: { gender: m }, forms: { pl: "Zinsen" }, audio: auto, examples: [{ text: "Die Zinsen auf mein Sparkonto sind niedrig.", concepts: [money.interest] }] }
+- { concept: money.amount, lemma: "Betrag", features: { gender: m }, forms: { pl: "Beträge" }, audio: auto, examples: [{ text: "Der Betrag steht auf der Rechnung.", concepts: [money.amount] }] }
+- { concept: money.note, lemma: "Schein", features: { gender: m }, forms: { pl: "Scheine" }, audio: auto, examples: [{ text: "Ich zahle mit einem Schein über zwanzig Euro.", concepts: [money.note] }] }
+- { concept: money.cash, lemma: "Bargeld", features: { gender: n }, audio: auto, examples: [{ text: "Ich habe kein Bargeld dabei.", concepts: [money.cash] }] }
+- { concept: money.account, lemma: "Konto", features: { gender: n }, forms: { pl: "Konten" }, audio: auto, examples: [{ text: "Mein Konto ist bei der Bank.", concepts: [money.account] }] }
+- { concept: money.transfer, lemma: "Überweisung", features: { gender: f }, forms: { pl: "Überweisungen" }, audio: auto, examples: [{ text: "Ich mache die Überweisung heute.", concepts: [money.transfer] }] }
+- { concept: money.debt, lemma: "Schuld", features: { gender: f }, forms: { pl: "Schulden" }, audio: auto, examples: [{ text: "Er hat viele Schulden.", concepts: [money.debt] }] }
+- { concept: money.credit, lemma: "Guthaben", features: { gender: n }, audio: auto, examples: [{ text: "Ich habe noch Guthaben auf meinem Handy.", concepts: [money.credit] }] }
+- { concept: money.expense, lemma: "Ausgabe", features: { gender: f }, forms: { pl: "Ausgaben" }, audio: auto, examples: [{ text: "Die Ausgaben steigen jeden Monat.", concepts: [money.expense] }] }
+- { concept: money.income, lemma: "Einkommen", features: { gender: n }, forms: { pl: "Einkommen" }, audio: auto, examples: [{ text: "Das Einkommen unserer Familie ist niedrig.", concepts: [money.income] }] }
+- { concept: money.wage, lemma: "Lohn", features: { gender: m }, forms: { pl: "Löhne" }, audio: auto, examples: [{ text: "Der Lohn wird jede Woche gezahlt.", concepts: [money.wage] }] }
+- { concept: money.pension, lemma: "Rente", features: { gender: f }, forms: { pl: "Renten" }, audio: auto, examples: [{ text: "Meine Rente beginnt in fünf Jahren.", concepts: [money.pension] }] }
+- { concept: money.bonus, lemma: "Bonus", features: { gender: m }, forms: { pl: "Boni" }, audio: auto, examples: [{ text: "Am Jahresende bekomme ich einen Bonus.", concepts: [money.bonus] }] }
+- { concept: money.voucher, lemma: "Gutschein", features: { gender: m }, forms: { pl: "Gutscheine" }, audio: auto, examples: [{ text: "Ich habe einen Gutschein für das Geschäft.", concepts: [money.voucher] }] }
+- { concept: money.tip, lemma: "Trinkgeld", features: { gender: n }, audio: auto, examples: [{ text: "Gibst du im Restaurant ein Trinkgeld?", concepts: [money.tip] }] }
+- { concept: money.payment, lemma: "Zahlung", features: { gender: f }, forms: { pl: "Zahlungen" }, audio: auto, examples: [{ text: "Die Zahlung ist erfolgt.", concepts: [money.payment] }] }
+- { concept: money.exchangerate, lemma: "Wechselkurs", features: { gender: m }, forms: { pl: "Wechselkurse" }, audio: auto, examples: [{ text: "Der Wechselkurs des Euros ist gestiegen.", concepts: [money.exchangerate] }] }
+- { concept: money.fee, lemma: "Gebühr", features: { gender: f }, forms: { pl: "Gebühren" }, audio: auto, examples: [{ text: "Es gibt eine Gebühr von fünf Euro.", concepts: [money.fee] }] }
+- { concept: money.piggybank, lemma: "Sparschwein", features: { gender: n }, forms: { pl: "Sparschweine" }, audio: auto, examples: [{ text: "Das Kind spart in einem Sparschwein.", concepts: [money.piggybank] }] }
+- { concept: money.cheque, lemma: "Scheck", features: { gender: m }, forms: { pl: "Schecks" }, audio: auto, examples: [{ text: "Ich zahle die Miete mit einem Scheck.", concepts: [money.cheque] }] }
+- { concept: money.profit, lemma: "Gewinn", features: { gender: m }, forms: { pl: "Gewinne" }, audio: auto, examples: [{ text: "Der Gewinn der Firma ist höher als letztes Jahr.", concepts: [money.profit] }] }
+- { concept: money.loss, lemma: "Verlust", features: { gender: m }, forms: { pl: "Verluste" }, audio: auto, examples: [{ text: "Die Firma hat einen Verlust gemacht.", concepts: [money.loss] }] }
+- { concept: money.invoice, lemma: "Faktura", features: { gender: f }, forms: { pl: "Fakturen" }, audio: auto, examples: [{ text: "Die Faktura muss innerhalb von dreißig Tagen bezahlt werden.", concepts: [money.invoice] }] }

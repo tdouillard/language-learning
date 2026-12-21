@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: travel.booking, lemma: booking, features: { countable: true }, forms: { pl: bookings }, audio: auto, examples: [{ text: "My booking was confirmed by email.", concepts: [travel.booking] }] }
+- { concept: travel.reservation, lemma: reservation, features: { countable: true }, forms: { pl: reservations }, audio: auto, examples: [{ text: "I have a reservation for two people.", concepts: [travel.reservation] }] }
+- { concept: travel.hotelroom, lemma: "hotel room", features: { countable: true }, forms: { pl: "hotel rooms" }, audio: auto, examples: [{ text: "The hotel room has a view of the sea.", concepts: [travel.hotelroom] }] }
+- { concept: travel.campsite, lemma: campsite, features: { countable: true }, forms: { pl: campsites }, audio: auto, examples: [{ text: "The campsite is right next to the lake.", concepts: [travel.campsite] }] }
+- { concept: travel.tent, lemma: tent, features: { countable: true }, forms: { pl: tents }, audio: auto, examples: [{ text: "We sleep in a tent in the forest.", concepts: [travel.tent] }] }
+- { concept: travel.sleepingbag, lemma: "sleeping bag", features: { countable: true }, forms: { pl: "sleeping bags" }, audio: auto, examples: [{ text: "My sleeping bag is warm and light.", concepts: [travel.sleepingbag] }] }
+- { concept: travel.souvenir, lemma: souvenir, features: { countable: true }, forms: { pl: souvenirs }, audio: auto, examples: [{ text: "I buy a souvenir for my sister.", concepts: [travel.souvenir] }] }
+- { concept: travel.sunscreen, lemma: sunscreen, features: { countable: false }, audio: auto, examples: [{ text: "Don't forget your sunscreen.", concepts: [travel.sunscreen] }] }
+- { concept: travel.guide, lemma: guide, features: { countable: true }, forms: { pl: guides }, audio: auto, examples: [{ text: "The guide tells us a lot about the city.", concepts: [travel.guide] }] }
+- { concept: travel.excursion, lemma: excursion, features: { countable: true }, forms: { pl: excursions }, audio: auto, examples: [{ text: "The excursion to the mountains takes a whole day.", concepts: [travel.excursion] }] }
+- { concept: travel.departure, lemma: departure, features: { countable: true }, forms: { pl: departures }, audio: auto, examples: [{ text: "The departure is at seven o'clock.", concepts: [travel.departure] }] }
+- { concept: travel.arrival, lemma: arrival, features: { countable: true }, forms: { pl: arrivals }, audio: auto, examples: [{ text: "Our arrival is at ten in the evening.", concepts: [travel.arrival] }] }
+- { concept: travel.gate, lemma: gate, features: { countable: true }, forms: { pl: gates }, audio: auto, examples: [{ text: "The plane leaves from gate twelve.", concepts: [travel.gate] }] }
+- { concept: travel.visa, lemma: visa, features: { countable: true }, forms: { pl: visas }, audio: auto, examples: [{ text: "For that country you need a visa.", concepts: [travel.visa] }] }
+- { concept: travel.currency, lemma: currency, features: { countable: true }, forms: { pl: currencies }, audio: auto, examples: [{ text: "The currency in Japan is the yen.", concepts: [travel.currency] }] }
+- { concept: travel.suitcase, lemma: suitcase, features: { countable: true }, forms: { pl: suitcases }, audio: auto, examples: [{ text: "My suitcase is too heavy.", concepts: [travel.suitcase] }] }
+- { concept: travel.idcard, lemma: "ID card", features: { countable: true }, forms: { pl: "ID cards" }, audio: auto, examples: [{ text: "Take your ID card to the hotel.", concepts: [travel.idcard] }] }
+- { concept: travel.lifejacket, lemma: "life jacket", features: { countable: true }, forms: { pl: "life jackets" }, audio: auto, examples: [{ text: "Everyone wears a life jacket on the boat.", concepts: [travel.lifejacket] }] }
+- { concept: travel.campfire, lemma: campfire, features: { countable: true }, forms: { pl: campfires }, audio: auto, examples: [{ text: "In the evening we sit by the campfire.", concepts: [travel.campfire] }] }
+- { concept: travel.reception, lemma: reception, features: { countable: true }, forms: { pl: receptions }, audio: auto, examples: [{ text: "Your key is at the reception desk.", concepts: [travel.reception] }] }
+- { concept: travel.lift, lemma: lift, features: { countable: true }, forms: { pl: lifts }, audio: auto, examples: [{ text: "We take the lift to the tenth floor.", concepts: [travel.lift] }] }
+- { concept: travel.tour, lemma: tour, features: { countable: true }, forms: { pl: tours }, audio: auto, examples: [{ text: "We are going on a tour of Italy.", concepts: [travel.tour] }] }
+- { concept: travel.delay, lemma: delay, features: { countable: true }, forms: { pl: delays }, audio: auto, examples: [{ text: "The delay is twenty minutes.", concepts: [travel.delay] }] }
+- { concept: travel.camera, lemma: camera, features: { countable: true }, forms: { pl: cameras }, audio: auto, examples: [{ text: "I take my camera on the trip.", concepts: [travel.camera] }] }

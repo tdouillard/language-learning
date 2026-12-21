@@ -1,0 +1,20 @@
+# Machine-written; needs native-speaker review before release.
+- { id: time.usually, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.rarely, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.ever, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.anymore, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.ago, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.recently, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.immediately, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.finally, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.firstly, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.afterwards, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.meanwhile, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.nowadays, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.tonight, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.regularly, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.once, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.twice, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.quickly, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.slowly, pos: adverb, tags: [time], cefr: A2 }
+- { id: time.earlier, pos: adverb, tags: [time], cefr: A2 }

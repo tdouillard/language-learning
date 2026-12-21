@@ -1,0 +1,28 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: housing.rent, lemma: "Miete", features: { gender: f }, forms: { pl: "Mieten" }, audio: auto, examples: [{ text: "Die Miete beträgt sechshundert Euro im Monat.", concepts: [housing.rent] }] }
+- { concept: housing.landlord, lemma: "Vermieter", features: { gender: m }, forms: { pl: "Vermieter" }, audio: auto, examples: [{ text: "Der Vermieter repariert die Heizung.", concepts: [housing.landlord] }] }
+- { concept: housing.tenant, lemma: "Mieter", features: { gender: m }, forms: { pl: "Mieter" }, audio: auto, examples: [{ text: "Der Mieter zahlt die Miete pünktlich.", concepts: [housing.tenant] }] }
+- { concept: housing.balcony, lemma: "Balkon", features: { gender: m }, forms: { pl: "Balkone" }, audio: auto, examples: [{ text: "Wir frühstücken auf dem Balkon in der Sonne.", concepts: [housing.balcony] }] }
+- { concept: housing.attic, lemma: "Dachboden", features: { gender: m }, forms: { pl: "Dachböden" }, audio: auto, examples: [{ text: "Alte Kartons stehen auf dem Dachboden.", concepts: [housing.attic] }] }
+- { concept: housing.cellar, lemma: "Keller", features: { gender: m }, forms: { pl: "Keller" }, audio: auto, examples: [{ text: "Die Fahrräder stehen im Keller.", concepts: [housing.cellar] }] }
+- { concept: housing.hallway, lemma: "Flur", features: { gender: m }, forms: { pl: "Flure" }, audio: auto, examples: [{ text: "Hängen Sie Ihre Jacke bitte in den Flur.", concepts: [housing.hallway] }] }
+- { concept: housing.garage, lemma: "Garage", features: { gender: f }, forms: { pl: "Garagen" }, audio: auto, examples: [{ text: "Das Auto steht in der Garage.", concepts: [housing.garage] }] }
+- { concept: housing.sink, lemma: "Waschbecken", features: { gender: n }, forms: { pl: "Waschbecken" }, audio: auto, examples: [{ text: "Im Waschbecken stehen schmutzige Teller.", concepts: [housing.sink] }] }
+- { concept: housing.bath, lemma: "Badewanne", features: { gender: f }, forms: { pl: "Badewannen" }, audio: auto, examples: [{ text: "Ich liege gern in der Badewanne.", concepts: [housing.bath] }] }
+- { concept: housing.wardrobe, lemma: "Kleiderschrank", features: { gender: m }, forms: { pl: "Kleiderschränke" }, audio: auto, examples: [{ text: "Meine Kleider hängen im Kleiderschrank.", concepts: [housing.wardrobe] }] }
+- { concept: housing.armchair, lemma: "Sessel", features: { gender: m }, forms: { pl: "Sessel" }, audio: auto, examples: [{ text: "Opa sitzt im Sessel und liest.", concepts: [housing.armchair] }] }
+- { concept: housing.shelf, lemma: "Regal", features: { gender: n }, forms: { pl: "Regale" }, audio: auto, examples: [{ text: "Die Bücher stehen im Regal.", concepts: [housing.shelf] }] }
+- { concept: housing.carpet, lemma: "Teppich", features: { gender: m }, forms: { pl: "Teppiche" }, audio: auto, examples: [{ text: "Der Teppich im Wohnzimmer ist weich.", concepts: [housing.carpet] }] }
+- { concept: housing.rubbish, lemma: "Müll", features: { gender: m }, audio: auto, examples: [{ text: "Der Müll wird jeden Donnerstag abgeholt.", concepts: [housing.rubbish] }] }
+- { concept: housing.dishwasher, lemma: "Geschirrspüler", features: { gender: m }, forms: { pl: "Geschirrspüler" }, audio: auto, examples: [{ text: "Der Geschirrspüler ist noch nicht ausgeräumt.", concepts: [housing.dishwasher] }] }
+- { concept: housing.vacuum, lemma: "Staubsauger", features: { gender: m }, forms: { pl: "Staubsauger" }, audio: auto, examples: [{ text: "Ich nehme den Staubsauger und sauge den Boden.", concepts: [housing.vacuum] }] }
+- { concept: housing.broom, lemma: "Besen", features: { gender: m }, forms: { pl: "Besen" }, audio: auto, examples: [{ text: "Fege den Boden mit dem Besen.", concepts: [housing.broom] }] }
+- { concept: housing.sponge, lemma: "Schwamm", features: { gender: m }, forms: { pl: "Schwämme" }, audio: auto, examples: [{ text: "Wasch die Teller mit dem Schwamm.", concepts: [housing.sponge] }] }
+- { concept: housing.dust, lemma: "Staub", features: { gender: m }, audio: auto, examples: [{ text: "Auf dem Schrank liegt viel Staub.", concepts: [housing.dust] }] }
+- { concept: housing.doorbell, lemma: "Türklingel", features: { gender: f }, forms: { pl: "Türklingeln" }, audio: auto, examples: [{ text: "Jemand drückt auf die Türklingel.", concepts: [housing.doorbell] }] }
+- { concept: housing.lock, lemma: "Schloss", features: { gender: n }, forms: { pl: "Schlösser" }, audio: auto, examples: [{ text: "Das Schloss an der Tür ist kaputt.", concepts: [housing.lock] }] }
+- { concept: housing.heating, lemma: "Heizung", features: { gender: f }, forms: { pl: "Heizungen" }, audio: auto, examples: [{ text: "Im Winter ist die Heizung immer aufgedreht.", concepts: [housing.heating] }] }
+- { concept: housing.ceiling, lemma: "Zimmerdecke", features: { gender: f }, forms: { pl: "Zimmerdecken" }, audio: auto, examples: [{ text: "Die Zimmerdecke ist weiß gestrichen.", concepts: [housing.ceiling] }] }
+- { concept: housing.radiator, lemma: "Heizkörper", features: { gender: m }, forms: { pl: "Heizkörper" }, audio: auto, examples: [{ text: "Der Heizkörper im Schlafzimmer ist warm.", concepts: [housing.radiator] }] }
+- { concept: housing.move, lemma: "Umzug", features: { gender: m }, forms: { pl: "Umzüge" }, audio: auto, examples: [{ text: "Der Umzug kostet viel Zeit.", concepts: [housing.move] }] }
+- { concept: housing.drawer, lemma: "Schublade", features: { gender: f }, forms: { pl: "Schubladen" }, audio: auto, examples: [{ text: "Die Schere liegt in der Schublade.", concepts: [housing.drawer] }] }

@@ -1,0 +1,49 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: adj.shy, lemma: "schüchtern", audio: auto, examples: [{ text: "Meine kleine Schwester ist sehr schüchtern.", concepts: [adj.shy] }] }
+- { concept: adj.honest, lemma: "ehrlich", audio: auto, examples: [{ text: "Er ist immer ehrlich.", concepts: [adj.honest] }] }
+- { concept: adj.unfair, lemma: "unfair", audio: auto, examples: [{ text: "Diese Regel ist unfair.", concepts: [adj.unfair] }] }
+- { concept: adj.polite, lemma: "höflich", audio: auto, examples: [{ text: "Der Kellner ist sehr höflich.", concepts: [adj.polite] }] }
+- { concept: adj.rude, lemma: "unhöflich", audio: auto, examples: [{ text: "Das war unhöflich von ihm.", concepts: [adj.rude] }] }
+- { concept: adj.generous, lemma: "großzügig", audio: auto, examples: [{ text: "Sie ist sehr großzügig mit ihrer Zeit.", concepts: [adj.generous] }] }
+- { concept: adj.lazy, lemma: "faul", audio: auto, examples: [{ text: "Mein Bruder ist manchmal faul.", concepts: [adj.lazy] }] }
+- { concept: adj.clever, lemma: "klug", audio: auto, examples: [{ text: "Das Mädchen ist sehr klug.", concepts: [adj.clever] }] }
+- { concept: adj.stupid, lemma: "dumm", audio: auto, examples: [{ text: "Das ist eine dumme Idee.", concepts: [adj.stupid] }] }
+- { concept: adj.serious, lemma: "ernst", audio: auto, examples: [{ text: "Er ist ein ernster Student.", concepts: [adj.serious] }] }
+- { concept: adj.calm, lemma: "ruhig", audio: auto, examples: [{ text: "Bleib ruhig, alles ist gut.", concepts: [adj.calm] }] }
+- { concept: adj.nervous, lemma: "nervös", audio: auto, examples: [{ text: "Ich bin nervös vor dem Test.", concepts: [adj.nervous] }] }
+- { concept: adj.brave, lemma: "mutig", audio: auto, examples: [{ text: "Das Kind ist sehr mutig.", concepts: [adj.brave] }] }
+- { concept: adj.careful, lemma: "vorsichtig", audio: auto, examples: [{ text: "Sei vorsichtig auf der Straße.", concepts: [adj.careful] }] }
+- { concept: adj.creative, lemma: "kreativ", audio: auto, examples: [{ text: "Sie ist sehr kreativ.", concepts: [adj.creative] }] }
+- { concept: adj.strict, lemma: "streng", audio: auto, examples: [{ text: "Die Lehrerin ist streng.", concepts: [adj.strict] }] }
+- { concept: adj.proud, lemma: "stolz", audio: auto, examples: [{ text: "Mein Vater ist stolz auf mich.", concepts: [adj.proud] }] }
+- { concept: adj.jealous, lemma: "eifersüchtig", audio: auto, examples: [{ text: "Er ist eifersüchtig auf seinen Bruder.", concepts: [adj.jealous] }] }
+- { concept: adj.patient, lemma: "geduldig", audio: auto, examples: [{ text: "Der Lehrer ist geduldig.", concepts: [adj.patient] }] }
+- { concept: adj.lonely, lemma: "einsam", audio: auto, examples: [{ text: "Oma fühlt sich manchmal einsam.", concepts: [adj.lonely] }] }
+- { concept: adj.curious, lemma: "neugierig", audio: auto, examples: [{ text: "Das Kind ist sehr neugierig.", concepts: [adj.curious] }] }
+- { concept: adj.selfish, lemma: "egoistisch", audio: auto, examples: [{ text: "Das ist egoistisch von dir.", concepts: [adj.selfish] }] }
+- { concept: adj.cheerful, lemma: "fröhlich", audio: auto, examples: [{ text: "Sie ist immer fröhlich.", concepts: [adj.cheerful] }] }
+- { concept: adj.bored, lemma: "gelangweilt", audio: auto, examples: [{ text: "Ich bin im Unterricht gelangweilt.", concepts: [adj.bored] }] }
+- { concept: adj.excited, lemma: "aufgeregt", audio: auto, examples: [{ text: "Die Kinder sind aufgeregt.", concepts: [adj.excited] }] }
+- { concept: adj.worried, lemma: "besorgt", audio: auto, examples: [{ text: "Meine Mutter ist besorgt.", concepts: [adj.worried] }] }
+- { concept: adj.angry, lemma: "wütend", audio: auto, examples: [{ text: "Er ist wütend auf mich.", concepts: [adj.angry] }] }
+- { concept: adj.afraid, lemma: "ängstlich", audio: auto, examples: [{ text: "Der kleine Hund ist ängstlich.", concepts: [adj.afraid] }] }
+- { concept: adj.surprised, lemma: "überrascht", audio: auto, examples: [{ text: "Ich bin über das Geschenk überrascht.", concepts: [adj.surprised] }] }
+- { concept: adj.disappointed, lemma: "enttäuscht", audio: auto, examples: [{ text: "Er ist vom Ergebnis enttäuscht.", concepts: [adj.disappointed] }] }
+- { concept: adj.relaxed, lemma: "entspannt", audio: auto, examples: [{ text: "Nach dem Urlaub bin ich entspannt.", concepts: [adj.relaxed] }] }
+- { concept: adj.grateful, lemma: "dankbar", audio: auto, examples: [{ text: "Ich bin dir dankbar.", concepts: [adj.grateful] }] }
+- { concept: adj.thirsty, lemma: "durstig", audio: auto, examples: [{ text: "Ich bin durstig, ich möchte Wasser.", concepts: [adj.thirsty] }] }
+- { concept: adj.sleepy, lemma: "schläfrig", audio: auto, examples: [{ text: "Ich bin nach dem Essen schläfrig.", concepts: [adj.sleepy] }] }
+- { concept: adj.dizzy, lemma: "schwindlig", audio: auto, examples: [{ text: "Mir wird von der Hitze schwindlig.", concepts: [adj.dizzy] }] }
+- { concept: adj.fit, lemma: "fit", audio: auto, examples: [{ text: "Mein Onkel ist noch sehr fit.", concepts: [adj.fit] }] }
+- { concept: adj.married, lemma: "verheiratet", audio: auto, examples: [{ text: "Meine Schwester ist verheiratet.", concepts: [adj.married] }] }
+- { concept: adj.single, lemma: "ledig", audio: auto, examples: [{ text: "Er ist noch ledig.", concepts: [adj.single] }] }
+- { concept: adj.handsome, lemma: "gutaussehend", audio: auto, examples: [{ text: "Er ist ein gutaussehender Mann.", concepts: [adj.handsome] }] }
+- { concept: adj.slim, lemma: "schlank", audio: auto, examples: [{ text: "Sie ist schlank und sportlich.", concepts: [adj.slim] }] }
+- { concept: adj.helpful, lemma: "hilfsbereit", audio: auto, examples: [{ text: "Mein Nachbar ist sehr hilfsbereit.", concepts: [adj.helpful] }] }
+- { concept: adj.guilty, lemma: "schuldig", audio: auto, examples: [{ text: "Er fühlt sich schuldig.", concepts: [adj.guilty] }] }
+- { concept: adj.innocent, lemma: "unschuldig", audio: auto, examples: [{ text: "Der Mann ist unschuldig.", concepts: [adj.innocent] }] }
+- { concept: adj.talented, lemma: "talentiert", audio: auto, examples: [{ text: "Sie ist eine talentierte Sängerin.", concepts: [adj.talented] }] }
+- { concept: adj.unhappy, lemma: "unglücklich", audio: auto, examples: [{ text: "Er ist bei der Arbeit unglücklich.", concepts: [adj.unhappy] }] }
+- { concept: adj.injured, lemma: "verletzt", audio: auto, examples: [{ text: "Der verletzte Mann liegt auf dem Boden.", concepts: [adj.injured] }] }
+- { concept: adj.awake, lemma: "wach", audio: auto, examples: [{ text: "Ich bin schon wach.", concepts: [adj.awake] }] }
+- { concept: adj.broke, lemma: "pleite", audio: auto, examples: [{ text: "Nach dem Urlaub bin ich pleite.", concepts: [adj.broke] }] }

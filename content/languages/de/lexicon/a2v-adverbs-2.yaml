@@ -1,0 +1,20 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: time.usually, lemma: "meistens", audio: auto, examples: [{ text: "Ich frühstücke meistens um sieben Uhr.", concepts: [time.usually] }] }
+- { concept: time.rarely, lemma: "selten", audio: auto, examples: [{ text: "Er kommt selten zu spät.", concepts: [time.rarely] }] }
+- { concept: time.ever, lemma: "jemals", audio: auto, examples: [{ text: "Hast du das jemals gesehen?", concepts: [time.ever] }] }
+- { concept: time.anymore, lemma: "nicht mehr", audio: auto, examples: [{ text: "Ich wohne hier nicht mehr.", concepts: [time.anymore] }] }
+- { concept: time.ago, lemma: "vor", audio: auto, examples: [{ text: "Ich bin vor zwei Jahren umgezogen.", concepts: [time.ago] }] }
+- { concept: time.recently, lemma: "kürzlich", audio: auto, examples: [{ text: "Ich habe kürzlich ein neues Fahrrad gekauft.", concepts: [time.recently] }] }
+- { concept: time.immediately, lemma: "sofort", audio: auto, examples: [{ text: "Komm sofort her!", concepts: [time.immediately] }] }
+- { concept: time.finally, lemma: "endlich", audio: auto, examples: [{ text: "Endlich ist Wochenende.", concepts: [time.finally] }] }
+- { concept: time.firstly, lemma: "zuerst", audio: auto, examples: [{ text: "Zuerst esse ich, dann arbeite ich.", concepts: [time.firstly] }] }
+- { concept: time.afterwards, lemma: "danach", audio: auto, examples: [{ text: "Wir essen, und danach gehen wir schlafen.", concepts: [time.afterwards] }] }
+- { concept: time.meanwhile, lemma: "inzwischen", audio: auto, examples: [{ text: "Ich koche, inzwischen liest du.", concepts: [time.meanwhile] }] }
+- { concept: time.nowadays, lemma: "heutzutage", audio: auto, examples: [{ text: "Heutzutage kaufe ich alles online.", concepts: [time.nowadays] }] }
+- { concept: time.tonight, lemma: "heute Abend", audio: auto, examples: [{ text: "Heute Abend bleibe ich zu Hause.", concepts: [time.tonight] }] }
+- { concept: time.regularly, lemma: "regelmäßig", audio: auto, examples: [{ text: "Wir treiben regelmäßig Sport.", concepts: [time.regularly] }] }
+- { concept: time.once, lemma: "einmal", audio: auto, examples: [{ text: "Ich gehe einmal pro Woche schwimmen.", concepts: [time.once] }] }
+- { concept: time.twice, lemma: "zweimal", audio: auto, examples: [{ text: "Ich rufe sie zweimal pro Woche an.", concepts: [time.twice] }] }
+- { concept: time.quickly, lemma: "schnell", audio: auto, examples: [{ text: "Ich esse schnell, weil ich spät dran bin.", concepts: [time.quickly] }] }
+- { concept: time.slowly, lemma: "langsam", audio: auto, examples: [{ text: "Sprich bitte langsam.", concepts: [time.slowly] }] }
+- { concept: time.earlier, lemma: "früher", audio: auto, examples: [{ text: "Kannst du früher kommen?", concepts: [time.earlier] }] }

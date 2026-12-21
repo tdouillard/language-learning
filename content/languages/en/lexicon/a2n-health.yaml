@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: health.fever, lemma: fever, features: { countable: false }, audio: auto, examples: [{ text: "I have a fever, so I am staying home.", concepts: [health.fever] }] }
+- { concept: health.cough, lemma: cough, features: { countable: true }, forms: { pl: coughs }, audio: auto, examples: [{ text: "I have had a cough for a week.", concepts: [health.cough] }] }
+- { concept: health.pain, lemma: pain, features: { countable: false }, audio: auto, examples: [{ text: "I have pain in my back.", concepts: [health.pain] }] }
+- { concept: health.injury, lemma: injury, features: { countable: true }, forms: { pl: injuries }, audio: auto, examples: [{ text: "The injury is not serious.", concepts: [health.injury] }] }
+- { concept: health.wound, lemma: wound, features: { countable: true }, forms: { pl: wounds }, audio: auto, examples: [{ text: "The wound must stay clean.", concepts: [health.wound] }] }
+- { concept: health.bandage, lemma: bandage, features: { countable: true }, forms: { pl: bandages }, audio: auto, examples: [{ text: "The bandage is too tight.", concepts: [health.bandage] }] }
+- { concept: health.plaster, lemma: plaster, features: { countable: true }, forms: { pl: plasters }, audio: auto, examples: [{ text: "I put a plaster on my finger.", concepts: [health.plaster] }] }
+- { concept: health.pill, lemma: pill, features: { countable: true }, forms: { pl: pills }, audio: auto, examples: [{ text: "Take one pill after eating.", concepts: [health.pill] }] }
+- { concept: health.prescription, lemma: prescription, features: { countable: true }, forms: { pl: prescriptions }, audio: auto, examples: [{ text: "I pick up my prescription at the pharmacy.", concepts: [health.prescription] }] }
+- { concept: health.practice, lemma: surgery, features: { countable: true }, forms: { pl: surgeries }, audio: auto, examples: [{ text: "The doctor's surgery is around the corner.", concepts: [health.practice] }] }
+- { concept: health.thermometer, lemma: thermometer, features: { countable: true }, forms: { pl: thermometers }, audio: auto, examples: [{ text: "The thermometer shows thirty-eight degrees.", concepts: [health.thermometer] }] }
+- { concept: health.illness, lemma: illness, features: { countable: true }, forms: { pl: illnesses }, audio: auto, examples: [{ text: "The illness lasted three weeks.", concepts: [health.illness] }] }
+- { concept: health.cold, lemma: cold, features: { countable: true }, forms: { pl: colds }, audio: auto, examples: [{ text: "I have a cold and I sneeze a lot.", concepts: [health.cold] }] }
+- { concept: health.allergy, lemma: allergy, features: { countable: true }, forms: { pl: allergies }, audio: auto, examples: [{ text: "I have an allergy to nuts.", concepts: [health.allergy] }] }
+- { concept: health.vitamin, lemma: vitamin, features: { countable: true }, forms: { pl: vitamins }, audio: auto, examples: [{ text: "I take a vitamin every day.", concepts: [health.vitamin] }] }
+- { concept: health.ambulance, lemma: ambulance, features: { countable: true }, forms: { pl: ambulances }, audio: auto, examples: [{ text: "The ambulance came very quickly.", concepts: [health.ambulance] }] }
+- { concept: health.crutch, lemma: crutch, features: { countable: true }, forms: { pl: crutches }, audio: auto, examples: [{ text: "After the accident he walks on crutches.", concepts: [health.crutch] }] }
+- { concept: health.wheelchair, lemma: wheelchair, features: { countable: true }, forms: { pl: wheelchairs }, audio: auto, examples: [{ text: "My grandmother uses a wheelchair.", concepts: [health.wheelchair] }] }
+- { concept: health.blood, lemma: blood, features: { countable: false }, audio: auto, examples: [{ text: "There is blood on my shirt.", concepts: [health.blood] }] }
+- { concept: health.pharmacist, lemma: pharmacist, features: { countable: true }, forms: { pl: pharmacists }, audio: auto, examples: [{ text: "The pharmacist gives me good advice.", concepts: [health.pharmacist] }] }
+- { concept: health.stress, lemma: stress, features: { countable: false }, audio: auto, examples: [{ text: "I have a lot of stress at work.", concepts: [health.stress] }] }
+- { concept: health.injection, lemma: injection, features: { countable: true }, forms: { pl: injections }, audio: auto, examples: [{ text: "The injection hurts for a moment.", concepts: [health.injection] }] }
+- { concept: health.operation, lemma: operation, features: { countable: true }, forms: { pl: operations }, audio: auto, examples: [{ text: "My father has an operation tomorrow.", concepts: [health.operation] }] }
+- { concept: health.insurance, lemma: insurance, features: { countable: false }, audio: auto, examples: [{ text: "My insurance pays the doctor's bill.", concepts: [health.insurance] }] }

@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: social.wedding, pos: noun, tags: [life, celebration], cefr: A2 }
+- { id: social.invitation, pos: noun, tags: [life, celebration], cefr: A2 }
+- { id: social.celebration, pos: noun, tags: [life, celebration], cefr: A2 }
+- { id: social.anniversary, pos: noun, tags: [life, celebration], cefr: A2 }
+- { id: social.funeral, pos: noun, tags: [life, family], cefr: A2 }
+- { id: social.engagement, pos: noun, tags: [life, family], cefr: A2 }
+- { id: social.marriage, pos: noun, tags: [life, family], cefr: A2 }
+- { id: social.guest, pos: noun, tags: [life, celebration, person], cefr: A2 }
+- { id: social.friendship, pos: noun, tags: [life, feeling], cefr: A2 }
+- { id: social.love, pos: noun, tags: [life, feeling], cefr: A2 }
+- { id: social.kiss, pos: noun, tags: [life, feeling], cefr: A2 }
+- { id: social.argument, pos: noun, tags: [life, talk], cefr: A2 }
+- { id: social.mistake, pos: noun, tags: [life], cefr: A2 }
+- { id: social.surprise, pos: noun, tags: [life, feeling], cefr: A2 }
+- { id: social.joke, pos: noun, tags: [life, talk], cefr: A2 }
+- { id: social.apology, pos: noun, tags: [life, talk], cefr: A2 }
+- { id: social.compliment, pos: noun, tags: [life, talk], cefr: A2 }
+- { id: social.visit, pos: noun, tags: [life, family], cefr: A2 }
+- { id: social.fear, pos: noun, tags: [feeling], cefr: A2 }
+- { id: social.happiness, pos: noun, tags: [feeling], cefr: A2 }
+- { id: social.sadness, pos: noun, tags: [feeling], cefr: A2 }
+- { id: social.mood, pos: noun, tags: [feeling], cefr: A2 }
+- { id: social.secret, pos: noun, tags: [life, talk], cefr: A2 }
+- { id: social.trust, pos: noun, tags: [feeling, relationship], cefr: A2 }

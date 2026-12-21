@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: food.recipe, lemma: "Rezept", features: { gender: n }, forms: { pl: "Rezepte" }, audio: auto, examples: [{ text: "Dieses Rezept ist einfach zu kochen.", concepts: [food.recipe] }] }
+- { concept: food.flour, lemma: "Mehl", features: { gender: n }, audio: auto, examples: [{ text: "Gib zwei Tassen Mehl in die Schüssel.", concepts: [food.flour] }] }
+- { concept: food.garlic, lemma: "Knoblauch", features: { gender: m }, audio: auto, examples: [{ text: "Gib eine Zehe Knoblauch dazu.", concepts: [food.garlic] }] }
+- { concept: food.cream, lemma: "Sahne", features: { gender: f }, audio: auto, examples: [{ text: "Ich gebe etwas Sahne in die Soße.", concepts: [food.cream] }] }
+- { concept: food.ham, lemma: "Schinken", features: { gender: m }, forms: { pl: "Schinken" }, audio: auto, examples: [{ text: "Ich esse ein Brötchen mit Schinken.", concepts: [food.ham] }] }
+- { concept: food.beef, lemma: "Rindfleisch", features: { gender: n }, audio: auto, examples: [{ text: "Das Rindfleisch ist zart und lecker.", concepts: [food.beef] }] }
+- { concept: food.pork, lemma: "Schweinefleisch", features: { gender: n }, audio: auto, examples: [{ text: "Schweinefleisch ist hier günstig.", concepts: [food.pork] }] }
+- { concept: food.cabbage, lemma: "Kohl", features: { gender: m }, audio: auto, examples: [{ text: "Im Winter gibt es oft Eintopf mit Kohl.", concepts: [food.cabbage] }] }
+- { concept: food.pumpkin, lemma: "Kürbis", features: { gender: m }, forms: { pl: "Kürbisse" }, audio: auto, examples: [{ text: "Der Kürbis ist orange und groß.", concepts: [food.pumpkin] }] }
+- { concept: food.jam, lemma: "Marmelade", features: { gender: f }, forms: { pl: "Marmeladen" }, audio: auto, examples: [{ text: "Ich streiche Marmelade auf mein Brot.", concepts: [food.jam] }] }
+- { concept: food.omelette, lemma: "Omelett", features: { gender: n }, forms: { pl: "Omeletts" }, audio: auto, examples: [{ text: "Ich mache ein Omelett mit Käse.", concepts: [food.omelette] }] }
+- { concept: food.stew, lemma: "Eintopf", features: { gender: m }, forms: { pl: "Eintöpfe" }, audio: auto, examples: [{ text: "Der Eintopf kocht schon seit Stunden.", concepts: [food.stew] }] }
+- { concept: food.dessert, lemma: "Nachtisch", features: { gender: m }, forms: { pl: "Nachtische" }, audio: auto, examples: [{ text: "Der Nachtisch ist eine Schokoladenmousse.", concepts: [food.dessert] }] }
+- { concept: food.starter, lemma: "Vorspeise", features: { gender: f }, forms: { pl: "Vorspeisen" }, audio: auto, examples: [{ text: "Als Vorspeise nehmen wir Suppe.", concepts: [food.starter] }] }
+- { concept: food.menu, lemma: "Speisekarte", features: { gender: f }, forms: { pl: "Speisekarten" }, audio: auto, examples: [{ text: "Könnte ich bitte die Speisekarte haben?", concepts: [food.menu] }] }
+- { concept: food.portion, lemma: "Portion", features: { gender: f }, forms: { pl: "Portionen" }, audio: auto, examples: [{ text: "Eine Portion Nudeln reicht mir.", concepts: [food.portion] }] }
+- { concept: food.ingredient, lemma: "Zutat", features: { gender: f }, forms: { pl: "Zutaten" }, audio: auto, examples: [{ text: "Welche Zutaten brauchst du?", concepts: [food.ingredient] }] }
+- { concept: food.kettle, lemma: "Wasserkocher", features: { gender: m }, forms: { pl: "Wasserkocher" }, audio: auto, examples: [{ text: "Der Wasserkocher ist schon fertig.", concepts: [food.kettle] }] }
+- { concept: food.grater, lemma: "Reibe", features: { gender: f }, forms: { pl: "Reiben" }, audio: auto, examples: [{ text: "Reib den Käse mit der Reibe.", concepts: [food.grater] }] }
+- { concept: food.choppingboard, lemma: "Schneidebrett", features: { gender: n }, forms: { pl: "Schneidebretter" }, audio: auto, examples: [{ text: "Schneide die Tomate auf dem Schneidebrett.", concepts: [food.choppingboard] }] }
+- { concept: food.saucepan, lemma: "Topf", features: { gender: m }, forms: { pl: "Töpfe" }, audio: auto, examples: [{ text: "Koch den Reis im Topf.", concepts: [food.saucepan] }] }
+- { concept: food.tin, lemma: "Dose", features: { gender: f }, forms: { pl: "Dosen" }, audio: auto, examples: [{ text: "Die Bohnen sind in einer Dose.", concepts: [food.tin] }] }
+- { concept: food.dough, lemma: "Teig", features: { gender: m }, forms: { pl: "Teige" }, audio: auto, examples: [{ text: "Der Teig muss eine Stunde ruhen.", concepts: [food.dough] }] }
+- { concept: food.sauce, lemma: "Soße", features: { gender: f }, forms: { pl: "Soßen" }, audio: auto, examples: [{ text: "Die Soße ist zu salzig.", concepts: [food.sauce] }] }

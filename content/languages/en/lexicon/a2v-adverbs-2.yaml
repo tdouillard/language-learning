@@ -1,0 +1,20 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: time.usually, lemma: "usually", audio: auto, examples: [{ text: "I usually have breakfast at seven.", concepts: [time.usually] }] }
+- { concept: time.rarely, lemma: "rarely", audio: auto, examples: [{ text: "He rarely comes late.", concepts: [time.rarely] }] }
+- { concept: time.ever, lemma: "ever", audio: auto, examples: [{ text: "Have you ever seen that?", concepts: [time.ever] }] }
+- { concept: time.anymore, lemma: "anymore", audio: auto, examples: [{ text: "I don't live here anymore.", concepts: [time.anymore] }] }
+- { concept: time.ago, lemma: "ago", audio: auto, examples: [{ text: "I moved two years ago.", concepts: [time.ago] }] }
+- { concept: time.recently, lemma: "recently", audio: auto, examples: [{ text: "I recently bought a new bike.", concepts: [time.recently] }] }
+- { concept: time.immediately, lemma: "immediately", audio: auto, examples: [{ text: "Come here immediately!", concepts: [time.immediately] }] }
+- { concept: time.finally, lemma: "finally", audio: auto, examples: [{ text: "Finally, it's the weekend.", concepts: [time.finally] }] }
+- { concept: time.firstly, lemma: "first", audio: auto, examples: [{ text: "First I eat, then I work.", concepts: [time.firstly] }] }
+- { concept: time.afterwards, lemma: "afterwards", audio: auto, examples: [{ text: "We eat, and afterwards we go to bed.", concepts: [time.afterwards] }] }
+- { concept: time.meanwhile, lemma: "meanwhile", audio: auto, examples: [{ text: "I cook, meanwhile you read.", concepts: [time.meanwhile] }] }
+- { concept: time.nowadays, lemma: "nowadays", audio: auto, examples: [{ text: "Nowadays I buy everything online.", concepts: [time.nowadays] }] }
+- { concept: time.tonight, lemma: "tonight", audio: auto, examples: [{ text: "Tonight I stay home.", concepts: [time.tonight] }] }
+- { concept: time.regularly, lemma: "regularly", audio: auto, examples: [{ text: "We exercise regularly.", concepts: [time.regularly] }] }
+- { concept: time.once, lemma: "once", audio: auto, examples: [{ text: "I go swimming once a week.", concepts: [time.once] }] }
+- { concept: time.twice, lemma: "twice", audio: auto, examples: [{ text: "I call her twice a week.", concepts: [time.twice] }] }
+- { concept: time.quickly, lemma: "quickly", audio: auto, examples: [{ text: "I eat quickly because I am late.", concepts: [time.quickly] }] }
+- { concept: time.slowly, lemma: "slowly", audio: auto, examples: [{ text: "Please speak slowly.", concepts: [time.slowly] }] }
+- { concept: time.earlier, lemma: "earlier", audio: auto, examples: [{ text: "Can you come earlier?", concepts: [time.earlier] }] }

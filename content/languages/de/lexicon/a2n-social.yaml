@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: social.wedding, lemma: "Hochzeit", features: { gender: f }, forms: { pl: "Hochzeiten" }, audio: auto, examples: [{ text: "Die Hochzeit findet im Juni im Dorf statt.", concepts: [social.wedding] }] }
+- { concept: social.invitation, lemma: "Einladung", features: { gender: f }, forms: { pl: "Einladungen" }, audio: auto, examples: [{ text: "Ich habe eine Einladung zur Feier bekommen.", concepts: [social.invitation] }] }
+- { concept: social.celebration, lemma: "Feier", features: { gender: f }, forms: { pl: "Feiern" }, audio: auto, examples: [{ text: "Die Feier dauerte bis spät in die Nacht.", concepts: [social.celebration] }] }
+- { concept: social.anniversary, lemma: "Jubiläum", features: { gender: n }, forms: { pl: "Jubiläen" }, audio: auto, examples: [{ text: "Das Jubiläum der Firma ist nächsten Monat.", concepts: [social.anniversary] }] }
+- { concept: social.funeral, lemma: "Beerdigung", features: { gender: f }, forms: { pl: "Beerdigungen" }, audio: auto, examples: [{ text: "Auf der Beerdigung waren viele Menschen.", concepts: [social.funeral] }] }
+- { concept: social.engagement, lemma: "Verlobung", features: { gender: f }, forms: { pl: "Verlobungen" }, audio: auto, examples: [{ text: "Ihre Verlobung stand in der Zeitung.", concepts: [social.engagement] }] }
+- { concept: social.marriage, lemma: "Ehe", features: { gender: f }, forms: { pl: "Ehen" }, audio: auto, examples: [{ text: "Ihre Ehe dauert schon dreißig Jahre.", concepts: [social.marriage] }] }
+- { concept: social.guest, lemma: "Gast", features: { gender: m }, forms: { pl: "Gäste" }, audio: auto, examples: [{ text: "Auf der Feier sind vierzig Gäste.", concepts: [social.guest] }] }
+- { concept: social.friendship, lemma: "Freundschaft", features: { gender: f }, forms: { pl: "Freundschaften" }, audio: auto, examples: [{ text: "Unsere Freundschaft ist sehr stark.", concepts: [social.friendship] }] }
+- { concept: social.love, lemma: "Liebe", features: { gender: f }, audio: auto, examples: [{ text: "Liebe ist das Wichtigste.", concepts: [social.love] }] }
+- { concept: social.kiss, lemma: "Kuss", features: { gender: m }, forms: { pl: "Küsse" }, audio: auto, examples: [{ text: "Sie gab ihm einen Kuss auf die Wange.", concepts: [social.kiss] }] }
+- { concept: social.argument, lemma: "Streit", features: { gender: m }, forms: { pl: "Streitigkeiten" }, audio: auto, examples: [{ text: "Wir hatten Streit wegen des Geldes.", concepts: [social.argument] }] }
+- { concept: social.mistake, lemma: "Fehler", features: { gender: m }, forms: { pl: "Fehler" }, audio: auto, examples: [{ text: "Jeder macht mal einen Fehler.", concepts: [social.mistake] }] }
+- { concept: social.surprise, lemma: "Überraschung", features: { gender: f }, forms: { pl: "Überraschungen" }, audio: auto, examples: [{ text: "Es war eine schöne Überraschung.", concepts: [social.surprise] }] }
+- { concept: social.joke, lemma: "Witz", features: { gender: m }, forms: { pl: "Witze" }, audio: auto, examples: [{ text: "Er erzählte einen Witz und alle lachten.", concepts: [social.joke] }] }
+- { concept: social.apology, lemma: "Entschuldigung", features: { gender: f }, forms: { pl: "Entschuldigungen" }, audio: auto, examples: [{ text: "Ich bitte um Entschuldigung.", concepts: [social.apology] }] }
+- { concept: social.compliment, lemma: "Kompliment", features: { gender: n }, forms: { pl: "Komplimente" }, audio: auto, examples: [{ text: "Das ist ein schönes Kompliment.", concepts: [social.compliment] }] }
+- { concept: social.visit, lemma: "Besuch", features: { gender: m }, forms: { pl: "Besuche" }, audio: auto, examples: [{ text: "Der Besuch meiner Oma war sehr gemütlich.", concepts: [social.visit] }] }
+- { concept: social.fear, lemma: "Angst", features: { gender: f }, forms: { pl: "Ängste" }, audio: auto, examples: [{ text: "Ich habe Angst vor Hunden.", concepts: [social.fear] }] }
+- { concept: social.happiness, lemma: "Glück", features: { gender: n }, audio: auto, examples: [{ text: "Glück ist wichtiger als Geld.", concepts: [social.happiness] }] }
+- { concept: social.sadness, lemma: "Traurigkeit", features: { gender: f }, audio: auto, examples: [{ text: "Die Traurigkeit war groß nach dem Abschied.", concepts: [social.sadness] }] }
+- { concept: social.mood, lemma: "Stimmung", features: { gender: f }, forms: { pl: "Stimmungen" }, audio: auto, examples: [{ text: "Meine Stimmung ist heute sehr gut.", concepts: [social.mood] }] }
+- { concept: social.secret, lemma: "Geheimnis", features: { gender: n }, forms: { pl: "Geheimnisse" }, audio: auto, examples: [{ text: "Das ist ein Geheimnis, erzähl es nicht.", concepts: [social.secret] }] }
+- { concept: social.trust, lemma: "Vertrauen", features: { gender: n }, audio: auto, examples: [{ text: "Vertrauen ist wichtig in einer Freundschaft.", concepts: [social.trust] }] }

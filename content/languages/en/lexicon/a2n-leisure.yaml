@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: leisure.gym, lemma: gym, features: { countable: true }, forms: { pl: gyms }, audio: auto, examples: [{ text: "I go to the gym three times a week.", concepts: [leisure.gym] }] }
+- { concept: leisure.workout, lemma: workout, features: { countable: true }, forms: { pl: workouts }, audio: auto, examples: [{ text: "My workout takes half an hour.", concepts: [leisure.workout] }] }
+- { concept: leisure.hike, lemma: hike, features: { countable: true }, forms: { pl: hikes }, audio: auto, examples: [{ text: "We go on a hike through the forest.", concepts: [leisure.hike] }] }
+- { concept: leisure.race, lemma: race, features: { countable: true }, forms: { pl: races }, audio: auto, examples: [{ text: "The race starts at three o'clock.", concepts: [leisure.race] }] }
+- { concept: leisure.goal, lemma: goal, features: { countable: true }, forms: { pl: goals }, audio: auto, examples: [{ text: "He scored a beautiful goal.", concepts: [leisure.goal] }] }
+- { concept: leisure.score, lemma: score, features: { countable: true }, forms: { pl: scores }, audio: auto, examples: [{ text: "The final score was two-one.", concepts: [leisure.score] }] }
+- { concept: leisure.champion, lemma: champion, features: { countable: true }, forms: { pl: champions }, audio: auto, examples: [{ text: "She is the champion of the school.", concepts: [leisure.champion] }] }
+- { concept: leisure.referee, lemma: referee, features: { countable: true }, forms: { pl: referees }, audio: auto, examples: [{ text: "The referee blew the whistle.", concepts: [leisure.referee] }] }
+- { concept: leisure.trophy, lemma: trophy, features: { countable: true }, forms: { pl: trophies }, audio: auto, examples: [{ text: "The trophy is in the cabinet.", concepts: [leisure.trophy] }] }
+- { concept: leisure.skate, lemma: skate, features: { countable: true }, forms: { pl: skates }, audio: auto, examples: [{ text: "I rent skates at the ice rink.", concepts: [leisure.skate] }] }
+- { concept: leisure.swimsuit, lemma: swimsuit, features: { countable: true }, forms: { pl: swimsuits }, audio: auto, examples: [{ text: "Don't forget your swimsuit.", concepts: [leisure.swimsuit] }] }
+- { concept: leisure.exhibition, lemma: exhibition, features: { countable: true }, forms: { pl: exhibitions }, audio: auto, examples: [{ text: "The exhibition about Van Gogh is beautiful.", concepts: [leisure.exhibition] }] }
+- { concept: leisure.festival, lemma: festival, features: { countable: true }, forms: { pl: festivals }, audio: auto, examples: [{ text: "The festival lasts three days.", concepts: [leisure.festival] }] }
+- { concept: leisure.dance, lemma: dance, features: { countable: true }, forms: { pl: dances }, audio: auto, examples: [{ text: "She is learning a new dance.", concepts: [leisure.dance] }] }
+- { concept: leisure.song, lemma: song, features: { countable: true }, forms: { pl: songs }, audio: auto, examples: [{ text: "I always sing this song in the shower.", concepts: [leisure.song] }] }
+- { concept: leisure.painting, lemma: painting, features: { countable: true }, forms: { pl: paintings }, audio: auto, examples: [{ text: "The painting hangs in the hallway.", concepts: [leisure.painting] }] }
+- { concept: leisure.puzzle, lemma: puzzle, features: { countable: true }, forms: { pl: puzzles }, audio: auto, examples: [{ text: "We do a puzzle of a thousand pieces together.", concepts: [leisure.puzzle] }] }
+- { concept: leisure.chess, lemma: chess, features: { countable: false }, audio: auto, examples: [{ text: "Chess is my favourite game.", concepts: [leisure.chess] }] }
+- { concept: leisure.rod, lemma: "fishing rod", features: { countable: true }, forms: { pl: "fishing rods" }, audio: auto, examples: [{ text: "My father takes his fishing rod to the lake.", concepts: [leisure.rod] }] }
+- { concept: leisure.kite, lemma: kite, features: { countable: true }, forms: { pl: kites }, audio: auto, examples: [{ text: "We fly the kite high in the sky.", concepts: [leisure.kite] }] }
+- { concept: leisure.picnic, lemma: picnic, features: { countable: true }, forms: { pl: picnics }, audio: auto, examples: [{ text: "We have a picnic in the park tomorrow.", concepts: [leisure.picnic] }] }
+- { concept: leisure.sportsground, lemma: "sports ground", features: { countable: true }, forms: { pl: "sports grounds" }, audio: auto, examples: [{ text: "The sports ground is behind the school.", concepts: [leisure.sportsground] }] }
+- { concept: leisure.cardgame, lemma: "card game", features: { countable: true }, forms: { pl: "card games" }, audio: auto, examples: [{ text: "After dinner we play a card game.", concepts: [leisure.cardgame] }] }
+- { concept: leisure.fan, lemma: fan, features: { countable: true }, forms: { pl: fans }, audio: auto, examples: [{ text: "He is a big fan of that band.", concepts: [leisure.fan] }] }

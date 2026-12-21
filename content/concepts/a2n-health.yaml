@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: health.fever, pos: noun, tags: [health], cefr: A2 }
+- { id: health.cough, pos: noun, tags: [health], cefr: A2 }
+- { id: health.pain, pos: noun, tags: [health], cefr: A2 }
+- { id: health.injury, pos: noun, tags: [health], cefr: A2 }
+- { id: health.wound, pos: noun, tags: [health], cefr: A2 }
+- { id: health.bandage, pos: noun, tags: [health], cefr: A2 }
+- { id: health.plaster, pos: noun, tags: [health], cefr: A2 }
+- { id: health.pill, pos: noun, tags: [health, medicine], cefr: A2 }
+- { id: health.prescription, pos: noun, tags: [health, medicine], cefr: A2 }
+- { id: health.practice, pos: noun, tags: [health, building], cefr: A2 }
+- { id: health.thermometer, pos: noun, tags: [health], cefr: A2 }
+- { id: health.illness, pos: noun, tags: [health], cefr: A2 }
+- { id: health.cold, pos: noun, tags: [health], cefr: A2 }
+- { id: health.allergy, pos: noun, tags: [health], cefr: A2 }
+- { id: health.vitamin, pos: noun, tags: [health, medicine], cefr: A2 }
+- { id: health.ambulance, pos: noun, tags: [health, transport], cefr: A2 }
+- { id: health.crutch, pos: noun, tags: [health], cefr: A2 }
+- { id: health.wheelchair, pos: noun, tags: [health], cefr: A2 }
+- { id: health.blood, pos: noun, tags: [health], cefr: A2 }
+- { id: health.pharmacist, pos: noun, tags: [health, person], cefr: A2 }
+- { id: health.stress, pos: noun, tags: [health, feeling], cefr: A2 }
+- { id: health.injection, pos: noun, tags: [health, medicine], cefr: A2 }
+- { id: health.operation, pos: noun, tags: [health], cefr: A2 }
+- { id: health.insurance, pos: noun, tags: [health, money], cefr: A2 }

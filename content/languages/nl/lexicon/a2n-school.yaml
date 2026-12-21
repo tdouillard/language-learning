@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: school.exam, lemma: "examen", features: { gender: neuter }, forms: { pl: "examens" }, audio: auto, examples: [{ text: "Het examen is volgende week.", concepts: [school.exam] }] }
+- { concept: school.grade, lemma: "cijfer", features: { gender: neuter }, forms: { pl: "cijfers" }, audio: auto, examples: [{ text: "Ik heb een goed cijfer voor mijn examen gehaald.", concepts: [school.grade] }] }
+- { concept: school.course, lemma: "cursus", features: { gender: common }, forms: { pl: "cursussen" }, audio: auto, examples: [{ text: "Ik volg 's avonds een cursus Engels.", concepts: [school.course] }] }
+- { concept: school.classroom, lemma: "lokaal", features: { gender: neuter }, forms: { pl: "lokalen" }, audio: auto, examples: [{ text: "Het lokaal is groot en licht.", concepts: [school.classroom] }] }
+- { concept: school.subject, lemma: "vak", features: { gender: neuter }, forms: { pl: "vakken" }, audio: auto, examples: [{ text: "Mijn favoriete vak is geschiedenis.", concepts: [school.subject] }] }
+- { concept: school.certificate, lemma: "certificaat", features: { gender: neuter }, forms: { pl: "certificaten" }, audio: auto, examples: [{ text: "Ik heb een certificaat voor de cursus gekregen.", concepts: [school.certificate] }] }
+- { concept: school.diploma, lemma: "diploma", features: { gender: neuter }, forms: { pl: "diploma's" }, audio: auto, examples: [{ text: "Mijn diploma hangt aan de muur.", concepts: [school.diploma] }] }
+- { concept: school.university, lemma: "universiteit", features: { gender: common }, forms: { pl: "universiteiten" }, audio: auto, examples: [{ text: "Mijn zus studeert aan de universiteit.", concepts: [school.university] }] }
+- { concept: school.semester, lemma: "semester", features: { gender: neuter }, forms: { pl: "semesters" }, audio: auto, examples: [{ text: "Het eerste semester begint in september.", concepts: [school.semester] }] }
+- { concept: school.presentation, lemma: "presentatie", features: { gender: common }, forms: { pl: "presentaties" }, audio: auto, examples: [{ text: "Morgen geef ik een presentatie over Parijs.", concepts: [school.presentation] }] }
+- { concept: school.essay, lemma: "essay", features: { gender: neuter }, forms: { pl: "essays" }, audio: auto, examples: [{ text: "Ik schrijf een essay over het milieu.", concepts: [school.essay] }] }
+- { concept: school.exercise, lemma: "oefening", features: { gender: common }, forms: { pl: "oefeningen" }, audio: auto, examples: [{ text: "Maak de oefening op bladzijde tien.", concepts: [school.exercise] }] }
+- { concept: school.timetable, lemma: "rooster", features: { gender: neuter }, forms: { pl: "roosters" }, audio: auto, examples: [{ text: "Het rooster verandert volgende week.", concepts: [school.timetable] }] }
+- { concept: school.backpack, lemma: "rugzak", features: { gender: common }, forms: { pl: "rugzakken" }, audio: auto, examples: [{ text: "Mijn rugzak is vandaag erg zwaar.", concepts: [school.backpack] }] }
+- { concept: school.highlighter, lemma: "markeerstift", features: { gender: common }, forms: { pl: "markeerstiften" }, audio: auto, examples: [{ text: "Ik markeer de nieuwe woorden met een markeerstift.", concepts: [school.highlighter] }] }
+- { concept: school.calculator, lemma: "rekenmachine", features: { gender: common }, forms: { pl: "rekenmachines" }, audio: auto, examples: [{ text: "Heb je een rekenmachine voor de les?", concepts: [school.calculator] }] }
+- { concept: school.folder, lemma: "map", features: { gender: common }, forms: { pl: "mappen" }, audio: auto, examples: [{ text: "Ik bewaar de brieven in een map.", concepts: [school.folder] }] }
+- { concept: school.blackboard, lemma: "schoolbord", features: { gender: neuter }, forms: { pl: "schoolborden" }, audio: auto, examples: [{ text: "De leraar schrijft op het schoolbord.", concepts: [school.blackboard] }] }
+- { concept: school.lecture, lemma: "college", features: { gender: neuter }, forms: { pl: "colleges" }, audio: auto, examples: [{ text: "Het college begint om tien uur.", concepts: [school.lecture] }] }
+- { concept: school.assignment, lemma: "opdracht", features: { gender: common }, forms: { pl: "opdrachten" }, audio: auto, examples: [{ text: "De opdracht moet morgen af zijn.", concepts: [school.assignment] }] }
+- { concept: school.study, lemma: "studie", features: { gender: common }, forms: { pl: "studies" }, audio: auto, examples: [{ text: "Haar studie duurt vier jaar.", concepts: [school.study] }] }
+- { concept: school.vocabulary, lemma: "woordenschat", features: { gender: common }, audio: auto, examples: [{ text: "Ik leer elke dag nieuwe woordenschat.", concepts: [school.vocabulary] }] }
+- { concept: school.sentence, lemma: "zin", features: { gender: common }, forms: { pl: "zinnen" }, audio: auto, examples: [{ text: "Schrijf de zin in het Nederlands.", concepts: [school.sentence] }] }
+- { concept: school.quiz, lemma: "quiz", features: { gender: common }, forms: { pl: "quizzen" }, audio: auto, examples: [{ text: "We doen vanavond een quiz met vrienden.", concepts: [school.quiz] }] }

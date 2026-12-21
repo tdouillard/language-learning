@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: work.meeting, pos: noun, tags: [work], cefr: A2 }
+- { id: work.salary, pos: noun, tags: [work, money], cefr: A2 }
+- { id: work.contract, pos: noun, tags: [work], cefr: A2 }
+- { id: work.colleague, pos: noun, tags: [work, person], cefr: A2 }
+- { id: work.boss, pos: noun, tags: [work, person], cefr: A2 }
+- { id: work.report, pos: noun, tags: [work], cefr: A2 }
+- { id: work.shift, pos: noun, tags: [work], cefr: A2 }
+- { id: work.break, pos: noun, tags: [work], cefr: A2 }
+- { id: work.appointment, pos: noun, tags: [work, time], cefr: A2 }
+- { id: work.employee, pos: noun, tags: [work, person], cefr: A2 }
+- { id: work.employer, pos: noun, tags: [work, person], cefr: A2 }
+- { id: work.interview, pos: noun, tags: [work], cefr: A2 }
+- { id: work.task, pos: noun, tags: [work], cefr: A2 }
+- { id: work.project, pos: noun, tags: [work], cefr: A2 }
+- { id: work.deadline, pos: noun, tags: [work, time], cefr: A2 }
+- { id: work.department, pos: noun, tags: [work], cefr: A2 }
+- { id: work.company, pos: noun, tags: [work], cefr: A2 }
+- { id: work.factory, pos: noun, tags: [work, building], cefr: A2 }
+- { id: work.workplace, pos: noun, tags: [work], cefr: A2 }
+- { id: work.cv, pos: noun, tags: [work], cefr: A2 }
+- { id: work.manager, pos: noun, tags: [work, person], cefr: A2 }
+- { id: work.training, pos: noun, tags: [work, school], cefr: A2 }
+- { id: work.meetingroom, pos: noun, tags: [work, building], cefr: A2 }
+- { id: work.desk, pos: noun, tags: [work, furniture], cefr: A2 }

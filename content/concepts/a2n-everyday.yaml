@@ -1,0 +1,14 @@
+# Machine-written; needs native-speaker review before release.
+- { id: everyday.candle, pos: noun, tags: [home], cefr: A2 }
+- { id: everyday.tape, pos: noun, tags: [home], cefr: A2 }
+- { id: everyday.rope, pos: noun, tags: [home, outdoor], cefr: A2 }
+- { id: everyday.hammer, pos: noun, tags: [home, tools], cefr: A2 }
+- { id: everyday.screwdriver, pos: noun, tags: [home, tools], cefr: A2 }
+- { id: everyday.nail, pos: noun, tags: [home, tools], cefr: A2 }
+- { id: everyday.torch, pos: noun, tags: [home, outdoor], cefr: A2 }
+- { id: everyday.brush, pos: noun, tags: [home, bathroom], cefr: A2 }
+- { id: everyday.comb, pos: noun, tags: [home, bathroom], cefr: A2 }
+- { id: everyday.razor, pos: noun, tags: [home, bathroom], cefr: A2 }
+- { id: everyday.shampoo, pos: noun, tags: [home, bathroom], cefr: A2 }
+- { id: everyday.toiletpaper, pos: noun, tags: [home, bathroom], cefr: A2 }
+- { id: everyday.glue, pos: noun, tags: [home], cefr: A2 }

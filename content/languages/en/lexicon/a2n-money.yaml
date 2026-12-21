@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: money.budget, lemma: budget, features: { countable: true }, forms: { pl: budgets }, audio: auto, examples: [{ text: "My budget for this month is small.", concepts: [money.budget] }] }
+- { concept: money.interest, lemma: interest, features: { countable: false }, audio: auto, examples: [{ text: "The interest on my savings account is low.", concepts: [money.interest] }] }
+- { concept: money.amount, lemma: amount, features: { countable: true }, forms: { pl: amounts }, audio: auto, examples: [{ text: "The amount is written on the invoice.", concepts: [money.amount] }] }
+- { concept: money.note, lemma: banknote, features: { countable: true }, forms: { pl: banknotes }, audio: auto, examples: [{ text: "I pay with a twenty-euro banknote.", concepts: [money.note] }] }
+- { concept: money.cash, lemma: cash, features: { countable: false }, audio: auto, examples: [{ text: "I don't have any cash on me.", concepts: [money.cash] }] }
+- { concept: money.account, lemma: account, features: { countable: true }, forms: { pl: accounts }, audio: auto, examples: [{ text: "My account is at the bank.", concepts: [money.account] }] }
+- { concept: money.transfer, lemma: transfer, features: { countable: true }, forms: { pl: transfers }, audio: auto, examples: [{ text: "I will make the transfer today.", concepts: [money.transfer] }] }
+- { concept: money.debt, lemma: debt, features: { countable: true }, forms: { pl: debts }, audio: auto, examples: [{ text: "He has a lot of debts.", concepts: [money.debt] }] }
+- { concept: money.credit, lemma: credit, features: { countable: false }, audio: auto, examples: [{ text: "I still have credit on my phone.", concepts: [money.credit] }] }
+- { concept: money.expense, lemma: expense, features: { countable: true }, forms: { pl: expenses }, audio: auto, examples: [{ text: "Expenses rise every month.", concepts: [money.expense] }] }
+- { concept: money.income, lemma: income, features: { countable: true }, forms: { pl: incomes }, audio: auto, examples: [{ text: "Our family's income is low.", concepts: [money.income] }] }
+- { concept: money.wage, lemma: wage, features: { countable: true }, forms: { pl: wages }, audio: auto, examples: [{ text: "The wage is paid every week.", concepts: [money.wage] }] }
+- { concept: money.pension, lemma: pension, features: { countable: true }, forms: { pl: pensions }, audio: auto, examples: [{ text: "My pension starts in five years.", concepts: [money.pension] }] }
+- { concept: money.bonus, lemma: bonus, features: { countable: true }, forms: { pl: bonuses }, audio: auto, examples: [{ text: "I get a bonus at the end of the year.", concepts: [money.bonus] }] }
+- { concept: money.voucher, lemma: voucher, features: { countable: true }, forms: { pl: vouchers }, audio: auto, examples: [{ text: "I have a voucher for the shop.", concepts: [money.voucher] }] }
+- { concept: money.tip, lemma: tip, features: { countable: true }, forms: { pl: tips }, audio: auto, examples: [{ text: "Do you leave a tip in the restaurant?", concepts: [money.tip] }] }
+- { concept: money.payment, lemma: payment, features: { countable: true }, forms: { pl: payments }, audio: auto, examples: [{ text: "The payment was successful.", concepts: [money.payment] }] }
+- { concept: money.exchangerate, lemma: "exchange rate", features: { countable: true }, forms: { pl: "exchange rates" }, audio: auto, examples: [{ text: "The exchange rate of the euro has risen.", concepts: [money.exchangerate] }] }
+- { concept: money.fee, lemma: fee, features: { countable: true }, forms: { pl: fees }, audio: auto, examples: [{ text: "There is a fee of five euros.", concepts: [money.fee] }] }
+- { concept: money.piggybank, lemma: "piggy bank", features: { countable: true }, forms: { pl: "piggy banks" }, audio: auto, examples: [{ text: "The child saves in a piggy bank.", concepts: [money.piggybank] }] }
+- { concept: money.cheque, lemma: cheque, features: { countable: true }, forms: { pl: cheques }, audio: auto, examples: [{ text: "I pay the rent with a cheque.", concepts: [money.cheque] }] }
+- { concept: money.profit, lemma: profit, features: { countable: true }, forms: { pl: profits }, audio: auto, examples: [{ text: "The company's profit is higher than last year.", concepts: [money.profit] }] }
+- { concept: money.loss, lemma: loss, features: { countable: true }, forms: { pl: losses }, audio: auto, examples: [{ text: "The company made a loss.", concepts: [money.loss] }] }
+- { concept: money.invoice, lemma: invoice, features: { countable: true }, forms: { pl: invoices }, audio: auto, examples: [{ text: "The invoice must be paid within thirty days.", concepts: [money.invoice] }] }

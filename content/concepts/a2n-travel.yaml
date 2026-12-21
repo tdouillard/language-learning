@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: travel.booking, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.reservation, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.hotelroom, pos: noun, tags: [travel, home], cefr: A2 }
+- { id: travel.campsite, pos: noun, tags: [travel, outdoor], cefr: A2 }
+- { id: travel.tent, pos: noun, tags: [travel, outdoor], cefr: A2 }
+- { id: travel.sleepingbag, pos: noun, tags: [travel, outdoor], cefr: A2 }
+- { id: travel.souvenir, pos: noun, tags: [travel, shopping], cefr: A2 }
+- { id: travel.sunscreen, pos: noun, tags: [travel, health], cefr: A2 }
+- { id: travel.guide, pos: noun, tags: [travel, person], cefr: A2 }
+- { id: travel.excursion, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.departure, pos: noun, tags: [travel, transport], cefr: A2 }
+- { id: travel.arrival, pos: noun, tags: [travel, transport], cefr: A2 }
+- { id: travel.gate, pos: noun, tags: [travel, transport, building], cefr: A2 }
+- { id: travel.visa, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.currency, pos: noun, tags: [travel, money], cefr: A2 }
+- { id: travel.suitcase, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.idcard, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.lifejacket, pos: noun, tags: [travel, outdoor], cefr: A2 }
+- { id: travel.campfire, pos: noun, tags: [travel, outdoor, nature], cefr: A2 }
+- { id: travel.reception, pos: noun, tags: [travel, home, services], cefr: A2 }
+- { id: travel.lift, pos: noun, tags: [travel, building], cefr: A2 }
+- { id: travel.tour, pos: noun, tags: [travel], cefr: A2 }
+- { id: travel.delay, pos: noun, tags: [travel, transport], cefr: A2 }
+- { id: travel.camera, pos: noun, tags: [travel, technology], cefr: A2 }

@@ -1,0 +1,14 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: everyday.candle, lemma: "Kerze", features: { gender: f }, forms: { pl: "Kerzen" }, audio: auto, examples: [{ text: "Wir zünden beim Essen eine Kerze an.", concepts: [everyday.candle] }] }
+- { concept: everyday.tape, lemma: "Klebeband", features: { gender: n }, forms: { pl: "Klebebänder" }, audio: auto, examples: [{ text: "Klebe die Kiste mit Klebeband zu.", concepts: [everyday.tape] }] }
+- { concept: everyday.rope, lemma: "Seil", features: { gender: n }, forms: { pl: "Seile" }, audio: auto, examples: [{ text: "Das Seil ist stark genug für das Boot.", concepts: [everyday.rope] }] }
+- { concept: everyday.hammer, lemma: "Hammer", features: { gender: m }, forms: { pl: "Hämmer" }, audio: auto, examples: [{ text: "Nimm den Hammer und schlag den Nagel ein.", concepts: [everyday.hammer] }] }
+- { concept: everyday.screwdriver, lemma: "Schraubenzieher", features: { gender: m }, forms: { pl: "Schraubenzieher" }, audio: auto, examples: [{ text: "Mit dem Schraubenzieher drehe ich die Schraube fest.", concepts: [everyday.screwdriver] }] }
+- { concept: everyday.nail, lemma: "Nagel", features: { gender: m }, forms: { pl: "Nägel" }, audio: auto, examples: [{ text: "Der Nagel sitzt schief in der Wand.", concepts: [everyday.nail] }] }
+- { concept: everyday.torch, lemma: "Taschenlampe", features: { gender: f }, forms: { pl: "Taschenlampen" }, audio: auto, examples: [{ text: "Nimm eine Taschenlampe mit ins Zelt.", concepts: [everyday.torch] }] }
+- { concept: everyday.brush, lemma: "Bürste", features: { gender: f }, forms: { pl: "Bürsten" }, audio: auto, examples: [{ text: "Meine Bürste liegt im Badezimmer.", concepts: [everyday.brush] }] }
+- { concept: everyday.comb, lemma: "Kamm", features: { gender: m }, forms: { pl: "Kämme" }, audio: auto, examples: [{ text: "Ich kämme meine Haare mit einem Kamm.", concepts: [everyday.comb] }] }
+- { concept: everyday.razor, lemma: "Rasierer", features: { gender: m }, forms: { pl: "Rasierer" }, audio: auto, examples: [{ text: "Der Rasierer gehört meinem Vater.", concepts: [everyday.razor] }] }
+- { concept: everyday.shampoo, lemma: "Shampoo", features: { gender: n }, forms: { pl: "Shampoos" }, audio: auto, examples: [{ text: "Dieses Shampoo riecht nach Apfel.", concepts: [everyday.shampoo] }] }
+- { concept: everyday.toiletpaper, lemma: "Toilettenpapier", features: { gender: n }, audio: auto, examples: [{ text: "Es gibt kein Toilettenpapier mehr.", concepts: [everyday.toiletpaper] }] }
+- { concept: everyday.glue, lemma: "Klebstoff", features: { gender: m }, forms: { pl: "Klebstoffe" }, audio: auto, examples: [{ text: "Mit dem Klebstoff klebe ich das Foto an.", concepts: [everyday.glue] }] }

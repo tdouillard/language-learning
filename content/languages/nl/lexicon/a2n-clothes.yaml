@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: clothes.blouse, lemma: "blouse", features: { gender: common }, forms: { pl: "blouses" }, audio: auto, examples: [{ text: "Deze blouse past goed bij mijn rok.", concepts: [clothes.blouse] }] }
+- { concept: clothes.tshirt, lemma: "t-shirt", features: { gender: common }, forms: { pl: "t-shirts" }, audio: auto, examples: [{ text: "Ik draag een wit t-shirt.", concepts: [clothes.tshirt] }] }
+- { concept: clothes.suit, lemma: "pak", features: { gender: neuter }, forms: { pl: "pakken" }, audio: auto, examples: [{ text: "Hij draagt een donker pak naar het werk.", concepts: [clothes.suit] }] }
+- { concept: clothes.underwear, lemma: "ondergoed", features: { gender: neuter }, audio: auto, examples: [{ text: "Het ondergoed ligt in de la.", concepts: [clothes.underwear] }] }
+- { concept: clothes.cap, lemma: "pet", features: { gender: common }, forms: { pl: "petten" }, audio: auto, examples: [{ text: "Zet een pet op, want het is zonnig.", concepts: [clothes.cap] }] }
+- { concept: clothes.uniform, lemma: "uniform", features: { gender: neuter }, forms: { pl: "uniformen" }, audio: auto, examples: [{ text: "De politieagent draagt een uniform.", concepts: [clothes.uniform] }] }
+- { concept: clothes.raincoat, lemma: "regenjas", features: { gender: common }, forms: { pl: "regenjassen" }, audio: auto, examples: [{ text: "Neem je regenjas mee, het gaat regenen.", concepts: [clothes.raincoat] }] }
+- { concept: clothes.cardigan, lemma: "vest", features: { gender: common }, forms: { pl: "vesten" }, audio: auto, examples: [{ text: "Het is koud, dus ik trek mijn vest aan.", concepts: [clothes.cardigan] }] }
+- { concept: clothes.hoodie, lemma: "capuchontrui", features: { gender: common }, forms: { pl: "capuchontruien" }, audio: auto, examples: [{ text: "Hij draagt een capuchontrui met een rits.", concepts: [clothes.hoodie] }] }
+- { concept: clothes.slipper, lemma: "pantoffel", features: { gender: common }, forms: { pl: "pantoffels" }, audio: auto, examples: [{ text: "Ik loop in mijn pantoffels door het huis.", concepts: [clothes.slipper] }] }
+- { concept: clothes.sandal, lemma: "sandaal", features: { gender: common }, forms: { pl: "sandalen" }, audio: auto, examples: [{ text: "In de zomer draag ik sandalen.", concepts: [clothes.sandal] }] }
+- { concept: clothes.trainers, lemma: "sportschoen", features: { gender: common }, forms: { pl: "sportschoenen" }, audio: auto, examples: [{ text: "Mijn sportschoenen zijn nieuw.", concepts: [clothes.trainers] }] }
+- { concept: clothes.button, lemma: "knoop", features: { gender: common }, forms: { pl: "knopen" }, audio: auto, examples: [{ text: "Er mist een knoop op mijn jas.", concepts: [clothes.button] }] }
+- { concept: clothes.zip, lemma: "rits", features: { gender: common }, forms: { pl: "ritsen" }, audio: auto, examples: [{ text: "De rits van mijn jas zit vast.", concepts: [clothes.zip] }] }
+- { concept: clothes.pocket, lemma: "zak", features: { gender: common }, forms: { pl: "zakken" }, audio: auto, examples: [{ text: "Mijn sleutels zitten in mijn zak.", concepts: [clothes.pocket] }] }
+- { concept: clothes.sleeve, lemma: "mouw", features: { gender: common }, forms: { pl: "mouwen" }, audio: auto, examples: [{ text: "De mouw van mijn trui is te lang.", concepts: [clothes.sleeve] }] }
+- { concept: clothes.collar, lemma: "kraag", features: { gender: common }, forms: { pl: "kragen" }, audio: auto, examples: [{ text: "De kraag van dit shirt is zacht.", concepts: [clothes.collar] }] }
+- { concept: clothes.wallet, lemma: "portemonnee", features: { gender: common }, forms: { pl: "portemonnees" }, audio: auto, examples: [{ text: "Mijn portemonnee zit in mijn tas.", concepts: [clothes.wallet] }] }
+- { concept: clothes.watch, lemma: "horloge", features: { gender: neuter }, forms: { pl: "horloges" }, audio: auto, examples: [{ text: "Mijn horloge loopt altijd een beetje achter.", concepts: [clothes.watch] }] }
+- { concept: clothes.necklace, lemma: "halsketting", features: { gender: common }, forms: { pl: "halskettingen" }, audio: auto, examples: [{ text: "Zij draagt een mooie halsketting.", concepts: [clothes.necklace] }] }
+- { concept: clothes.earring, lemma: "oorbel", features: { gender: common }, forms: { pl: "oorbellen" }, audio: auto, examples: [{ text: "Ze verloor een oorbel op straat.", concepts: [clothes.earring] }] }
+- { concept: clothes.size, lemma: "maat", features: { gender: common }, forms: { pl: "maten" }, audio: auto, examples: [{ text: "Welke maat heb je?", concepts: [clothes.size] }] }
+- { concept: clothes.fashion, lemma: "mode", features: { gender: common }, audio: auto, examples: [{ text: "Mode verandert heel snel.", concepts: [clothes.fashion] }] }
+- { concept: clothes.bikini, lemma: "bikini", features: { gender: common }, forms: { pl: "bikini's" }, audio: auto, examples: [{ text: "Zij draagt een bikini op het strand.", concepts: [clothes.bikini] }] }

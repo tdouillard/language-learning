@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: school.exam, lemma: "Prüfung", features: { gender: f }, forms: { pl: "Prüfungen" }, audio: auto, examples: [{ text: "Die Prüfung ist nächste Woche.", concepts: [school.exam] }] }
+- { concept: school.grade, lemma: "Note", features: { gender: f }, forms: { pl: "Noten" }, audio: auto, examples: [{ text: "Ich habe in Mathe eine gute Note bekommen.", concepts: [school.grade] }] }
+- { concept: school.course, lemma: "Kurs", features: { gender: m }, forms: { pl: "Kurse" }, audio: auto, examples: [{ text: "Ich besuche am Abend einen Englischkurs.", concepts: [school.course] }] }
+- { concept: school.classroom, lemma: "Klassenzimmer", features: { gender: n }, forms: { pl: "Klassenzimmer" }, audio: auto, examples: [{ text: "Das Klassenzimmer ist groß und hell.", concepts: [school.classroom] }] }
+- { concept: school.subject, lemma: "Fach", features: { gender: n }, forms: { pl: "Fächer" }, audio: auto, examples: [{ text: "Mein Lieblingsfach ist Geschichte.", concepts: [school.subject] }] }
+- { concept: school.certificate, lemma: "Zeugnis", features: { gender: n }, forms: { pl: "Zeugnisse" }, audio: auto, examples: [{ text: "Ich habe mein Zeugnis vom Kurs bekommen.", concepts: [school.certificate] }] }
+- { concept: school.diploma, lemma: "Diplom", features: { gender: n }, forms: { pl: "Diplome" }, audio: auto, examples: [{ text: "Mein Diplom hängt an der Wand.", concepts: [school.diploma] }] }
+- { concept: school.university, lemma: "Universität", features: { gender: f }, forms: { pl: "Universitäten" }, audio: auto, examples: [{ text: "Meine Schwester studiert an der Universität.", concepts: [school.university] }] }
+- { concept: school.semester, lemma: "Semester", features: { gender: n }, forms: { pl: "Semester" }, audio: auto, examples: [{ text: "Das erste Semester beginnt im Oktober.", concepts: [school.semester] }] }
+- { concept: school.presentation, lemma: "Präsentation", features: { gender: f }, forms: { pl: "Präsentationen" }, audio: auto, examples: [{ text: "Morgen halte ich eine Präsentation über Paris.", concepts: [school.presentation] }] }
+- { concept: school.essay, lemma: "Aufsatz", features: { gender: m }, forms: { pl: "Aufsätze" }, audio: auto, examples: [{ text: "Ich schreibe einen Aufsatz über die Umwelt.", concepts: [school.essay] }] }
+- { concept: school.exercise, lemma: "Übung", features: { gender: f }, forms: { pl: "Übungen" }, audio: auto, examples: [{ text: "Mach die Übung auf Seite zehn.", concepts: [school.exercise] }] }
+- { concept: school.timetable, lemma: "Stundenplan", features: { gender: m }, forms: { pl: "Stundenpläne" }, audio: auto, examples: [{ text: "Der Stundenplan ist diese Woche anders.", concepts: [school.timetable] }] }
+- { concept: school.backpack, lemma: "Rucksack", features: { gender: m }, forms: { pl: "Rucksäcke" }, audio: auto, examples: [{ text: "Mein Rucksack ist heute sehr schwer.", concepts: [school.backpack] }] }
+- { concept: school.highlighter, lemma: "Textmarker", features: { gender: m }, forms: { pl: "Textmarker" }, audio: auto, examples: [{ text: "Ich markiere die neuen Wörter mit dem Textmarker.", concepts: [school.highlighter] }] }
+- { concept: school.calculator, lemma: "Taschenrechner", features: { gender: m }, forms: { pl: "Taschenrechner" }, audio: auto, examples: [{ text: "Hast du einen Taschenrechner für die Stunde?", concepts: [school.calculator] }] }
+- { concept: school.folder, lemma: "Mappe", features: { gender: f }, forms: { pl: "Mappen" }, audio: auto, examples: [{ text: "Ich bewahre die Briefe in einer Mappe auf.", concepts: [school.folder] }] }
+- { concept: school.blackboard, lemma: "Tafel", features: { gender: f }, forms: { pl: "Tafeln" }, audio: auto, examples: [{ text: "Der Lehrer schreibt an die Tafel.", concepts: [school.blackboard] }] }
+- { concept: school.lecture, lemma: "Vorlesung", features: { gender: f }, forms: { pl: "Vorlesungen" }, audio: auto, examples: [{ text: "Die Vorlesung beginnt um zehn Uhr.", concepts: [school.lecture] }] }
+- { concept: school.assignment, lemma: "Übungsaufgabe", features: { gender: f }, forms: { pl: "Übungsaufgaben" }, audio: auto, examples: [{ text: "Die Übungsaufgabe ist für morgen.", concepts: [school.assignment] }] }
+- { concept: school.study, lemma: "Studium", features: { gender: n }, forms: { pl: "Studien" }, audio: auto, examples: [{ text: "Ihr Studium dauert vier Jahre.", concepts: [school.study] }] }
+- { concept: school.vocabulary, lemma: "Wortschatz", features: { gender: m }, audio: auto, examples: [{ text: "Ich lerne jeden Tag neuen Wortschatz.", concepts: [school.vocabulary] }] }
+- { concept: school.sentence, lemma: "Satz", features: { gender: m }, forms: { pl: "Sätze" }, audio: auto, examples: [{ text: "Schreib den Satz auf Deutsch.", concepts: [school.sentence] }] }
+- { concept: school.quiz, lemma: "Quiz", features: { gender: n }, forms: { pl: "Quizze" }, audio: auto, examples: [{ text: "Wir machen heute Abend ein Quiz mit Freunden.", concepts: [school.quiz] }] }

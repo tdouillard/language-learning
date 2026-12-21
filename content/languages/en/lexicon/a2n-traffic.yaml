@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: traffic.road, lemma: road, features: { countable: true }, forms: { pl: roads }, audio: auto, examples: [{ text: "This road is very narrow.", concepts: [traffic.road] }] }
+- { concept: traffic.motorway, lemma: motorway, features: { countable: true }, forms: { pl: motorways }, audio: auto, examples: [{ text: "We drive on the motorway to Paris.", concepts: [traffic.motorway] }] }
+- { concept: traffic.jam, lemma: "traffic jam", features: { countable: true }, forms: { pl: "traffic jams" }, audio: auto, examples: [{ text: "There is a traffic jam of ten kilometres.", concepts: [traffic.jam] }] }
+- { concept: traffic.crossing, lemma: crossing, features: { countable: true }, forms: { pl: crossings }, audio: auto, examples: [{ text: "Only cross the road at the crossing.", concepts: [traffic.crossing] }] }
+- { concept: traffic.trafficlight, lemma: "traffic light", features: { countable: true }, forms: { pl: "traffic lights" }, audio: auto, examples: [{ text: "The traffic light is red.", concepts: [traffic.trafficlight] }] }
+- { concept: traffic.roundabout, lemma: roundabout, features: { countable: true }, forms: { pl: roundabouts }, audio: auto, examples: [{ text: "Take the second exit at the roundabout.", concepts: [traffic.roundabout] }] }
+- { concept: traffic.pavement, lemma: pavement, features: { countable: true }, forms: { pl: pavements }, audio: auto, examples: [{ text: "Cyclists should not ride on the pavement.", concepts: [traffic.pavement] }] }
+- { concept: traffic.parking, lemma: "car park", features: { countable: true }, forms: { pl: "car parks" }, audio: auto, examples: [{ text: "We cannot find a parking space in the centre.", concepts: [traffic.parking] }] }
+- { concept: traffic.petrolstation, lemma: "petrol station", features: { countable: true }, forms: { pl: "petrol stations" }, audio: auto, examples: [{ text: "We fill up at the petrol station round the corner.", concepts: [traffic.petrolstation] }] }
+- { concept: traffic.fuel, lemma: petrol, features: { countable: false }, audio: auto, examples: [{ text: "Petrol has become more expensive.", concepts: [traffic.fuel] }] }
+- { concept: traffic.speed, lemma: speed, features: { countable: true }, forms: { pl: speeds }, audio: auto, examples: [{ text: "The speed limit here is fifty kilometres an hour.", concepts: [traffic.speed] }] }
+- { concept: traffic.fine, lemma: fine, features: { countable: true }, forms: { pl: fines }, audio: auto, examples: [{ text: "I got a fine for speeding.", concepts: [traffic.fine] }] }
+- { concept: traffic.accident, lemma: accident, features: { countable: true }, forms: { pl: accidents }, audio: auto, examples: [{ text: "There was an accident on the motorway.", concepts: [traffic.accident] }] }
+- { concept: traffic.licence, lemma: "driving licence", features: { countable: true }, forms: { pl: "driving licences" }, audio: auto, examples: [{ text: "My driving licence is valid for three years.", concepts: [traffic.licence] }] }
+- { concept: traffic.lorry, lemma: lorry, features: { countable: true }, forms: { pl: lorries }, audio: auto, examples: [{ text: "A lorry is blocking the road.", concepts: [traffic.lorry] }] }
+- { concept: traffic.motorbike, lemma: motorbike, features: { countable: true }, forms: { pl: motorbikes }, audio: auto, examples: [{ text: "He rides his motorbike every day.", concepts: [traffic.motorbike] }] }
+- { concept: traffic.platform, lemma: platform, features: { countable: true }, forms: { pl: platforms }, audio: auto, examples: [{ text: "The train leaves from platform four.", concepts: [traffic.platform] }] }
+- { concept: traffic.metro, lemma: metro, features: { countable: true }, forms: { pl: metros }, audio: auto, examples: [{ text: "The metro is fast and cheap.", concepts: [traffic.metro] }] }
+- { concept: traffic.ferry, lemma: ferry, features: { countable: true }, forms: { pl: ferries }, audio: auto, examples: [{ text: "We take the ferry to the island.", concepts: [traffic.ferry] }] }
+- { concept: traffic.tunnel, lemma: tunnel, features: { countable: true }, forms: { pl: tunnels }, audio: auto, examples: [{ text: "The tunnel under the river is long.", concepts: [traffic.tunnel] }] }
+- { concept: traffic.pedestrian, lemma: pedestrian, features: { countable: true }, forms: { pl: pedestrians }, audio: auto, examples: [{ text: "The pedestrian waits for the green light.", concepts: [traffic.pedestrian] }] }
+- { concept: traffic.cyclist, lemma: cyclist, features: { countable: true }, forms: { pl: cyclists }, audio: auto, examples: [{ text: "The cyclist wears a helmet.", concepts: [traffic.cyclist] }] }
+- { concept: traffic.sign, lemma: "road sign", features: { countable: true }, forms: { pl: "road signs" }, audio: auto, examples: [{ text: "The road sign says: maximum thirty.", concepts: [traffic.sign] }] }
+- { concept: traffic.helmet, lemma: helmet, features: { countable: true }, forms: { pl: helmets }, audio: auto, examples: [{ text: "Always wear a helmet on your bike.", concepts: [traffic.helmet] }] }

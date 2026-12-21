@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: school.exam, lemma: exam, features: { countable: true }, forms: { pl: exams }, audio: auto, examples: [{ text: "The exam is next week.", concepts: [school.exam] }] }
+- { concept: school.grade, lemma: grade, features: { countable: true }, forms: { pl: grades }, audio: auto, examples: [{ text: "I got a good grade in maths.", concepts: [school.grade] }] }
+- { concept: school.course, lemma: course, features: { countable: true }, forms: { pl: courses }, audio: auto, examples: [{ text: "I am taking an evening English course.", concepts: [school.course] }] }
+- { concept: school.classroom, lemma: classroom, features: { countable: true }, forms: { pl: classrooms }, audio: auto, examples: [{ text: "The classroom is big and bright.", concepts: [school.classroom] }] }
+- { concept: school.subject, lemma: subject, features: { countable: true }, forms: { pl: subjects }, audio: auto, examples: [{ text: "My favourite subject is history.", concepts: [school.subject] }] }
+- { concept: school.certificate, lemma: certificate, features: { countable: true }, forms: { pl: certificates }, audio: auto, examples: [{ text: "I received a certificate for the course.", concepts: [school.certificate] }] }
+- { concept: school.diploma, lemma: diploma, features: { countable: true }, forms: { pl: diplomas }, audio: auto, examples: [{ text: "My diploma hangs on the wall.", concepts: [school.diploma] }] }
+- { concept: school.university, lemma: university, features: { countable: true }, forms: { pl: universities }, audio: auto, examples: [{ text: "My sister studies at the university.", concepts: [school.university] }] }
+- { concept: school.semester, lemma: semester, features: { countable: true }, forms: { pl: semesters }, audio: auto, examples: [{ text: "The first semester starts in September.", concepts: [school.semester] }] }
+- { concept: school.presentation, lemma: presentation, features: { countable: true }, forms: { pl: presentations }, audio: auto, examples: [{ text: "Tomorrow I am giving a presentation about Paris.", concepts: [school.presentation] }] }
+- { concept: school.essay, lemma: essay, features: { countable: true }, forms: { pl: essays }, audio: auto, examples: [{ text: "I am writing an essay about the environment.", concepts: [school.essay] }] }
+- { concept: school.exercise, lemma: exercise, features: { countable: true }, forms: { pl: exercises }, audio: auto, examples: [{ text: "Do the exercise on page ten.", concepts: [school.exercise] }] }
+- { concept: school.timetable, lemma: timetable, features: { countable: true }, forms: { pl: timetables }, audio: auto, examples: [{ text: "The timetable changes next week.", concepts: [school.timetable] }] }
+- { concept: school.backpack, lemma: backpack, features: { countable: true }, forms: { pl: backpacks }, audio: auto, examples: [{ text: "My backpack is very heavy today.", concepts: [school.backpack] }] }
+- { concept: school.highlighter, lemma: highlighter, features: { countable: true }, forms: { pl: highlighters }, audio: auto, examples: [{ text: "I mark the new words with a highlighter.", concepts: [school.highlighter] }] }
+- { concept: school.calculator, lemma: calculator, features: { countable: true }, forms: { pl: calculators }, audio: auto, examples: [{ text: "Do you have a calculator for the lesson?", concepts: [school.calculator] }] }
+- { concept: school.folder, lemma: folder, features: { countable: true }, forms: { pl: folders }, audio: auto, examples: [{ text: "I keep the letters in a folder.", concepts: [school.folder] }] }
+- { concept: school.blackboard, lemma: blackboard, features: { countable: true }, forms: { pl: blackboards }, audio: auto, examples: [{ text: "The teacher writes on the blackboard.", concepts: [school.blackboard] }] }
+- { concept: school.lecture, lemma: lecture, features: { countable: true }, forms: { pl: lectures }, audio: auto, examples: [{ text: "The lecture starts at ten o'clock.", concepts: [school.lecture] }] }
+- { concept: school.assignment, lemma: assignment, features: { countable: true }, forms: { pl: assignments }, audio: auto, examples: [{ text: "The assignment is due tomorrow.", concepts: [school.assignment] }] }
+- { concept: school.study, lemma: study, features: { countable: true }, forms: { pl: studies }, audio: auto, examples: [{ text: "Her studies take four years.", concepts: [school.study] }] }
+- { concept: school.vocabulary, lemma: vocabulary, features: { countable: false }, audio: auto, examples: [{ text: "I learn new vocabulary every day.", concepts: [school.vocabulary] }] }
+- { concept: school.sentence, lemma: sentence, features: { countable: true }, forms: { pl: sentences }, audio: auto, examples: [{ text: "Write the sentence in English.", concepts: [school.sentence] }] }
+- { concept: school.quiz, lemma: quiz, features: { countable: true }, forms: { pl: quizzes }, audio: auto, examples: [{ text: "We do a quiz with friends tonight.", concepts: [school.quiz] }] }

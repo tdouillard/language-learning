@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: shop.receipt, lemma: "Kassenbon", features: { gender: m }, forms: { pl: "Kassenbons" }, audio: auto, examples: [{ text: "Heben Sie bitte den Kassenbon auf.", concepts: [shop.receipt] }] }
+- { concept: shop.queue, lemma: "Schlange", features: { gender: f }, forms: { pl: "Schlangen" }, audio: auto, examples: [{ text: "An der Kasse steht eine lange Schlange.", concepts: [shop.queue] }] }
+- { concept: shop.discount, lemma: "Rabatt", features: { gender: m }, forms: { pl: "Rabatte" }, audio: auto, examples: [{ text: "Ich bekomme zehn Prozent Rabatt.", concepts: [shop.discount] }] }
+- { concept: shop.trolley, lemma: "Einkaufswagen", features: { gender: m }, forms: { pl: "Einkaufswagen" }, audio: auto, examples: [{ text: "Sie legt die Einkäufe in den Einkaufswagen.", concepts: [shop.trolley] }] }
+- { concept: shop.basket, lemma: "Korb", features: { gender: m }, forms: { pl: "Körbe" }, audio: auto, examples: [{ text: "Ich lege Brot und Milch in den Korb.", concepts: [shop.basket] }] }
+- { concept: shop.cashier, lemma: "Kassierer", features: { gender: m }, forms: { pl: "Kassierer" }, audio: auto, examples: [{ text: "Der Kassierer fragt nach meiner Karte.", concepts: [shop.cashier] }] }
+- { concept: shop.bill, lemma: "Rechnung", features: { gender: f }, forms: { pl: "Rechnungen" }, audio: auto, examples: [{ text: "Könnten wir bitte die Rechnung haben?", concepts: [shop.bill] }] }
+- { concept: shop.repair, lemma: "Reparatur", features: { gender: f }, forms: { pl: "Reparaturen" }, audio: auto, examples: [{ text: "Die Reparatur kostet fünfzig Euro.", concepts: [shop.repair] }] }
+- { concept: shop.mechanic, lemma: "Mechaniker", features: { gender: m }, forms: { pl: "Mechaniker" }, audio: auto, examples: [{ text: "Der Mechaniker repariert mein Auto.", concepts: [shop.mechanic] }] }
+- { concept: shop.parcel, lemma: "Paket", features: { gender: n }, forms: { pl: "Pakete" }, audio: auto, examples: [{ text: "Das Paket kommt morgen mit der Post.", concepts: [shop.parcel] }] }
+- { concept: shop.stamp, lemma: "Briefmarke", features: { gender: f }, forms: { pl: "Briefmarken" }, audio: auto, examples: [{ text: "Ich brauche eine Briefmarke für diesen Brief.", concepts: [shop.stamp] }] }
+- { concept: shop.envelope, lemma: "Umschlag", features: { gender: m }, forms: { pl: "Umschläge" }, audio: auto, examples: [{ text: "Steck den Brief in den Umschlag.", concepts: [shop.envelope] }] }
+- { concept: shop.letterbox, lemma: "Briefkasten", features: { gender: m }, forms: { pl: "Briefkästen" }, audio: auto, examples: [{ text: "Die Zeitung steckt im Briefkasten.", concepts: [shop.letterbox] }] }
+- { concept: shop.pin, lemma: "PIN", features: { gender: f }, forms: { pl: "PINs" }, audio: auto, examples: [{ text: "Ich habe meine PIN vergessen.", concepts: [shop.pin] }] }
+- { concept: shop.loan, lemma: "Kredit", features: { gender: m }, forms: { pl: "Kredite" }, audio: auto, examples: [{ text: "Er hat einen Kredit für ein Auto.", concepts: [shop.loan] }] }
+- { concept: shop.deposit, lemma: "Kaution", features: { gender: f }, forms: { pl: "Kautionen" }, audio: auto, examples: [{ text: "Die Kaution ist zwei Monatsmieten.", concepts: [shop.deposit] }] }
+- { concept: shop.warranty, lemma: "Garantie", features: { gender: f }, forms: { pl: "Garantien" }, audio: auto, examples: [{ text: "Die Garantie gilt zwei Jahre.", concepts: [shop.warranty] }] }
+- { concept: shop.bargain, lemma: "Schnäppchen", features: { gender: n }, forms: { pl: "Schnäppchen" }, audio: auto, examples: [{ text: "Diese Jacke war ein echtes Schnäppchen.", concepts: [shop.bargain] }] }
+- { concept: shop.sale, lemma: "Ausverkauf", features: { gender: m }, forms: { pl: "Ausverkäufe" }, audio: auto, examples: [{ text: "Das Geschäft hat im Januar einen Ausverkauf.", concepts: [shop.sale] }] }
+- { concept: shop.product, lemma: "Produkt", features: { gender: n }, forms: { pl: "Produkte" }, audio: auto, examples: [{ text: "Dieses Produkt hat eine gute Qualität.", concepts: [shop.product] }] }
+- { concept: shop.brand, lemma: "Marke", features: { gender: f }, forms: { pl: "Marken" }, audio: auto, examples: [{ text: "Welche Marke kaufst du meistens?", concepts: [shop.brand] }] }
+- { concept: shop.counter, lemma: "Schalter", features: { gender: m }, forms: { pl: "Schalter" }, audio: auto, examples: [{ text: "Gehen Sie zum Schalter der Post.", concepts: [shop.counter] }] }
+- { concept: shop.battery, lemma: "Batterie", features: { gender: f }, forms: { pl: "Batterien" }, audio: auto, examples: [{ text: "Die Batterie meines Handys ist leer.", concepts: [shop.battery] }] }
+- { concept: shop.change, lemma: "Wechselgeld", features: { gender: n }, audio: auto, examples: [{ text: "Das Wechselgeld ist ein Euro.", concepts: [shop.change] }] }

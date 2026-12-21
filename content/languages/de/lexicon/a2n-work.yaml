@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: work.meeting, lemma: "Besprechung", features: { gender: f }, forms: { pl: "Besprechungen" }, audio: auto, examples: [{ text: "Die Besprechung beginnt um neun Uhr.", concepts: [work.meeting] }] }
+- { concept: work.salary, lemma: "Gehalt", features: { gender: n }, forms: { pl: "Gehälter" }, audio: auto, examples: [{ text: "Mein Gehalt kommt jeden Monat.", concepts: [work.salary] }] }
+- { concept: work.contract, lemma: "Vertrag", features: { gender: m }, forms: { pl: "Verträge" }, audio: auto, examples: [{ text: "Ich habe den Vertrag unterschrieben.", concepts: [work.contract] }] }
+- { concept: work.colleague, lemma: "Kollege", features: { gender: m }, forms: { pl: "Kollegen" }, audio: auto, examples: [{ text: "Mein Kollege hilft mir oft.", concepts: [work.colleague] }] }
+- { concept: work.boss, lemma: "Chef", features: { gender: m }, forms: { pl: "Chefs" }, audio: auto, examples: [{ text: "Mein Chef ist heute nicht im Büro.", concepts: [work.boss] }] }
+- { concept: work.report, lemma: "Bericht", features: { gender: m }, forms: { pl: "Berichte" }, audio: auto, examples: [{ text: "Ich muss den Bericht bis Freitag schreiben.", concepts: [work.report] }] }
+- { concept: work.shift, lemma: "Schicht", features: { gender: f }, forms: { pl: "Schichten" }, audio: auto, examples: [{ text: "Morgen habe ich Spätschicht.", concepts: [work.shift] }] }
+- { concept: work.break, lemma: "Pause", features: { gender: f }, forms: { pl: "Pausen" }, audio: auto, examples: [{ text: "Wir machen um zwölf Uhr eine Pause.", concepts: [work.break] }] }
+- { concept: work.appointment, lemma: "Termin", features: { gender: m }, forms: { pl: "Termine" }, audio: auto, examples: [{ text: "Ich habe um drei Uhr einen Termin beim Zahnarzt.", concepts: [work.appointment] }] }
+- { concept: work.employee, lemma: "Mitarbeiter", features: { gender: m }, forms: { pl: "Mitarbeiter" }, audio: auto, examples: [{ text: "Jeder Mitarbeiter bekommt zwanzig Urlaubstage.", concepts: [work.employee] }] }
+- { concept: work.employer, lemma: "Arbeitgeber", features: { gender: m }, forms: { pl: "Arbeitgeber" }, audio: auto, examples: [{ text: "Mein Arbeitgeber zahlt die Fahrtkosten.", concepts: [work.employer] }] }
+- { concept: work.interview, lemma: "Vorstellungsgespräch", features: { gender: n }, forms: { pl: "Vorstellungsgespräche" }, audio: auto, examples: [{ text: "Morgen habe ich ein Vorstellungsgespräch.", concepts: [work.interview] }] }
+- { concept: work.task, lemma: "Aufgabe", features: { gender: f }, forms: { pl: "Aufgaben" }, audio: auto, examples: [{ text: "Meine erste Aufgabe ist, die E-Mails zu lesen.", concepts: [work.task] }] }
+- { concept: work.project, lemma: "Projekt", features: { gender: n }, forms: { pl: "Projekte" }, audio: auto, examples: [{ text: "Wir arbeiten an einem neuen Projekt.", concepts: [work.project] }] }
+- { concept: work.deadline, lemma: "Frist", features: { gender: f }, forms: { pl: "Fristen" }, audio: auto, examples: [{ text: "Die Frist endet am Freitag.", concepts: [work.deadline] }] }
+- { concept: work.department, lemma: "Abteilung", features: { gender: f }, forms: { pl: "Abteilungen" }, audio: auto, examples: [{ text: "Ich arbeite in der Abteilung Verkauf.", concepts: [work.department] }] }
+- { concept: work.company, lemma: "Firma", features: { gender: f }, forms: { pl: "Firmen" }, audio: auto, examples: [{ text: "Die Firma hat hundert Mitarbeiter.", concepts: [work.company] }] }
+- { concept: work.factory, lemma: "Fabrik", features: { gender: f }, forms: { pl: "Fabriken" }, audio: auto, examples: [{ text: "Mein Onkel arbeitet in einer Fabrik.", concepts: [work.factory] }] }
+- { concept: work.workplace, lemma: "Arbeitsplatz", features: { gender: m }, forms: { pl: "Arbeitsplätze" }, audio: auto, examples: [{ text: "Mein Arbeitsplatz ist im zweiten Stock.", concepts: [work.workplace] }] }
+- { concept: work.cv, lemma: "Lebenslauf", features: { gender: m }, forms: { pl: "Lebensläufe" }, audio: auto, examples: [{ text: "Ich schicke meinen Lebenslauf an drei Firmen.", concepts: [work.cv] }] }
+- { concept: work.manager, lemma: "Manager", features: { gender: m }, forms: { pl: "Manager" }, audio: auto, examples: [{ text: "Der Manager gibt jeden Montag einen Überblick.", concepts: [work.manager] }] }
+- { concept: work.training, lemma: "Schulung", features: { gender: f }, forms: { pl: "Schulungen" }, audio: auto, examples: [{ text: "Nächsten Monat mache ich eine Schulung für die neue Software.", concepts: [work.training] }] }
+- { concept: work.meetingroom, lemma: "Besprechungsraum", features: { gender: m }, forms: { pl: "Besprechungsräume" }, audio: auto, examples: [{ text: "Der Besprechungsraum ist besetzt.", concepts: [work.meetingroom] }] }
+- { concept: work.desk, lemma: "Schreibtisch", features: { gender: m }, forms: { pl: "Schreibtische" }, audio: auto, examples: [{ text: "Mein Schreibtisch steht am Fenster.", concepts: [work.desk] }] }

@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: money.budget, lemma: "budget", features: { gender: neuter }, forms: { pl: "budgetten" }, audio: auto, examples: [{ text: "Mijn budget voor deze maand is klein.", concepts: [money.budget] }] }
+- { concept: money.interest, lemma: "rente", features: { gender: common }, forms: { pl: "renten" }, audio: auto, examples: [{ text: "De rente op mijn spaarrekening is laag.", concepts: [money.interest] }] }
+- { concept: money.amount, lemma: "bedrag", features: { gender: neuter }, forms: { pl: "bedragen" }, audio: auto, examples: [{ text: "Het bedrag staat op de factuur.", concepts: [money.amount] }] }
+- { concept: money.note, lemma: "biljet", features: { gender: neuter }, forms: { pl: "biljetten" }, audio: auto, examples: [{ text: "Ik betaal met een biljet van twintig euro.", concepts: [money.note] }] }
+- { concept: money.cash, lemma: "contant geld", features: { gender: neuter }, audio: auto, examples: [{ text: "Ik heb geen contant geld bij me.", concepts: [money.cash] }] }
+- { concept: money.account, lemma: "rekening", features: { gender: common }, forms: { pl: "rekeningen" }, audio: auto, examples: [{ text: "Mijn rekening staat bij de bank.", concepts: [money.account] }] }
+- { concept: money.transfer, lemma: "overschrijving", features: { gender: common }, forms: { pl: "overschrijvingen" }, audio: auto, examples: [{ text: "Ik doe de overschrijving vandaag.", concepts: [money.transfer] }] }
+- { concept: money.debt, lemma: "schuld", features: { gender: common }, forms: { pl: "schulden" }, audio: auto, examples: [{ text: "Hij heeft veel schulden.", concepts: [money.debt] }] }
+- { concept: money.credit, lemma: "tegoed", features: { gender: neuter }, forms: { pl: "tegoeden" }, audio: auto, examples: [{ text: "Ik heb nog tegoed op mijn telefoon.", concepts: [money.credit] }] }
+- { concept: money.expense, lemma: "uitgave", features: { gender: common }, forms: { pl: "uitgaven" }, audio: auto, examples: [{ text: "De uitgaven stijgen elke maand.", concepts: [money.expense] }] }
+- { concept: money.income, lemma: "inkomen", features: { gender: neuter }, forms: { pl: "inkomens" }, audio: auto, examples: [{ text: "Het inkomen van ons gezin is laag.", concepts: [money.income] }] }
+- { concept: money.wage, lemma: "loon", features: { gender: neuter }, forms: { pl: "lonen" }, audio: auto, examples: [{ text: "Het loon wordt elke week betaald.", concepts: [money.wage] }] }
+- { concept: money.pension, lemma: "pensioen", features: { gender: neuter }, forms: { pl: "pensioenen" }, audio: auto, examples: [{ text: "Mijn pensioen begint over vijf jaar.", concepts: [money.pension] }] }
+- { concept: money.bonus, lemma: "bonus", features: { gender: common }, forms: { pl: "bonussen" }, audio: auto, examples: [{ text: "Ik krijg aan het eind van het jaar een bonus.", concepts: [money.bonus] }] }
+- { concept: money.voucher, lemma: "waardebon", features: { gender: common }, forms: { pl: "waardebonnen" }, audio: auto, examples: [{ text: "Ik heb een waardebon voor de winkel.", concepts: [money.voucher] }] }
+- { concept: money.tip, lemma: "fooi", features: { gender: common }, forms: { pl: "fooien" }, audio: auto, examples: [{ text: "Geef je een fooi in het restaurant?", concepts: [money.tip] }] }
+- { concept: money.payment, lemma: "betaling", features: { gender: common }, forms: { pl: "betalingen" }, audio: auto, examples: [{ text: "De betaling is gelukt.", concepts: [money.payment] }] }
+- { concept: money.exchangerate, lemma: "wisselkoers", features: { gender: common }, forms: { pl: "wisselkoersen" }, audio: auto, examples: [{ text: "De wisselkoers van de euro is gestegen.", concepts: [money.exchangerate] }] }
+- { concept: money.fee, lemma: "vergoeding", features: { gender: common }, forms: { pl: "vergoedingen" }, audio: auto, examples: [{ text: "Er geldt een vergoeding van vijf euro.", concepts: [money.fee] }] }
+- { concept: money.piggybank, lemma: "spaarpot", features: { gender: common }, forms: { pl: "spaarpotten" }, audio: auto, examples: [{ text: "Het kind spaart in een spaarpot.", concepts: [money.piggybank] }] }
+- { concept: money.cheque, lemma: "cheque", features: { gender: common }, forms: { pl: "cheques" }, audio: auto, examples: [{ text: "Ik betaal de huur met een cheque.", concepts: [money.cheque] }] }
+- { concept: money.profit, lemma: "winst", features: { gender: common }, forms: { pl: "winsten" }, audio: auto, examples: [{ text: "De winst van het bedrijf is hoger dan vorig jaar.", concepts: [money.profit] }] }
+- { concept: money.loss, lemma: "verlies", features: { gender: neuter }, forms: { pl: "verliezen" }, audio: auto, examples: [{ text: "Het bedrijf heeft een verlies gemaakt.", concepts: [money.loss] }] }
+- { concept: money.invoice, lemma: "factuur", features: { gender: common }, forms: { pl: "facturen" }, audio: auto, examples: [{ text: "De factuur moet binnen dertig dagen betaald worden.", concepts: [money.invoice] }] }

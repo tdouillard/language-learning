@@ -1,0 +1,49 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: adj.shy, lemma: "verlegen", audio: auto, examples: [{ text: "Mijn zusje is erg verlegen.", concepts: [adj.shy] }] }
+- { concept: adj.honest, lemma: "eerlijk", audio: auto, examples: [{ text: "Hij is altijd eerlijk.", concepts: [adj.honest] }] }
+- { concept: adj.unfair, lemma: "oneerlijk", audio: auto, examples: [{ text: "Die regel is oneerlijk.", concepts: [adj.unfair] }] }
+- { concept: adj.polite, lemma: "beleefd", audio: auto, examples: [{ text: "De ober is heel beleefd.", concepts: [adj.polite] }] }
+- { concept: adj.rude, lemma: "onbeleefd", audio: auto, examples: [{ text: "Het was onbeleefd van hem.", concepts: [adj.rude] }] }
+- { concept: adj.generous, lemma: "gul", audio: auto, examples: [{ text: "Zij is erg gul met haar tijd.", concepts: [adj.generous] }] }
+- { concept: adj.lazy, lemma: "lui", audio: auto, examples: [{ text: "Mijn broer is soms lui.", concepts: [adj.lazy] }] }
+- { concept: adj.clever, lemma: "slim", audio: auto, examples: [{ text: "Het meisje is heel slim.", concepts: [adj.clever] }] }
+- { concept: adj.stupid, lemma: "dom", audio: auto, examples: [{ text: "Dat is een dom idee.", concepts: [adj.stupid] }] }
+- { concept: adj.serious, lemma: "serieus", audio: auto, examples: [{ text: "Hij is een serieuze student.", concepts: [adj.serious] }] }
+- { concept: adj.calm, lemma: "rustig", audio: auto, examples: [{ text: "Blijf rustig, alles gaat goed.", concepts: [adj.calm] }] }
+- { concept: adj.nervous, lemma: "nerveus", audio: auto, examples: [{ text: "Ik ben nerveus voor de test.", concepts: [adj.nervous] }] }
+- { concept: adj.brave, lemma: "dapper", audio: auto, examples: [{ text: "Het kind is erg dapper.", concepts: [adj.brave] }] }
+- { concept: adj.careful, lemma: "voorzichtig", audio: auto, examples: [{ text: "Wees voorzichtig op de weg.", concepts: [adj.careful] }] }
+- { concept: adj.creative, lemma: "creatief", audio: auto, examples: [{ text: "Zij is erg creatief.", concepts: [adj.creative] }] }
+- { concept: adj.strict, lemma: "streng", audio: auto, examples: [{ text: "De juf is streng.", concepts: [adj.strict] }] }
+- { concept: adj.proud, lemma: "trots", audio: auto, examples: [{ text: "Mijn vader is trots op mij.", concepts: [adj.proud] }] }
+- { concept: adj.jealous, lemma: "jaloers", audio: auto, examples: [{ text: "Hij is jaloers op zijn broer.", concepts: [adj.jealous] }] }
+- { concept: adj.patient, lemma: "geduldig", audio: auto, examples: [{ text: "De leraar is geduldig.", concepts: [adj.patient] }] }
+- { concept: adj.lonely, lemma: "eenzaam", audio: auto, examples: [{ text: "Oma voelt zich soms eenzaam.", concepts: [adj.lonely] }] }
+- { concept: adj.curious, lemma: "nieuwsgierig", audio: auto, examples: [{ text: "Het kind is erg nieuwsgierig.", concepts: [adj.curious] }] }
+- { concept: adj.selfish, lemma: "egoïstisch", audio: auto, examples: [{ text: "Dat is egoïstisch van je.", concepts: [adj.selfish] }] }
+- { concept: adj.cheerful, lemma: "vrolijk", audio: auto, examples: [{ text: "Zij is altijd vrolijk.", concepts: [adj.cheerful] }] }
+- { concept: adj.bored, lemma: "verveeld", audio: auto, examples: [{ text: "Ik ben verveeld in de les.", concepts: [adj.bored] }] }
+- { concept: adj.excited, lemma: "opgewonden", audio: auto, examples: [{ text: "De kinderen zijn opgewonden.", concepts: [adj.excited] }] }
+- { concept: adj.worried, lemma: "ongerust", audio: auto, examples: [{ text: "Mijn moeder is ongerust.", concepts: [adj.worried] }] }
+- { concept: adj.angry, lemma: "boos", audio: auto, examples: [{ text: "Hij is boos op mij.", concepts: [adj.angry] }] }
+- { concept: adj.afraid, lemma: "bang", audio: auto, examples: [{ text: "Ik ben bang voor honden.", concepts: [adj.afraid] }] }
+- { concept: adj.surprised, lemma: "verrast", audio: auto, examples: [{ text: "Ik ben verrast door het cadeau.", concepts: [adj.surprised] }] }
+- { concept: adj.disappointed, lemma: "teleurgesteld", audio: auto, examples: [{ text: "Hij is teleurgesteld in het resultaat.", concepts: [adj.disappointed] }] }
+- { concept: adj.relaxed, lemma: "ontspannen", audio: auto, examples: [{ text: "Na de vakantie ben ik ontspannen.", concepts: [adj.relaxed] }] }
+- { concept: adj.grateful, lemma: "dankbaar", audio: auto, examples: [{ text: "Ik ben je dankbaar.", concepts: [adj.grateful] }] }
+- { concept: adj.thirsty, lemma: "dorstig", audio: auto, examples: [{ text: "Ik ben dorstig, ik wil water.", concepts: [adj.thirsty] }] }
+- { concept: adj.sleepy, lemma: "slaperig", audio: auto, examples: [{ text: "Ik ben slaperig na het eten.", concepts: [adj.sleepy] }] }
+- { concept: adj.dizzy, lemma: "duizelig", audio: auto, examples: [{ text: "Ik word duizelig van de hitte.", concepts: [adj.dizzy] }] }
+- { concept: adj.fit, lemma: "fit", audio: auto, examples: [{ text: "Mijn oom is nog heel fit.", concepts: [adj.fit] }] }
+- { concept: adj.married, lemma: "getrouwd", audio: auto, examples: [{ text: "Mijn zus is getrouwd.", concepts: [adj.married] }] }
+- { concept: adj.single, lemma: "single", audio: auto, examples: [{ text: "Hij is nog single.", concepts: [adj.single] }] }
+- { concept: adj.handsome, lemma: "knap", audio: auto, examples: [{ text: "Hij is een knappe man.", concepts: [adj.handsome] }] }
+- { concept: adj.slim, lemma: "slank", audio: auto, examples: [{ text: "Zij is slank en sportief.", concepts: [adj.slim] }] }
+- { concept: adj.helpful, lemma: "behulpzaam", audio: auto, examples: [{ text: "Mijn buurman is erg behulpzaam.", concepts: [adj.helpful] }] }
+- { concept: adj.guilty, lemma: "schuldig", audio: auto, examples: [{ text: "Hij voelt zich schuldig.", concepts: [adj.guilty] }] }
+- { concept: adj.innocent, lemma: "onschuldig", audio: auto, examples: [{ text: "De man is onschuldig.", concepts: [adj.innocent] }] }
+- { concept: adj.talented, lemma: "getalenteerd", audio: auto, examples: [{ text: "Zij is een getalenteerde zangeres.", concepts: [adj.talented] }] }
+- { concept: adj.unhappy, lemma: "ongelukkig", audio: auto, examples: [{ text: "Hij is ongelukkig op het werk.", concepts: [adj.unhappy] }] }
+- { concept: adj.injured, lemma: "gewond", audio: auto, examples: [{ text: "De gewonde man ligt op de grond.", concepts: [adj.injured] }] }
+- { concept: adj.awake, lemma: "wakker", audio: auto, examples: [{ text: "Ik ben al wakker.", concepts: [adj.awake] }] }
+- { concept: adj.broke, lemma: "blut", audio: auto, examples: [{ text: "Ik ben blut na de vakantie.", concepts: [adj.broke] }] }

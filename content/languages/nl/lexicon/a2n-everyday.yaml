@@ -1,0 +1,14 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: everyday.candle, lemma: "kaars", features: { gender: common }, forms: { pl: "kaarsen" }, audio: auto, examples: [{ text: "We steken een kaars aan bij het eten.", concepts: [everyday.candle] }] }
+- { concept: everyday.tape, lemma: "plakband", features: { gender: neuter }, forms: { pl: "plakbanden" }, audio: auto, examples: [{ text: "Plak de doos dicht met plakband.", concepts: [everyday.tape] }] }
+- { concept: everyday.rope, lemma: "touw", features: { gender: neuter }, forms: { pl: "touwen" }, audio: auto, examples: [{ text: "Het touw is sterk genoeg voor de boot.", concepts: [everyday.rope] }] }
+- { concept: everyday.hammer, lemma: "hamer", features: { gender: common }, forms: { pl: "hamers" }, audio: auto, examples: [{ text: "Pak de hamer en sla de spijker erin.", concepts: [everyday.hammer] }] }
+- { concept: everyday.screwdriver, lemma: "schroevendraaier", features: { gender: common }, forms: { pl: "schroevendraaiers" }, audio: auto, examples: [{ text: "Met de schroevendraaier draai ik de schroef vast.", concepts: [everyday.screwdriver] }] }
+- { concept: everyday.nail, lemma: "spijker", features: { gender: common }, forms: { pl: "spijkers" }, audio: auto, examples: [{ text: "De spijker zit scheef in de muur.", concepts: [everyday.nail] }] }
+- { concept: everyday.torch, lemma: "zaklamp", features: { gender: common }, forms: { pl: "zaklampen" }, audio: auto, examples: [{ text: "Neem een zaklamp mee naar de tent.", concepts: [everyday.torch] }] }
+- { concept: everyday.brush, lemma: "borstel", features: { gender: common }, forms: { pl: "borstels" }, audio: auto, examples: [{ text: "Mijn borstel ligt in de badkamer.", concepts: [everyday.brush] }] }
+- { concept: everyday.comb, lemma: "kam", features: { gender: common }, forms: { pl: "kammen" }, audio: auto, examples: [{ text: "Ik kam mijn haar met een kam.", concepts: [everyday.comb] }] }
+- { concept: everyday.razor, lemma: "scheerapparaat", features: { gender: neuter }, forms: { pl: "scheerapparaten" }, audio: auto, examples: [{ text: "Het scheerapparaat is van mijn vader.", concepts: [everyday.razor] }] }
+- { concept: everyday.shampoo, lemma: "shampoo", features: { gender: common }, forms: { pl: "shampoos" }, audio: auto, examples: [{ text: "Deze shampoo ruikt naar appel.", concepts: [everyday.shampoo] }] }
+- { concept: everyday.toiletpaper, lemma: "toiletpapier", features: { gender: neuter }, audio: auto, examples: [{ text: "Er is geen toiletpapier meer.", concepts: [everyday.toiletpaper] }] }
+- { concept: everyday.glue, lemma: "lijm", features: { gender: common }, audio: auto, examples: [{ text: "Ik gebruik lijm om de foto te plakken.", concepts: [everyday.glue] }] }

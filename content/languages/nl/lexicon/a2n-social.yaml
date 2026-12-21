@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: social.wedding, lemma: "bruiloft", features: { gender: common }, forms: { pl: "bruiloften" }, audio: auto, examples: [{ text: "De bruiloft is in juni in het dorp.", concepts: [social.wedding] }] }
+- { concept: social.invitation, lemma: "uitnodiging", features: { gender: common }, forms: { pl: "uitnodigingen" }, audio: auto, examples: [{ text: "Ik heb een uitnodiging voor het feest gekregen.", concepts: [social.invitation] }] }
+- { concept: social.celebration, lemma: "viering", features: { gender: common }, forms: { pl: "vieringen" }, audio: auto, examples: [{ text: "De viering duurde tot laat in de nacht.", concepts: [social.celebration] }] }
+- { concept: social.anniversary, lemma: "jubileum", features: { gender: neuter }, forms: { pl: "jubilea" }, audio: auto, examples: [{ text: "Het jubileum van het bedrijf is volgende maand.", concepts: [social.anniversary] }] }
+- { concept: social.funeral, lemma: "begrafenis", features: { gender: common }, forms: { pl: "begrafenissen" }, audio: auto, examples: [{ text: "Op de begrafenis waren veel mensen.", concepts: [social.funeral] }] }
+- { concept: social.engagement, lemma: "verloving", features: { gender: common }, forms: { pl: "verlovingen" }, audio: auto, examples: [{ text: "Hun verloving stond in de krant.", concepts: [social.engagement] }] }
+- { concept: social.marriage, lemma: "huwelijk", features: { gender: neuter }, forms: { pl: "huwelijken" }, audio: auto, examples: [{ text: "Hun huwelijk duurt al dertig jaar.", concepts: [social.marriage] }] }
+- { concept: social.guest, lemma: "gast", features: { gender: common }, forms: { pl: "gasten" }, audio: auto, examples: [{ text: "Er zijn veertig gasten op het feest.", concepts: [social.guest] }] }
+- { concept: social.friendship, lemma: "vriendschap", features: { gender: common }, forms: { pl: "vriendschappen" }, audio: auto, examples: [{ text: "Onze vriendschap is heel sterk.", concepts: [social.friendship] }] }
+- { concept: social.love, lemma: "liefde", features: { gender: common }, audio: auto, examples: [{ text: "Liefde is het belangrijkste in het leven.", concepts: [social.love] }] }
+- { concept: social.kiss, lemma: "kus", features: { gender: common }, forms: { pl: "kussen" }, audio: auto, examples: [{ text: "Ze gaf hem een kus op de wang.", concepts: [social.kiss] }] }
+- { concept: social.argument, lemma: "ruzie", features: { gender: common }, forms: { pl: "ruzies" }, audio: auto, examples: [{ text: "We kregen ruzie over het geld.", concepts: [social.argument] }] }
+- { concept: social.mistake, lemma: "fout", features: { gender: common }, forms: { pl: "fouten" }, audio: auto, examples: [{ text: "Iedereen maakt wel eens een fout.", concepts: [social.mistake] }] }
+- { concept: social.surprise, lemma: "verrassing", features: { gender: common }, forms: { pl: "verrassingen" }, audio: auto, examples: [{ text: "Het was een leuke verrassing.", concepts: [social.surprise] }] }
+- { concept: social.joke, lemma: "grap", features: { gender: common }, forms: { pl: "grappen" }, audio: auto, examples: [{ text: "Hij vertelde een grap en iedereen lachte.", concepts: [social.joke] }] }
+- { concept: social.apology, lemma: "excuus", features: { gender: neuter }, forms: { pl: "excuses" }, audio: auto, examples: [{ text: "Ik bied mijn excuus aan.", concepts: [social.apology] }] }
+- { concept: social.compliment, lemma: "compliment", features: { gender: neuter }, forms: { pl: "complimenten" }, audio: auto, examples: [{ text: "Dat is een mooi compliment.", concepts: [social.compliment] }] }
+- { concept: social.visit, lemma: "bezoek", features: { gender: neuter }, forms: { pl: "bezoeken" }, audio: auto, examples: [{ text: "Het bezoek van mijn oma was gezellig.", concepts: [social.visit] }] }
+- { concept: social.fear, lemma: "angst", features: { gender: common }, forms: { pl: "angsten" }, audio: auto, examples: [{ text: "Ik heb angst voor honden.", concepts: [social.fear] }] }
+- { concept: social.happiness, lemma: "geluk", features: { gender: neuter }, audio: auto, examples: [{ text: "Geluk is belangrijker dan geld.", concepts: [social.happiness] }] }
+- { concept: social.sadness, lemma: "verdriet", features: { gender: neuter }, audio: auto, examples: [{ text: "Het verdriet was groot na het afscheid.", concepts: [social.sadness] }] }
+- { concept: social.mood, lemma: "stemming", features: { gender: common }, forms: { pl: "stemmingen" }, audio: auto, examples: [{ text: "Mijn stemming is vandaag heel goed.", concepts: [social.mood] }] }
+- { concept: social.secret, lemma: "geheim", features: { gender: neuter }, forms: { pl: "geheimen" }, audio: auto, examples: [{ text: "Het is een geheim, dus vertel het niet.", concepts: [social.secret] }] }
+- { concept: social.trust, lemma: "vertrouwen", features: { gender: neuter }, audio: auto, examples: [{ text: "Vertrouwen is belangrijk in een vriendschap.", concepts: [social.trust] }] }

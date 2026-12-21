@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: shop.receipt, lemma: receipt, features: { countable: true }, forms: { pl: receipts }, audio: auto, examples: [{ text: "Please keep the receipt if you want to return it.", concepts: [shop.receipt] }] }
+- { concept: shop.queue, lemma: queue, features: { countable: true }, forms: { pl: queues }, audio: auto, examples: [{ text: "There is a long queue at the checkout.", concepts: [shop.queue] }] }
+- { concept: shop.discount, lemma: discount, features: { countable: true }, forms: { pl: discounts }, audio: auto, examples: [{ text: "I get a ten percent discount.", concepts: [shop.discount] }] }
+- { concept: shop.trolley, lemma: trolley, features: { countable: true }, forms: { pl: trolleys }, audio: auto, examples: [{ text: "She puts the shopping in the trolley.", concepts: [shop.trolley] }] }
+- { concept: shop.basket, lemma: basket, features: { countable: true }, forms: { pl: baskets }, audio: auto, examples: [{ text: "I put bread and milk in the basket.", concepts: [shop.basket] }] }
+- { concept: shop.cashier, lemma: cashier, features: { countable: true }, forms: { pl: cashiers }, audio: auto, examples: [{ text: "The cashier asks for my card.", concepts: [shop.cashier] }] }
+- { concept: shop.bill, lemma: bill, features: { countable: true }, forms: { pl: bills }, audio: auto, examples: [{ text: "Could we have the bill, please?", concepts: [shop.bill] }] }
+- { concept: shop.repair, lemma: repair, features: { countable: true }, forms: { pl: repairs }, audio: auto, examples: [{ text: "The repair costs fifty euros.", concepts: [shop.repair] }] }
+- { concept: shop.mechanic, lemma: mechanic, features: { countable: true }, forms: { pl: mechanics }, audio: auto, examples: [{ text: "The mechanic is fixing my bike.", concepts: [shop.mechanic] }] }
+- { concept: shop.parcel, lemma: parcel, features: { countable: true }, forms: { pl: parcels }, audio: auto, examples: [{ text: "The parcel arrives tomorrow by post.", concepts: [shop.parcel] }] }
+- { concept: shop.stamp, lemma: stamp, features: { countable: true }, forms: { pl: stamps }, audio: auto, examples: [{ text: "I need a stamp for this letter.", concepts: [shop.stamp] }] }
+- { concept: shop.envelope, lemma: envelope, features: { countable: true }, forms: { pl: envelopes }, audio: auto, examples: [{ text: "Put the letter in the envelope.", concepts: [shop.envelope] }] }
+- { concept: shop.letterbox, lemma: letterbox, features: { countable: true }, forms: { pl: letterboxes }, audio: auto, examples: [{ text: "The newspaper is in the letterbox.", concepts: [shop.letterbox] }] }
+- { concept: shop.pin, lemma: PIN, features: { countable: true }, forms: { pl: PINs }, audio: auto, examples: [{ text: "I forgot my PIN.", concepts: [shop.pin] }] }
+- { concept: shop.loan, lemma: loan, features: { countable: true }, forms: { pl: loans }, audio: auto, examples: [{ text: "He has a loan for a new car.", concepts: [shop.loan] }] }
+- { concept: shop.deposit, lemma: deposit, features: { countable: true }, forms: { pl: deposits }, audio: auto, examples: [{ text: "The deposit is two months of rent.", concepts: [shop.deposit] }] }
+- { concept: shop.warranty, lemma: warranty, features: { countable: true }, forms: { pl: warranties }, audio: auto, examples: [{ text: "The warranty lasts two years.", concepts: [shop.warranty] }] }
+- { concept: shop.bargain, lemma: bargain, features: { countable: true }, forms: { pl: bargains }, audio: auto, examples: [{ text: "That jacket was a real bargain.", concepts: [shop.bargain] }] }
+- { concept: shop.sale, lemma: sale, features: { countable: true }, forms: { pl: sales }, audio: auto, examples: [{ text: "The shop has a sale in January.", concepts: [shop.sale] }] }
+- { concept: shop.product, lemma: product, features: { countable: true }, forms: { pl: products }, audio: auto, examples: [{ text: "This product is of good quality.", concepts: [shop.product] }] }
+- { concept: shop.brand, lemma: brand, features: { countable: true }, forms: { pl: brands }, audio: auto, examples: [{ text: "Which brand do you usually buy?", concepts: [shop.brand] }] }
+- { concept: shop.counter, lemma: counter, features: { countable: true }, forms: { pl: counters }, audio: auto, examples: [{ text: "Go to the post office counter.", concepts: [shop.counter] }] }
+- { concept: shop.battery, lemma: battery, features: { countable: true }, forms: { pl: batteries }, audio: auto, examples: [{ text: "My phone battery is empty.", concepts: [shop.battery] }] }
+- { concept: shop.change, lemma: change, features: { countable: false }, audio: auto, examples: [{ text: "Here is your change, one euro.", concepts: [shop.change] }] }

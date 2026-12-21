@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: nature.pollution, pos: noun, tags: [nature, environment], cefr: A2 }
+- { id: nature.recycling, pos: noun, tags: [nature, environment], cefr: A2 }
+- { id: nature.energy, pos: noun, tags: [nature, environment], cefr: A2 }
+- { id: nature.climate, pos: noun, tags: [nature, environment, weather], cefr: A2 }
+- { id: nature.drought, pos: noun, tags: [nature, weather], cefr: A2 }
+- { id: nature.flood, pos: noun, tags: [nature, weather], cefr: A2 }
+- { id: nature.temperature, pos: noun, tags: [weather], cefr: A2 }
+- { id: nature.rainbow, pos: noun, tags: [nature, weather], cefr: A2 }
+- { id: nature.lightning, pos: noun, tags: [nature, weather], cefr: A2 }
+- { id: nature.hail, pos: noun, tags: [nature, weather], cefr: A2 }
+- { id: nature.frost, pos: noun, tags: [nature, weather], cefr: A2 }
+- { id: nature.sunshine, pos: noun, tags: [nature, weather], cefr: A2 }
+- { id: nature.breeze, pos: noun, tags: [nature, weather], cefr: A2 }
+- { id: nature.forecast, pos: noun, tags: [weather], cefr: A2 }
+- { id: nature.season, pos: noun, tags: [weather, time], cefr: A2 }
+- { id: nature.bush, pos: noun, tags: [nature, plant], cefr: A2 }
+- { id: nature.meadow, pos: noun, tags: [nature, landscape], cefr: A2 }
+- { id: nature.waterfall, pos: noun, tags: [nature, landscape], cefr: A2 }
+- { id: nature.desert, pos: noun, tags: [nature, landscape], cefr: A2 }
+- { id: nature.valley, pos: noun, tags: [nature, landscape], cefr: A2 }
+- { id: nature.rock, pos: noun, tags: [nature, landscape], cefr: A2 }
+- { id: nature.pond, pos: noun, tags: [nature, landscape], cefr: A2 }
+- { id: nature.plant, pos: noun, tags: [nature, plant], cefr: A2 }
+- { id: nature.earthquake, pos: noun, tags: [nature, weather], cefr: A2 }

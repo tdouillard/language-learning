@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: health.fever, lemma: "Fieber", features: { gender: n }, audio: auto, examples: [{ text: "Ich habe Fieber und bleibe zu Hause.", concepts: [health.fever] }] }
+- { concept: health.cough, lemma: "Husten", features: { gender: m }, audio: auto, examples: [{ text: "Ich habe seit einer Woche einen Husten.", concepts: [health.cough] }] }
+- { concept: health.pain, lemma: "Schmerz", features: { gender: m }, forms: { pl: "Schmerzen" }, audio: auto, examples: [{ text: "Ich habe Schmerzen im Rücken.", concepts: [health.pain] }] }
+- { concept: health.injury, lemma: "Verletzung", features: { gender: f }, forms: { pl: "Verletzungen" }, audio: auto, examples: [{ text: "Die Verletzung ist nicht schlimm.", concepts: [health.injury] }] }
+- { concept: health.wound, lemma: "Wunde", features: { gender: f }, forms: { pl: "Wunden" }, audio: auto, examples: [{ text: "Die Wunde muss sauber bleiben.", concepts: [health.wound] }] }
+- { concept: health.bandage, lemma: "Verband", features: { gender: m }, forms: { pl: "Verbände" }, audio: auto, examples: [{ text: "Der Verband sitzt zu fest.", concepts: [health.bandage] }] }
+- { concept: health.plaster, lemma: "Pflaster", features: { gender: n }, forms: { pl: "Pflaster" }, audio: auto, examples: [{ text: "Ich klebe ein Pflaster auf den Finger.", concepts: [health.plaster] }] }
+- { concept: health.pill, lemma: "Tablette", features: { gender: f }, forms: { pl: "Tabletten" }, audio: auto, examples: [{ text: "Nimm eine Tablette nach dem Essen.", concepts: [health.pill] }] }
+- { concept: health.prescription, lemma: "Rezept", features: { gender: n }, forms: { pl: "Rezepte" }, audio: auto, examples: [{ text: "Ich hole das Rezept in der Apotheke ab.", concepts: [health.prescription] }] }
+- { concept: health.practice, lemma: "Praxis", features: { gender: f }, forms: { pl: "Praxen" }, audio: auto, examples: [{ text: "Die Praxis der Ärztin ist um die Ecke.", concepts: [health.practice] }] }
+- { concept: health.thermometer, lemma: "Thermometer", features: { gender: n }, forms: { pl: "Thermometer" }, audio: auto, examples: [{ text: "Das Thermometer zeigt achtunddreißig Grad.", concepts: [health.thermometer] }] }
+- { concept: health.illness, lemma: "Krankheit", features: { gender: f }, forms: { pl: "Krankheiten" }, audio: auto, examples: [{ text: "Die Krankheit dauerte drei Wochen.", concepts: [health.illness] }] }
+- { concept: health.cold, lemma: "Erkältung", features: { gender: f }, forms: { pl: "Erkältungen" }, audio: auto, examples: [{ text: "Ich habe eine Erkältung und niese viel.", concepts: [health.cold] }] }
+- { concept: health.allergy, lemma: "Allergie", features: { gender: f }, forms: { pl: "Allergien" }, audio: auto, examples: [{ text: "Ich habe eine Allergie gegen Nüsse.", concepts: [health.allergy] }] }
+- { concept: health.vitamin, lemma: "Vitamin", features: { gender: n }, forms: { pl: "Vitamine" }, audio: auto, examples: [{ text: "Ich nehme jeden Tag ein Vitamin.", concepts: [health.vitamin] }] }
+- { concept: health.ambulance, lemma: "Krankenwagen", features: { gender: m }, forms: { pl: "Krankenwagen" }, audio: auto, examples: [{ text: "Der Krankenwagen kam sehr schnell.", concepts: [health.ambulance] }] }
+- { concept: health.crutch, lemma: "Krücke", features: { gender: f }, forms: { pl: "Krücken" }, audio: auto, examples: [{ text: "Nach dem Unfall geht er mit Krücken.", concepts: [health.crutch] }] }
+- { concept: health.wheelchair, lemma: "Rollstuhl", features: { gender: m }, forms: { pl: "Rollstühle" }, audio: auto, examples: [{ text: "Meine Oma sitzt im Rollstuhl.", concepts: [health.wheelchair] }] }
+- { concept: health.blood, lemma: "Blut", features: { gender: n }, audio: auto, examples: [{ text: "Auf meinem Hemd ist Blut.", concepts: [health.blood] }] }
+- { concept: health.pharmacist, lemma: "Apotheker", features: { gender: m }, forms: { pl: "Apotheker" }, audio: auto, examples: [{ text: "Der Apotheker gibt mir einen guten Rat.", concepts: [health.pharmacist] }] }
+- { concept: health.stress, lemma: "Stress", features: { gender: m }, audio: auto, examples: [{ text: "Ich habe viel Stress bei der Arbeit.", concepts: [health.stress] }] }
+- { concept: health.injection, lemma: "Spritze", features: { gender: f }, forms: { pl: "Spritzen" }, audio: auto, examples: [{ text: "Die Spritze tut nur kurz weh.", concepts: [health.injection] }] }
+- { concept: health.operation, lemma: "Operation", features: { gender: f }, forms: { pl: "Operationen" }, audio: auto, examples: [{ text: "Mein Vater hat morgen eine Operation.", concepts: [health.operation] }] }
+- { concept: health.insurance, lemma: "Versicherung", features: { gender: f }, forms: { pl: "Versicherungen" }, audio: auto, examples: [{ text: "Meine Versicherung zahlt die Rechnung vom Arzt.", concepts: [health.insurance] }] }

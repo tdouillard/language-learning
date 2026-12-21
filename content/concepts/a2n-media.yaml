@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: tech.app, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.email, pos: noun, tags: [technology, talk], cefr: A2 }
+- { id: tech.internet, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.website, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.password, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.username, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.keyboard, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.screen, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.charger, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.speaker, pos: noun, tags: [technology, music], cefr: A2 }
+- { id: tech.message, pos: noun, tags: [technology, talk], cefr: A2 }
+- { id: tech.video, pos: noun, tags: [media], cefr: A2 }
+- { id: tech.file, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.download, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.update, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.signal, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.socialnetwork, pos: noun, tags: [technology, society], cefr: A2 }
+- { id: tech.comment, pos: noun, tags: [technology, talk], cefr: A2 }
+- { id: tech.newspaper, pos: noun, tags: [media], cefr: A2 }
+- { id: tech.magazine, pos: noun, tags: [media], cefr: A2 }
+- { id: tech.channel, pos: noun, tags: [media], cefr: A2 }
+- { id: tech.podcast, pos: noun, tags: [media, music], cefr: A2 }
+- { id: tech.wifi, pos: noun, tags: [technology], cefr: A2 }
+- { id: tech.printer, pos: noun, tags: [technology, work], cefr: A2 }

@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: shop.receipt, lemma: "bon", features: { gender: common }, forms: { pl: "bonnen" }, audio: auto, examples: [{ text: "Bewaar de bon, want je kunt het terugbrengen.", concepts: [shop.receipt] }] }
+- { concept: shop.queue, lemma: "rij", features: { gender: common }, forms: { pl: "rijen" }, audio: auto, examples: [{ text: "Er staat een lange rij bij de kassa.", concepts: [shop.queue] }] }
+- { concept: shop.discount, lemma: "korting", features: { gender: common }, forms: { pl: "kortingen" }, audio: auto, examples: [{ text: "Ik krijg tien procent korting.", concepts: [shop.discount] }] }
+- { concept: shop.trolley, lemma: "winkelwagen", features: { gender: common }, forms: { pl: "winkelwagens" }, audio: auto, examples: [{ text: "Ze zet de boodschappen in de winkelwagen.", concepts: [shop.trolley] }] }
+- { concept: shop.basket, lemma: "mandje", features: { gender: neuter }, forms: { pl: "mandjes" }, audio: auto, examples: [{ text: "Ik leg brood en melk in het mandje.", concepts: [shop.basket] }] }
+- { concept: shop.cashier, lemma: "kassière", features: { gender: common }, forms: { pl: "kassières" }, audio: auto, examples: [{ text: "De kassière vraagt om mijn pinpas.", concepts: [shop.cashier] }] }
+- { concept: shop.bill, lemma: "nota", features: { gender: common }, forms: { pl: "nota's" }, audio: auto, examples: [{ text: "Mag ik de nota, alstublieft?", concepts: [shop.bill] }] }
+- { concept: shop.repair, lemma: "reparatie", features: { gender: common }, forms: { pl: "reparaties" }, audio: auto, examples: [{ text: "De reparatie kost vijftig euro.", concepts: [shop.repair] }] }
+- { concept: shop.mechanic, lemma: "monteur", features: { gender: common }, forms: { pl: "monteurs" }, audio: auto, examples: [{ text: "De monteur repareert mijn fiets.", concepts: [shop.mechanic] }] }
+- { concept: shop.parcel, lemma: "pakket", features: { gender: neuter }, forms: { pl: "pakketten" }, audio: auto, examples: [{ text: "Het pakket komt morgen met de post.", concepts: [shop.parcel] }] }
+- { concept: shop.stamp, lemma: "postzegel", features: { gender: common }, forms: { pl: "postzegels" }, audio: auto, examples: [{ text: "Ik heb een postzegel nodig voor deze brief.", concepts: [shop.stamp] }] }
+- { concept: shop.envelope, lemma: "envelop", features: { gender: common }, forms: { pl: "enveloppen" }, audio: auto, examples: [{ text: "Doe de brief in de envelop.", concepts: [shop.envelope] }] }
+- { concept: shop.letterbox, lemma: "brievenbus", features: { gender: common }, forms: { pl: "brievenbussen" }, audio: auto, examples: [{ text: "De krant zit in de brievenbus.", concepts: [shop.letterbox] }] }
+- { concept: shop.pin, lemma: "pincode", features: { gender: common }, forms: { pl: "pincodes" }, audio: auto, examples: [{ text: "Ik ben mijn pincode vergeten.", concepts: [shop.pin] }] }
+- { concept: shop.loan, lemma: "lening", features: { gender: common }, forms: { pl: "leningen" }, audio: auto, examples: [{ text: "Hij heeft een lening voor een nieuwe auto.", concepts: [shop.loan] }] }
+- { concept: shop.deposit, lemma: "borg", features: { gender: common }, forms: { pl: "borgen" }, audio: auto, examples: [{ text: "De borg is anderhalve maand huur.", concepts: [shop.deposit] }] }
+- { concept: shop.warranty, lemma: "garantie", features: { gender: common }, forms: { pl: "garanties" }, audio: auto, examples: [{ text: "De garantie geldt twee jaar.", concepts: [shop.warranty] }] }
+- { concept: shop.bargain, lemma: "koopje", features: { gender: neuter }, forms: { pl: "koopjes" }, audio: auto, examples: [{ text: "Deze jas was echt een koopje.", concepts: [shop.bargain] }] }
+- { concept: shop.sale, lemma: "uitverkoop", features: { gender: common }, forms: { pl: "uitverkopen" }, audio: auto, examples: [{ text: "De winkel heeft in januari een uitverkoop.", concepts: [shop.sale] }] }
+- { concept: shop.product, lemma: "product", features: { gender: neuter }, forms: { pl: "producten" }, audio: auto, examples: [{ text: "Dit product is van goede kwaliteit.", concepts: [shop.product] }] }
+- { concept: shop.brand, lemma: "merk", features: { gender: neuter }, forms: { pl: "merken" }, audio: auto, examples: [{ text: "Welk merk koop je meestal?", concepts: [shop.brand] }] }
+- { concept: shop.counter, lemma: "loket", features: { gender: neuter }, forms: { pl: "loketten" }, audio: auto, examples: [{ text: "Ga naar het loket van de post.", concepts: [shop.counter] }] }
+- { concept: shop.battery, lemma: "batterij", features: { gender: common }, forms: { pl: "batterijen" }, audio: auto, examples: [{ text: "De batterij van mijn telefoon is leeg.", concepts: [shop.battery] }] }
+- { concept: shop.change, lemma: "wisselgeld", features: { gender: neuter }, audio: auto, examples: [{ text: "Het wisselgeld is één euro.", concepts: [shop.change] }] }

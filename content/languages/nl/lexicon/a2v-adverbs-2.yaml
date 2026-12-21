@@ -1,0 +1,20 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: time.usually, lemma: "meestal", audio: auto, examples: [{ text: "Ik ontbijt meestal om zeven uur.", concepts: [time.usually] }] }
+- { concept: time.rarely, lemma: "zelden", audio: auto, examples: [{ text: "Hij komt zelden te laat.", concepts: [time.rarely] }] }
+- { concept: time.ever, lemma: "ooit", audio: auto, examples: [{ text: "Heb je dat ooit gezien?", concepts: [time.ever] }] }
+- { concept: time.anymore, lemma: "niet meer", audio: auto, examples: [{ text: "Ik woon hier niet meer.", concepts: [time.anymore] }] }
+- { concept: time.ago, lemma: "geleden", audio: auto, examples: [{ text: "Ik ben twee jaar geleden verhuisd.", concepts: [time.ago] }] }
+- { concept: time.recently, lemma: "onlangs", audio: auto, examples: [{ text: "Ik heb onlangs een nieuwe fiets gekocht.", concepts: [time.recently] }] }
+- { concept: time.immediately, lemma: "meteen", audio: auto, examples: [{ text: "Kom meteen hier!", concepts: [time.immediately] }] }
+- { concept: time.finally, lemma: "eindelijk", audio: auto, examples: [{ text: "Eindelijk is het weekend.", concepts: [time.finally] }] }
+- { concept: time.firstly, lemma: "eerst", audio: auto, examples: [{ text: "Eerst eet ik, dan werk ik.", concepts: [time.firstly] }] }
+- { concept: time.afterwards, lemma: "daarna", audio: auto, examples: [{ text: "Wij eten en daarna gaan wij naar bed.", concepts: [time.afterwards] }] }
+- { concept: time.meanwhile, lemma: "ondertussen", audio: auto, examples: [{ text: "Ik kook, ondertussen lees jij.", concepts: [time.meanwhile] }] }
+- { concept: time.nowadays, lemma: "tegenwoordig", audio: auto, examples: [{ text: "Tegenwoordig koop ik alles online.", concepts: [time.nowadays] }] }
+- { concept: time.tonight, lemma: "vanavond", audio: auto, examples: [{ text: "Vanavond blijf ik thuis.", concepts: [time.tonight] }] }
+- { concept: time.regularly, lemma: "regelmatig", audio: auto, examples: [{ text: "Wij sporten regelmatig.", concepts: [time.regularly] }] }
+- { concept: time.once, lemma: "eens", audio: auto, examples: [{ text: "Ik ga eens per week zwemmen.", concepts: [time.once] }] }
+- { concept: time.twice, lemma: "twee keer", audio: auto, examples: [{ text: "Ik bel haar twee keer per week.", concepts: [time.twice] }] }
+- { concept: time.quickly, lemma: "snel", audio: auto, examples: [{ text: "Ik eet snel, want ik ben laat.", concepts: [time.quickly] }] }
+- { concept: time.slowly, lemma: "langzaam", audio: auto, examples: [{ text: "Spreek langzaam, alstublieft.", concepts: [time.slowly] }] }
+- { concept: time.earlier, lemma: "eerder", audio: auto, examples: [{ text: "Kun je eerder komen?", concepts: [time.earlier] }] }

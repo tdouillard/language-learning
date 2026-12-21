@@ -1,0 +1,60 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: adj.weak, lemma: "zwak", audio: auto, examples: [{ text: "Het licht is zwak.", concepts: [adj.weak] }] }
+- { concept: adj.soft, lemma: "zacht", audio: auto, examples: [{ text: "Het bed is zacht.", concepts: [adj.soft] }] }
+- { concept: adj.hard, lemma: "hard", audio: auto, examples: [{ text: "De stoel is hard.", concepts: [adj.hard] }] }
+- { concept: adj.smooth, lemma: "glad", audio: auto, examples: [{ text: "De tafel is glad.", concepts: [adj.smooth] }] }
+- { concept: adj.rough, lemma: "ruw", audio: auto, examples: [{ text: "De schors van de boom is ruw.", concepts: [adj.rough] }] }
+- { concept: adj.sharp, lemma: "scherp", audio: auto, examples: [{ text: "Het mes is scherp.", concepts: [adj.sharp] }] }
+- { concept: adj.round, lemma: "rond", audio: auto, examples: [{ text: "De tafel is rond.", concepts: [adj.round] }] }
+- { concept: adj.straight, lemma: "recht", audio: auto, examples: [{ text: "De weg is recht.", concepts: [adj.straight] }] }
+- { concept: adj.flat, lemma: "plat", audio: auto, examples: [{ text: "Het land is plat.", concepts: [adj.flat] }] }
+- { concept: adj.deep, lemma: "diep", audio: auto, examples: [{ text: "Het meer is diep.", concepts: [adj.deep] }] }
+- { concept: adj.shiny, lemma: "glanzend", audio: auto, examples: [{ text: "Mijn schoenen zijn glanzend.", concepts: [adj.shiny] }] }
+- { concept: adj.colourful, lemma: "kleurrijk", audio: auto, examples: [{ text: "De markt is kleurrijk.", concepts: [adj.colourful] }] }
+- { concept: adj.comfortable, lemma: "comfortabel", audio: auto, examples: [{ text: "De bank is comfortabel.", concepts: [adj.comfortable] }] }
+- { concept: adj.perfect, lemma: "perfect", audio: auto, examples: [{ text: "Het weer is perfect.", concepts: [adj.perfect] }] }
+- { concept: adj.simple, lemma: "eenvoudig", audio: auto, examples: [{ text: "Het recept is eenvoudig.", concepts: [adj.simple] }] }
+- { concept: adj.complicated, lemma: "ingewikkeld", audio: auto, examples: [{ text: "De regels zijn ingewikkeld.", concepts: [adj.complicated] }] }
+- { concept: adj.clear, lemma: "helder", audio: auto, examples: [{ text: "Het water is helder.", concepts: [adj.clear] }] }
+- { concept: adj.foggy, lemma: "mistig", audio: auto, examples: [{ text: "Vandaag is het mistig.", concepts: [adj.foggy] }] }
+- { concept: adj.cool, lemma: "koel", audio: auto, examples: [{ text: "Het is koel in de kelder.", concepts: [adj.cool] }] }
+- { concept: adj.freezing, lemma: "ijskoud", audio: auto, examples: [{ text: "Het is ijskoud vandaag.", concepts: [adj.freezing] }] }
+- { concept: adj.humid, lemma: "vochtig", audio: auto, examples: [{ text: "Het is vochtig in de zomer.", concepts: [adj.humid] }] }
+- { concept: adj.stormy, lemma: "stormachtig", audio: auto, examples: [{ text: "Het weer is stormachtig.", concepts: [adj.stormy] }] }
+- { concept: adj.snowy, lemma: "besneeuwd", audio: auto, examples: [{ text: "De bergen zijn besneeuwd.", concepts: [adj.snowy] }] }
+- { concept: adj.pleasant, lemma: "aangenaam", audio: auto, examples: [{ text: "Het is een aangename dag.", concepts: [adj.pleasant] }] }
+- { concept: adj.terrible, lemma: "vreselijk", audio: auto, examples: [{ text: "Het eten was vreselijk.", concepts: [adj.terrible] }] }
+- { concept: adj.wonderful, lemma: "prachtig", audio: auto, examples: [{ text: "Het was een prachtige reis.", concepts: [adj.wonderful] }] }
+- { concept: adj.excellent, lemma: "uitstekend", audio: auto, examples: [{ text: "Dat is een uitstekend idee.", concepts: [adj.excellent] }] }
+- { concept: adj.sweet, lemma: "zoet", audio: auto, examples: [{ text: "De taart is zoet.", concepts: [adj.sweet] }] }
+- { concept: adj.salty, lemma: "zout", audio: auto, examples: [{ text: "De soep is zout.", concepts: [adj.salty] }] }
+- { concept: adj.fresh, lemma: "vers", audio: auto, examples: [{ text: "De groente is vers.", concepts: [adj.fresh] }] }
+- { concept: adj.useful, lemma: "nuttig", audio: auto, examples: [{ text: "Dit boek is erg nuttig.", concepts: [adj.useful] }] }
+- { concept: adj.useless, lemma: "nutteloos", audio: auto, examples: [{ text: "Dit gereedschap is nutteloos.", concepts: [adj.useless] }] }
+- { concept: adj.safe, lemma: "veilig", audio: auto, examples: [{ text: "Het huis is veilig.", concepts: [adj.safe] }] }
+- { concept: adj.ordinary, lemma: "gewoon", audio: auto, examples: [{ text: "Het is een gewone dag.", concepts: [adj.ordinary] }] }
+- { concept: adj.special, lemma: "speciaal", audio: auto, examples: [{ text: "Vandaag is een speciale dag.", concepts: [adj.special] }] }
+- { concept: adj.normal, lemma: "normaal", audio: auto, examples: [{ text: "Dat is heel normaal.", concepts: [adj.normal] }] }
+- { concept: adj.strange, lemma: "vreemd", audio: auto, examples: [{ text: "Dat is een vreemd verhaal.", concepts: [adj.strange] }] }
+- { concept: adj.unusual, lemma: "ongewoon", audio: auto, examples: [{ text: "Deze bloem is ongewoon.", concepts: [adj.unusual] }] }
+- { concept: adj.rare, lemma: "zeldzaam", audio: auto, examples: [{ text: "Die vogel is zeldzaam.", concepts: [adj.rare] }] }
+- { concept: adj.famous, lemma: "beroemd", audio: auto, examples: [{ text: "Zij is een beroemde zangeres.", concepts: [adj.famous] }] }
+- { concept: adj.own, lemma: "eigen", audio: auto, examples: [{ text: "Ik heb mijn eigen kamer.", concepts: [adj.own] }] }
+- { concept: adj.whole, lemma: "heel", audio: auto, examples: [{ text: "Ik heb de hele dag gewerkt.", concepts: [adj.whole] }] }
+- { concept: adj.available, lemma: "beschikbaar", audio: auto, examples: [{ text: "Is de kamer nog beschikbaar?", concepts: [adj.available] }] }
+- { concept: adj.local, lemma: "lokaal", audio: auto, examples: [{ text: "Wij eten in een lokaal restaurant.", concepts: [adj.local] }] }
+- { concept: adj.foreign, lemma: "buitenlands", audio: auto, examples: [{ text: "Hij heeft buitenlandse vrienden.", concepts: [adj.foreign] }] }
+- { concept: adj.national, lemma: "nationaal", audio: auto, examples: [{ text: "Dat is een nationale feestdag.", concepts: [adj.national] }] }
+- { concept: adj.international, lemma: "internationaal", audio: auto, examples: [{ text: "Het is een internationaal bedrijf.", concepts: [adj.international] }] }
+- { concept: adj.public, lemma: "openbaar", audio: auto, examples: [{ text: "Het park is openbaar.", concepts: [adj.public] }] }
+- { concept: adj.private, lemma: "privé", audio: auto, examples: [{ text: "Dat is een privékamer.", concepts: [adj.private] }] }
+- { concept: adj.central, lemma: "centraal", audio: auto, examples: [{ text: "Het station ligt centraal.", concepts: [adj.central] }] }
+- { concept: adj.far, lemma: "ver", audio: auto, examples: [{ text: "Het strand is ver weg.", concepts: [adj.far] }] }
+- { concept: adj.same, lemma: "hetzelfde", audio: auto, examples: [{ text: "Wij hebben dezelfde leraar.", concepts: [adj.same] }] }
+- { concept: adj.extra, lemma: "extra", audio: auto, examples: [{ text: "Ik heb een extra sleutel.", concepts: [adj.extra] }] }
+- { concept: adj.impossible, lemma: "onmogelijk", audio: auto, examples: [{ text: "Dat is onmogelijk.", concepts: [adj.impossible] }] }
+- { concept: adj.daily, lemma: "dagelijks", audio: auto, examples: [{ text: "Ik maak een dagelijkse wandeling.", concepts: [adj.daily] }] }
+- { concept: adj.weekly, lemma: "wekelijks", audio: auto, examples: [{ text: "Dit is een wekelijks tijdschrift.", concepts: [adj.weekly] }] }
+- { concept: adj.last, lemma: "laatste", audio: auto, examples: [{ text: "Dat is de laatste bus.", concepts: [adj.last] }] }
+- { concept: adj.current, lemma: "huidig", audio: auto, examples: [{ text: "De huidige prijs is hoog.", concepts: [adj.current] }] }
+- { concept: adj.future, lemma: "toekomstig", audio: auto, examples: [{ text: "Hij is de toekomstige baas.", concepts: [adj.future] }] }

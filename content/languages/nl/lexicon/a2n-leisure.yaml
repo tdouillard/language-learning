@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: leisure.gym, lemma: "sportschool", features: { gender: common }, forms: { pl: "sportscholen" }, audio: auto, examples: [{ text: "Ik ga drie keer per week naar de sportschool.", concepts: [leisure.gym] }] }
+- { concept: leisure.workout, lemma: "workout", features: { gender: common }, forms: { pl: "workouts" }, audio: auto, examples: [{ text: "Mijn workout duurt een half uur.", concepts: [leisure.workout] }] }
+- { concept: leisure.hike, lemma: "wandeling", features: { gender: common }, forms: { pl: "wandelingen" }, audio: auto, examples: [{ text: "We maken een wandeling door het bos.", concepts: [leisure.hike] }] }
+- { concept: leisure.race, lemma: "race", features: { gender: common }, forms: { pl: "races" }, audio: auto, examples: [{ text: "De race begint om drie uur.", concepts: [leisure.race] }] }
+- { concept: leisure.goal, lemma: "doelpunt", features: { gender: neuter }, forms: { pl: "doelpunten" }, audio: auto, examples: [{ text: "Hij maakte een prachtig doelpunt.", concepts: [leisure.goal] }] }
+- { concept: leisure.score, lemma: "uitslag", features: { gender: common }, forms: { pl: "uitslagen" }, audio: auto, examples: [{ text: "De uitslag van de wedstrijd was twee-één.", concepts: [leisure.score] }] }
+- { concept: leisure.champion, lemma: "kampioen", features: { gender: common }, forms: { pl: "kampioenen" }, audio: auto, examples: [{ text: "Hij is de kampioen van de school.", concepts: [leisure.champion] }] }
+- { concept: leisure.referee, lemma: "scheidsrechter", features: { gender: common }, forms: { pl: "scheidsrechters" }, audio: auto, examples: [{ text: "De scheidsrechter floot af.", concepts: [leisure.referee] }] }
+- { concept: leisure.trophy, lemma: "trofee", features: { gender: common }, forms: { pl: "trofeeën" }, audio: auto, examples: [{ text: "De trofee staat in de vitrine.", concepts: [leisure.trophy] }] }
+- { concept: leisure.skate, lemma: "schaats", features: { gender: common }, forms: { pl: "schaatsen" }, audio: auto, examples: [{ text: "Ik huur schaatsen bij de ijsbaan.", concepts: [leisure.skate] }] }
+- { concept: leisure.swimsuit, lemma: "zwempak", features: { gender: neuter }, forms: { pl: "zwempakken" }, audio: auto, examples: [{ text: "Vergeet je zwempak niet.", concepts: [leisure.swimsuit] }] }
+- { concept: leisure.exhibition, lemma: "tentoonstelling", features: { gender: common }, forms: { pl: "tentoonstellingen" }, audio: auto, examples: [{ text: "De tentoonstelling over Van Gogh is mooi.", concepts: [leisure.exhibition] }] }
+- { concept: leisure.festival, lemma: "festival", features: { gender: neuter }, forms: { pl: "festivals" }, audio: auto, examples: [{ text: "Het festival duurt drie dagen.", concepts: [leisure.festival] }] }
+- { concept: leisure.dance, lemma: "dans", features: { gender: common }, forms: { pl: "dansen" }, audio: auto, examples: [{ text: "Ze leert een nieuwe dans.", concepts: [leisure.dance] }] }
+- { concept: leisure.song, lemma: "lied", features: { gender: neuter }, forms: { pl: "liederen" }, audio: auto, examples: [{ text: "Dit lied zing ik altijd onder de douche.", concepts: [leisure.song] }] }
+- { concept: leisure.painting, lemma: "schilderij", features: { gender: neuter }, forms: { pl: "schilderijen" }, audio: auto, examples: [{ text: "Het schilderij hangt in de gang.", concepts: [leisure.painting] }] }
+- { concept: leisure.puzzle, lemma: "puzzel", features: { gender: common }, forms: { pl: "puzzels" }, audio: auto, examples: [{ text: "We leggen samen een puzzel van duizend stukjes.", concepts: [leisure.puzzle] }] }
+- { concept: leisure.chess, lemma: "schaakspel", features: { gender: neuter }, forms: { pl: "schaakspellen" }, audio: auto, examples: [{ text: "Het schaakspel is moeilijk, maar leuk.", concepts: [leisure.chess] }] }
+- { concept: leisure.rod, lemma: "hengel", features: { gender: common }, forms: { pl: "hengels" }, audio: auto, examples: [{ text: "Mijn vader gaat met zijn hengel naar het meer.", concepts: [leisure.rod] }] }
+- { concept: leisure.kite, lemma: "vlieger", features: { gender: common }, forms: { pl: "vliegers" }, audio: auto, examples: [{ text: "We laten de vlieger hoog in de lucht vliegen.", concepts: [leisure.kite] }] }
+- { concept: leisure.picnic, lemma: "picknick", features: { gender: common }, forms: { pl: "picknicks" }, audio: auto, examples: [{ text: "We houden morgen een picknick in het park.", concepts: [leisure.picnic] }] }
+- { concept: leisure.sportsground, lemma: "sportveld", features: { gender: neuter }, forms: { pl: "sportvelden" }, audio: auto, examples: [{ text: "Het sportveld ligt achter de school.", concepts: [leisure.sportsground] }] }
+- { concept: leisure.cardgame, lemma: "kaartspel", features: { gender: neuter }, forms: { pl: "kaartspellen" }, audio: auto, examples: [{ text: "Na het eten spelen we een kaartspel.", concepts: [leisure.cardgame] }] }
+- { concept: leisure.fan, lemma: "fan", features: { gender: common }, forms: { pl: "fans" }, audio: auto, examples: [{ text: "Hij is een grote fan van die band.", concepts: [leisure.fan] }] }

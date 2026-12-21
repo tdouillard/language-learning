@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: tech.app, lemma: app, features: { countable: true }, forms: { pl: apps }, audio: auto, examples: [{ text: "I download a new app for the weather.", concepts: [tech.app] }] }
+- { concept: tech.email, lemma: email, features: { countable: true }, forms: { pl: emails }, audio: auto, examples: [{ text: "I will send you an email tomorrow.", concepts: [tech.email] }] }
+- { concept: tech.internet, lemma: internet, features: { countable: false }, audio: auto, examples: [{ text: "The internet is very slow here.", concepts: [tech.internet] }] }
+- { concept: tech.website, lemma: website, features: { countable: true }, forms: { pl: websites }, audio: auto, examples: [{ text: "You can find the opening hours on the website.", concepts: [tech.website] }] }
+- { concept: tech.password, lemma: password, features: { countable: true }, forms: { pl: passwords }, audio: auto, examples: [{ text: "My password is much too short.", concepts: [tech.password] }] }
+- { concept: tech.username, lemma: username, features: { countable: true }, forms: { pl: usernames }, audio: auto, examples: [{ text: "What is your username?", concepts: [tech.username] }] }
+- { concept: tech.keyboard, lemma: keyboard, features: { countable: true }, forms: { pl: keyboards }, audio: auto, examples: [{ text: "The keyboard is new and quiet.", concepts: [tech.keyboard] }] }
+- { concept: tech.screen, lemma: screen, features: { countable: true }, forms: { pl: screens }, audio: auto, examples: [{ text: "The screen of my phone is broken.", concepts: [tech.screen] }] }
+- { concept: tech.charger, lemma: charger, features: { countable: true }, forms: { pl: chargers }, audio: auto, examples: [{ text: "I forgot my charger at home.", concepts: [tech.charger] }] }
+- { concept: tech.speaker, lemma: speaker, features: { countable: true }, forms: { pl: speakers }, audio: auto, examples: [{ text: "The speaker plays the music very loudly.", concepts: [tech.speaker] }] }
+- { concept: tech.message, lemma: message, features: { countable: true }, forms: { pl: messages }, audio: auto, examples: [{ text: "I have a message from my sister.", concepts: [tech.message] }] }
+- { concept: tech.video, lemma: video, features: { countable: true }, forms: { pl: videos }, audio: auto, examples: [{ text: "We watch a video on the phone.", concepts: [tech.video] }] }
+- { concept: tech.file, lemma: file, features: { countable: true }, forms: { pl: files }, audio: auto, examples: [{ text: "The file is too big to email.", concepts: [tech.file] }] }
+- { concept: tech.download, lemma: download, features: { countable: true }, forms: { pl: downloads }, audio: auto, examples: [{ text: "The download takes only a minute.", concepts: [tech.download] }] }
+- { concept: tech.update, lemma: update, features: { countable: true }, forms: { pl: updates }, audio: auto, examples: [{ text: "There is an update for the app.", concepts: [tech.update] }] }
+- { concept: tech.signal, lemma: signal, features: { countable: false }, audio: auto, examples: [{ text: "I have no signal here.", concepts: [tech.signal] }] }
+- { concept: tech.socialnetwork, lemma: "social network", features: { countable: true }, forms: { pl: "social networks" }, audio: auto, examples: [{ text: "Many people use social networks.", concepts: [tech.socialnetwork] }] }
+- { concept: tech.comment, lemma: comment, features: { countable: true }, forms: { pl: comments }, audio: auto, examples: [{ text: "She wrote a nice comment under the photo.", concepts: [tech.comment] }] }
+- { concept: tech.newspaper, lemma: newspaper, features: { countable: true }, forms: { pl: newspapers }, audio: auto, examples: [{ text: "My father reads the newspaper.", concepts: [tech.newspaper] }] }
+- { concept: tech.magazine, lemma: magazine, features: { countable: true }, forms: { pl: magazines }, audio: auto, examples: [{ text: "This magazine is about cooking.", concepts: [tech.magazine] }] }
+- { concept: tech.channel, lemma: channel, features: { countable: true }, forms: { pl: channels }, audio: auto, examples: [{ text: "Which channel are we watching tonight?", concepts: [tech.channel] }] }
+- { concept: tech.podcast, lemma: podcast, features: { countable: true }, forms: { pl: podcasts }, audio: auto, examples: [{ text: "I listen to a podcast on the bus.", concepts: [tech.podcast] }] }
+- { concept: tech.wifi, lemma: "Wi-Fi", features: { countable: false }, audio: auto, examples: [{ text: "What is the Wi-Fi password?", concepts: [tech.wifi] }] }
+- { concept: tech.printer, lemma: printer, features: { countable: true }, forms: { pl: printers }, audio: auto, examples: [{ text: "The printer is in the hallway.", concepts: [tech.printer] }] }

@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: traffic.road, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.motorway, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.jam, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.crossing, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.trafficlight, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.roundabout, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.pavement, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.parking, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.petrolstation, pos: noun, tags: [transport, shopping], cefr: A2 }
+- { id: traffic.fuel, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.speed, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.fine, pos: noun, tags: [transport, money], cefr: A2 }
+- { id: traffic.accident, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.licence, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.lorry, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.motorbike, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.platform, pos: noun, tags: [transport, station], cefr: A2 }
+- { id: traffic.metro, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.ferry, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.tunnel, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.pedestrian, pos: noun, tags: [transport, person], cefr: A2 }
+- { id: traffic.cyclist, pos: noun, tags: [transport, person], cefr: A2 }
+- { id: traffic.sign, pos: noun, tags: [transport], cefr: A2 }
+- { id: traffic.helmet, pos: noun, tags: [transport, clothes], cefr: A2 }

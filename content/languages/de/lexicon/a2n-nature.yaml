@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: nature.pollution, lemma: "Verschmutzung", features: { gender: f }, audio: auto, examples: [{ text: "Die Verschmutzung in der Stadt ist groß.", concepts: [nature.pollution] }] }
+- { concept: nature.recycling, lemma: "Recycling", features: { gender: n }, audio: auto, examples: [{ text: "Recycling ist gut für die Umwelt.", concepts: [nature.recycling] }] }
+- { concept: nature.energy, lemma: "Energie", features: { gender: f }, forms: { pl: "Energien" }, audio: auto, examples: [{ text: "Sonnenenergie ist sauber.", concepts: [nature.energy] }] }
+- { concept: nature.climate, lemma: "Klima", features: { gender: n }, audio: auto, examples: [{ text: "Das Klima wird immer wärmer.", concepts: [nature.climate] }] }
+- { concept: nature.drought, lemma: "Dürre", features: { gender: f }, forms: { pl: "Dürren" }, audio: auto, examples: [{ text: "Wegen der Dürre ist das Gras braun.", concepts: [nature.drought] }] }
+- { concept: nature.flood, lemma: "Überschwemmung", features: { gender: f }, forms: { pl: "Überschwemmungen" }, audio: auto, examples: [{ text: "Die Überschwemmung hat die Straße überflutet.", concepts: [nature.flood] }] }
+- { concept: nature.temperature, lemma: "Temperatur", features: { gender: f }, forms: { pl: "Temperaturen" }, audio: auto, examples: [{ text: "Die Temperatur beträgt heute zwanzig Grad.", concepts: [nature.temperature] }] }
+- { concept: nature.rainbow, lemma: "Regenbogen", features: { gender: m }, forms: { pl: "Regenbögen" }, audio: auto, examples: [{ text: "Über dem Dorf steht ein schöner Regenbogen.", concepts: [nature.rainbow] }] }
+- { concept: nature.lightning, lemma: "Blitz", features: { gender: m }, forms: { pl: "Blitze" }, audio: auto, examples: [{ text: "Blitze sind bei einem Gewitter gefährlich.", concepts: [nature.lightning] }] }
+- { concept: nature.hail, lemma: "Hagel", features: { gender: m }, audio: auto, examples: [{ text: "Es fällt Hagel vom Himmel.", concepts: [nature.hail] }] }
+- { concept: nature.frost, lemma: "Frost", features: { gender: m }, forms: { pl: "Fröste" }, audio: auto, examples: [{ text: "Auf dem Gras liegt Frost.", concepts: [nature.frost] }] }
+- { concept: nature.sunshine, lemma: "Sonnenschein", features: { gender: m }, audio: auto, examples: [{ text: "Wir genießen den Sonnenschein.", concepts: [nature.sunshine] }] }
+- { concept: nature.breeze, lemma: "Brise", features: { gender: f }, forms: { pl: "Brisen" }, audio: auto, examples: [{ text: "Eine leichte Brise weht durch den Garten.", concepts: [nature.breeze] }] }
+- { concept: nature.forecast, lemma: "Wettervorhersage", features: { gender: f }, forms: { pl: "Wettervorhersagen" }, audio: auto, examples: [{ text: "Die Wettervorhersage ist gut für das Wochenende.", concepts: [nature.forecast] }] }
+- { concept: nature.season, lemma: "Jahreszeit", features: { gender: f }, forms: { pl: "Jahreszeiten" }, audio: auto, examples: [{ text: "Meine Lieblingsjahreszeit ist der Frühling.", concepts: [nature.season] }] }
+- { concept: nature.bush, lemma: "Strauch", features: { gender: m }, forms: { pl: "Sträucher" }, audio: auto, examples: [{ text: "Ein Vogel sitzt im Strauch.", concepts: [nature.bush] }] }
+- { concept: nature.meadow, lemma: "Wiese", features: { gender: f }, forms: { pl: "Wiesen" }, audio: auto, examples: [{ text: "Die Kühe grasen auf der Wiese.", concepts: [nature.meadow] }] }
+- { concept: nature.waterfall, lemma: "Wasserfall", features: { gender: m }, forms: { pl: "Wasserfälle" }, audio: auto, examples: [{ text: "Der Wasserfall ist hoch und schön.", concepts: [nature.waterfall] }] }
+- { concept: nature.desert, lemma: "Wüste", features: { gender: f }, forms: { pl: "Wüsten" }, audio: auto, examples: [{ text: "In der Wüste ist es tagsüber sehr heiß.", concepts: [nature.desert] }] }
+- { concept: nature.valley, lemma: "Tal", features: { gender: n }, forms: { pl: "Täler" }, audio: auto, examples: [{ text: "Das Dorf liegt in einem schönen Tal.", concepts: [nature.valley] }] }
+- { concept: nature.rock, lemma: "Felsen", features: { gender: m }, forms: { pl: "Felsen" }, audio: auto, examples: [{ text: "Wir klettern auf den Felsen.", concepts: [nature.rock] }] }
+- { concept: nature.pond, lemma: "Teich", features: { gender: m }, forms: { pl: "Teiche" }, audio: auto, examples: [{ text: "Die Enten schwimmen im Teich.", concepts: [nature.pond] }] }
+- { concept: nature.plant, lemma: "Pflanze", features: { gender: f }, forms: { pl: "Pflanzen" }, audio: auto, examples: [{ text: "Diese Pflanze braucht viel Wasser.", concepts: [nature.plant] }] }
+- { concept: nature.earthquake, lemma: "Erdbeben", features: { gender: n }, forms: { pl: "Erdbeben" }, audio: auto, examples: [{ text: "Beim Erdbeben wackelte das Haus.", concepts: [nature.earthquake] }] }

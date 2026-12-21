@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: clothes.blouse, lemma: blouse, features: { countable: true }, forms: { pl: blouses }, audio: auto, examples: [{ text: "This blouse goes well with my skirt.", concepts: [clothes.blouse] }] }
+- { concept: clothes.tshirt, lemma: "T-shirt", features: { countable: true }, forms: { pl: "T-shirts" }, audio: auto, examples: [{ text: "I am wearing a white T-shirt.", concepts: [clothes.tshirt] }] }
+- { concept: clothes.suit, lemma: suit, features: { countable: true }, forms: { pl: suits }, audio: auto, examples: [{ text: "He wears a dark suit to work.", concepts: [clothes.suit] }] }
+- { concept: clothes.underwear, lemma: underwear, features: { countable: false }, audio: auto, examples: [{ text: "The underwear is in the drawer.", concepts: [clothes.underwear] }] }
+- { concept: clothes.cap, lemma: cap, features: { countable: true }, forms: { pl: caps }, audio: auto, examples: [{ text: "Put on a cap, it is sunny.", concepts: [clothes.cap] }] }
+- { concept: clothes.uniform, lemma: uniform, features: { countable: true }, forms: { pl: uniforms }, audio: auto, examples: [{ text: "The police officer wears a uniform.", concepts: [clothes.uniform] }] }
+- { concept: clothes.raincoat, lemma: raincoat, features: { countable: true }, forms: { pl: raincoats }, audio: auto, examples: [{ text: "Take your raincoat, it is going to rain.", concepts: [clothes.raincoat] }] }
+- { concept: clothes.cardigan, lemma: cardigan, features: { countable: true }, forms: { pl: cardigans }, audio: auto, examples: [{ text: "It is cold, so I put on my cardigan.", concepts: [clothes.cardigan] }] }
+- { concept: clothes.hoodie, lemma: hoodie, features: { countable: true }, forms: { pl: hoodies }, audio: auto, examples: [{ text: "He is wearing a hoodie with a zip.", concepts: [clothes.hoodie] }] }
+- { concept: clothes.slipper, lemma: slipper, features: { countable: true }, forms: { pl: slippers }, audio: auto, examples: [{ text: "I walk around the house in my slippers.", concepts: [clothes.slipper] }] }
+- { concept: clothes.sandal, lemma: sandal, features: { countable: true }, forms: { pl: sandals }, audio: auto, examples: [{ text: "In summer I wear sandals.", concepts: [clothes.sandal] }] }
+- { concept: clothes.trainers, lemma: trainer, features: { countable: true }, forms: { pl: trainers }, audio: auto, examples: [{ text: "My trainers are brand new.", concepts: [clothes.trainers] }] }
+- { concept: clothes.button, lemma: button, features: { countable: true }, forms: { pl: buttons }, audio: auto, examples: [{ text: "A button is missing on my jacket.", concepts: [clothes.button] }] }
+- { concept: clothes.zip, lemma: zip, features: { countable: true }, forms: { pl: zips }, audio: auto, examples: [{ text: "The zip on my jacket is stuck.", concepts: [clothes.zip] }] }
+- { concept: clothes.pocket, lemma: pocket, features: { countable: true }, forms: { pl: pockets }, audio: auto, examples: [{ text: "My keys are in my pocket.", concepts: [clothes.pocket] }] }
+- { concept: clothes.sleeve, lemma: sleeve, features: { countable: true }, forms: { pl: sleeves }, audio: auto, examples: [{ text: "The sleeve of my sweater is too long.", concepts: [clothes.sleeve] }] }
+- { concept: clothes.collar, lemma: collar, features: { countable: true }, forms: { pl: collars }, audio: auto, examples: [{ text: "The collar of this shirt is soft.", concepts: [clothes.collar] }] }
+- { concept: clothes.wallet, lemma: wallet, features: { countable: true }, forms: { pl: wallets }, audio: auto, examples: [{ text: "My wallet is in my bag.", concepts: [clothes.wallet] }] }
+- { concept: clothes.watch, lemma: watch, features: { countable: true }, forms: { pl: watches }, audio: auto, examples: [{ text: "My watch is always a little slow.", concepts: [clothes.watch] }] }
+- { concept: clothes.necklace, lemma: necklace, features: { countable: true }, forms: { pl: necklaces }, audio: auto, examples: [{ text: "She is wearing a beautiful necklace.", concepts: [clothes.necklace] }] }
+- { concept: clothes.earring, lemma: earring, features: { countable: true }, forms: { pl: earrings }, audio: auto, examples: [{ text: "She lost an earring on the street.", concepts: [clothes.earring] }] }
+- { concept: clothes.size, lemma: size, features: { countable: true }, forms: { pl: sizes }, audio: auto, examples: [{ text: "What size are you?", concepts: [clothes.size] }] }
+- { concept: clothes.fashion, lemma: fashion, features: { countable: false }, audio: auto, examples: [{ text: "Fashion changes very quickly.", concepts: [clothes.fashion] }] }
+- { concept: clothes.bikini, lemma: bikini, features: { countable: true }, forms: { pl: bikinis }, audio: auto, examples: [{ text: "She wears a bikini on the beach.", concepts: [clothes.bikini] }] }

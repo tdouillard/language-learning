@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: travel.booking, lemma: "boeking", features: { gender: common }, forms: { pl: "boekingen" }, audio: auto, examples: [{ text: "Mijn boeking is per e-mail bevestigd.", concepts: [travel.booking] }] }
+- { concept: travel.reservation, lemma: "reservering", features: { gender: common }, forms: { pl: "reserveringen" }, audio: auto, examples: [{ text: "Ik heb een reservering voor twee personen.", concepts: [travel.reservation] }] }
+- { concept: travel.hotelroom, lemma: "hotelkamer", features: { gender: common }, forms: { pl: "hotelkamers" }, audio: auto, examples: [{ text: "De hotelkamer heeft uitzicht op zee.", concepts: [travel.hotelroom] }] }
+- { concept: travel.campsite, lemma: "camping", features: { gender: common }, forms: { pl: "campings" }, audio: auto, examples: [{ text: "De camping ligt vlak bij het meer.", concepts: [travel.campsite] }] }
+- { concept: travel.tent, lemma: "tent", features: { gender: common }, forms: { pl: "tenten" }, audio: auto, examples: [{ text: "We slapen in een tent in het bos.", concepts: [travel.tent] }] }
+- { concept: travel.sleepingbag, lemma: "slaapzak", features: { gender: common }, forms: { pl: "slaapzakken" }, audio: auto, examples: [{ text: "Mijn slaapzak is warm en licht.", concepts: [travel.sleepingbag] }] }
+- { concept: travel.souvenir, lemma: "souvenir", features: { gender: neuter }, forms: { pl: "souvenirs" }, audio: auto, examples: [{ text: "Ik koop een souvenir voor mijn zus.", concepts: [travel.souvenir] }] }
+- { concept: travel.sunscreen, lemma: "zonnebrandcrème", features: { gender: common }, forms: { pl: "zonnebrandcrèmes" }, audio: auto, examples: [{ text: "Vergeet je zonnebrandcrème niet.", concepts: [travel.sunscreen] }] }
+- { concept: travel.guide, lemma: "gids", features: { gender: common }, forms: { pl: "gidsen" }, audio: auto, examples: [{ text: "De gids vertelt veel over de stad.", concepts: [travel.guide] }] }
+- { concept: travel.excursion, lemma: "excursie", features: { gender: common }, forms: { pl: "excursies" }, audio: auto, examples: [{ text: "De excursie naar de bergen duurt een hele dag.", concepts: [travel.excursion] }] }
+- { concept: travel.departure, lemma: "vertrek", features: { gender: neuter }, forms: { pl: "vertrekken" }, audio: auto, examples: [{ text: "Het vertrek is om zeven uur.", concepts: [travel.departure] }] }
+- { concept: travel.arrival, lemma: "aankomst", features: { gender: common }, forms: { pl: "aankomsten" }, audio: auto, examples: [{ text: "De aankomst is om tien uur 's avonds.", concepts: [travel.arrival] }] }
+- { concept: travel.gate, lemma: "gate", features: { gender: common }, forms: { pl: "gates" }, audio: auto, examples: [{ text: "Het vliegtuig vertrekt van gate twaalf.", concepts: [travel.gate] }] }
+- { concept: travel.visa, lemma: "visum", features: { gender: neuter }, forms: { pl: "visa" }, audio: auto, examples: [{ text: "Voor dat land heb je een visum nodig.", concepts: [travel.visa] }] }
+- { concept: travel.currency, lemma: "valuta", features: { gender: common }, forms: { pl: "valuta's" }, audio: auto, examples: [{ text: "De valuta in Japan is de yen.", concepts: [travel.currency] }] }
+- { concept: travel.suitcase, lemma: "koffer", features: { gender: common }, forms: { pl: "koffers" }, audio: auto, examples: [{ text: "Mijn koffer is te zwaar.", concepts: [travel.suitcase] }] }
+- { concept: travel.idcard, lemma: "identiteitskaart", features: { gender: common }, forms: { pl: "identiteitskaarten" }, audio: auto, examples: [{ text: "Neem je identiteitskaart mee naar het hotel.", concepts: [travel.idcard] }] }
+- { concept: travel.lifejacket, lemma: "reddingsvest", features: { gender: neuter }, forms: { pl: "reddingsvesten" }, audio: auto, examples: [{ text: "Iedereen draagt een reddingsvest op de boot.", concepts: [travel.lifejacket] }] }
+- { concept: travel.campfire, lemma: "kampvuur", features: { gender: neuter }, forms: { pl: "kampvuren" }, audio: auto, examples: [{ text: "We zitten 's avonds bij het kampvuur.", concepts: [travel.campfire] }] }
+- { concept: travel.reception, lemma: "receptie", features: { gender: common }, forms: { pl: "recepties" }, audio: auto, examples: [{ text: "Je sleutel ligt bij de receptie.", concepts: [travel.reception] }] }
+- { concept: travel.lift, lemma: "lift", features: { gender: common }, forms: { pl: "liften" }, audio: auto, examples: [{ text: "We nemen de lift naar de tiende verdieping.", concepts: [travel.lift] }] }
+- { concept: travel.tour, lemma: "rondreis", features: { gender: common }, forms: { pl: "rondreizen" }, audio: auto, examples: [{ text: "We maken een rondreis door Italië.", concepts: [travel.tour] }] }
+- { concept: travel.delay, lemma: "vertraging", features: { gender: common }, forms: { pl: "vertragingen" }, audio: auto, examples: [{ text: "De vertraging duurt twintig minuten.", concepts: [travel.delay] }] }
+- { concept: travel.camera, lemma: "camera", features: { gender: common }, forms: { pl: "camera's" }, audio: auto, examples: [{ text: "Ik neem mijn camera mee op reis.", concepts: [travel.camera] }] }

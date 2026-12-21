@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: nature.pollution, lemma: pollution, features: { countable: false }, audio: auto, examples: [{ text: "The pollution in the city is high.", concepts: [nature.pollution] }] }
+- { concept: nature.recycling, lemma: recycling, features: { countable: false }, audio: auto, examples: [{ text: "Recycling is good for the environment.", concepts: [nature.recycling] }] }
+- { concept: nature.energy, lemma: energy, features: { countable: false }, audio: auto, examples: [{ text: "Solar energy is clean.", concepts: [nature.energy] }] }
+- { concept: nature.climate, lemma: climate, features: { countable: true }, forms: { pl: climates }, audio: auto, examples: [{ text: "The climate is getting warmer.", concepts: [nature.climate] }] }
+- { concept: nature.drought, lemma: drought, features: { countable: true }, forms: { pl: droughts }, audio: auto, examples: [{ text: "Because of the drought, the grass is brown.", concepts: [nature.drought] }] }
+- { concept: nature.flood, lemma: flood, features: { countable: true }, forms: { pl: floods }, audio: auto, examples: [{ text: "The flood covered the road.", concepts: [nature.flood] }] }
+- { concept: nature.temperature, lemma: temperature, features: { countable: true }, forms: { pl: temperatures }, audio: auto, examples: [{ text: "The temperature is twenty degrees today.", concepts: [nature.temperature] }] }
+- { concept: nature.rainbow, lemma: rainbow, features: { countable: true }, forms: { pl: rainbows }, audio: auto, examples: [{ text: "There is a beautiful rainbow over the village.", concepts: [nature.rainbow] }] }
+- { concept: nature.lightning, lemma: lightning, features: { countable: false }, audio: auto, examples: [{ text: "Lightning is dangerous during a storm.", concepts: [nature.lightning] }] }
+- { concept: nature.hail, lemma: hail, features: { countable: false }, audio: auto, examples: [{ text: "Hail is falling from the sky.", concepts: [nature.hail] }] }
+- { concept: nature.frost, lemma: frost, features: { countable: false }, audio: auto, examples: [{ text: "There is frost on the grass.", concepts: [nature.frost] }] }
+- { concept: nature.sunshine, lemma: sunshine, features: { countable: false }, audio: auto, examples: [{ text: "We enjoy the sunshine.", concepts: [nature.sunshine] }] }
+- { concept: nature.breeze, lemma: breeze, features: { countable: true }, forms: { pl: breezes }, audio: auto, examples: [{ text: "A gentle breeze blows through the garden.", concepts: [nature.breeze] }] }
+- { concept: nature.forecast, lemma: forecast, features: { countable: true }, forms: { pl: forecasts }, audio: auto, examples: [{ text: "The forecast is good for the weekend.", concepts: [nature.forecast] }] }
+- { concept: nature.season, lemma: season, features: { countable: true }, forms: { pl: seasons }, audio: auto, examples: [{ text: "My favourite season is spring.", concepts: [nature.season] }] }
+- { concept: nature.bush, lemma: bush, features: { countable: true }, forms: { pl: bushes }, audio: auto, examples: [{ text: "There is a bird in the bush.", concepts: [nature.bush] }] }
+- { concept: nature.meadow, lemma: meadow, features: { countable: true }, forms: { pl: meadows }, audio: auto, examples: [{ text: "The cows graze in the meadow.", concepts: [nature.meadow] }] }
+- { concept: nature.waterfall, lemma: waterfall, features: { countable: true }, forms: { pl: waterfalls }, audio: auto, examples: [{ text: "The waterfall is high and beautiful.", concepts: [nature.waterfall] }] }
+- { concept: nature.desert, lemma: desert, features: { countable: true }, forms: { pl: deserts }, audio: auto, examples: [{ text: "In the desert it is very hot during the day.", concepts: [nature.desert] }] }
+- { concept: nature.valley, lemma: valley, features: { countable: true }, forms: { pl: valleys }, audio: auto, examples: [{ text: "The village is in a beautiful valley.", concepts: [nature.valley] }] }
+- { concept: nature.rock, lemma: rock, features: { countable: true }, forms: { pl: rocks }, audio: auto, examples: [{ text: "We climb up the rock.", concepts: [nature.rock] }] }
+- { concept: nature.pond, lemma: pond, features: { countable: true }, forms: { pl: ponds }, audio: auto, examples: [{ text: "The ducks swim in the pond.", concepts: [nature.pond] }] }
+- { concept: nature.plant, lemma: plant, features: { countable: true }, forms: { pl: plants }, audio: auto, examples: [{ text: "This plant needs a lot of water.", concepts: [nature.plant] }] }
+- { concept: nature.earthquake, lemma: earthquake, features: { countable: true }, forms: { pl: earthquakes }, audio: auto, examples: [{ text: "The house shook during the earthquake.", concepts: [nature.earthquake] }] }

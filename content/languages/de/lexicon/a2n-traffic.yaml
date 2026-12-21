@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: traffic.road, lemma: "Straße", features: { gender: f }, forms: { pl: "Straßen" }, audio: auto, examples: [{ text: "Diese Straße ist sehr schmal.", concepts: [traffic.road] }] }
+- { concept: traffic.motorway, lemma: "Autobahn", features: { gender: f }, forms: { pl: "Autobahnen" }, audio: auto, examples: [{ text: "Wir fahren auf der Autobahn nach Paris.", concepts: [traffic.motorway] }] }
+- { concept: traffic.jam, lemma: "Stau", features: { gender: m }, forms: { pl: "Staus" }, audio: auto, examples: [{ text: "Es gibt einen Stau von zehn Kilometern.", concepts: [traffic.jam] }] }
+- { concept: traffic.crossing, lemma: "Kreuzung", features: { gender: f }, forms: { pl: "Kreuzungen" }, audio: auto, examples: [{ text: "An der Kreuzung biegen Sie links ab.", concepts: [traffic.crossing] }] }
+- { concept: traffic.trafficlight, lemma: "Ampel", features: { gender: f }, forms: { pl: "Ampeln" }, audio: auto, examples: [{ text: "Die Ampel steht auf Rot.", concepts: [traffic.trafficlight] }] }
+- { concept: traffic.roundabout, lemma: "Kreisverkehr", features: { gender: m }, forms: { pl: "Kreisverkehre" }, audio: auto, examples: [{ text: "Am Kreisverkehr nehmen Sie die zweite Ausfahrt.", concepts: [traffic.roundabout] }] }
+- { concept: traffic.pavement, lemma: "Bürgersteig", features: { gender: m }, forms: { pl: "Bürgersteige" }, audio: auto, examples: [{ text: "Radfahrer fahren nicht auf dem Bürgersteig.", concepts: [traffic.pavement] }] }
+- { concept: traffic.parking, lemma: "Parkplatz", features: { gender: m }, forms: { pl: "Parkplätze" }, audio: auto, examples: [{ text: "Wir finden keinen Parkplatz in der Stadtmitte.", concepts: [traffic.parking] }] }
+- { concept: traffic.petrolstation, lemma: "Tankstelle", features: { gender: f }, forms: { pl: "Tankstellen" }, audio: auto, examples: [{ text: "Wir tanken an der Tankstelle um die Ecke.", concepts: [traffic.petrolstation] }] }
+- { concept: traffic.fuel, lemma: "Benzin", features: { gender: n }, audio: auto, examples: [{ text: "Das Benzin ist teurer geworden.", concepts: [traffic.fuel] }] }
+- { concept: traffic.speed, lemma: "Geschwindigkeit", features: { gender: f }, forms: { pl: "Geschwindigkeiten" }, audio: auto, examples: [{ text: "Die Geschwindigkeit ist hier auf fünfzig begrenzt.", concepts: [traffic.speed] }] }
+- { concept: traffic.fine, lemma: "Bußgeld", features: { gender: n }, forms: { pl: "Bußgelder" }, audio: auto, examples: [{ text: "Ich habe ein Bußgeld fürs Zuschnellfahren bekommen.", concepts: [traffic.fine] }] }
+- { concept: traffic.accident, lemma: "Unfall", features: { gender: m }, forms: { pl: "Unfälle" }, audio: auto, examples: [{ text: "Auf der Straße gab es einen Unfall.", concepts: [traffic.accident] }] }
+- { concept: traffic.licence, lemma: "Führerschein", features: { gender: m }, forms: { pl: "Führerscheine" }, audio: auto, examples: [{ text: "Mein Führerschein ist drei Jahre gültig.", concepts: [traffic.licence] }] }
+- { concept: traffic.lorry, lemma: "LKW", features: { gender: m }, forms: { pl: "LKWs" }, audio: auto, examples: [{ text: "Ein LKW blockiert die Straße.", concepts: [traffic.lorry] }] }
+- { concept: traffic.motorbike, lemma: "Motorrad", features: { gender: n }, forms: { pl: "Motorräder" }, audio: auto, examples: [{ text: "Er fährt jeden Tag mit seinem Motorrad.", concepts: [traffic.motorbike] }] }
+- { concept: traffic.platform, lemma: "Bahnsteig", features: { gender: m }, forms: { pl: "Bahnsteige" }, audio: auto, examples: [{ text: "Der Zug fährt von Bahnsteig vier ab.", concepts: [traffic.platform] }] }
+- { concept: traffic.metro, lemma: "U-Bahn", features: { gender: f }, forms: { pl: "U-Bahnen" }, audio: auto, examples: [{ text: "Die U-Bahn ist schnell und günstig.", concepts: [traffic.metro] }] }
+- { concept: traffic.ferry, lemma: "Fähre", features: { gender: f }, forms: { pl: "Fähren" }, audio: auto, examples: [{ text: "Wir nehmen die Fähre zur Insel.", concepts: [traffic.ferry] }] }
+- { concept: traffic.tunnel, lemma: "Tunnel", features: { gender: m }, forms: { pl: "Tunnel" }, audio: auto, examples: [{ text: "Der Tunnel unter dem Fluss ist lang.", concepts: [traffic.tunnel] }] }
+- { concept: traffic.pedestrian, lemma: "Fußgänger", features: { gender: m }, forms: { pl: "Fußgänger" }, audio: auto, examples: [{ text: "Der Fußgänger wartet auf Grün.", concepts: [traffic.pedestrian] }] }
+- { concept: traffic.cyclist, lemma: "Radfahrer", features: { gender: m }, forms: { pl: "Radfahrer" }, audio: auto, examples: [{ text: "Der Radfahrer trägt einen Helm.", concepts: [traffic.cyclist] }] }
+- { concept: traffic.sign, lemma: "Verkehrsschild", features: { gender: n }, forms: { pl: "Verkehrsschilder" }, audio: auto, examples: [{ text: "Das Verkehrsschild zeigt Tempo dreißig.", concepts: [traffic.sign] }] }
+- { concept: traffic.helmet, lemma: "Helm", features: { gender: m }, forms: { pl: "Helme" }, audio: auto, examples: [{ text: "Trag beim Radfahren immer einen Helm.", concepts: [traffic.helmet] }] }

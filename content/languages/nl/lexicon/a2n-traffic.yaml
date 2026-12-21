@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: traffic.road, lemma: "weg", features: { gender: common }, forms: { pl: "wegen" }, audio: auto, examples: [{ text: "Deze weg is erg smal.", concepts: [traffic.road] }] }
+- { concept: traffic.motorway, lemma: "snelweg", features: { gender: common }, forms: { pl: "snelwegen" }, audio: auto, examples: [{ text: "We rijden op de snelweg naar Parijs.", concepts: [traffic.motorway] }] }
+- { concept: traffic.jam, lemma: "file", features: { gender: common }, forms: { pl: "files" }, audio: auto, examples: [{ text: "Er staat een file van tien kilometer.", concepts: [traffic.jam] }] }
+- { concept: traffic.crossing, lemma: "oversteekplaats", features: { gender: common }, forms: { pl: "oversteekplaatsen" }, audio: auto, examples: [{ text: "Steek de straat alleen over bij de oversteekplaats.", concepts: [traffic.crossing] }] }
+- { concept: traffic.trafficlight, lemma: "verkeerslicht", features: { gender: neuter }, forms: { pl: "verkeerslichten" }, audio: auto, examples: [{ text: "Het verkeerslicht staat op rood.", concepts: [traffic.trafficlight] }] }
+- { concept: traffic.roundabout, lemma: "rotonde", features: { gender: common }, forms: { pl: "rotondes" }, audio: auto, examples: [{ text: "Neem de tweede afslag bij de rotonde.", concepts: [traffic.roundabout] }] }
+- { concept: traffic.pavement, lemma: "stoep", features: { gender: common }, forms: { pl: "stoepen" }, audio: auto, examples: [{ text: "Fietsers mogen niet op de stoep rijden.", concepts: [traffic.pavement] }] }
+- { concept: traffic.parking, lemma: "parkeerplaats", features: { gender: common }, forms: { pl: "parkeerplaatsen" }, audio: auto, examples: [{ text: "We vinden geen parkeerplaats in het centrum.", concepts: [traffic.parking] }] }
+- { concept: traffic.petrolstation, lemma: "tankstation", features: { gender: neuter }, forms: { pl: "tankstations" }, audio: auto, examples: [{ text: "We tanken bij het tankstation om de hoek.", concepts: [traffic.petrolstation] }] }
+- { concept: traffic.fuel, lemma: "benzine", features: { gender: common }, audio: auto, examples: [{ text: "De benzine is duurder geworden.", concepts: [traffic.fuel] }] }
+- { concept: traffic.speed, lemma: "snelheid", features: { gender: common }, forms: { pl: "snelheden" }, audio: auto, examples: [{ text: "De maximale snelheid hier is vijftig kilometer.", concepts: [traffic.speed] }] }
+- { concept: traffic.fine, lemma: "boete", features: { gender: common }, forms: { pl: "boetes" }, audio: auto, examples: [{ text: "Ik kreeg een boete voor te hard rijden.", concepts: [traffic.fine] }] }
+- { concept: traffic.accident, lemma: "ongeluk", features: { gender: neuter }, forms: { pl: "ongelukken" }, audio: auto, examples: [{ text: "Er was een ongeluk op de snelweg.", concepts: [traffic.accident] }] }
+- { concept: traffic.licence, lemma: "rijbewijs", features: { gender: neuter }, forms: { pl: "rijbewijzen" }, audio: auto, examples: [{ text: "Mijn rijbewijs is drie jaar geldig.", concepts: [traffic.licence] }] }
+- { concept: traffic.lorry, lemma: "vrachtwagen", features: { gender: common }, forms: { pl: "vrachtwagens" }, audio: auto, examples: [{ text: "Een vrachtwagen blokkeert de weg.", concepts: [traffic.lorry] }] }
+- { concept: traffic.motorbike, lemma: "motor", features: { gender: common }, forms: { pl: "motoren" }, audio: auto, examples: [{ text: "Hij rijdt elke dag op zijn motor.", concepts: [traffic.motorbike] }] }
+- { concept: traffic.platform, lemma: "perron", features: { gender: neuter }, forms: { pl: "perrons" }, audio: auto, examples: [{ text: "De trein vertrekt van perron vier.", concepts: [traffic.platform] }] }
+- { concept: traffic.metro, lemma: "metro", features: { gender: common }, forms: { pl: "metro's" }, audio: auto, examples: [{ text: "De metro is snel en goedkoop.", concepts: [traffic.metro] }] }
+- { concept: traffic.ferry, lemma: "veerboot", features: { gender: common }, forms: { pl: "veerboten" }, audio: auto, examples: [{ text: "We nemen de veerboot naar het eiland.", concepts: [traffic.ferry] }] }
+- { concept: traffic.tunnel, lemma: "tunnel", features: { gender: common }, forms: { pl: "tunnels" }, audio: auto, examples: [{ text: "De tunnel onder de rivier is lang.", concepts: [traffic.tunnel] }] }
+- { concept: traffic.pedestrian, lemma: "voetganger", features: { gender: common }, forms: { pl: "voetgangers" }, audio: auto, examples: [{ text: "De voetganger wacht op groen licht.", concepts: [traffic.pedestrian] }] }
+- { concept: traffic.cyclist, lemma: "fietser", features: { gender: common }, forms: { pl: "fietsers" }, audio: auto, examples: [{ text: "De fietser draagt een helm.", concepts: [traffic.cyclist] }] }
+- { concept: traffic.sign, lemma: "verkeersbord", features: { gender: neuter }, forms: { pl: "verkeersborden" }, audio: auto, examples: [{ text: "Het verkeersbord zegt: maximaal dertig.", concepts: [traffic.sign] }] }
+- { concept: traffic.helmet, lemma: "helm", features: { gender: common }, forms: { pl: "helmen" }, audio: auto, examples: [{ text: "Draag altijd een helm op de fiets.", concepts: [traffic.helmet] }] }

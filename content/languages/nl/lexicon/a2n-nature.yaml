@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: nature.pollution, lemma: "vervuiling", features: { gender: common }, audio: auto, examples: [{ text: "De vervuiling in de stad is groot.", concepts: [nature.pollution] }] }
+- { concept: nature.recycling, lemma: "recycling", features: { gender: common }, audio: auto, examples: [{ text: "Recycling is goed voor het milieu.", concepts: [nature.recycling] }] }
+- { concept: nature.energy, lemma: "energie", features: { gender: common }, forms: { pl: "energieën" }, audio: auto, examples: [{ text: "Zonne-energie is schone energie.", concepts: [nature.energy] }] }
+- { concept: nature.climate, lemma: "klimaat", features: { gender: neuter }, forms: { pl: "klimaten" }, audio: auto, examples: [{ text: "Het klimaat wordt steeds warmer.", concepts: [nature.climate] }] }
+- { concept: nature.drought, lemma: "droogte", features: { gender: common }, audio: auto, examples: [{ text: "Door de droogte is het gras bruin.", concepts: [nature.drought] }] }
+- { concept: nature.flood, lemma: "overstroming", features: { gender: common }, forms: { pl: "overstromingen" }, audio: auto, examples: [{ text: "De overstroming heeft de weg bedekt.", concepts: [nature.flood] }] }
+- { concept: nature.temperature, lemma: "temperatuur", features: { gender: common }, forms: { pl: "temperaturen" }, audio: auto, examples: [{ text: "De temperatuur is vandaag twintig graden.", concepts: [nature.temperature] }] }
+- { concept: nature.rainbow, lemma: "regenboog", features: { gender: common }, forms: { pl: "regenbogen" }, audio: auto, examples: [{ text: "Er staat een mooie regenboog boven het dorp.", concepts: [nature.rainbow] }] }
+- { concept: nature.lightning, lemma: "bliksem", features: { gender: common }, audio: auto, examples: [{ text: "Bliksem is gevaarlijk tijdens een onweer.", concepts: [nature.lightning] }] }
+- { concept: nature.hail, lemma: "hagel", features: { gender: common }, audio: auto, examples: [{ text: "Er valt hagel uit de lucht.", concepts: [nature.hail] }] }
+- { concept: nature.frost, lemma: "vorst", features: { gender: common }, audio: auto, examples: [{ text: "Er ligt vorst op het gras.", concepts: [nature.frost] }] }
+- { concept: nature.sunshine, lemma: "zonneschijn", features: { gender: common }, audio: auto, examples: [{ text: "We genieten van de zonneschijn.", concepts: [nature.sunshine] }] }
+- { concept: nature.breeze, lemma: "briesje", features: { gender: neuter }, forms: { pl: "briesjes" }, audio: auto, examples: [{ text: "Een zacht briesje waait door de tuin.", concepts: [nature.breeze] }] }
+- { concept: nature.forecast, lemma: "weersverwachting", features: { gender: common }, forms: { pl: "weersverwachtingen" }, audio: auto, examples: [{ text: "De weersverwachting is goed voor het weekend.", concepts: [nature.forecast] }] }
+- { concept: nature.season, lemma: "seizoen", features: { gender: neuter }, forms: { pl: "seizoenen" }, audio: auto, examples: [{ text: "Mijn favoriete seizoen is de lente.", concepts: [nature.season] }] }
+- { concept: nature.bush, lemma: "struik", features: { gender: common }, forms: { pl: "struiken" }, audio: auto, examples: [{ text: "Er zit een vogel in de struik.", concepts: [nature.bush] }] }
+- { concept: nature.meadow, lemma: "weide", features: { gender: common }, forms: { pl: "weiden" }, audio: auto, examples: [{ text: "De koeien grazen in de weide.", concepts: [nature.meadow] }] }
+- { concept: nature.waterfall, lemma: "waterval", features: { gender: common }, forms: { pl: "watervallen" }, audio: auto, examples: [{ text: "De waterval is hoog en mooi.", concepts: [nature.waterfall] }] }
+- { concept: nature.desert, lemma: "woestijn", features: { gender: common }, forms: { pl: "woestijnen" }, audio: auto, examples: [{ text: "In de woestijn is het overdag erg heet.", concepts: [nature.desert] }] }
+- { concept: nature.valley, lemma: "vallei", features: { gender: common }, forms: { pl: "valleien" }, audio: auto, examples: [{ text: "Het dorp ligt in een mooie vallei.", concepts: [nature.valley] }] }
+- { concept: nature.rock, lemma: "rots", features: { gender: common }, forms: { pl: "rotsen" }, audio: auto, examples: [{ text: "We klimmen op de rots.", concepts: [nature.rock] }] }
+- { concept: nature.pond, lemma: "vijver", features: { gender: common }, forms: { pl: "vijvers" }, audio: auto, examples: [{ text: "De eenden zwemmen in de vijver.", concepts: [nature.pond] }] }
+- { concept: nature.plant, lemma: "plant", features: { gender: common }, forms: { pl: "planten" }, audio: auto, examples: [{ text: "Deze plant heeft veel water nodig.", concepts: [nature.plant] }] }
+- { concept: nature.earthquake, lemma: "aardbeving", features: { gender: common }, forms: { pl: "aardbevingen" }, audio: auto, examples: [{ text: "Bij de aardbeving schudde het huis.", concepts: [nature.earthquake] }] }

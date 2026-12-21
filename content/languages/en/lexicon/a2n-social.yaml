@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: social.wedding, lemma: wedding, features: { countable: true }, forms: { pl: weddings }, audio: auto, examples: [{ text: "The wedding is in June in the village.", concepts: [social.wedding] }] }
+- { concept: social.invitation, lemma: invitation, features: { countable: true }, forms: { pl: invitations }, audio: auto, examples: [{ text: "I received an invitation to the party.", concepts: [social.invitation] }] }
+- { concept: social.celebration, lemma: celebration, features: { countable: true }, forms: { pl: celebrations }, audio: auto, examples: [{ text: "The celebration lasted late into the night.", concepts: [social.celebration] }] }
+- { concept: social.anniversary, lemma: anniversary, features: { countable: true }, forms: { pl: anniversaries }, audio: auto, examples: [{ text: "The company's anniversary is next month.", concepts: [social.anniversary] }] }
+- { concept: social.funeral, lemma: funeral, features: { countable: true }, forms: { pl: funerals }, audio: auto, examples: [{ text: "Many people came to the funeral.", concepts: [social.funeral] }] }
+- { concept: social.engagement, lemma: engagement, features: { countable: true }, forms: { pl: engagements }, audio: auto, examples: [{ text: "Their engagement was in the newspaper.", concepts: [social.engagement] }] }
+- { concept: social.marriage, lemma: marriage, features: { countable: true }, forms: { pl: marriages }, audio: auto, examples: [{ text: "Their marriage has lasted thirty years.", concepts: [social.marriage] }] }
+- { concept: social.guest, lemma: guest, features: { countable: true }, forms: { pl: guests }, audio: auto, examples: [{ text: "There are forty guests at the party.", concepts: [social.guest] }] }
+- { concept: social.friendship, lemma: friendship, features: { countable: true }, forms: { pl: friendships }, audio: auto, examples: [{ text: "Our friendship is very strong.", concepts: [social.friendship] }] }
+- { concept: social.love, lemma: love, features: { countable: false }, audio: auto, examples: [{ text: "Love is the most important thing in life.", concepts: [social.love] }] }
+- { concept: social.kiss, lemma: kiss, features: { countable: true }, forms: { pl: kisses }, audio: auto, examples: [{ text: "She gave him a kiss on the cheek.", concepts: [social.kiss] }] }
+- { concept: social.argument, lemma: argument, features: { countable: true }, forms: { pl: arguments }, audio: auto, examples: [{ text: "We had an argument about money.", concepts: [social.argument] }] }
+- { concept: social.mistake, lemma: mistake, features: { countable: true }, forms: { pl: mistakes }, audio: auto, examples: [{ text: "Everyone makes a mistake sometimes.", concepts: [social.mistake] }] }
+- { concept: social.surprise, lemma: surprise, features: { countable: true }, forms: { pl: surprises }, audio: auto, examples: [{ text: "It was a nice surprise.", concepts: [social.surprise] }] }
+- { concept: social.joke, lemma: joke, features: { countable: true }, forms: { pl: jokes }, audio: auto, examples: [{ text: "He told a joke and everyone laughed.", concepts: [social.joke] }] }
+- { concept: social.apology, lemma: apology, features: { countable: true }, forms: { pl: apologies }, audio: auto, examples: [{ text: "Please accept my apology.", concepts: [social.apology] }] }
+- { concept: social.compliment, lemma: compliment, features: { countable: true }, forms: { pl: compliments }, audio: auto, examples: [{ text: "That is a nice compliment.", concepts: [social.compliment] }] }
+- { concept: social.visit, lemma: visit, features: { countable: true }, forms: { pl: visits }, audio: auto, examples: [{ text: "My grandmother's visit was pleasant.", concepts: [social.visit] }] }
+- { concept: social.fear, lemma: fear, features: { countable: true }, forms: { pl: fears }, audio: auto, examples: [{ text: "I have a fear of dogs.", concepts: [social.fear] }] }
+- { concept: social.happiness, lemma: happiness, features: { countable: false }, audio: auto, examples: [{ text: "Happiness is more important than money.", concepts: [social.happiness] }] }
+- { concept: social.sadness, lemma: sadness, features: { countable: false }, audio: auto, examples: [{ text: "The sadness was great after the farewell.", concepts: [social.sadness] }] }
+- { concept: social.mood, lemma: mood, features: { countable: true }, forms: { pl: moods }, audio: auto, examples: [{ text: "My mood is very good today.", concepts: [social.mood] }] }
+- { concept: social.secret, lemma: secret, features: { countable: true }, forms: { pl: secrets }, audio: auto, examples: [{ text: "It is a secret, so don't tell anyone.", concepts: [social.secret] }] }
+- { concept: social.trust, lemma: trust, features: { countable: false }, audio: auto, examples: [{ text: "Trust is important in a friendship.", concepts: [social.trust] }] }

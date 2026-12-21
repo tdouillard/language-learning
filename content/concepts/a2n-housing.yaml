@@ -1,0 +1,28 @@
+# Machine-written; needs native-speaker review before release.
+- { id: housing.rent, pos: noun, tags: [housing, money], cefr: A2 }
+- { id: housing.landlord, pos: noun, tags: [housing, person], cefr: A2 }
+- { id: housing.tenant, pos: noun, tags: [housing, person], cefr: A2 }
+- { id: housing.balcony, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.attic, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.cellar, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.hallway, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.garage, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.sink, pos: noun, tags: [housing, bathroom, kitchen], cefr: A2 }
+- { id: housing.bath, pos: noun, tags: [housing, bathroom], cefr: A2 }
+- { id: housing.wardrobe, pos: noun, tags: [housing, bedroom, furniture], cefr: A2 }
+- { id: housing.armchair, pos: noun, tags: [housing, furniture], cefr: A2 }
+- { id: housing.shelf, pos: noun, tags: [housing, furniture], cefr: A2 }
+- { id: housing.carpet, pos: noun, tags: [housing, furniture], cefr: A2 }
+- { id: housing.rubbish, pos: noun, tags: [housing, chores], cefr: A2 }
+- { id: housing.dishwasher, pos: noun, tags: [housing, kitchen, chores], cefr: A2 }
+- { id: housing.vacuum, pos: noun, tags: [housing, chores], cefr: A2 }
+- { id: housing.broom, pos: noun, tags: [housing, chores], cefr: A2 }
+- { id: housing.sponge, pos: noun, tags: [housing, chores, kitchen], cefr: A2 }
+- { id: housing.dust, pos: noun, tags: [housing, chores], cefr: A2 }
+- { id: housing.doorbell, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.lock, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.heating, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.ceiling, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.radiator, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.move, pos: noun, tags: [housing], cefr: A2 }
+- { id: housing.drawer, pos: noun, tags: [housing, furniture], cefr: A2 }

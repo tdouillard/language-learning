@@ -464,58 +464,503 @@ units:
       - id: nl.u9.l1
         title: { en: "Travel", fr: "Voyage", de: "Reisen", nl: "Reizen" }
         concepts: [travel.holiday, travel.trip, travel.luggage, travel.passport, travel.map, travel.tourist, travel.beach, travel.apartment]
-        grammar: [nl.er, nl.possessive]
+        grammar: []
         unlock: { after: nl.u19.l3 }
       - id: nl.u9.l2
         title: { en: "Everyday life", fr: "Vie quotidienne", de: "Alltag", nl: "Dagelijks leven" }
         concepts: [life.weekend, life.birthday, life.party, life.neighbour, life.job, life.office, life.customer, life.price]
-        grammar: [nl.pronoun.object, nl.time.order]
+        grammar: []
         unlock: { after: nl.u9.l1 }
       - id: nl.u9.l3
         title: { en: "Health & talking", fr: "Santé et conversation", de: "Gesundheit und Gespräch", nl: "Gezondheid en gesprek" }
         concepts: [life.health, life.medicine, life.problem, life.question, life.answer, life.story, life.news, life.letter]
-        grammar: [nl.verb.separable]
+        grammar: []
         unlock: { after: nl.u9.l2 }
       - id: nl.u9.l4
         title: { en: "Useful verbs", fr: "Verbes utiles", de: "Nützliche Verben", nl: "Nuttige werkwoorden" }
         concepts: [verb.travel, verb.visit, verb.meet, verb.forget, verb.pay, verb.send, verb.bring, verb.try, verb.use, verb.change, verb.carry]
-        grammar: [nl.perfect, nl.past.simple]
+        grammar: [nl.perfect]
         unlock: { after: nl.u9.l3 }
       - id: nl.u9.l5
         title: { en: "Describing more", fr: "Décrire davantage", de: "Mehr beschreiben", nl: "Meer beschrijven" }
         concepts: [adj.busy, adj.free, adj.ready, adj.friendly, adj.interesting, adj.boring, adj.dangerous, adj.important, adj.possible, adj.different]
-        grammar: [nl.adj.inflection, nl.adj.comparative]
+        grammar: []
         unlock: { after: nl.u9.l4 }
+  - id: nl.u20
+    cefr: A2
+    title: { en: "Jobs & work", fr: "Métiers et travail", de: "Berufe und Arbeit", nl: "Beroepen en werk" }
+    goal: { en: "Talk about jobs, your workplace and applying for work", fr: "Parler des métiers, de son lieu de travail et de la candidature", de: "Über Berufe, den Arbeitsplatz und Bewerbungen sprechen", nl: "Praten over beroepen, je werkplek en solliciteren" }
+    lessons:
+      - id: nl.u20.l1
+        title: { en: "Skilled jobs", fr: "Métiers qualifiés", de: "Fachberufe", nl: "Vakberoepen" }
+        concepts: [person.engineer, person.lawyer, person.secretary, person.electrician, person.plumber, person.painter, person.journalist, person.accountant, person.architect, person.firefighter, verb.apply]
+        grammar: []
+        unlock: { after: nl.u9.l5 }
+      - id: nl.u20.l2
+        title: { en: "More jobs", fr: "D'autres métiers", de: "Weitere Berufe", nl: "Meer beroepen" }
+        concepts: [person.builder, person.vet, person.scientist, person.judge, person.soldier, person.priest, person.actor, person.singer, person.photographer, person.programmer, verb.lead]
+        grammar: []
+        unlock: { after: nl.u20.l1 }
+      - id: nl.u20.l3
+        title: { en: "At the office", fr: "Au bureau", de: "Im Büro", nl: "Op kantoor" }
+        concepts: [person.cleaner, person.guard, person.receptionist, person.tailor, work.meeting, work.salary, work.contract, work.colleague, work.boss, work.report, verb.sign]
+        grammar: []
+        unlock: { after: nl.u20.l2 }
+      - id: nl.u20.l4
+        title: { en: "Work life", fr: "Vie professionnelle", de: "Arbeitsleben", nl: "Werkleven" }
+        concepts: [work.shift, work.break, work.appointment, work.employee, work.employer, work.interview, work.task, work.project, work.deadline, verb.hire, verb.become]
+        grammar: []
+        unlock: { after: nl.u20.l3 }
+      - id: nl.u20.l5
+        title: { en: "Company & career", fr: "Entreprise et carrière", de: "Firma und Karriere", nl: "Bedrijf en carrière" }
+        concepts: [work.department, work.company, work.factory, work.workplace, work.cv, work.manager, work.training, work.meetingroom, work.desk, verb.retire, verb.plan]
+        grammar: []
+        unlock: { after: nl.u20.l4 }
+  - id: nl.u21
+    cefr: A2
+    title: { en: "School & study", fr: "École et études", de: "Schule und Lernen", nl: "School en studie" }
+    goal: { en: "Talk about school, exams and studying", fr: "Parler de l'école, des examens et des études", de: "Über Schule, Prüfungen und Lernen sprechen", nl: "Praten over school, examens en studeren" }
+    lessons:
+      - id: nl.u21.l1
+        title: { en: "School subjects", fr: "Matières scolaires", de: "Schulfächer", nl: "Schoolvakken" }
+        concepts: [school.exam, school.grade, school.course, school.classroom, school.subject, school.certificate, school.diploma, school.university, verb.attend, verb.practise, verb.calculate]
+        grammar: []
+        unlock: { after: nl.u20.l5 }
+      - id: nl.u21.l2
+        title: { en: "Timetable & schoolwork", fr: "Emploi du temps et travail scolaire", de: "Stundenplan und Schularbeit", nl: "Rooster en schoolwerk" }
+        concepts: [school.semester, school.presentation, school.essay, school.exercise, school.timetable, school.backpack, school.highlighter, school.calculator, verb.succeed, verb.check]
+        grammar: []
+        unlock: { after: nl.u21.l1 }
+      - id: nl.u21.l3
+        title: { en: "Studying", fr: "Étudier", de: "Lernen", nl: "Studeren" }
+        concepts: [school.folder, school.blackboard, school.lecture, school.assignment, school.study, school.vocabulary, school.sentence, school.quiz, verb.study, verb.correct]
+        grammar: []
+        unlock: { after: nl.u21.l2 }
+  - id: nl.u22
+    cefr: A2
+    title: { en: "Health & the body", fr: "Santé et corps", de: "Gesundheit und Körper", nl: "Gezondheid en lichaam" }
+    goal: { en: "Describe symptoms, ask for help and make a doctor's appointment", fr: "Décrire des symptômes, demander de l'aide et prendre rendez-vous chez le médecin", de: "Symptome beschreiben, um Hilfe bitten und einen Arzttermin machen", nl: "Klachten beschrijven, om hulp vragen en een afspraak bij de dokter maken" }
+    lessons:
+      - id: nl.u22.l1
+        title: { en: "Symptoms", fr: "Symptômes", de: "Symptome", nl: "Klachten" }
+        concepts: [health.fever, health.cough, health.pain, health.injury, health.wound, health.bandage, verb.hurt, verb.sneeze, verb.stretch, verb.yawn]
+        grammar: []
+        unlock: { after: nl.u21.l3 }
+      - id: nl.u22.l2
+        title: { en: "Medicine & treatment", fr: "Médicaments et soins", de: "Medizin und Behandlung", nl: "Medicijnen en behandeling" }
+        concepts: [health.plaster, health.pill, health.prescription, health.practice, health.thermometer, health.illness, verb.breathe, verb.rest, verb.bend]
+        grammar: []
+        unlock: { after: nl.u22.l1 }
+      - id: nl.u22.l3
+        title: { en: "Being ill & getting help", fr: "Être malade et se faire aider", de: "Krank sein und Hilfe holen", nl: "Ziek zijn en hulp krijgen" }
+        concepts: [health.cold, health.allergy, health.vitamin, health.ambulance, health.crutch, health.wheelchair, verb.cough, verb.heal, verb.lift]
+        grammar: []
+        unlock: { after: nl.u22.l2 }
+      - id: nl.u22.l4
+        title: { en: "Care & how you feel", fr: "Soins et ressenti", de: "Behandlung und Befinden", nl: "Behandeling en hoe je je voelt" }
+        concepts: [health.blood, health.pharmacist, health.stress, health.injection, health.operation, health.insurance, adj.dizzy, adj.fit, adj.injured, adj.thirsty, adj.sleepy, adj.awake]
+        grammar: [nl.adj.inflection]
+        unlock: { after: nl.u22.l3 }
       - id: nl.u9.d1
         title: { en: "Making a doctor's appointment", fr: "Prendre rendez-vous chez le médecin", de: "Einen Arzttermin machen", nl: "Een afspraak maken bij de dokter" }
         dialogue: nl.dlg.appointment-1
         grammar: []
-        unlock: { after: nl.u9.l5 }
+        unlock: { after: nl.u22.l4 }
+  - id: nl.u23
+    cefr: A2
+    title: { en: "Food & cooking", fr: "Cuisine", de: "Essen und Kochen", nl: "Eten en koken" }
+    goal: { en: "Follow a recipe, shop for food and order a meal", fr: "Suivre une recette, faire ses courses et commander un repas", de: "Einem Rezept folgen, Essen einkaufen und eine Mahlzeit bestellen", nl: "Een recept volgen, eten kopen en een maaltijd bestellen" }
+    lessons:
+      - id: nl.u23.l1
+        title: { en: "Recipes", fr: "Recettes", de: "Rezepte", nl: "Recepten" }
+        concepts: [food.recipe, food.flour, food.garlic, food.cream, food.ham, food.beef, food.pork, food.cabbage, verb.fill, adj.sweet]
+        grammar: [nl.time.order]
+        unlock: { after: nl.u9.d1 }
+      - id: nl.u23.l2
+        title: { en: "Dishes & cooking", fr: "Plats et cuisine", de: "Gerichte und Kochen", nl: "Gerechten en koken" }
+        concepts: [food.pumpkin, food.jam, food.omelette, food.stew, food.dessert, food.starter, food.menu, food.portion, verb.mix, adj.salty]
+        grammar: []
+        unlock: { after: nl.u23.l1 }
+      - id: nl.u23.l3
+        title: { en: "Kitchen & shopping", fr: "Cuisine et courses", de: "Küche und Einkauf", nl: "Keuken en boodschappen" }
+        concepts: [food.ingredient, food.kettle, food.grater, food.choppingboard, food.saucepan, food.tin, food.dough, food.sauce, verb.order, adj.fresh]
+        grammar: []
+        unlock: { after: nl.u23.l2 }
       - id: nl.u9.d2
         title: { en: "Ordering dinner and paying", fr: "Commander à dîner et payer", de: "Abendessen bestellen und bezahlen", nl: "Eten bestellen en betalen" }
         dialogue: nl.dlg.restaurant-1
         grammar: []
-        unlock: { after: nl.u9.d1 }
-      - id: nl.u9.d3
-        title: { en: "Talking about family", fr: "Parler de la famille", de: "Über die Familie sprechen", nl: "Praten over de familie" }
-        dialogue: nl.dlg.family-1
+        unlock: { after: nl.u23.l3 }
+  - id: nl.u24
+    cefr: A2
+    title: { en: "Clothes & looks", fr: "Vêtements et look", de: "Kleidung und Aussehen", nl: "Kleding en uiterlijk" }
+    goal: { en: "Describe clothes, looks and how something feels", fr: "Décrire les vêtements, l'apparence et la texture", de: "Kleidung, Aussehen und Beschaffenheit beschreiben", nl: "Kleding, uiterlijk en materiaal beschrijven" }
+    lessons:
+      - id: nl.u24.l1
+        title: { en: "Everyday clothes", fr: "Vêtements de tous les jours", de: "Alltagskleidung", nl: "Dagelijkse kleding" }
+        concepts: [clothes.blouse, clothes.tshirt, clothes.suit, clothes.underwear, clothes.cap, clothes.uniform, clothes.raincoat, clothes.cardigan, verb.tryon, adj.comfortable, adj.smooth, adj.slim]
         grammar: []
         unlock: { after: nl.u9.d2 }
-      - id: nl.u9.d4
-        title: { en: "Phoning to make plans", fr: "Téléphoner pour se voir", de: "Anrufen und etwas verabreden", nl: "Bellen om iets af te spreken" }
-        dialogue: nl.dlg.plans-1
+      - id: nl.u24.l2
+        title: { en: "Shoes & fastenings", fr: "Chaussures et fermetures", de: "Schuhe und Verschlüsse", nl: "Schoenen en sluitingen" }
+        concepts: [clothes.hoodie, clothes.slipper, clothes.sandal, clothes.trainers, clothes.button, clothes.zip, clothes.pocket, clothes.sleeve, adj.shiny, adj.soft, adj.rough]
         grammar: []
-        unlock: { after: nl.u9.d3 }
+        unlock: { after: nl.u24.l1 }
+      - id: nl.u24.l3
+        title: { en: "Accessories & style", fr: "Accessoires et style", de: "Accessoires und Stil", nl: "Accessoires en stijl" }
+        concepts: [clothes.collar, clothes.wallet, clothes.watch, clothes.necklace, clothes.earring, clothes.size, clothes.fashion, clothes.bikini, adj.colourful, adj.hard, adj.handsome]
+        grammar: []
+        unlock: { after: nl.u24.l2 }
+  - id: nl.u25
+    cefr: A2
+    title: { en: "Shopping & prices", fr: "Shopping et prix", de: "Einkaufen und Preise", nl: "Winkelen en prijzen" }
+    goal: { en: "Return, exchange and compare things in a shop", fr: "Rendre, échanger et comparer des articles en magasin", de: "Im Laden zurückgeben, tauschen und vergleichen", nl: "In de winkel retourneren, ruilen en vergelijken" }
+    lessons:
+      - id: nl.u25.l1
+        title: { en: "At the till", fr: "À la caisse", de: "An der Kasse", nl: "Bij de kassa" }
+        concepts: [shop.receipt, shop.queue, shop.discount, shop.trolley, shop.basket, shop.cashier, verb.borrow, verb.refund, verb.receive]
+        grammar: []
+        unlock: { after: nl.u24.l3 }
+      - id: nl.u25.l2
+        title: { en: "Services & post", fr: "Services et poste", de: "Dienstleistungen und Post", nl: "Diensten en post" }
+        concepts: [shop.bill, shop.repair, shop.mechanic, shop.parcel, shop.stamp, shop.envelope, verb.lend, verb.deliver]
+        grammar: []
+        unlock: { after: nl.u25.l1 }
+      - id: nl.u25.l3
+        title: { en: "Deals & payments", fr: "Offres et paiements", de: "Angebote und Zahlungen", nl: "Aanbiedingen en betalingen" }
+        concepts: [shop.letterbox, shop.pin, shop.loan, shop.deposit, shop.warranty, shop.bargain, verb.exchange, verb.fillin]
+        grammar: []
+        unlock: { after: nl.u25.l2 }
+      - id: nl.u25.l4
+        title: { en: "Comparing products", fr: "Comparer les produits", de: "Produkte vergleichen", nl: "Producten vergelijken" }
+        concepts: [shop.sale, shop.product, shop.brand, shop.counter, shop.battery, shop.change, adj.perfect, adj.useful, adj.useless, adj.special, adj.extra, adj.available]
+        grammar: [nl.adj.comparative]
+        unlock: { after: nl.u25.l3 }
+  - id: nl.u26
+    cefr: A2
+    title: { en: "Money & banks", fr: "Argent et banque", de: "Geld und Bank", nl: "Geld en bank" }
+    goal: { en: "Talk about money, bills and saving", fr: "Parler d'argent, de factures et d'épargne", de: "Über Geld, Rechnungen und Sparen sprechen", nl: "Praten over geld, rekeningen en sparen" }
+    lessons:
+      - id: nl.u26.l1
+        title: { en: "Budget & bank", fr: "Budget et banque", de: "Budget und Bank", nl: "Budget en bank" }
+        concepts: [money.budget, money.interest, money.amount, money.note, money.cash, money.account, money.transfer, money.debt, verb.spend, verb.lower, adj.broke]
+        grammar: []
+        unlock: { after: nl.u25.l4 }
+      - id: nl.u26.l2
+        title: { en: "Income & saving", fr: "Revenus et épargne", de: "Einkommen und Sparen", nl: "Inkomen en sparen" }
+        concepts: [money.credit, money.expense, money.income, money.wage, money.pension, money.bonus, money.voucher, money.tip, verb.save, verb.increase]
+        grammar: []
+        unlock: { after: nl.u26.l1 }
+      - id: nl.u26.l3
+        title: { en: "Payments & bills", fr: "Paiements et factures", de: "Zahlungen und Rechnungen", nl: "Betalingen en rekeningen" }
+        concepts: [money.payment, money.exchangerate, money.fee, money.piggybank, money.cheque, money.profit, money.loss, money.invoice, verb.earn, verb.waste]
+        grammar: []
+        unlock: { after: nl.u26.l2 }
+  - id: nl.u27
+    cefr: A2
+    title: { en: "Home & DIY", fr: "Maison et bricolage", de: "Wohnung und Heimwerken", nl: "Huis en klussen" }
+    goal: { en: "Describe your home, rent a flat and fix or tidy things", fr: "Décrire son logement, louer et réparer ou ranger", de: "Die Wohnung beschreiben, mieten und Dinge reparieren oder aufräumen", nl: "Je huis beschrijven, een huis huren en dingen repareren of opruimen" }
+    lessons:
+      - id: nl.u27.l1
+        title: { en: "Renting a home", fr: "Louer un logement", de: "Eine Wohnung mieten", nl: "Een huis huren" }
+        concepts: [housing.rent, housing.landlord, housing.tenant, housing.balcony, housing.attic, housing.cellar, housing.hallway, housing.garage, verb.rent, verb.turnon, verb.decorate, verb.recycle]
+        grammar: []
+        unlock: { after: nl.u26.l3 }
+      - id: nl.u27.l2
+        title: { en: "Furniture & household", fr: "Meubles et ménage", de: "Möbel und Haushalt", nl: "Meubels en huishouden" }
+        concepts: [housing.sink, housing.bath, housing.wardrobe, housing.armchair, housing.shelf, housing.carpet, housing.rubbish, housing.dishwasher, verb.iron, verb.turnoff, verb.knock]
+        grammar: []
+        unlock: { after: nl.u27.l1 }
+      - id: nl.u27.l3
+        title: { en: "Cleaning", fr: "Ménage", de: "Putzen", nl: "Schoonmaken" }
+        concepts: [housing.vacuum, housing.broom, housing.sponge, housing.dust, housing.doorbell, housing.lock, housing.heating, housing.ceiling, verb.vacuum, verb.lock, verb.hang]
+        grammar: []
+        unlock: { after: nl.u27.l2 }
+      - id: nl.u27.l4
+        title: { en: "Fixing & tools", fr: "Réparer et outils", de: "Reparieren und Werkzeug", nl: "Repareren en gereedschap" }
+        concepts: [housing.radiator, housing.move, housing.drawer, everyday.candle, everyday.tape, everyday.rope, everyday.hammer, everyday.screwdriver, verb.tidy, verb.settable, verb.lie]
+        grammar: []
+        unlock: { after: nl.u27.l3 }
+      - id: nl.u27.l5
+        title: { en: "Everyday items", fr: "Objets du quotidien", de: "Alltagsgegenstände", nl: "Dagelijkse spullen" }
+        concepts: [everyday.nail, everyday.torch, everyday.brush, everyday.comb, everyday.razor, everyday.shampoo, everyday.toiletpaper, everyday.glue, verb.dry, verb.clear, verb.empty]
+        grammar: []
+        unlock: { after: nl.u27.l4 }
+  - id: nl.u28
+    cefr: A2
+    title: { en: "Holidays & travel", fr: "Vacances et voyages", de: "Urlaub und Reisen", nl: "Vakantie en reizen" }
+    goal: { en: "Book a trip, check in and tell what you did on holiday", fr: "Réserver un voyage, s'enregistrer et raconter ses vacances", de: "Eine Reise buchen, einchecken und vom Urlaub erzählen", nl: "Een reis boeken, inchecken en vertellen wat je op vakantie deed" }
+    lessons:
+      - id: nl.u28.l1
+        title: { en: "Booking a trip", fr: "Réserver un voyage", de: "Eine Reise buchen", nl: "Een reis boeken" }
+        concepts: [travel.booking, travel.reservation, travel.hotelroom, travel.campsite, travel.tent, travel.sleepingbag, travel.souvenir, travel.sunscreen, verb.cancel, verb.unpack]
+        grammar: []
+        unlock: { after: nl.u27.l5 }
+      - id: nl.u28.l2
+        title: { en: "Last holiday", fr: "Les dernières vacances", de: "Der letzte Urlaub", nl: "De laatste vakantie" }
+        concepts: [travel.guide, travel.excursion, travel.departure, travel.arrival, travel.gate, travel.visa, travel.currency, travel.suitcase, verb.explore, verb.discover, verb.camp, verb.book]
+        grammar: [nl.past.simple]
+        unlock: { after: nl.u28.l1 }
+      - id: nl.u28.l3
+        title: { en: "Documents & the trip", fr: "Documents et voyage", de: "Dokumente und Reise", nl: "Documenten en de reis" }
+        concepts: [travel.idcard, travel.lifejacket, travel.campfire, travel.reception, travel.lift, travel.tour, travel.delay, travel.camera, verb.pack]
+        grammar: []
+        unlock: { after: nl.u28.l2 }
       - id: nl.u9.d5
         title: { en: "Checking in at a hotel", fr: "S'enregistrer à l'hôtel", de: "Im Hotel einchecken", nl: "Inchecken bij het hotel" }
         dialogue: nl.dlg.hotel-1
         grammar: []
-        unlock: { after: nl.u9.d4 }
+        unlock: { after: nl.u28.l3 }
+  - id: nl.u29
+    cefr: A2
+    title: { en: "Traffic & transport", fr: "Circulation et transports", de: "Verkehr und Transport", nl: "Verkeer en vervoer" }
+    goal: { en: "Get on and off transport, buy a ticket and follow the traffic rules", fr: "Monter et descendre des transports, acheter un billet et suivre le code de la route", de: "In Verkehrsmittel ein- und aussteigen, eine Fahrkarte kaufen und Verkehrsregeln befolgen", nl: "In- en uitstappen, een kaartje kopen en de verkeersregels volgen" }
+    lessons:
+      - id: nl.u29.l1
+        title: { en: "On the road", fr: "Sur la route", de: "Auf der Straße", nl: "Op de weg" }
+        concepts: [traffic.road, traffic.motorway, traffic.jam, traffic.crossing, traffic.trafficlight, traffic.roundabout, verb.park, verb.passby, verb.turn]
+        grammar: []
+        unlock: { after: nl.u9.d5 }
+      - id: nl.u29.l2
+        title: { en: "Parking & fuel", fr: "Parking et carburant", de: "Parken und Tanken", nl: "Parkeren en tanken" }
+        concepts: [traffic.pavement, traffic.parking, traffic.petrolstation, traffic.fuel, traffic.speed, traffic.fine, verb.cross, verb.enter, adj.far]
+        grammar: []
+        unlock: { after: nl.u29.l1 }
+      - id: nl.u29.l3
+        title: { en: "Getting on & off", fr: "Monter et descendre", de: "Ein- und Aussteigen", nl: "In- en uitstappen" }
+        concepts: [traffic.accident, traffic.licence, traffic.lorry, traffic.motorbike, traffic.platform, traffic.metro, verb.takealong, verb.getoff, verb.board, verb.pickup]
+        grammar: [nl.verb.separable]
+        unlock: { after: nl.u29.l2 }
+      - id: nl.u29.l4
+        title: { en: "Other road users & rules", fr: "Autres usagers et règles", de: "Andere Verkehrsteilnehmer und Regeln", nl: "Andere weggebruikers en regels" }
+        concepts: [traffic.ferry, traffic.tunnel, traffic.pedestrian, traffic.cyclist, traffic.sign, traffic.helmet, verb.follow, verb.hurry]
+        grammar: []
+        unlock: { after: nl.u29.l3 }
       - id: nl.u9.d6
         title: { en: "Buying a train ticket", fr: "Acheter un billet de train", de: "Eine Zugfahrkarte kaufen", nl: "Een treinkaartje kopen" }
         dialogue: nl.dlg.ticket-1
         grammar: []
-        unlock: { after: nl.u9.d5 }
+        unlock: { after: nl.u29.l4 }
+  - id: nl.u30
+    cefr: A2
+    title: { en: "Around town", fr: "En ville", de: "In der Stadt", nl: "In de stad" }
+    goal: { en: "Find your way around town and deal with the council and services", fr: "Se repérer en ville et gérer les démarches administratives", de: "Sich in der Stadt zurechtfinden und mit Behörden zu tun haben", nl: "Je weg vinden in de stad en omgaan met de gemeente" }
+    lessons:
+      - id: nl.u30.l1
+        title: { en: "Public buildings", fr: "Bâtiments publics", de: "Öffentliche Gebäude", nl: "Openbare gebouwen" }
+        concepts: [town.townhall, town.policestation, town.firestation, town.square, town.tower, town.castle, adj.local, adj.public, little.nowhere, little.across, little.against, little.apart]
+        grammar: [nl.er]
+        unlock: { after: nl.u9.d6 }
+      - id: nl.u30.l2
+        title: { en: "Forms & city features", fr: "Formulaires et éléments de ville", de: "Formulare und Stadtelemente", nl: "Formulieren en stadsdingen" }
+        concepts: [town.fountain, town.bench, town.statue, town.permit, town.registration, town.form, adj.foreign, adj.private, little.somewhere, little.opposite, little.away, little.upstairs]
+        grammar: []
+        unlock: { after: nl.u30.l1 }
+      - id: nl.u30.l3
+        title: { en: "The council & residents", fr: "La mairie et les habitants", de: "Die Stadtverwaltung und Bürger", nl: "De gemeente en bewoners" }
+        concepts: [town.tax, town.council, town.mayor, town.resident, town.noise, town.bin, adj.national, adj.central, little.nearby, little.towards, little.back]
+        grammar: []
+        unlock: { after: nl.u30.l2 }
+      - id: nl.u30.l4
+        title: { en: "Around the district", fr: "Dans le quartier", de: "Im Viertel", nl: "In de buurt" }
+        concepts: [town.lamppost, town.crowd, town.busstop, town.entrance, town.complaint, town.district, adj.international, little.everywhere, little.around, little.along, little.forward]
+        grammar: []
+        unlock: { after: nl.u30.l3 }
+  - id: nl.u31
+    cefr: A2
+    title: { en: "Nature & weather", fr: "Nature et météo", de: "Natur und Wetter", nl: "Natuur en weer" }
+    goal: { en: "Describe the weather, the landscape and the environment", fr: "Décrire le temps, le paysage et l'environnement", de: "Wetter, Landschaft und Umwelt beschreiben", nl: "Het weer, het landschap en het milieu beschrijven" }
+    lessons:
+      - id: nl.u31.l1
+        title: { en: "Climate & environment", fr: "Climat et environnement", de: "Klima und Umwelt", nl: "Klimaat en milieu" }
+        concepts: [nature.pollution, nature.recycling, nature.energy, nature.climate, nature.drought, nature.flood, adj.clear, adj.humid, adj.deep, verb.water, verb.feed]
+        grammar: []
+        unlock: { after: nl.u30.l4 }
+      - id: nl.u31.l2
+        title: { en: "Weather words", fr: "Mots de la météo", de: "Wetterwörter", nl: "Weerwoorden" }
+        concepts: [nature.temperature, nature.rainbow, nature.lightning, nature.hail, nature.frost, nature.sunshine, adj.foggy, adj.stormy, adj.round, verb.plant]
+        grammar: []
+        unlock: { after: nl.u31.l1 }
+      - id: nl.u31.l3
+        title: { en: "Forecast & scenery", fr: "Prévisions et paysages", de: "Vorhersage und Landschaft", nl: "Weersverwachting en landschap" }
+        concepts: [nature.breeze, nature.forecast, nature.season, nature.bush, nature.meadow, nature.waterfall, adj.cool, adj.snowy, adj.straight, verb.pick]
+        grammar: []
+        unlock: { after: nl.u31.l2 }
+      - id: nl.u31.l4
+        title: { en: "Landscapes & extremes", fr: "Paysages et extrêmes", de: "Landschaften und Extreme", nl: "Landschappen en extremen" }
+        concepts: [nature.desert, nature.valley, nature.rock, nature.pond, nature.plant, nature.earthquake, adj.freezing, adj.flat, adj.sharp, verb.grow]
+        grammar: []
+        unlock: { after: nl.u31.l3 }
+  - id: nl.u32
+    cefr: A2
+    title: { en: "Free time & sport", fr: "Loisirs et sport", de: "Freizeit und Sport", nl: "Vrije tijd en sport" }
+    goal: { en: "Talk about sport, hobbies and make plans for the weekend", fr: "Parler de sport, de loisirs et faire des projets pour le week-end", de: "Über Sport und Hobbys sprechen und Pläne fürs Wochenende machen", nl: "Praten over sport en hobby's en plannen voor het weekend maken" }
+    lessons:
+      - id: nl.u32.l1
+        title: { en: "Exercise & goals", fr: "Exercice et objectifs", de: "Training und Ziele", nl: "Sporten en doelen" }
+        concepts: [leisure.gym, leisure.workout, leisure.hike, leisure.race, leisure.goal, leisure.score, verb.exercise, verb.hike, verb.photograph, verb.enjoy]
+        grammar: []
+        unlock: { after: nl.u31.l4 }
+      - id: nl.u32.l2
+        title: { en: "Sport & matches", fr: "Sport et matchs", de: "Sport und Spiele", nl: "Sport en wedstrijden" }
+        concepts: [leisure.champion, leisure.referee, leisure.trophy, leisure.skate, leisure.swimsuit, leisure.exhibition, verb.skate, verb.kick, verb.watch, verb.relax]
+        grammar: []
+        unlock: { after: nl.u32.l1 }
+      - id: nl.u32.l3
+        title: { en: "Hobbies & culture", fr: "Loisirs et culture", de: "Hobbys und Kultur", nl: "Hobby's en cultuur" }
+        concepts: [leisure.festival, leisure.dance, leisure.song, leisure.painting, leisure.puzzle, leisure.chess, verb.ski, verb.hit, verb.collect, verb.garden]
+        grammar: []
+        unlock: { after: nl.u32.l2 }
+      - id: nl.u32.l4
+        title: { en: "Outdoor fun", fr: "Plaisirs en plein air", de: "Spaß im Freien", nl: "Plezier buiten" }
+        concepts: [leisure.rod, leisure.kite, leisure.picnic, leisure.sportsground, leisure.cardgame, leisure.fan, verb.dive, verb.fish, verb.perform]
+        grammar: []
+        unlock: { after: nl.u32.l3 }
+      - id: nl.u9.d4
+        title: { en: "Phoning to make plans", fr: "Téléphoner pour se voir", de: "Anrufen und etwas verabreden", nl: "Bellen om iets af te spreken" }
+        dialogue: nl.dlg.plans-1
+        grammar: []
+        unlock: { after: nl.u32.l4 }
+  - id: nl.u33
+    cefr: A2
+    title: { en: "Phones & media", fr: "Téléphones et médias", de: "Handy und Medien", nl: "Telefoon en media" }
+    goal: { en: "Use a phone, the internet and email", fr: "Utiliser le téléphone, internet et les e-mails", de: "Handy, Internet und E-Mails benutzen", nl: "De telefoon, het internet en e-mail gebruiken" }
+    lessons:
+      - id: nl.u33.l1
+        title: { en: "Apps & internet", fr: "Applis et internet", de: "Apps und Internet", nl: "Apps en internet" }
+        concepts: [tech.app, tech.email, tech.internet, tech.website, tech.password, tech.username, verb.download, verb.post, verb.charge]
+        grammar: []
+        unlock: { after: nl.u9.d4 }
+      - id: nl.u33.l2
+        title: { en: "Devices", fr: "Appareils", de: "Geräte", nl: "Apparaten" }
+        concepts: [tech.keyboard, tech.screen, tech.charger, tech.speaker, tech.message, tech.video, verb.upload, verb.login, verb.print]
+        grammar: []
+        unlock: { after: nl.u33.l1 }
+      - id: nl.u33.l3
+        title: { en: "Files & updates", fr: "Fichiers et mises à jour", de: "Dateien und Updates", nl: "Bestanden en updates" }
+        concepts: [tech.file, tech.download, tech.update, tech.signal, tech.socialnetwork, tech.comment, verb.search, verb.install, verb.copy]
+        grammar: []
+        unlock: { after: nl.u33.l2 }
+      - id: nl.u33.l4
+        title: { en: "News & media", fr: "Actualités et médias", de: "Nachrichten und Medien", nl: "Nieuws en media" }
+        concepts: [tech.newspaper, tech.magazine, tech.channel, tech.podcast, tech.wifi, tech.printer, verb.share, verb.connect]
+        grammar: []
+        unlock: { after: nl.u33.l3 }
+  - id: nl.u34
+    cefr: A2
+    title: { en: "Character & feelings", fr: "Caractère et sentiments", de: "Charakter und Gefühle", nl: "Karakter en gevoelens" }
+    goal: { en: "Describe people's character, moods and what you think of them", fr: "Décrire le caractère, l'humeur et ce qu'on pense des gens", de: "Charakter, Stimmung und Meinung über Menschen beschreiben", nl: "Karakter, stemming en je mening over mensen beschrijven" }
+    lessons:
+      - id: nl.u34.l1
+        title: { en: "Good & bad character", fr: "Bon et mauvais caractère", de: "Gute und schlechte Eigenschaften", nl: "Goede en slechte eigenschappen" }
+        concepts: [adj.shy, adj.honest, adj.unfair, adj.polite, adj.rude, adj.generous, adj.lazy, adj.clever, adj.stupid, adj.serious, adj.calm, adj.brave]
+        grammar: []
+        unlock: { after: nl.u33.l4 }
+      - id: nl.u34.l2
+        title: { en: "More about people", fr: "Encore sur les gens", de: "Mehr über Menschen", nl: "Meer over mensen" }
+        concepts: [adj.careful, adj.creative, adj.strict, adj.patient, adj.curious, adj.selfish, adj.helpful, adj.guilty, adj.innocent, adj.talented, adj.nervous, adj.proud]
+        grammar: []
+        unlock: { after: nl.u34.l1 }
+      - id: nl.u34.l3
+        title: { en: "Moods", fr: "Humeurs", de: "Stimmungen", nl: "Stemmingen" }
+        concepts: [adj.jealous, adj.lonely, adj.cheerful, adj.bored, adj.excited, adj.worried, adj.angry, adj.afraid, adj.surprised, adj.disappointed, adj.relaxed, adj.grateful]
+        grammar: []
+        unlock: { after: nl.u34.l2 }
+      - id: nl.u34.l4
+        title: { en: "Feelings & opinions", fr: "Sentiments et opinions", de: "Gefühle und Meinungen", nl: "Gevoelens en meningen" }
+        concepts: [adj.unhappy, verb.worry, verb.surprise, verb.annoy, verb.miss, verb.love, verb.hate, verb.trust, verb.care, verb.prefer, verb.believe, verb.recognise]
+        grammar: []
+        unlock: { after: nl.u34.l3 }
+      - id: nl.u34.l5
+        title: { en: "Senses & thinking", fr: "Sens et réflexion", de: "Sinne und Denken", nl: "Zintuigen en denken" }
+        concepts: [verb.guess, verb.seem, verb.notice, verb.touch, verb.smell, verb.taste, verb.hide, verb.depend, verb.dream, verb.remember, verb.wish, verb.calmdown]
+        grammar: []
+        unlock: { after: nl.u34.l4 }
+  - id: nl.u35
+    cefr: A2
+    title: { en: "Family & friends", fr: "Famille et amis", de: "Familie und Freunde", nl: "Familie en vrienden" }
+    goal: { en: "Talk about relationships, celebrations and invitations", fr: "Parler des relations, des fêtes et des invitations", de: "Über Beziehungen, Feiern und Einladungen sprechen", nl: "Praten over relaties, feesten en uitnodigingen" }
+    lessons:
+      - id: nl.u35.l1
+        title: { en: "Celebrations", fr: "Fêtes", de: "Feiern", nl: "Feesten" }
+        concepts: [social.wedding, social.invitation, social.celebration, social.anniversary, social.funeral, social.engagement, verb.apologise, verb.celebrate, adj.married]
+        grammar: [nl.possessive]
+        unlock: { after: nl.u34.l5 }
+      - id: nl.u35.l2
+        title: { en: "Relationships", fr: "Relations", de: "Beziehungen", nl: "Relaties" }
+        concepts: [social.marriage, social.guest, social.friendship, social.love, social.kiss, social.argument, verb.thank, verb.greet, verb.kiss, verb.hug]
+        grammar: [nl.pronoun.object]
+        unlock: { after: nl.u35.l1 }
+      - id: nl.u35.l3
+        title: { en: "Mistakes & surprises", fr: "Erreurs et surprises", de: "Fehler und Überraschungen", nl: "Fouten en verrassingen" }
+        concepts: [social.mistake, social.surprise, social.joke, social.apology, social.compliment, social.visit, verb.arrange, verb.marry, adj.single]
+        grammar: []
+        unlock: { after: nl.u35.l2 }
+      - id: nl.u35.l4
+        title: { en: "Feelings between people", fr: "Sentiments entre personnes", de: "Gefühle zwischen Menschen", nl: "Gevoelens tussen mensen" }
+        concepts: [social.fear, social.happiness, social.sadness, social.mood, social.secret, social.trust, verb.join, verb.babysit]
+        grammar: []
+        unlock: { after: nl.u35.l3 }
+      - id: nl.u9.d3
+        title: { en: "Talking about family", fr: "Parler de la famille", de: "Über die Familie sprechen", nl: "Praten over de familie" }
+        dialogue: nl.dlg.family-1
+        grammar: []
+        unlock: { after: nl.u35.l4 }
+  - id: nl.u36
+    cefr: A2
+    title: { en: "Talking & time", fr: "Parler et le temps", de: "Reden und Zeit", nl: "Praten en tijd" }
+    goal: { en: "Say what you tell people, how often you do things and when", fr: "Dire ce que l'on raconte, à quelle fréquence et quand", de: "Sagen, was man erzählt, wie oft man etwas tut und wann", nl: "Zeggen wat je vertelt, hoe vaak je iets doet en wanneer" }
+    lessons:
+      - id: nl.u36.l1
+        title: { en: "Telling & warning", fr: "Raconter et avertir", de: "Erzählen und warnen", nl: "Vertellen en waarschuwen" }
+        concepts: [verb.complain, verb.text, verb.agree, verb.promise, verb.mention, verb.describe, verb.report, verb.warn, verb.joke, verb.whisper, verb.spell, verb.refuse]
+        grammar: []
+        unlock: { after: nl.u9.d3 }
+      - id: nl.u36.l2
+        title: { en: "Rules & plans", fr: "Règles et projets", de: "Regeln und Pläne", nl: "Regels en plannen" }
+        concepts: [verb.suggest, verb.offer, verb.accept, verb.allow, verb.forbid, verb.prepare, verb.finish, verb.continue, verb.happen, verb.belong, verb.contain, verb.wave]
+        grammar: []
+        unlock: { after: nl.u36.l1 }
+      - id: nl.u36.l3
+        title: { en: "Daily habits", fr: "Habitudes quotidiennes", de: "Tägliche Gewohnheiten", nl: "Dagelijkse gewoontes" }
+        concepts: [verb.shave, verb.dress, verb.wakeup, verb.fallasleep, time.usually, time.rarely, time.ever, time.once, time.twice, time.regularly, time.quickly, time.slowly]
+        grammar: []
+        unlock: { after: nl.u36.l2 }
+      - id: nl.u36.l4
+        title: { en: "When things happen", fr: "Quand les choses arrivent", de: "Wann Dinge passieren", nl: "Wanneer dingen gebeuren" }
+        concepts: [time.ago, time.recently, time.immediately, time.finally, time.firstly, time.afterwards, time.meanwhile, time.nowadays, time.tonight, time.anymore, time.earlier]
+        grammar: []
+        unlock: { after: nl.u36.l3 }
+  - id: nl.u37
+    cefr: A2
+    title: { en: "Useful words", fr: "Mots utiles", de: "Nützliche Wörter", nl: "Nuttige woorden" }
+    goal: { en: "Use common linking words, quality words and time words", fr: "Utiliser les mots de liaison, de qualité et de temps", de: "Verbindungswörter, Qualitätswörter und Zeitwörter benutzen", nl: "Gebruik van verbindende, kwaliteits- en tijdwoorden" }
+    lessons:
+      - id: nl.u37.l1
+        title: { en: "Quality words", fr: "Mots de qualité", de: "Qualitätswörter", nl: "Kwaliteitswoorden" }
+        concepts: [adj.weak, adj.simple, adj.complicated, adj.pleasant, adj.terrible, adj.wonderful, adj.excellent, adj.safe, adj.ordinary, adj.normal, adj.strange, adj.unusual]
+        grammar: []
+        unlock: { after: nl.u36.l4 }
+      - id: nl.u37.l2
+        title: { en: "Time & sameness", fr: "Temps et ressemblance", de: "Zeit und Gleichheit", nl: "Tijd en gelijkheid" }
+        concepts: [adj.rare, adj.famous, adj.own, adj.whole, adj.same, adj.impossible, adj.daily, adj.weekly, adj.last, adj.current, adj.future, little.although]
+        grammar: []
+        unlock: { after: nl.u37.l1 }
+      - id: nl.u37.l3
+        title: { en: "Linking words", fr: "Mots de liaison", de: "Verbindungswörter", nl: "Verbindingswoorden" }
+        concepts: [little.while, little.until, little.unless, little.since, little.however, little.therefore, little.otherwise, little.except, little.than, little.whether, little.both, little.yet]
+        grammar: []
+        unlock: { after: nl.u37.l2 }
+      - id: nl.u37.l4
+        title: { en: "Adverbs", fr: "Adverbes", de: "Adverbien", nl: "Bijwoorden" }
+        concepts: [little.anyway, little.actually, little.probably, little.almost, little.quite, little.especially, little.atleast, little.during, little.after, little.before, little.about, little.exactly]
+        grammar: []
+        unlock: { after: nl.u37.l3 }
+      - id: nl.u37.l5
+        title: { en: "Everyone & everything", fr: "Tout le monde et tout", de: "Alle und alles", nl: "Iedereen en alles" }
+        concepts: [little.completely, little.extremely, little.hardly, little.well, little.badly, little.everyone, little.nobody, little.nothing, little.everything, little.something]
+        grammar: []
+        unlock: { after: nl.u37.l4 }
   - id: nl.u10
     cefr: B1
     title: { en: "Ideas & opinions", fr: "Idées et opinions", de: "Ideen und Meinungen", nl: "Ideeën en meningen" }
@@ -525,7 +970,7 @@ units:
         title: { en: "Thinking & deciding", fr: "Penser et décider", de: "Denken und entscheiden", nl: "Denken en beslissen" }
         concepts: [idea.experience, idea.opinion, idea.decision, idea.environment, idea.society, idea.government, idea.education, idea.knowledge, idea.relationship, idea.advantage, idea.disadvantage, idea.solution]
         grammar: []
-        unlock: { after: nl.u9.d6 }
+        unlock: { after: nl.u37.l5 }
       - id: nl.u10.l2
         title: { en: "Society & the future", fr: "Société et avenir", de: "Gesellschaft und Zukunft", nl: "Maatschappij en toekomst" }
         concepts: [idea.opportunity, idea.development, idea.economy, idea.research, idea.culture, idea.tradition, idea.risk, idea.goal, idea.habit, idea.plan, idea.result]

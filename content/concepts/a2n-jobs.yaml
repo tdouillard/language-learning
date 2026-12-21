@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: person.engineer, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.lawyer, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.secretary, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.electrician, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.plumber, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.painter, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.journalist, pos: noun, tags: [person, work, media], cefr: A2 }
+- { id: person.accountant, pos: noun, tags: [person, work, money], cefr: A2 }
+- { id: person.architect, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.firefighter, pos: noun, tags: [person, work, town], cefr: A2 }
+- { id: person.builder, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.vet, pos: noun, tags: [person, work, animal], cefr: A2 }
+- { id: person.scientist, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.judge, pos: noun, tags: [person, work, town], cefr: A2 }
+- { id: person.soldier, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.priest, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.actor, pos: noun, tags: [person, work, culture], cefr: A2 }
+- { id: person.singer, pos: noun, tags: [person, work, music], cefr: A2 }
+- { id: person.photographer, pos: noun, tags: [person, work, culture], cefr: A2 }
+- { id: person.programmer, pos: noun, tags: [person, work, technology], cefr: A2 }
+- { id: person.cleaner, pos: noun, tags: [person, work, home], cefr: A2 }
+- { id: person.guard, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.receptionist, pos: noun, tags: [person, work], cefr: A2 }
+- { id: person.tailor, pos: noun, tags: [person, work, clothes], cefr: A2 }

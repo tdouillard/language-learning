@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: leisure.gym, lemma: "Fitnessstudio", features: { gender: n }, forms: { pl: "Fitnessstudios" }, audio: auto, examples: [{ text: "Ich gehe dreimal pro Woche ins Fitnessstudio.", concepts: [leisure.gym] }] }
+- { concept: leisure.workout, lemma: "Workout", features: { gender: n }, forms: { pl: "Workouts" }, audio: auto, examples: [{ text: "Mein Workout dauert eine halbe Stunde.", concepts: [leisure.workout] }] }
+- { concept: leisure.hike, lemma: "Wanderung", features: { gender: f }, forms: { pl: "Wanderungen" }, audio: auto, examples: [{ text: "Wir machen eine Wanderung durch den Wald.", concepts: [leisure.hike] }] }
+- { concept: leisure.race, lemma: "Rennen", features: { gender: n }, forms: { pl: "Rennen" }, audio: auto, examples: [{ text: "Das Rennen beginnt um drei Uhr.", concepts: [leisure.race] }] }
+- { concept: leisure.goal, lemma: "Tor", features: { gender: n }, forms: { pl: "Tore" }, audio: auto, examples: [{ text: "Er schoss ein wunderschönes Tor.", concepts: [leisure.goal] }] }
+- { concept: leisure.score, lemma: "Ergebnis", features: { gender: n }, forms: { pl: "Ergebnisse" }, audio: auto, examples: [{ text: "Das Ergebnis des Spiels war zwei zu eins.", concepts: [leisure.score] }] }
+- { concept: leisure.champion, lemma: "Meister", features: { gender: m }, forms: { pl: "Meister" }, audio: auto, examples: [{ text: "Der Meister gewann das Turnier.", concepts: [leisure.champion] }] }
+- { concept: leisure.referee, lemma: "Schiedsrichter", features: { gender: m }, forms: { pl: "Schiedsrichter" }, audio: auto, examples: [{ text: "Der Schiedsrichter pfiff das Spiel ab.", concepts: [leisure.referee] }] }
+- { concept: leisure.trophy, lemma: "Pokal", features: { gender: m }, forms: { pl: "Pokale" }, audio: auto, examples: [{ text: "Der Pokal steht in der Vitrine.", concepts: [leisure.trophy] }] }
+- { concept: leisure.skate, lemma: "Schlittschuh", features: { gender: m }, forms: { pl: "Schlittschuhe" }, audio: auto, examples: [{ text: "Ich leihe mir Schlittschuhe auf dem Eis.", concepts: [leisure.skate] }] }
+- { concept: leisure.swimsuit, lemma: "Badeanzug", features: { gender: m }, forms: { pl: "Badeanzüge" }, audio: auto, examples: [{ text: "Vergiss deinen Badeanzug nicht.", concepts: [leisure.swimsuit] }] }
+- { concept: leisure.exhibition, lemma: "Ausstellung", features: { gender: f }, forms: { pl: "Ausstellungen" }, audio: auto, examples: [{ text: "Die Ausstellung über Van Gogh ist schön.", concepts: [leisure.exhibition] }] }
+- { concept: leisure.festival, lemma: "Festival", features: { gender: n }, forms: { pl: "Festivals" }, audio: auto, examples: [{ text: "Das Festival dauert drei Tage.", concepts: [leisure.festival] }] }
+- { concept: leisure.dance, lemma: "Tanz", features: { gender: m }, forms: { pl: "Tänze" }, audio: auto, examples: [{ text: "Sie lernt einen neuen Tanz.", concepts: [leisure.dance] }] }
+- { concept: leisure.song, lemma: "Lied", features: { gender: n }, forms: { pl: "Lieder" }, audio: auto, examples: [{ text: "Dieses Lied singe ich immer unter der Dusche.", concepts: [leisure.song] }] }
+- { concept: leisure.painting, lemma: "Gemälde", features: { gender: n }, forms: { pl: "Gemälde" }, audio: auto, examples: [{ text: "Das Gemälde hängt im Flur.", concepts: [leisure.painting] }] }
+- { concept: leisure.puzzle, lemma: "Puzzle", features: { gender: n }, forms: { pl: "Puzzles" }, audio: auto, examples: [{ text: "Wir legen zusammen ein Puzzle mit tausend Teilen.", concepts: [leisure.puzzle] }] }
+- { concept: leisure.chess, lemma: "Schach", features: { gender: n }, audio: auto, examples: [{ text: "Schach ist mein Lieblingsspiel.", concepts: [leisure.chess] }] }
+- { concept: leisure.rod, lemma: "Angel", features: { gender: f }, forms: { pl: "Angeln" }, audio: auto, examples: [{ text: "Mein Vater geht mit seiner Angel an den See.", concepts: [leisure.rod] }] }
+- { concept: leisure.kite, lemma: "Drachen", features: { gender: m }, forms: { pl: "Drachen" }, audio: auto, examples: [{ text: "Wir lassen den Drachen hoch in die Luft steigen.", concepts: [leisure.kite] }] }
+- { concept: leisure.picnic, lemma: "Picknick", features: { gender: n }, forms: { pl: "Picknicks" }, audio: auto, examples: [{ text: "Morgen machen wir ein Picknick im Park.", concepts: [leisure.picnic] }] }
+- { concept: leisure.sportsground, lemma: "Sportplatz", features: { gender: m }, forms: { pl: "Sportplätze" }, audio: auto, examples: [{ text: "Der Sportplatz liegt hinter der Schule.", concepts: [leisure.sportsground] }] }
+- { concept: leisure.cardgame, lemma: "Kartenspiel", features: { gender: n }, forms: { pl: "Kartenspiele" }, audio: auto, examples: [{ text: "Nach dem Essen spielen wir ein Kartenspiel.", concepts: [leisure.cardgame] }] }
+- { concept: leisure.fan, lemma: "Fan", features: { gender: m }, forms: { pl: "Fans" }, audio: auto, examples: [{ text: "Er ist ein großer Fan dieser Band.", concepts: [leisure.fan] }] }

@@ -1,0 +1,51 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: little.although, lemma: "although", audio: auto, examples: [{ text: "Although it rains, I go for a walk.", concepts: [little.although] }] }
+- { concept: little.while, lemma: "while", audio: auto, examples: [{ text: "I read while I wait.", concepts: [little.while] }] }
+- { concept: little.until, lemma: "until", audio: auto, examples: [{ text: "We wait until the bus comes.", concepts: [little.until] }] }
+- { concept: little.unless, lemma: "unless", audio: auto, examples: [{ text: "I'll come unless it rains.", concepts: [little.unless] }] }
+- { concept: little.since, lemma: "since", audio: auto, examples: [{ text: "I have lived here since 2020.", concepts: [little.since] }] }
+- { concept: little.however, lemma: "however", audio: auto, examples: [{ text: "It is expensive, however it is good.", concepts: [little.however] }] }
+- { concept: little.therefore, lemma: "therefore", audio: auto, examples: [{ text: "It is raining, therefore I stay home.", concepts: [little.therefore] }] }
+- { concept: little.otherwise, lemma: "otherwise", audio: auto, examples: [{ text: "Take a coat, otherwise you will get wet.", concepts: [little.otherwise] }] }
+- { concept: little.except, lemma: "except", audio: auto, examples: [{ text: "Everyone is here except Tom.", concepts: [little.except] }] }
+- { concept: little.than, lemma: "than", audio: auto, examples: [{ text: "This book is bigger than that.", concepts: [little.than] }] }
+- { concept: little.whether, lemma: "whether", audio: auto, examples: [{ text: "I don't know whether he is coming.", concepts: [little.whether] }] }
+- { concept: little.both, lemma: "both", audio: auto, examples: [{ text: "Both my parents work.", concepts: [little.both] }] }
+- { concept: little.yet, lemma: "yet", audio: auto, examples: [{ text: "I haven't finished my homework yet.", concepts: [little.yet] }] }
+- { concept: little.anyway, lemma: "anyway", audio: auto, examples: [{ text: "It is raining, but I'm going anyway.", concepts: [little.anyway] }] }
+- { concept: little.actually, lemma: "actually", audio: auto, examples: [{ text: "I am actually tired.", concepts: [little.actually] }] }
+- { concept: little.probably, lemma: "probably", audio: auto, examples: [{ text: "He will probably come late.", concepts: [little.probably] }] }
+- { concept: little.almost, lemma: "almost", audio: auto, examples: [{ text: "It is almost ten o'clock.", concepts: [little.almost] }] }
+- { concept: little.quite, lemma: "quite", audio: auto, examples: [{ text: "The food is quite expensive.", concepts: [little.quite] }] }
+- { concept: little.especially, lemma: "especially", audio: auto, examples: [{ text: "I especially like summer.", concepts: [little.especially] }] }
+- { concept: little.atleast, lemma: "at least", audio: auto, examples: [{ text: "You should sleep at least eight hours.", concepts: [little.atleast] }] }
+- { concept: little.everywhere, lemma: "everywhere", audio: auto, examples: [{ text: "There are books everywhere.", concepts: [little.everywhere] }] }
+- { concept: little.nowhere, lemma: "nowhere", audio: auto, examples: [{ text: "There is nowhere to park.", concepts: [little.nowhere] }] }
+- { concept: little.somewhere, lemma: "somewhere", audio: auto, examples: [{ text: "My glasses are somewhere.", concepts: [little.somewhere] }] }
+- { concept: little.nearby, lemma: "nearby", audio: auto, examples: [{ text: "There is a shop nearby.", concepts: [little.nearby] }] }
+- { concept: little.around, lemma: "around", audio: auto, examples: [{ text: "There are chairs around the table.", concepts: [little.around] }] }
+- { concept: little.across, lemma: "across", audio: auto, examples: [{ text: "We walk across the bridge.", concepts: [little.across] }] }
+- { concept: little.opposite, lemma: "opposite", audio: auto, examples: [{ text: "The bank is opposite the station.", concepts: [little.opposite] }] }
+- { concept: little.towards, lemma: "towards", audio: auto, examples: [{ text: "We walk towards the park.", concepts: [little.towards] }] }
+- { concept: little.along, lemma: "along", audio: auto, examples: [{ text: "We walk along the river.", concepts: [little.along] }] }
+- { concept: little.during, lemma: "during", audio: auto, examples: [{ text: "During the lesson you must be quiet.", concepts: [little.during] }] }
+- { concept: little.after, lemma: "after", audio: auto, examples: [{ text: "After dinner we go for a walk.", concepts: [little.after] }] }
+- { concept: little.before, lemma: "before", audio: auto, examples: [{ text: "Before dinner we wash our hands.", concepts: [little.before] }] }
+- { concept: little.against, lemma: "against", audio: auto, examples: [{ text: "I lean against the wall.", concepts: [little.against] }] }
+- { concept: little.about, lemma: "about", audio: auto, examples: [{ text: "We talk about the weather.", concepts: [little.about] }] }
+- { concept: little.away, lemma: "away", audio: auto, examples: [{ text: "He is away for a week.", concepts: [little.away] }] }
+- { concept: little.back, lemma: "back", audio: auto, examples: [{ text: "I'll be back tomorrow.", concepts: [little.back] }] }
+- { concept: little.forward, lemma: "forward", audio: auto, examples: [{ text: "Please step forward.", concepts: [little.forward] }] }
+- { concept: little.apart, lemma: "apart", audio: auto, examples: [{ text: "The two chairs stand apart.", concepts: [little.apart] }] }
+- { concept: little.upstairs, lemma: "upstairs", audio: auto, examples: [{ text: "The bedroom is upstairs.", concepts: [little.upstairs] }] }
+- { concept: little.exactly, lemma: "exactly", audio: auto, examples: [{ text: "That is exactly what I want.", concepts: [little.exactly] }] }
+- { concept: little.completely, lemma: "completely", audio: auto, examples: [{ text: "I am completely wet.", concepts: [little.completely] }] }
+- { concept: little.extremely, lemma: "extremely", audio: auto, examples: [{ text: "It is extremely cold today.", concepts: [little.extremely] }] }
+- { concept: little.hardly, lemma: "hardly", audio: auto, examples: [{ text: "I hardly see him.", concepts: [little.hardly] }] }
+- { concept: little.well, lemma: "well", audio: auto, examples: [{ text: "She speaks English well.", concepts: [little.well] }] }
+- { concept: little.badly, lemma: "badly", audio: auto, examples: [{ text: "He sleeps badly.", concepts: [little.badly] }] }
+- { concept: little.everyone, lemma: "everyone", audio: auto, examples: [{ text: "Everyone is here.", concepts: [little.everyone] }] }
+- { concept: little.nobody, lemma: "nobody", audio: auto, examples: [{ text: "Nobody knows.", concepts: [little.nobody] }] }
+- { concept: little.nothing, lemma: "nothing", audio: auto, examples: [{ text: "I have nothing to do.", concepts: [little.nothing] }] }
+- { concept: little.everything, lemma: "everything", audio: auto, examples: [{ text: "Everything is ready.", concepts: [little.everything] }] }
+- { concept: little.something, lemma: "something", audio: auto, examples: [{ text: "I want to drink something.", concepts: [little.something] }] }

@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: food.recipe, lemma: recipe, features: { countable: true }, forms: { pl: recipes }, audio: auto, examples: [{ text: "This recipe is easy to make at home.", concepts: [food.recipe] }] }
+- { concept: food.flour, lemma: flour, features: { countable: false }, audio: auto, examples: [{ text: "Put two cups of flour in the bowl.", concepts: [food.flour] }] }
+- { concept: food.garlic, lemma: garlic, features: { countable: false }, audio: auto, examples: [{ text: "Add a clove of garlic to the sauce.", concepts: [food.garlic] }] }
+- { concept: food.cream, lemma: cream, features: { countable: false }, audio: auto, examples: [{ text: "I add a little cream to the sauce.", concepts: [food.cream] }] }
+- { concept: food.ham, lemma: ham, features: { countable: true }, forms: { pl: hams }, audio: auto, examples: [{ text: "I eat a sandwich with ham.", concepts: [food.ham] }] }
+- { concept: food.beef, lemma: beef, features: { countable: false }, audio: auto, examples: [{ text: "The beef is tender and delicious.", concepts: [food.beef] }] }
+- { concept: food.pork, lemma: pork, features: { countable: false }, audio: auto, examples: [{ text: "Pork is cheap here.", concepts: [food.pork] }] }
+- { concept: food.cabbage, lemma: cabbage, features: { countable: true }, forms: { pl: cabbages }, audio: auto, examples: [{ text: "We often eat cabbage in winter.", concepts: [food.cabbage] }] }
+- { concept: food.pumpkin, lemma: pumpkin, features: { countable: true }, forms: { pl: pumpkins }, audio: auto, examples: [{ text: "The pumpkin is orange and big.", concepts: [food.pumpkin] }] }
+- { concept: food.jam, lemma: jam, features: { countable: true }, forms: { pl: jams }, audio: auto, examples: [{ text: "I spread jam on my bread.", concepts: [food.jam] }] }
+- { concept: food.omelette, lemma: omelette, features: { countable: true }, forms: { pl: omelettes }, audio: auto, examples: [{ text: "I make an omelette with cheese.", concepts: [food.omelette] }] }
+- { concept: food.stew, lemma: stew, features: { countable: true }, forms: { pl: stews }, audio: auto, examples: [{ text: "The stew has been simmering for hours.", concepts: [food.stew] }] }
+- { concept: food.dessert, lemma: dessert, features: { countable: true }, forms: { pl: desserts }, audio: auto, examples: [{ text: "The dessert is chocolate mousse.", concepts: [food.dessert] }] }
+- { concept: food.starter, lemma: starter, features: { countable: true }, forms: { pl: starters }, audio: auto, examples: [{ text: "We have soup as a starter.", concepts: [food.starter] }] }
+- { concept: food.menu, lemma: menu, features: { countable: true }, forms: { pl: menus }, audio: auto, examples: [{ text: "Could I have the menu, please?", concepts: [food.menu] }] }
+- { concept: food.portion, lemma: portion, features: { countable: true }, forms: { pl: portions }, audio: auto, examples: [{ text: "One portion of pasta is enough for me.", concepts: [food.portion] }] }
+- { concept: food.ingredient, lemma: ingredient, features: { countable: true }, forms: { pl: ingredients }, audio: auto, examples: [{ text: "Which ingredients do you need?", concepts: [food.ingredient] }] }
+- { concept: food.kettle, lemma: kettle, features: { countable: true }, forms: { pl: kettles }, audio: auto, examples: [{ text: "Can you put the kettle on?", concepts: [food.kettle] }] }
+- { concept: food.grater, lemma: grater, features: { countable: true }, forms: { pl: graters }, audio: auto, examples: [{ text: "Grate the cheese with a grater.", concepts: [food.grater] }] }
+- { concept: food.choppingboard, lemma: "chopping board", features: { countable: true }, forms: { pl: "chopping boards" }, audio: auto, examples: [{ text: "Cut the tomato on the chopping board.", concepts: [food.choppingboard] }] }
+- { concept: food.saucepan, lemma: saucepan, features: { countable: true }, forms: { pl: saucepans }, audio: auto, examples: [{ text: "Cook the rice in the saucepan.", concepts: [food.saucepan] }] }
+- { concept: food.tin, lemma: tin, features: { countable: true }, forms: { pl: tins }, audio: auto, examples: [{ text: "The beans come in a tin.", concepts: [food.tin] }] }
+- { concept: food.dough, lemma: dough, features: { countable: false }, audio: auto, examples: [{ text: "The dough must rest for an hour.", concepts: [food.dough] }] }
+- { concept: food.sauce, lemma: sauce, features: { countable: true }, forms: { pl: sauces }, audio: auto, examples: [{ text: "The sauce is too salty.", concepts: [food.sauce] }] }

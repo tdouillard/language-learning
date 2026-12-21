@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: school.exam, pos: noun, tags: [school], cefr: A2 }
+- { id: school.grade, pos: noun, tags: [school], cefr: A2 }
+- { id: school.course, pos: noun, tags: [school], cefr: A2 }
+- { id: school.classroom, pos: noun, tags: [school, building], cefr: A2 }
+- { id: school.subject, pos: noun, tags: [school], cefr: A2 }
+- { id: school.certificate, pos: noun, tags: [school], cefr: A2 }
+- { id: school.diploma, pos: noun, tags: [school], cefr: A2 }
+- { id: school.university, pos: noun, tags: [school, building], cefr: A2 }
+- { id: school.semester, pos: noun, tags: [school, time], cefr: A2 }
+- { id: school.presentation, pos: noun, tags: [school], cefr: A2 }
+- { id: school.essay, pos: noun, tags: [school], cefr: A2 }
+- { id: school.exercise, pos: noun, tags: [school], cefr: A2 }
+- { id: school.timetable, pos: noun, tags: [school, time], cefr: A2 }
+- { id: school.backpack, pos: noun, tags: [school, clothes], cefr: A2 }
+- { id: school.highlighter, pos: noun, tags: [school], cefr: A2 }
+- { id: school.calculator, pos: noun, tags: [school], cefr: A2 }
+- { id: school.folder, pos: noun, tags: [school], cefr: A2 }
+- { id: school.blackboard, pos: noun, tags: [school], cefr: A2 }
+- { id: school.lecture, pos: noun, tags: [school], cefr: A2 }
+- { id: school.assignment, pos: noun, tags: [school], cefr: A2 }
+- { id: school.study, pos: noun, tags: [school], cefr: A2 }
+- { id: school.vocabulary, pos: noun, tags: [school, language], cefr: A2 }
+- { id: school.sentence, pos: noun, tags: [school, language], cefr: A2 }
+- { id: school.quiz, pos: noun, tags: [school, games], cefr: A2 }

@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: money.budget, pos: noun, tags: [money], cefr: A2 }
+- { id: money.interest, pos: noun, tags: [money], cefr: A2 }
+- { id: money.amount, pos: noun, tags: [money], cefr: A2 }
+- { id: money.note, pos: noun, tags: [money], cefr: A2 }
+- { id: money.cash, pos: noun, tags: [money], cefr: A2 }
+- { id: money.account, pos: noun, tags: [money, services], cefr: A2 }
+- { id: money.transfer, pos: noun, tags: [money], cefr: A2 }
+- { id: money.debt, pos: noun, tags: [money], cefr: A2 }
+- { id: money.credit, pos: noun, tags: [money], cefr: A2 }
+- { id: money.expense, pos: noun, tags: [money], cefr: A2 }
+- { id: money.income, pos: noun, tags: [money], cefr: A2 }
+- { id: money.wage, pos: noun, tags: [money, work], cefr: A2 }
+- { id: money.pension, pos: noun, tags: [money, life], cefr: A2 }
+- { id: money.bonus, pos: noun, tags: [money, work], cefr: A2 }
+- { id: money.voucher, pos: noun, tags: [money, shopping], cefr: A2 }
+- { id: money.tip, pos: noun, tags: [money, restaurant], cefr: A2 }
+- { id: money.payment, pos: noun, tags: [money], cefr: A2 }
+- { id: money.exchangerate, pos: noun, tags: [money, travel], cefr: A2 }
+- { id: money.fee, pos: noun, tags: [money], cefr: A2 }
+- { id: money.piggybank, pos: noun, tags: [money, home], cefr: A2 }
+- { id: money.cheque, pos: noun, tags: [money], cefr: A2 }
+- { id: money.profit, pos: noun, tags: [money, work], cefr: A2 }
+- { id: money.loss, pos: noun, tags: [money, work], cefr: A2 }
+- { id: money.invoice, pos: noun, tags: [money, work], cefr: A2 }

@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: person.engineer, lemma: "Ingenieur", features: { gender: m }, forms: { pl: "Ingenieure" }, audio: auto, examples: [{ text: "Mein Bruder ist Ingenieur bei einer Baufirma.", concepts: [person.engineer] }] }
+- { concept: person.lawyer, lemma: "Rechtsanwalt", features: { gender: m }, forms: { pl: "Rechtsanwälte" }, audio: auto, examples: [{ text: "Der Rechtsanwalt hilft mir mit dem Vertrag.", concepts: [person.lawyer] }] }
+- { concept: person.secretary, lemma: "Sekretärin", features: { gender: f }, forms: { pl: "Sekretärinnen" }, audio: auto, examples: [{ text: "Die Sekretärin macht die Termine.", concepts: [person.secretary] }] }
+- { concept: person.electrician, lemma: "Elektriker", features: { gender: m }, forms: { pl: "Elektriker" }, audio: auto, examples: [{ text: "Der Elektriker repariert das Licht im Flur.", concepts: [person.electrician] }] }
+- { concept: person.plumber, lemma: "Klempner", features: { gender: m }, forms: { pl: "Klempner" }, audio: auto, examples: [{ text: "Der Klempner kommt morgen und repariert den Wasserhahn.", concepts: [person.plumber] }] }
+- { concept: person.painter, lemma: "Maler", features: { gender: m }, forms: { pl: "Maler" }, audio: auto, examples: [{ text: "Der Maler streicht die Wand weiß.", concepts: [person.painter] }] }
+- { concept: person.journalist, lemma: "Journalist", features: { gender: m }, forms: { pl: "Journalisten" }, audio: auto, examples: [{ text: "Der Journalist schreibt einen Artikel über das Wetter.", concepts: [person.journalist] }] }
+- { concept: person.accountant, lemma: "Buchhalter", features: { gender: m }, forms: { pl: "Buchhalter" }, audio: auto, examples: [{ text: "Der Buchhalter prüft die Zahlen.", concepts: [person.accountant] }] }
+- { concept: person.architect, lemma: "Architekt", features: { gender: m }, forms: { pl: "Architekten" }, audio: auto, examples: [{ text: "Der Architekt zeichnet unser neues Haus.", concepts: [person.architect] }] }
+- { concept: person.firefighter, lemma: "Feuerwehrmann", features: { gender: m }, forms: { pl: "Feuerwehrleute" }, audio: auto, examples: [{ text: "Der Feuerwehrmann löscht das Feuer.", concepts: [person.firefighter] }] }
+- { concept: person.builder, lemma: "Bauarbeiter", features: { gender: m }, forms: { pl: "Bauarbeiter" }, audio: auto, examples: [{ text: "Die Bauarbeiter beginnen um sieben Uhr.", concepts: [person.builder] }] }
+- { concept: person.vet, lemma: "Tierarzt", features: { gender: m }, forms: { pl: "Tierärzte" }, audio: auto, examples: [{ text: "Der Tierarzt untersucht meinen Hund.", concepts: [person.vet] }] }
+- { concept: person.scientist, lemma: "Wissenschaftler", features: { gender: m }, forms: { pl: "Wissenschaftler" }, audio: auto, examples: [{ text: "Der Wissenschaftler forscht über Wasser.", concepts: [person.scientist] }] }
+- { concept: person.judge, lemma: "Richter", features: { gender: m }, forms: { pl: "Richter" }, audio: auto, examples: [{ text: "Der Richter spricht das Urteil.", concepts: [person.judge] }] }
+- { concept: person.soldier, lemma: "Soldat", features: { gender: m }, forms: { pl: "Soldaten" }, audio: auto, examples: [{ text: "Der Soldat steht am Tor.", concepts: [person.soldier] }] }
+- { concept: person.priest, lemma: "Priester", features: { gender: m }, forms: { pl: "Priester" }, audio: auto, examples: [{ text: "Der Priester predigt in der Kirche.", concepts: [person.priest] }] }
+- { concept: person.actor, lemma: "Schauspieler", features: { gender: m }, forms: { pl: "Schauspieler" }, audio: auto, examples: [{ text: "Der Schauspieler spielt die Hauptrolle.", concepts: [person.actor] }] }
+- { concept: person.singer, lemma: "Sänger", features: { gender: m }, forms: { pl: "Sänger" }, audio: auto, examples: [{ text: "Der Sänger singt ein schönes Lied.", concepts: [person.singer] }] }
+- { concept: person.photographer, lemma: "Fotograf", features: { gender: m }, forms: { pl: "Fotografen" }, audio: auto, examples: [{ text: "Der Fotograf macht Fotos von der Hochzeit.", concepts: [person.photographer] }] }
+- { concept: person.programmer, lemma: "Programmierer", features: { gender: m }, forms: { pl: "Programmierer" }, audio: auto, examples: [{ text: "Der Programmierer entwickelt eine neue App.", concepts: [person.programmer] }] }
+- { concept: person.cleaner, lemma: "Reinigungskraft", features: { gender: f }, forms: { pl: "Reinigungskräfte" }, audio: auto, examples: [{ text: "Die Reinigungskraft kommt jeden Freitag.", concepts: [person.cleaner] }] }
+- { concept: person.guard, lemma: "Wächter", features: { gender: m }, forms: { pl: "Wächter" }, audio: auto, examples: [{ text: "Der Wächter kontrolliert den Eingang.", concepts: [person.guard] }] }
+- { concept: person.receptionist, lemma: "Empfangsdame", features: { gender: f }, forms: { pl: "Empfangsdamen" }, audio: auto, examples: [{ text: "Die Empfangsdame nimmt das Telefon ab.", concepts: [person.receptionist] }] }
+- { concept: person.tailor, lemma: "Schneider", features: { gender: m }, forms: { pl: "Schneider" }, audio: auto, examples: [{ text: "Der Schneider ändert den Anzug.", concepts: [person.tailor] }] }

@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: town.townhall, pos: noun, tags: [town, building], cefr: A2 }
+- { id: town.policestation, pos: noun, tags: [town, building], cefr: A2 }
+- { id: town.firestation, pos: noun, tags: [town, building], cefr: A2 }
+- { id: town.square, pos: noun, tags: [town, place], cefr: A2 }
+- { id: town.tower, pos: noun, tags: [town, building], cefr: A2 }
+- { id: town.castle, pos: noun, tags: [town, building], cefr: A2 }
+- { id: town.fountain, pos: noun, tags: [town], cefr: A2 }
+- { id: town.bench, pos: noun, tags: [town, furniture], cefr: A2 }
+- { id: town.statue, pos: noun, tags: [town, art], cefr: A2 }
+- { id: town.permit, pos: noun, tags: [town, services], cefr: A2 }
+- { id: town.registration, pos: noun, tags: [town, services], cefr: A2 }
+- { id: town.form, pos: noun, tags: [town, services], cefr: A2 }
+- { id: town.tax, pos: noun, tags: [town, money], cefr: A2 }
+- { id: town.council, pos: noun, tags: [town, politics], cefr: A2 }
+- { id: town.mayor, pos: noun, tags: [town, politics, person], cefr: A2 }
+- { id: town.resident, pos: noun, tags: [town, person], cefr: A2 }
+- { id: town.noise, pos: noun, tags: [town, environment], cefr: A2 }
+- { id: town.bin, pos: noun, tags: [town], cefr: A2 }
+- { id: town.lamppost, pos: noun, tags: [town], cefr: A2 }
+- { id: town.crowd, pos: noun, tags: [town, people], cefr: A2 }
+- { id: town.busstop, pos: noun, tags: [town, transport], cefr: A2 }
+- { id: town.entrance, pos: noun, tags: [town, building], cefr: A2 }
+- { id: town.complaint, pos: noun, tags: [town, services], cefr: A2 }
+- { id: town.district, pos: noun, tags: [town, place], cefr: A2 }

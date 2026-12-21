@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: food.recipe, pos: noun, tags: [food, kitchen], cefr: A2 }
+- { id: food.flour, pos: noun, tags: [food, kitchen], cefr: A2 }
+- { id: food.garlic, pos: noun, tags: [food, vegetable], cefr: A2 }
+- { id: food.cream, pos: noun, tags: [food, dairy], cefr: A2 }
+- { id: food.ham, pos: noun, tags: [food, meat], cefr: A2 }
+- { id: food.beef, pos: noun, tags: [food, meat], cefr: A2 }
+- { id: food.pork, pos: noun, tags: [food, meat], cefr: A2 }
+- { id: food.cabbage, pos: noun, tags: [food, vegetable], cefr: A2 }
+- { id: food.pumpkin, pos: noun, tags: [food, vegetable], cefr: A2 }
+- { id: food.jam, pos: noun, tags: [food, breakfast], cefr: A2 }
+- { id: food.omelette, pos: noun, tags: [food, dish], cefr: A2 }
+- { id: food.stew, pos: noun, tags: [food, dish], cefr: A2 }
+- { id: food.dessert, pos: noun, tags: [food, restaurant], cefr: A2 }
+- { id: food.starter, pos: noun, tags: [food, restaurant], cefr: A2 }
+- { id: food.menu, pos: noun, tags: [food, restaurant], cefr: A2 }
+- { id: food.portion, pos: noun, tags: [food, restaurant], cefr: A2 }
+- { id: food.ingredient, pos: noun, tags: [food, kitchen], cefr: A2 }
+- { id: food.kettle, pos: noun, tags: [kitchen], cefr: A2 }
+- { id: food.grater, pos: noun, tags: [kitchen], cefr: A2 }
+- { id: food.choppingboard, pos: noun, tags: [kitchen], cefr: A2 }
+- { id: food.saucepan, pos: noun, tags: [kitchen], cefr: A2 }
+- { id: food.tin, pos: noun, tags: [food, shopping], cefr: A2 }
+- { id: food.dough, pos: noun, tags: [food, kitchen], cefr: A2 }
+- { id: food.sauce, pos: noun, tags: [food, kitchen], cefr: A2 }

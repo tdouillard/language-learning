@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: town.townhall, lemma: "town hall", features: { countable: true }, forms: { pl: "town halls" }, audio: auto, examples: [{ text: "The town hall is next to the church.", concepts: [town.townhall] }] }
+- { concept: town.policestation, lemma: "police station", features: { countable: true }, forms: { pl: "police stations" }, audio: auto, examples: [{ text: "I have to go to the police station to report a theft.", concepts: [town.policestation] }] }
+- { concept: town.firestation, lemma: "fire station", features: { countable: true }, forms: { pl: "fire stations" }, audio: auto, examples: [{ text: "The fire station is close to our house.", concepts: [town.firestation] }] }
+- { concept: town.square, lemma: square, features: { countable: true }, forms: { pl: squares }, audio: auto, examples: [{ text: "There is a market on the square on Saturday.", concepts: [town.square] }] }
+- { concept: town.tower, lemma: tower, features: { countable: true }, forms: { pl: towers }, audio: auto, examples: [{ text: "The tower is about one hundred metres high.", concepts: [town.tower] }] }
+- { concept: town.castle, lemma: castle, features: { countable: true }, forms: { pl: castles }, audio: auto, examples: [{ text: "The castle is open to visitors.", concepts: [town.castle] }] }
+- { concept: town.fountain, lemma: fountain, features: { countable: true }, forms: { pl: fountains }, audio: auto, examples: [{ text: "Children play by the fountain.", concepts: [town.fountain] }] }
+- { concept: town.bench, lemma: bench, features: { countable: true }, forms: { pl: benches }, audio: auto, examples: [{ text: "We sit down for a moment on the bench.", concepts: [town.bench] }] }
+- { concept: town.statue, lemma: statue, features: { countable: true }, forms: { pl: statues }, audio: auto, examples: [{ text: "The statue stands in the middle of the square.", concepts: [town.statue] }] }
+- { concept: town.permit, lemma: permit, features: { countable: true }, forms: { pl: permits }, audio: auto, examples: [{ text: "You need a permit for an outdoor terrace.", concepts: [town.permit] }] }
+- { concept: town.registration, lemma: registration, features: { countable: true }, forms: { pl: registrations }, audio: auto, examples: [{ text: "Registration with the town is compulsory.", concepts: [town.registration] }] }
+- { concept: town.form, lemma: form, features: { countable: true }, forms: { pl: forms }, audio: auto, examples: [{ text: "Fill in the form with a pen.", concepts: [town.form] }] }
+- { concept: town.tax, lemma: tax, features: { countable: true }, forms: { pl: taxes }, audio: auto, examples: [{ text: "The tax on cars is high.", concepts: [town.tax] }] }
+- { concept: town.council, lemma: council, features: { countable: true }, forms: { pl: councils }, audio: auto, examples: [{ text: "The council meets on Tuesday.", concepts: [town.council] }] }
+- { concept: town.mayor, lemma: mayor, features: { countable: true }, forms: { pl: mayors }, audio: auto, examples: [{ text: "The mayor opens the new park.", concepts: [town.mayor] }] }
+- { concept: town.resident, lemma: resident, features: { countable: true }, forms: { pl: residents }, audio: auto, examples: [{ text: "The residents of the district are happy.", concepts: [town.resident] }] }
+- { concept: town.noise, lemma: noise, features: { countable: false }, audio: auto, examples: [{ text: "The noise from the traffic is very loud.", concepts: [town.noise] }] }
+- { concept: town.bin, lemma: bin, features: { countable: true }, forms: { pl: bins }, audio: auto, examples: [{ text: "Throw the paper in the bin.", concepts: [town.bin] }] }
+- { concept: town.lamppost, lemma: lamppost, features: { countable: true }, forms: { pl: lampposts }, audio: auto, examples: [{ text: "A sign is hanging on the lamppost.", concepts: [town.lamppost] }] }
+- { concept: town.crowd, lemma: crowd, features: { countable: true }, forms: { pl: crowds }, audio: auto, examples: [{ text: "A large crowd stood outside the door.", concepts: [town.crowd] }] }
+- { concept: town.busstop, lemma: "bus stop", features: { countable: true }, forms: { pl: "bus stops" }, audio: auto, examples: [{ text: "The bus stop is across the road.", concepts: [town.busstop] }] }
+- { concept: town.entrance, lemma: entrance, features: { countable: true }, forms: { pl: entrances }, audio: auto, examples: [{ text: "The entrance is at the back.", concepts: [town.entrance] }] }
+- { concept: town.complaint, lemma: complaint, features: { countable: true }, forms: { pl: complaints }, audio: auto, examples: [{ text: "I have a complaint about the noise.", concepts: [town.complaint] }] }
+- { concept: town.district, lemma: district, features: { countable: true }, forms: { pl: districts }, audio: auto, examples: [{ text: "Our new house is in a quiet district.", concepts: [town.district] }] }

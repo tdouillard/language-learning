@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: town.townhall, lemma: "gemeentehuis", features: { gender: neuter }, forms: { pl: "gemeentehuizen" }, audio: auto, examples: [{ text: "Het gemeentehuis ligt naast de kerk.", concepts: [town.townhall] }] }
+- { concept: town.policestation, lemma: "politiebureau", features: { gender: neuter }, forms: { pl: "politiebureaus" }, audio: auto, examples: [{ text: "Ik ga naar het politiebureau om aangifte te doen.", concepts: [town.policestation] }] }
+- { concept: town.firestation, lemma: "brandweerkazerne", features: { gender: common }, forms: { pl: "brandweerkazernes" }, audio: auto, examples: [{ text: "De brandweerkazerne is vlakbij ons huis.", concepts: [town.firestation] }] }
+- { concept: town.square, lemma: "plein", features: { gender: neuter }, forms: { pl: "pleinen" }, audio: auto, examples: [{ text: "Op het plein is op zaterdag een markt.", concepts: [town.square] }] }
+- { concept: town.tower, lemma: "toren", features: { gender: common }, forms: { pl: "torens" }, audio: auto, examples: [{ text: "De toren is ongeveer honderd meter hoog.", concepts: [town.tower] }] }
+- { concept: town.castle, lemma: "kasteel", features: { gender: neuter }, forms: { pl: "kastelen" }, audio: auto, examples: [{ text: "Het kasteel is open voor bezoekers.", concepts: [town.castle] }] }
+- { concept: town.fountain, lemma: "fontein", features: { gender: common }, forms: { pl: "fonteinen" }, audio: auto, examples: [{ text: "Kinderen spelen bij de fontein.", concepts: [town.fountain] }] }
+- { concept: town.bench, lemma: "bankje", features: { gender: neuter }, forms: { pl: "bankjes" }, audio: auto, examples: [{ text: "We zitten even op het bankje.", concepts: [town.bench] }] }
+- { concept: town.statue, lemma: "standbeeld", features: { gender: neuter }, forms: { pl: "standbeelden" }, audio: auto, examples: [{ text: "Het standbeeld staat midden op het plein.", concepts: [town.statue] }] }
+- { concept: town.permit, lemma: "vergunning", features: { gender: common }, forms: { pl: "vergunningen" }, audio: auto, examples: [{ text: "Voor een terras heb je een vergunning nodig.", concepts: [town.permit] }] }
+- { concept: town.registration, lemma: "inschrijving", features: { gender: common }, forms: { pl: "inschrijvingen" }, audio: auto, examples: [{ text: "De inschrijving bij de gemeente is verplicht.", concepts: [town.registration] }] }
+- { concept: town.form, lemma: "formulier", features: { gender: neuter }, forms: { pl: "formulieren" }, audio: auto, examples: [{ text: "Vul het formulier in met een pen.", concepts: [town.form] }] }
+- { concept: town.tax, lemma: "belasting", features: { gender: common }, forms: { pl: "belastingen" }, audio: auto, examples: [{ text: "De belasting op een auto is hoog.", concepts: [town.tax] }] }
+- { concept: town.council, lemma: "gemeenteraad", features: { gender: common }, forms: { pl: "gemeenteraden" }, audio: auto, examples: [{ text: "De gemeenteraad vergadert op dinsdag.", concepts: [town.council] }] }
+- { concept: town.mayor, lemma: "burgemeester", features: { gender: common }, forms: { pl: "burgemeesters" }, audio: auto, examples: [{ text: "De burgemeester opent het nieuwe park.", concepts: [town.mayor] }] }
+- { concept: town.resident, lemma: "inwoner", features: { gender: common }, forms: { pl: "inwoners" }, audio: auto, examples: [{ text: "De inwoners van de wijk zijn tevreden.", concepts: [town.resident] }] }
+- { concept: town.noise, lemma: "lawaai", features: { gender: neuter }, audio: auto, examples: [{ text: "Het lawaai van het verkeer is erg hard.", concepts: [town.noise] }] }
+- { concept: town.bin, lemma: "afvalbak", features: { gender: common }, forms: { pl: "afvalbakken" }, audio: auto, examples: [{ text: "Gooi het papier in de afvalbak.", concepts: [town.bin] }] }
+- { concept: town.lamppost, lemma: "lantaarnpaal", features: { gender: common }, forms: { pl: "lantaarnpalen" }, audio: auto, examples: [{ text: "Er hangt een bordje aan de lantaarnpaal.", concepts: [town.lamppost] }] }
+- { concept: town.crowd, lemma: "menigte", features: { gender: common }, forms: { pl: "menigten" }, audio: auto, examples: [{ text: "Voor de deur staat een grote menigte.", concepts: [town.crowd] }] }
+- { concept: town.busstop, lemma: "bushalte", features: { gender: common }, forms: { pl: "bushaltes" }, audio: auto, examples: [{ text: "De bushalte is aan de overkant.", concepts: [town.busstop] }] }
+- { concept: town.entrance, lemma: "ingang", features: { gender: common }, forms: { pl: "ingangen" }, audio: auto, examples: [{ text: "De ingang is aan de achterkant.", concepts: [town.entrance] }] }
+- { concept: town.complaint, lemma: "klacht", features: { gender: common }, forms: { pl: "klachten" }, audio: auto, examples: [{ text: "Ik heb een klacht over het lawaai.", concepts: [town.complaint] }] }
+- { concept: town.district, lemma: "wijk", features: { gender: common }, forms: { pl: "wijken" }, audio: auto, examples: [{ text: "Ons nieuwe huis staat in een rustige wijk.", concepts: [town.district] }] }

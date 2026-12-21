@@ -1,0 +1,28 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: housing.rent, lemma: "huur", features: { gender: common }, audio: auto, examples: [{ text: "De huur is zeshonderd euro per maand.", concepts: [housing.rent] }] }
+- { concept: housing.landlord, lemma: "verhuurder", features: { gender: common }, forms: { pl: "verhuurders" }, audio: auto, examples: [{ text: "De verhuurder repareert de verwarming.", concepts: [housing.landlord] }] }
+- { concept: housing.tenant, lemma: "huurder", features: { gender: common }, forms: { pl: "huurders" }, audio: auto, examples: [{ text: "De huurder betaalt de huur altijd op tijd.", concepts: [housing.tenant] }] }
+- { concept: housing.balcony, lemma: "balkon", features: { gender: neuter }, forms: { pl: "balkons" }, audio: auto, examples: [{ text: "We ontbijten op het balkon in de zon.", concepts: [housing.balcony] }] }
+- { concept: housing.attic, lemma: "zolder", features: { gender: common }, forms: { pl: "zolders" }, audio: auto, examples: [{ text: "Oude dozen staan op zolder.", concepts: [housing.attic] }] }
+- { concept: housing.cellar, lemma: "kelder", features: { gender: common }, forms: { pl: "kelders" }, audio: auto, examples: [{ text: "De fietsen staan in de kelder.", concepts: [housing.cellar] }] }
+- { concept: housing.hallway, lemma: "gang", features: { gender: common }, forms: { pl: "gangen" }, audio: auto, examples: [{ text: "Hang je jas maar in de gang.", concepts: [housing.hallway] }] }
+- { concept: housing.garage, lemma: "garage", features: { gender: common }, forms: { pl: "garages" }, audio: auto, examples: [{ text: "De auto staat in de garage.", concepts: [housing.garage] }] }
+- { concept: housing.sink, lemma: "wastafel", features: { gender: common }, forms: { pl: "wastafels" }, audio: auto, examples: [{ text: "Er staan vuile borden in de wastafel.", concepts: [housing.sink] }] }
+- { concept: housing.bath, lemma: "bad", features: { gender: neuter }, forms: { pl: "baden" }, audio: auto, examples: [{ text: "Ik neem liever een bad dan een douche.", concepts: [housing.bath] }] }
+- { concept: housing.wardrobe, lemma: "kleerkast", features: { gender: common }, forms: { pl: "kleerkasten" }, audio: auto, examples: [{ text: "Mijn kleren hangen in de kleerkast.", concepts: [housing.wardrobe] }] }
+- { concept: housing.armchair, lemma: "fauteuil", features: { gender: common }, forms: { pl: "fauteuils" }, audio: auto, examples: [{ text: "Opa zit in de fauteuil te lezen.", concepts: [housing.armchair] }] }
+- { concept: housing.shelf, lemma: "plank", features: { gender: common }, forms: { pl: "planken" }, audio: auto, examples: [{ text: "De boeken staan op de plank.", concepts: [housing.shelf] }] }
+- { concept: housing.carpet, lemma: "tapijt", features: { gender: neuter }, forms: { pl: "tapijten" }, audio: auto, examples: [{ text: "Het tapijt in de woonkamer is zacht.", concepts: [housing.carpet] }] }
+- { concept: housing.rubbish, lemma: "afval", features: { gender: neuter }, audio: auto, examples: [{ text: "Het afval wordt elke donderdag opgehaald.", concepts: [housing.rubbish] }] }
+- { concept: housing.dishwasher, lemma: "vaatwasser", features: { gender: common }, forms: { pl: "vaatwassers" }, audio: auto, examples: [{ text: "De vaatwasser is nog niet leeg.", concepts: [housing.dishwasher] }] }
+- { concept: housing.vacuum, lemma: "stofzuiger", features: { gender: common }, forms: { pl: "stofzuigers" }, audio: auto, examples: [{ text: "Ik pak de stofzuiger en zuig de vloer.", concepts: [housing.vacuum] }] }
+- { concept: housing.broom, lemma: "bezem", features: { gender: common }, forms: { pl: "bezems" }, audio: auto, examples: [{ text: "Veeg de vloer met de bezem.", concepts: [housing.broom] }] }
+- { concept: housing.sponge, lemma: "spons", features: { gender: common }, forms: { pl: "sponzen" }, audio: auto, examples: [{ text: "Was de borden met de spons.", concepts: [housing.sponge] }] }
+- { concept: housing.dust, lemma: "stof", features: { gender: neuter }, audio: auto, examples: [{ text: "Er ligt veel stof op de kast.", concepts: [housing.dust] }] }
+- { concept: housing.doorbell, lemma: "deurbel", features: { gender: common }, forms: { pl: "deurbellen" }, audio: auto, examples: [{ text: "Er gaat iemand aan de deurbel.", concepts: [housing.doorbell] }] }
+- { concept: housing.lock, lemma: "slot", features: { gender: neuter }, forms: { pl: "sloten" }, audio: auto, examples: [{ text: "Het slot van de voordeur is kapot.", concepts: [housing.lock] }] }
+- { concept: housing.heating, lemma: "verwarming", features: { gender: common }, forms: { pl: "verwarmingen" }, audio: auto, examples: [{ text: "In de winter staat de verwarming hoog.", concepts: [housing.heating] }] }
+- { concept: housing.ceiling, lemma: "plafond", features: { gender: neuter }, forms: { pl: "plafonds" }, audio: auto, examples: [{ text: "Het plafond is wit geverfd.", concepts: [housing.ceiling] }] }
+- { concept: housing.radiator, lemma: "radiator", features: { gender: common }, forms: { pl: "radiatoren" }, audio: auto, examples: [{ text: "De radiator in de slaapkamer is warm.", concepts: [housing.radiator] }] }
+- { concept: housing.move, lemma: "verhuizing", features: { gender: common }, forms: { pl: "verhuizingen" }, audio: auto, examples: [{ text: "De verhuizing kost veel tijd.", concepts: [housing.move] }] }
+- { concept: housing.drawer, lemma: "lade", features: { gender: common }, forms: { pl: "laden" }, audio: auto, examples: [{ text: "De schaar ligt in de la.", concepts: [housing.drawer] }] }

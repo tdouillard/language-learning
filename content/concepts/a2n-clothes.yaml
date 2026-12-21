@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: clothes.blouse, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.tshirt, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.suit, pos: noun, tags: [clothes, work], cefr: A2 }
+- { id: clothes.underwear, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.cap, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.uniform, pos: noun, tags: [clothes, work], cefr: A2 }
+- { id: clothes.raincoat, pos: noun, tags: [clothes, weather], cefr: A2 }
+- { id: clothes.cardigan, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.hoodie, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.slipper, pos: noun, tags: [clothes, home], cefr: A2 }
+- { id: clothes.sandal, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.trainers, pos: noun, tags: [clothes, sport], cefr: A2 }
+- { id: clothes.button, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.zip, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.pocket, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.sleeve, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.collar, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.wallet, pos: noun, tags: [clothes, money], cefr: A2 }
+- { id: clothes.watch, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.necklace, pos: noun, tags: [clothes, jewellery], cefr: A2 }
+- { id: clothes.earring, pos: noun, tags: [clothes, jewellery], cefr: A2 }
+- { id: clothes.size, pos: noun, tags: [clothes, shopping], cefr: A2 }
+- { id: clothes.fashion, pos: noun, tags: [clothes], cefr: A2 }
+- { id: clothes.bikini, pos: noun, tags: [clothes, beach], cefr: A2 }

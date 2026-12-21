@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: work.meeting, lemma: "vergadering", features: { gender: common }, forms: { pl: "vergaderingen" }, audio: auto, examples: [{ text: "De vergadering begint om negen uur.", concepts: [work.meeting] }] }
+- { concept: work.salary, lemma: "salaris", features: { gender: neuter }, forms: { pl: "salarissen" }, audio: auto, examples: [{ text: "Mijn salaris wordt elke maand betaald.", concepts: [work.salary] }] }
+- { concept: work.contract, lemma: "contract", features: { gender: neuter }, forms: { pl: "contracten" }, audio: auto, examples: [{ text: "Ik heb het nieuwe contract getekend.", concepts: [work.contract] }] }
+- { concept: work.colleague, lemma: "collega", features: { gender: common }, forms: { pl: "collega's" }, audio: auto, examples: [{ text: "Mijn collega helpt me vaak met mijn werk.", concepts: [work.colleague] }] }
+- { concept: work.boss, lemma: "baas", features: { gender: common }, forms: { pl: "bazen" }, audio: auto, examples: [{ text: "Mijn baas is vandaag niet op kantoor.", concepts: [work.boss] }] }
+- { concept: work.report, lemma: "rapport", features: { gender: neuter }, forms: { pl: "rapporten" }, audio: auto, examples: [{ text: "Ik moet het rapport voor vrijdag af hebben.", concepts: [work.report] }] }
+- { concept: work.shift, lemma: "dienst", features: { gender: common }, forms: { pl: "diensten" }, audio: auto, examples: [{ text: "Morgen heb ik een late dienst.", concepts: [work.shift] }] }
+- { concept: work.break, lemma: "pauze", features: { gender: common }, forms: { pl: "pauzes" }, audio: auto, examples: [{ text: "We hebben om twaalf uur een pauze.", concepts: [work.break] }] }
+- { concept: work.appointment, lemma: "afspraak", features: { gender: common }, forms: { pl: "afspraken" }, audio: auto, examples: [{ text: "Ik heb om drie uur een afspraak bij de tandarts.", concepts: [work.appointment] }] }
+- { concept: work.employee, lemma: "werknemer", features: { gender: common }, forms: { pl: "werknemers" }, audio: auto, examples: [{ text: "Elke werknemer krijgt twintig vakantiedagen.", concepts: [work.employee] }] }
+- { concept: work.employer, lemma: "werkgever", features: { gender: common }, forms: { pl: "werkgevers" }, audio: auto, examples: [{ text: "Mijn werkgever betaalt de reiskosten.", concepts: [work.employer] }] }
+- { concept: work.interview, lemma: "sollicitatiegesprek", features: { gender: neuter }, forms: { pl: "sollicitatiegesprekken" }, audio: auto, examples: [{ text: "Morgen heb ik een sollicitatiegesprek.", concepts: [work.interview] }] }
+- { concept: work.task, lemma: "taak", features: { gender: common }, forms: { pl: "taken" }, audio: auto, examples: [{ text: "Mijn eerste taak is de mails lezen.", concepts: [work.task] }] }
+- { concept: work.project, lemma: "project", features: { gender: neuter }, forms: { pl: "projecten" }, audio: auto, examples: [{ text: "We werken aan een nieuw project.", concepts: [work.project] }] }
+- { concept: work.deadline, lemma: "deadline", features: { gender: common }, forms: { pl: "deadlines" }, audio: auto, examples: [{ text: "De deadline is volgende week vrijdag.", concepts: [work.deadline] }] }
+- { concept: work.department, lemma: "afdeling", features: { gender: common }, forms: { pl: "afdelingen" }, audio: auto, examples: [{ text: "Ik werk op de afdeling verkoop.", concepts: [work.department] }] }
+- { concept: work.company, lemma: "bedrijf", features: { gender: neuter }, forms: { pl: "bedrijven" }, audio: auto, examples: [{ text: "Het bedrijf heeft honderd medewerkers.", concepts: [work.company] }] }
+- { concept: work.factory, lemma: "fabriek", features: { gender: common }, forms: { pl: "fabrieken" }, audio: auto, examples: [{ text: "Mijn oom werkt in een fabriek.", concepts: [work.factory] }] }
+- { concept: work.workplace, lemma: "werkplek", features: { gender: common }, forms: { pl: "werkplekken" }, audio: auto, examples: [{ text: "Mijn werkplek is op de tweede verdieping.", concepts: [work.workplace] }] }
+- { concept: work.cv, lemma: "cv", features: { gender: neuter }, forms: { pl: "cv's" }, audio: auto, examples: [{ text: "Ik stuur mijn cv naar drie bedrijven.", concepts: [work.cv] }] }
+- { concept: work.manager, lemma: "manager", features: { gender: common }, forms: { pl: "managers" }, audio: auto, examples: [{ text: "De manager geeft elke maandag een overzicht.", concepts: [work.manager] }] }
+- { concept: work.training, lemma: "opleiding", features: { gender: common }, forms: { pl: "opleidingen" }, audio: auto, examples: [{ text: "Volgende maand volg ik een opleiding over de nieuwe software.", concepts: [work.training] }] }
+- { concept: work.meetingroom, lemma: "vergaderruimte", features: { gender: common }, forms: { pl: "vergaderruimtes" }, audio: auto, examples: [{ text: "De vergaderruimte is bezet.", concepts: [work.meetingroom] }] }
+- { concept: work.desk, lemma: "bureau", features: { gender: neuter }, forms: { pl: "bureaus" }, audio: auto, examples: [{ text: "Mijn bureau staat bij het raam.", concepts: [work.desk] }] }

@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: leisure.gym, pos: noun, tags: [leisure, sport, building], cefr: A2 }
+- { id: leisure.workout, pos: noun, tags: [leisure, sport], cefr: A2 }
+- { id: leisure.hike, pos: noun, tags: [leisure, outdoor], cefr: A2 }
+- { id: leisure.race, pos: noun, tags: [sport], cefr: A2 }
+- { id: leisure.goal, pos: noun, tags: [sport], cefr: A2 }
+- { id: leisure.score, pos: noun, tags: [sport], cefr: A2 }
+- { id: leisure.champion, pos: noun, tags: [sport, person], cefr: A2 }
+- { id: leisure.referee, pos: noun, tags: [sport, person], cefr: A2 }
+- { id: leisure.trophy, pos: noun, tags: [sport], cefr: A2 }
+- { id: leisure.skate, pos: noun, tags: [sport, clothes], cefr: A2 }
+- { id: leisure.swimsuit, pos: noun, tags: [leisure, clothes], cefr: A2 }
+- { id: leisure.exhibition, pos: noun, tags: [leisure, culture], cefr: A2 }
+- { id: leisure.festival, pos: noun, tags: [leisure, celebration], cefr: A2 }
+- { id: leisure.dance, pos: noun, tags: [leisure, music], cefr: A2 }
+- { id: leisure.song, pos: noun, tags: [leisure, music], cefr: A2 }
+- { id: leisure.painting, pos: noun, tags: [leisure, culture], cefr: A2 }
+- { id: leisure.puzzle, pos: noun, tags: [leisure, games], cefr: A2 }
+- { id: leisure.chess, pos: noun, tags: [leisure, games], cefr: A2 }
+- { id: leisure.rod, pos: noun, tags: [leisure, outdoor], cefr: A2 }
+- { id: leisure.kite, pos: noun, tags: [leisure, outdoor], cefr: A2 }
+- { id: leisure.picnic, pos: noun, tags: [leisure, outdoor, food], cefr: A2 }
+- { id: leisure.sportsground, pos: noun, tags: [sport, place], cefr: A2 }
+- { id: leisure.cardgame, pos: noun, tags: [leisure, games], cefr: A2 }
+- { id: leisure.fan, pos: noun, tags: [leisure, person], cefr: A2 }

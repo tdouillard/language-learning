@@ -1,0 +1,28 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: housing.rent, lemma: rent, features: { countable: false }, audio: auto, examples: [{ text: "The rent is six hundred euros a month.", concepts: [housing.rent] }] }
+- { concept: housing.landlord, lemma: landlord, features: { countable: true }, forms: { pl: landlords }, audio: auto, examples: [{ text: "The landlord fixes the heating.", concepts: [housing.landlord] }] }
+- { concept: housing.tenant, lemma: tenant, features: { countable: true }, forms: { pl: tenants }, audio: auto, examples: [{ text: "The tenant always pays the rent on time.", concepts: [housing.tenant] }] }
+- { concept: housing.balcony, lemma: balcony, features: { countable: true }, forms: { pl: balconies }, audio: auto, examples: [{ text: "We have breakfast on the balcony in the sun.", concepts: [housing.balcony] }] }
+- { concept: housing.attic, lemma: attic, features: { countable: true }, forms: { pl: attics }, audio: auto, examples: [{ text: "Old boxes are in the attic.", concepts: [housing.attic] }] }
+- { concept: housing.cellar, lemma: cellar, features: { countable: true }, forms: { pl: cellars }, audio: auto, examples: [{ text: "The bicycles are in the cellar.", concepts: [housing.cellar] }] }
+- { concept: housing.hallway, lemma: hallway, features: { countable: true }, forms: { pl: hallways }, audio: auto, examples: [{ text: "Hang your coat in the hallway.", concepts: [housing.hallway] }] }
+- { concept: housing.garage, lemma: garage, features: { countable: true }, forms: { pl: garages }, audio: auto, examples: [{ text: "The car is in the garage.", concepts: [housing.garage] }] }
+- { concept: housing.sink, lemma: sink, features: { countable: true }, forms: { pl: sinks }, audio: auto, examples: [{ text: "There are dirty plates in the sink.", concepts: [housing.sink] }] }
+- { concept: housing.bath, lemma: bath, features: { countable: true }, forms: { pl: baths }, audio: auto, examples: [{ text: "I prefer to have a bath, not a shower.", concepts: [housing.bath] }] }
+- { concept: housing.wardrobe, lemma: wardrobe, features: { countable: true }, forms: { pl: wardrobes }, audio: auto, examples: [{ text: "My clothes hang in the wardrobe.", concepts: [housing.wardrobe] }] }
+- { concept: housing.armchair, lemma: armchair, features: { countable: true }, forms: { pl: armchairs }, audio: auto, examples: [{ text: "Grandpa reads in the armchair.", concepts: [housing.armchair] }] }
+- { concept: housing.shelf, lemma: shelf, features: { countable: true }, forms: { pl: shelves }, audio: auto, examples: [{ text: "The books are on the shelf.", concepts: [housing.shelf] }] }
+- { concept: housing.carpet, lemma: carpet, features: { countable: true }, forms: { pl: carpets }, audio: auto, examples: [{ text: "The carpet in the living room is soft.", concepts: [housing.carpet] }] }
+- { concept: housing.rubbish, lemma: rubbish, features: { countable: false }, audio: auto, examples: [{ text: "The rubbish is collected every Thursday.", concepts: [housing.rubbish] }] }
+- { concept: housing.dishwasher, lemma: dishwasher, features: { countable: true }, forms: { pl: dishwashers }, audio: auto, examples: [{ text: "The dishwasher is not empty yet.", concepts: [housing.dishwasher] }] }
+- { concept: housing.vacuum, lemma: "vacuum cleaner", features: { countable: true }, forms: { pl: "vacuum cleaners" }, audio: auto, examples: [{ text: "I get the vacuum cleaner and vacuum the floor.", concepts: [housing.vacuum] }] }
+- { concept: housing.broom, lemma: broom, features: { countable: true }, forms: { pl: brooms }, audio: auto, examples: [{ text: "Sweep the floor with the broom.", concepts: [housing.broom] }] }
+- { concept: housing.sponge, lemma: sponge, features: { countable: true }, forms: { pl: sponges }, audio: auto, examples: [{ text: "Wash the dishes with the sponge.", concepts: [housing.sponge] }] }
+- { concept: housing.dust, lemma: dust, features: { countable: false }, audio: auto, examples: [{ text: "There is a lot of dust on the cupboard.", concepts: [housing.dust] }] }
+- { concept: housing.doorbell, lemma: doorbell, features: { countable: true }, forms: { pl: doorbells }, audio: auto, examples: [{ text: "Someone is ringing the doorbell.", concepts: [housing.doorbell] }] }
+- { concept: housing.lock, lemma: lock, features: { countable: true }, forms: { pl: locks }, audio: auto, examples: [{ text: "The lock on the front door is broken.", concepts: [housing.lock] }] }
+- { concept: housing.heating, lemma: heating, features: { countable: false }, audio: auto, examples: [{ text: "In winter the heating is always on high.", concepts: [housing.heating] }] }
+- { concept: housing.ceiling, lemma: ceiling, features: { countable: true }, forms: { pl: ceilings }, audio: auto, examples: [{ text: "The ceiling is painted white.", concepts: [housing.ceiling] }] }
+- { concept: housing.radiator, lemma: radiator, features: { countable: true }, forms: { pl: radiators }, audio: auto, examples: [{ text: "The radiator in the bedroom is warm.", concepts: [housing.radiator] }] }
+- { concept: housing.move, lemma: move, features: { countable: true }, forms: { pl: moves }, audio: auto, examples: [{ text: "The move takes a lot of time.", concepts: [housing.move] }] }
+- { concept: housing.drawer, lemma: drawer, features: { countable: true }, forms: { pl: drawers }, audio: auto, examples: [{ text: "The scissors are in the drawer.", concepts: [housing.drawer] }] }

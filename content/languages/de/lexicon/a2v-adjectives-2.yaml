@@ -1,0 +1,60 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: adj.weak, lemma: "schwach", audio: auto, examples: [{ text: "Das Licht ist schwach.", concepts: [adj.weak] }] }
+- { concept: adj.soft, lemma: "weich", audio: auto, examples: [{ text: "Das Bett ist weich.", concepts: [adj.soft] }] }
+- { concept: adj.hard, lemma: "hart", audio: auto, examples: [{ text: "Der Stuhl ist hart.", concepts: [adj.hard] }] }
+- { concept: adj.smooth, lemma: "glatt", audio: auto, examples: [{ text: "Der Tisch ist glatt.", concepts: [adj.smooth] }] }
+- { concept: adj.rough, lemma: "rau", audio: auto, examples: [{ text: "Die Rinde des Baumes ist rau.", concepts: [adj.rough] }] }
+- { concept: adj.sharp, lemma: "scharf", audio: auto, examples: [{ text: "Das Messer ist scharf.", concepts: [adj.sharp] }] }
+- { concept: adj.round, lemma: "rund", audio: auto, examples: [{ text: "Der Tisch ist rund.", concepts: [adj.round] }] }
+- { concept: adj.straight, lemma: "gerade", audio: auto, examples: [{ text: "Die Straße ist gerade.", concepts: [adj.straight] }] }
+- { concept: adj.flat, lemma: "flach", audio: auto, examples: [{ text: "Das Land ist flach.", concepts: [adj.flat] }] }
+- { concept: adj.deep, lemma: "tief", audio: auto, examples: [{ text: "Der See ist tief.", concepts: [adj.deep] }] }
+- { concept: adj.shiny, lemma: "glänzend", audio: auto, examples: [{ text: "Meine Schuhe sind glänzend.", concepts: [adj.shiny] }] }
+- { concept: adj.colourful, lemma: "bunt", audio: auto, examples: [{ text: "Der Markt ist bunt.", concepts: [adj.colourful] }] }
+- { concept: adj.comfortable, lemma: "bequem", audio: auto, examples: [{ text: "Das Sofa ist bequem.", concepts: [adj.comfortable] }] }
+- { concept: adj.perfect, lemma: "perfekt", audio: auto, examples: [{ text: "Das Wetter ist perfekt.", concepts: [adj.perfect] }] }
+- { concept: adj.simple, lemma: "einfach", audio: auto, examples: [{ text: "Das Rezept ist einfach.", concepts: [adj.simple] }] }
+- { concept: adj.complicated, lemma: "kompliziert", audio: auto, examples: [{ text: "Die Regeln sind kompliziert.", concepts: [adj.complicated] }] }
+- { concept: adj.clear, lemma: "klar", audio: auto, examples: [{ text: "Das Wasser ist klar.", concepts: [adj.clear] }] }
+- { concept: adj.foggy, lemma: "neblig", audio: auto, examples: [{ text: "Heute ist es neblig.", concepts: [adj.foggy] }] }
+- { concept: adj.cool, lemma: "kühl", audio: auto, examples: [{ text: "Im Keller ist es kühl.", concepts: [adj.cool] }] }
+- { concept: adj.freezing, lemma: "eiskalt", audio: auto, examples: [{ text: "Heute ist es eiskalt.", concepts: [adj.freezing] }] }
+- { concept: adj.humid, lemma: "feucht", audio: auto, examples: [{ text: "Im Sommer ist es feucht.", concepts: [adj.humid] }] }
+- { concept: adj.stormy, lemma: "stürmisch", audio: auto, examples: [{ text: "Das Wetter ist stürmisch.", concepts: [adj.stormy] }] }
+- { concept: adj.snowy, lemma: "verschneit", audio: auto, examples: [{ text: "Die Berge sind verschneit.", concepts: [adj.snowy] }] }
+- { concept: adj.pleasant, lemma: "angenehm", audio: auto, examples: [{ text: "Es ist ein angenehmer Tag.", concepts: [adj.pleasant] }] }
+- { concept: adj.terrible, lemma: "schrecklich", audio: auto, examples: [{ text: "Das Essen war schrecklich.", concepts: [adj.terrible] }] }
+- { concept: adj.wonderful, lemma: "wunderbar", audio: auto, examples: [{ text: "Es war eine wunderbare Reise.", concepts: [adj.wonderful] }] }
+- { concept: adj.excellent, lemma: "ausgezeichnet", audio: auto, examples: [{ text: "Das ist eine ausgezeichnete Idee.", concepts: [adj.excellent] }] }
+- { concept: adj.sweet, lemma: "süß", audio: auto, examples: [{ text: "Der Kuchen ist süß.", concepts: [adj.sweet] }] }
+- { concept: adj.salty, lemma: "salzig", audio: auto, examples: [{ text: "Die Suppe ist salzig.", concepts: [adj.salty] }] }
+- { concept: adj.fresh, lemma: "frisch", audio: auto, examples: [{ text: "Das Gemüse ist frisch.", concepts: [adj.fresh] }] }
+- { concept: adj.useful, lemma: "nützlich", audio: auto, examples: [{ text: "Dieses Buch ist sehr nützlich.", concepts: [adj.useful] }] }
+- { concept: adj.useless, lemma: "nutzlos", audio: auto, examples: [{ text: "Dieses Werkzeug ist nutzlos.", concepts: [adj.useless] }] }
+- { concept: adj.safe, lemma: "sicher", audio: auto, examples: [{ text: "Das Haus ist sicher.", concepts: [adj.safe] }] }
+- { concept: adj.ordinary, lemma: "gewöhnlich", audio: auto, examples: [{ text: "Es ist ein ganz gewöhnlicher Tag.", concepts: [adj.ordinary] }] }
+- { concept: adj.special, lemma: "besonders", audio: auto, examples: [{ text: "Heute ist ein besonderer Tag.", concepts: [adj.special] }] }
+- { concept: adj.normal, lemma: "normal", audio: auto, examples: [{ text: "Das ist ganz normal.", concepts: [adj.normal] }] }
+- { concept: adj.strange, lemma: "seltsam", audio: auto, examples: [{ text: "Das ist eine seltsame Geschichte.", concepts: [adj.strange] }] }
+- { concept: adj.unusual, lemma: "ungewöhnlich", audio: auto, examples: [{ text: "Diese Blume ist ungewöhnlich.", concepts: [adj.unusual] }] }
+- { concept: adj.rare, lemma: "selten", audio: auto, examples: [{ text: "Dieser Vogel ist selten.", concepts: [adj.rare] }] }
+- { concept: adj.famous, lemma: "berühmt", audio: auto, examples: [{ text: "Sie ist eine berühmte Sängerin.", concepts: [adj.famous] }] }
+- { concept: adj.own, lemma: "eigen", audio: auto, examples: [{ text: "Ich habe mein eigenes Zimmer.", concepts: [adj.own] }] }
+- { concept: adj.whole, lemma: "ganz", audio: auto, examples: [{ text: "Ich habe den ganzen Tag gearbeitet.", concepts: [adj.whole] }] }
+- { concept: adj.available, lemma: "verfügbar", audio: auto, examples: [{ text: "Ist das Zimmer noch verfügbar?", concepts: [adj.available] }] }
+- { concept: adj.local, lemma: "lokal", audio: auto, examples: [{ text: "Wir essen in einem lokalen Restaurant.", concepts: [adj.local] }] }
+- { concept: adj.foreign, lemma: "ausländisch", audio: auto, examples: [{ text: "Er hat ausländische Freunde.", concepts: [adj.foreign] }] }
+- { concept: adj.national, lemma: "national", audio: auto, examples: [{ text: "Das ist ein nationaler Feiertag.", concepts: [adj.national] }] }
+- { concept: adj.international, lemma: "international", audio: auto, examples: [{ text: "Es ist ein internationales Unternehmen.", concepts: [adj.international] }] }
+- { concept: adj.public, lemma: "öffentlich", audio: auto, examples: [{ text: "Der Park ist öffentlich.", concepts: [adj.public] }] }
+- { concept: adj.private, lemma: "privat", audio: auto, examples: [{ text: "Das ist ein privates Zimmer.", concepts: [adj.private] }] }
+- { concept: adj.central, lemma: "zentral", audio: auto, examples: [{ text: "Der Bahnhof liegt zentral.", concepts: [adj.central] }] }
+- { concept: adj.far, lemma: "weit", audio: auto, examples: [{ text: "Der Strand ist weit weg.", concepts: [adj.far] }] }
+- { concept: adj.same, lemma: "gleich", audio: auto, examples: [{ text: "Wir haben den gleichen Lehrer.", concepts: [adj.same] }] }
+- { concept: adj.extra, lemma: "extra", audio: auto, examples: [{ text: "Ich habe einen extra Schlüssel.", concepts: [adj.extra] }] }
+- { concept: adj.impossible, lemma: "unmöglich", audio: auto, examples: [{ text: "Das ist unmöglich.", concepts: [adj.impossible] }] }
+- { concept: adj.daily, lemma: "täglich", audio: auto, examples: [{ text: "Ich mache einen täglichen Spaziergang.", concepts: [adj.daily] }] }
+- { concept: adj.weekly, lemma: "wöchentlich", audio: auto, examples: [{ text: "Das ist eine wöchentliche Zeitschrift.", concepts: [adj.weekly] }] }
+- { concept: adj.last, lemma: "letzte", audio: auto, examples: [{ text: "Das ist der letzte Bus.", concepts: [adj.last] }] }
+- { concept: adj.current, lemma: "aktuell", audio: auto, examples: [{ text: "Der aktuelle Preis ist hoch.", concepts: [adj.current] }] }
+- { concept: adj.future, lemma: "zukünftig", audio: auto, examples: [{ text: "Er ist der zukünftige Chef.", concepts: [adj.future] }] }

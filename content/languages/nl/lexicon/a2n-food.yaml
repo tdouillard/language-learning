@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: food.recipe, lemma: "recept", features: { gender: neuter }, forms: { pl: "recepten" }, audio: auto, examples: [{ text: "Dit recept is makkelijk om thuis te maken.", concepts: [food.recipe] }] }
+- { concept: food.flour, lemma: "bloem", features: { gender: common }, audio: auto, examples: [{ text: "Doe twee kopjes bloem in de kom.", concepts: [food.flour] }] }
+- { concept: food.garlic, lemma: "knoflook", features: { gender: neuter }, audio: auto, examples: [{ text: "Voeg een teentje knoflook toe aan de saus.", concepts: [food.garlic] }] }
+- { concept: food.cream, lemma: "room", features: { gender: neuter }, audio: auto, examples: [{ text: "Ik doe een beetje room in de saus.", concepts: [food.cream] }] }
+- { concept: food.ham, lemma: "ham", features: { gender: common }, forms: { pl: "hammen" }, audio: auto, examples: [{ text: "Ik eet een broodje met ham.", concepts: [food.ham] }] }
+- { concept: food.beef, lemma: "rundvlees", features: { gender: neuter }, audio: auto, examples: [{ text: "Het rundvlees is zacht en heerlijk.", concepts: [food.beef] }] }
+- { concept: food.pork, lemma: "varkensvlees", features: { gender: neuter }, audio: auto, examples: [{ text: "Varkensvlees is hier goedkoop.", concepts: [food.pork] }] }
+- { concept: food.cabbage, lemma: "kool", features: { gender: common }, forms: { pl: "kolen" }, audio: auto, examples: [{ text: "In de winter eten we vaak stamppot met kool.", concepts: [food.cabbage] }] }
+- { concept: food.pumpkin, lemma: "pompoen", features: { gender: common }, forms: { pl: "pompoenen" }, audio: auto, examples: [{ text: "De pompoen is oranje en groot.", concepts: [food.pumpkin] }] }
+- { concept: food.jam, lemma: "jam", features: { gender: common }, forms: { pl: "jams" }, audio: auto, examples: [{ text: "Ik smeer jam op mijn boterham.", concepts: [food.jam] }] }
+- { concept: food.omelette, lemma: "omelet", features: { gender: common }, forms: { pl: "omeletten" }, audio: auto, examples: [{ text: "Ik bak een omelet met kaas.", concepts: [food.omelette] }] }
+- { concept: food.stew, lemma: "stoofpot", features: { gender: common }, forms: { pl: "stoofpotten" }, audio: auto, examples: [{ text: "De stoofpot staat al uren te pruttelen.", concepts: [food.stew] }] }
+- { concept: food.dessert, lemma: "nagerecht", features: { gender: neuter }, forms: { pl: "nagerechten" }, audio: auto, examples: [{ text: "Het nagerecht is chocolademousse.", concepts: [food.dessert] }] }
+- { concept: food.starter, lemma: "voorgerecht", features: { gender: neuter }, forms: { pl: "voorgerechten" }, audio: auto, examples: [{ text: "Als voorgerecht nemen we soep.", concepts: [food.starter] }] }
+- { concept: food.menu, lemma: "menu", features: { gender: neuter }, forms: { pl: "menu's" }, audio: auto, examples: [{ text: "Mag ik het menu, alstublieft?", concepts: [food.menu] }] }
+- { concept: food.portion, lemma: "portie", features: { gender: common }, forms: { pl: "porties" }, audio: auto, examples: [{ text: "Een portie pasta is genoeg voor mij.", concepts: [food.portion] }] }
+- { concept: food.ingredient, lemma: "ingrediënt", features: { gender: neuter }, forms: { pl: "ingrediënten" }, audio: auto, examples: [{ text: "Welke ingrediënten heb je nodig?", concepts: [food.ingredient] }] }
+- { concept: food.kettle, lemma: "waterkoker", features: { gender: common }, forms: { pl: "waterkokers" }, audio: auto, examples: [{ text: "Zet je de waterkoker even aan?", concepts: [food.kettle] }] }
+- { concept: food.grater, lemma: "rasp", features: { gender: common }, forms: { pl: "raspen" }, audio: auto, examples: [{ text: "Rasp de kaas met de rasp.", concepts: [food.grater] }] }
+- { concept: food.choppingboard, lemma: "snijplank", features: { gender: common }, forms: { pl: "snijplanken" }, audio: auto, examples: [{ text: "Snijd de tomaat op de snijplank.", concepts: [food.choppingboard] }] }
+- { concept: food.saucepan, lemma: "steelpan", features: { gender: common }, forms: { pl: "steelpannen" }, audio: auto, examples: [{ text: "Kook de rijst in de steelpan.", concepts: [food.saucepan] }] }
+- { concept: food.tin, lemma: "blik", features: { gender: neuter }, forms: { pl: "blikken" }, audio: auto, examples: [{ text: "De bonen komen uit een blik.", concepts: [food.tin] }] }
+- { concept: food.dough, lemma: "deeg", features: { gender: neuter }, audio: auto, examples: [{ text: "Het deeg moet een uur rusten.", concepts: [food.dough] }] }
+- { concept: food.sauce, lemma: "saus", features: { gender: common }, forms: { pl: "sauzen" }, audio: auto, examples: [{ text: "De saus is te zout.", concepts: [food.sauce] }] }

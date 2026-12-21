@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: work.meeting, lemma: meeting, features: { countable: true }, forms: { pl: meetings }, audio: auto, examples: [{ text: "The meeting starts at nine o'clock.", concepts: [work.meeting] }] }
+- { concept: work.salary, lemma: salary, features: { countable: true }, forms: { pl: salaries }, audio: auto, examples: [{ text: "My salary is paid every month.", concepts: [work.salary] }] }
+- { concept: work.contract, lemma: contract, features: { countable: true }, forms: { pl: contracts }, audio: auto, examples: [{ text: "I signed the new contract.", concepts: [work.contract] }] }
+- { concept: work.colleague, lemma: colleague, features: { countable: true }, forms: { pl: colleagues }, audio: auto, examples: [{ text: "My colleague often helps me with my work.", concepts: [work.colleague] }] }
+- { concept: work.boss, lemma: boss, features: { countable: true }, forms: { pl: bosses }, audio: auto, examples: [{ text: "My boss is not in the office today.", concepts: [work.boss] }] }
+- { concept: work.report, lemma: report, features: { countable: true }, forms: { pl: reports }, audio: auto, examples: [{ text: "I have to finish the report by Friday.", concepts: [work.report] }] }
+- { concept: work.shift, lemma: shift, features: { countable: true }, forms: { pl: shifts }, audio: auto, examples: [{ text: "I have a late shift tomorrow.", concepts: [work.shift] }] }
+- { concept: work.break, lemma: break, features: { countable: true }, forms: { pl: breaks }, audio: auto, examples: [{ text: "We take a break at twelve o'clock.", concepts: [work.break] }] }
+- { concept: work.appointment, lemma: appointment, features: { countable: true }, forms: { pl: appointments }, audio: auto, examples: [{ text: "I have an appointment with the dentist at three.", concepts: [work.appointment] }] }
+- { concept: work.employee, lemma: employee, features: { countable: true }, forms: { pl: employees }, audio: auto, examples: [{ text: "Every employee gets twenty days of holiday.", concepts: [work.employee] }] }
+- { concept: work.employer, lemma: employer, features: { countable: true }, forms: { pl: employers }, audio: auto, examples: [{ text: "My employer pays for my travel.", concepts: [work.employer] }] }
+- { concept: work.interview, lemma: "job interview", features: { countable: true }, forms: { pl: "job interviews" }, audio: auto, examples: [{ text: "I have a job interview tomorrow.", concepts: [work.interview] }] }
+- { concept: work.task, lemma: task, features: { countable: true }, forms: { pl: tasks }, audio: auto, examples: [{ text: "My first task is to read the emails.", concepts: [work.task] }] }
+- { concept: work.project, lemma: project, features: { countable: true }, forms: { pl: projects }, audio: auto, examples: [{ text: "We are working on a new project.", concepts: [work.project] }] }
+- { concept: work.deadline, lemma: deadline, features: { countable: true }, forms: { pl: deadlines }, audio: auto, examples: [{ text: "The deadline is next Friday.", concepts: [work.deadline] }] }
+- { concept: work.department, lemma: department, features: { countable: true }, forms: { pl: departments }, audio: auto, examples: [{ text: "I work in the sales department.", concepts: [work.department] }] }
+- { concept: work.company, lemma: company, features: { countable: true }, forms: { pl: companies }, audio: auto, examples: [{ text: "The company has a hundred staff.", concepts: [work.company] }] }
+- { concept: work.factory, lemma: factory, features: { countable: true }, forms: { pl: factories }, audio: auto, examples: [{ text: "My uncle works in a factory.", concepts: [work.factory] }] }
+- { concept: work.workplace, lemma: workplace, features: { countable: true }, forms: { pl: workplaces }, audio: auto, examples: [{ text: "My workplace is on the second floor.", concepts: [work.workplace] }] }
+- { concept: work.cv, lemma: CV, features: { countable: true }, forms: { pl: CVs }, audio: auto, examples: [{ text: "I send my CV to three companies.", concepts: [work.cv] }] }
+- { concept: work.manager, lemma: manager, features: { countable: true }, forms: { pl: managers }, audio: auto, examples: [{ text: "The manager gives an overview every Monday.", concepts: [work.manager] }] }
+- { concept: work.training, lemma: training, features: { countable: false }, audio: auto, examples: [{ text: "Next month I am taking a training course on the new software.", concepts: [work.training] }] }
+- { concept: work.meetingroom, lemma: "meeting room", features: { countable: true }, forms: { pl: "meeting rooms" }, audio: auto, examples: [{ text: "The meeting room is busy.", concepts: [work.meetingroom] }] }
+- { concept: work.desk, lemma: desk, features: { countable: true }, forms: { pl: desks }, audio: auto, examples: [{ text: "My desk is by the window.", concepts: [work.desk] }] }

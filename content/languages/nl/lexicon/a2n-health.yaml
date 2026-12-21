@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: health.fever, lemma: "koorts", features: { gender: common }, audio: auto, examples: [{ text: "Ik heb koorts, dus ik blijf thuis.", concepts: [health.fever] }] }
+- { concept: health.cough, lemma: "hoest", features: { gender: common }, forms: { pl: "hoesten" }, audio: auto, examples: [{ text: "Ik heb al een week last van een hoest.", concepts: [health.cough] }] }
+- { concept: health.pain, lemma: "pijn", features: { gender: common }, audio: auto, examples: [{ text: "Ik heb pijn in mijn rug.", concepts: [health.pain] }] }
+- { concept: health.injury, lemma: "blessure", features: { gender: common }, forms: { pl: "blessures" }, audio: auto, examples: [{ text: "De blessure is niet ernstig.", concepts: [health.injury] }] }
+- { concept: health.wound, lemma: "wond", features: { gender: common }, forms: { pl: "wonden" }, audio: auto, examples: [{ text: "De wond moet schoon blijven.", concepts: [health.wound] }] }
+- { concept: health.bandage, lemma: "verband", features: { gender: neuter }, forms: { pl: "verbanden" }, audio: auto, examples: [{ text: "Het verband zit te strak.", concepts: [health.bandage] }] }
+- { concept: health.plaster, lemma: "pleister", features: { gender: common }, forms: { pl: "pleisters" }, audio: auto, examples: [{ text: "Ik plak een pleister op mijn vinger.", concepts: [health.plaster] }] }
+- { concept: health.pill, lemma: "pil", features: { gender: common }, forms: { pl: "pillen" }, audio: auto, examples: [{ text: "Neem één pil na het eten.", concepts: [health.pill] }] }
+- { concept: health.prescription, lemma: "recept", features: { gender: neuter }, forms: { pl: "recepten" }, audio: auto, examples: [{ text: "Ik haal mijn recept bij de apotheek.", concepts: [health.prescription] }] }
+- { concept: health.practice, lemma: "praktijk", features: { gender: common }, forms: { pl: "praktijken" }, audio: auto, examples: [{ text: "De praktijk van de huisarts is om de hoek.", concepts: [health.practice] }] }
+- { concept: health.thermometer, lemma: "thermometer", features: { gender: common }, forms: { pl: "thermometers" }, audio: auto, examples: [{ text: "De thermometer geeft achtendertig graden aan.", concepts: [health.thermometer] }] }
+- { concept: health.illness, lemma: "ziekte", features: { gender: common }, forms: { pl: "ziekten" }, audio: auto, examples: [{ text: "De ziekte duurde drie weken.", concepts: [health.illness] }] }
+- { concept: health.cold, lemma: "verkoudheid", features: { gender: common }, forms: { pl: "verkoudheden" }, audio: auto, examples: [{ text: "Ik heb een verkoudheid en ik nies veel.", concepts: [health.cold] }] }
+- { concept: health.allergy, lemma: "allergie", features: { gender: common }, forms: { pl: "allergieën" }, audio: auto, examples: [{ text: "Ik heb een allergie voor noten.", concepts: [health.allergy] }] }
+- { concept: health.vitamin, lemma: "vitamine", features: { gender: common }, forms: { pl: "vitamines" }, audio: auto, examples: [{ text: "Ik neem elke dag een vitamine.", concepts: [health.vitamin] }] }
+- { concept: health.ambulance, lemma: "ambulance", features: { gender: common }, forms: { pl: "ambulances" }, audio: auto, examples: [{ text: "De ambulance kwam heel snel.", concepts: [health.ambulance] }] }
+- { concept: health.crutch, lemma: "kruk", features: { gender: common }, forms: { pl: "krukken" }, audio: auto, examples: [{ text: "Na het ongeluk loopt hij op krukken.", concepts: [health.crutch] }] }
+- { concept: health.wheelchair, lemma: "rolstoel", features: { gender: common }, forms: { pl: "rolstoelen" }, audio: auto, examples: [{ text: "Mijn oma zit in een rolstoel.", concepts: [health.wheelchair] }] }
+- { concept: health.blood, lemma: "bloed", features: { gender: neuter }, audio: auto, examples: [{ text: "Er zit bloed op mijn shirt.", concepts: [health.blood] }] }
+- { concept: health.pharmacist, lemma: "apotheker", features: { gender: common }, forms: { pl: "apothekers" }, audio: auto, examples: [{ text: "De apotheker geeft mij goed advies.", concepts: [health.pharmacist] }] }
+- { concept: health.stress, lemma: "stress", features: { gender: common }, audio: auto, examples: [{ text: "Ik heb veel stress op mijn werk.", concepts: [health.stress] }] }
+- { concept: health.injection, lemma: "injectie", features: { gender: common }, forms: { pl: "injecties" }, audio: auto, examples: [{ text: "De injectie doet even pijn.", concepts: [health.injection] }] }
+- { concept: health.operation, lemma: "operatie", features: { gender: common }, forms: { pl: "operaties" }, audio: auto, examples: [{ text: "Mijn vader krijgt morgen een operatie.", concepts: [health.operation] }] }
+- { concept: health.insurance, lemma: "verzekering", features: { gender: common }, forms: { pl: "verzekeringen" }, audio: auto, examples: [{ text: "Mijn verzekering betaalt de rekening van de dokter.", concepts: [health.insurance] }] }

@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { id: shop.receipt, pos: noun, tags: [shopping], cefr: A2 }
+- { id: shop.queue, pos: noun, tags: [shopping], cefr: A2 }
+- { id: shop.discount, pos: noun, tags: [shopping, money], cefr: A2 }
+- { id: shop.trolley, pos: noun, tags: [shopping], cefr: A2 }
+- { id: shop.basket, pos: noun, tags: [shopping], cefr: A2 }
+- { id: shop.cashier, pos: noun, tags: [shopping, work, person], cefr: A2 }
+- { id: shop.bill, pos: noun, tags: [shopping, money], cefr: A2 }
+- { id: shop.repair, pos: noun, tags: [services], cefr: A2 }
+- { id: shop.mechanic, pos: noun, tags: [services, work, person], cefr: A2 }
+- { id: shop.parcel, pos: noun, tags: [services, post], cefr: A2 }
+- { id: shop.stamp, pos: noun, tags: [services, post], cefr: A2 }
+- { id: shop.envelope, pos: noun, tags: [services, post], cefr: A2 }
+- { id: shop.letterbox, pos: noun, tags: [services, post, home], cefr: A2 }
+- { id: shop.pin, pos: noun, tags: [services, money], cefr: A2 }
+- { id: shop.loan, pos: noun, tags: [services, money], cefr: A2 }
+- { id: shop.deposit, pos: noun, tags: [services, money], cefr: A2 }
+- { id: shop.warranty, pos: noun, tags: [shopping], cefr: A2 }
+- { id: shop.bargain, pos: noun, tags: [shopping], cefr: A2 }
+- { id: shop.sale, pos: noun, tags: [shopping], cefr: A2 }
+- { id: shop.product, pos: noun, tags: [shopping], cefr: A2 }
+- { id: shop.brand, pos: noun, tags: [shopping], cefr: A2 }
+- { id: shop.counter, pos: noun, tags: [services], cefr: A2 }
+- { id: shop.battery, pos: noun, tags: [shopping, technology], cefr: A2 }
+- { id: shop.change, pos: noun, tags: [shopping, money], cefr: A2 }

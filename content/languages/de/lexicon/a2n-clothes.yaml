@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: clothes.blouse, lemma: "Bluse", features: { gender: f }, forms: { pl: "Blusen" }, audio: auto, examples: [{ text: "Diese Bluse passt gut zu meinem Rock.", concepts: [clothes.blouse] }] }
+- { concept: clothes.tshirt, lemma: "T-Shirt", features: { gender: n }, forms: { pl: "T-Shirts" }, audio: auto, examples: [{ text: "Ich trage ein weißes T-Shirt.", concepts: [clothes.tshirt] }] }
+- { concept: clothes.suit, lemma: "Anzug", features: { gender: m }, forms: { pl: "Anzüge" }, audio: auto, examples: [{ text: "Er trägt einen dunklen Anzug zur Arbeit.", concepts: [clothes.suit] }] }
+- { concept: clothes.underwear, lemma: "Unterwäsche", features: { gender: f }, audio: auto, examples: [{ text: "Die Unterwäsche liegt in der Schublade.", concepts: [clothes.underwear] }] }
+- { concept: clothes.cap, lemma: "Mütze", features: { gender: f }, forms: { pl: "Mützen" }, audio: auto, examples: [{ text: "Setz eine Mütze auf, es ist sonnig.", concepts: [clothes.cap] }] }
+- { concept: clothes.uniform, lemma: "Uniform", features: { gender: f }, forms: { pl: "Uniformen" }, audio: auto, examples: [{ text: "Die Polizistin trägt eine Uniform.", concepts: [clothes.uniform] }] }
+- { concept: clothes.raincoat, lemma: "Regenmantel", features: { gender: m }, forms: { pl: "Regenmäntel" }, audio: auto, examples: [{ text: "Nimm deinen Regenmantel mit, es regnet.", concepts: [clothes.raincoat] }] }
+- { concept: clothes.cardigan, lemma: "Strickjacke", features: { gender: f }, forms: { pl: "Strickjacken" }, audio: auto, examples: [{ text: "Es ist kalt, also ziehe ich meine Strickjacke an.", concepts: [clothes.cardigan] }] }
+- { concept: clothes.hoodie, lemma: "Kapuzenpullover", features: { gender: m }, forms: { pl: "Kapuzenpullover" }, audio: auto, examples: [{ text: "Er trägt einen Kapuzenpullover.", concepts: [clothes.hoodie] }] }
+- { concept: clothes.slipper, lemma: "Hausschuh", features: { gender: m }, forms: { pl: "Hausschuhe" }, audio: auto, examples: [{ text: "Ich laufe in meinen Hausschuhen durch die Wohnung.", concepts: [clothes.slipper] }] }
+- { concept: clothes.sandal, lemma: "Sandale", features: { gender: f }, forms: { pl: "Sandalen" }, audio: auto, examples: [{ text: "Im Sommer trage ich Sandalen.", concepts: [clothes.sandal] }] }
+- { concept: clothes.trainers, lemma: "Turnschuh", features: { gender: m }, forms: { pl: "Turnschuhe" }, audio: auto, examples: [{ text: "Meine Turnschuhe sind neu.", concepts: [clothes.trainers] }] }
+- { concept: clothes.button, lemma: "Knopf", features: { gender: m }, forms: { pl: "Knöpfe" }, audio: auto, examples: [{ text: "An meiner Jacke fehlt ein Knopf.", concepts: [clothes.button] }] }
+- { concept: clothes.zip, lemma: "Reißverschluss", features: { gender: m }, forms: { pl: "Reißverschlüsse" }, audio: auto, examples: [{ text: "Der Reißverschluss meiner Jacke klemmt.", concepts: [clothes.zip] }] }
+- { concept: clothes.pocket, lemma: "Tasche", features: { gender: f }, forms: { pl: "Taschen" }, audio: auto, examples: [{ text: "Meine Schlüssel stecken in meiner Hosentasche.", concepts: [clothes.pocket] }] }
+- { concept: clothes.sleeve, lemma: "Ärmel", features: { gender: m }, forms: { pl: "Ärmel" }, audio: auto, examples: [{ text: "Der Ärmel meines Pullovers ist zu lang.", concepts: [clothes.sleeve] }] }
+- { concept: clothes.collar, lemma: "Kragen", features: { gender: m }, forms: { pl: "Kragen" }, audio: auto, examples: [{ text: "Der Kragen dieses Hemdes ist weich.", concepts: [clothes.collar] }] }
+- { concept: clothes.wallet, lemma: "Geldbörse", features: { gender: f }, forms: { pl: "Geldbörsen" }, audio: auto, examples: [{ text: "Meine Geldbörse ist in meiner Tasche.", concepts: [clothes.wallet] }] }
+- { concept: clothes.watch, lemma: "Armbanduhr", features: { gender: f }, forms: { pl: "Armbanduhren" }, audio: auto, examples: [{ text: "Meine Armbanduhr geht immer etwas nach.", concepts: [clothes.watch] }] }
+- { concept: clothes.necklace, lemma: "Halskette", features: { gender: f }, forms: { pl: "Halsketten" }, audio: auto, examples: [{ text: "Sie trägt eine schöne Halskette.", concepts: [clothes.necklace] }] }
+- { concept: clothes.earring, lemma: "Ohrring", features: { gender: m }, forms: { pl: "Ohrringe" }, audio: auto, examples: [{ text: "Sie hat einen Ohrring auf der Straße verloren.", concepts: [clothes.earring] }] }
+- { concept: clothes.size, lemma: "Größe", features: { gender: f }, forms: { pl: "Größen" }, audio: auto, examples: [{ text: "Welche Größe haben Sie?", concepts: [clothes.size] }] }
+- { concept: clothes.fashion, lemma: "Mode", features: { gender: f }, forms: { pl: "Moden" }, audio: auto, examples: [{ text: "Mode ändert sich sehr schnell.", concepts: [clothes.fashion] }] }
+- { concept: clothes.bikini, lemma: "Bikini", features: { gender: m }, forms: { pl: "Bikinis" }, audio: auto, examples: [{ text: "Sie trägt einen Bikini am Strand.", concepts: [clothes.bikini] }] }

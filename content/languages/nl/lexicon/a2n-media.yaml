@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: tech.app, lemma: "app", features: { gender: common }, forms: { pl: "apps" }, audio: auto, examples: [{ text: "Ik download een nieuwe app voor het weer.", concepts: [tech.app] }] }
+- { concept: tech.email, lemma: "e-mail", features: { gender: common }, forms: { pl: "e-mails" }, audio: auto, examples: [{ text: "Ik stuur je morgen een e-mail.", concepts: [tech.email] }] }
+- { concept: tech.internet, lemma: "internet", features: { gender: neuter }, audio: auto, examples: [{ text: "Het internet is hier heel traag.", concepts: [tech.internet] }] }
+- { concept: tech.website, lemma: "website", features: { gender: common }, forms: { pl: "websites" }, audio: auto, examples: [{ text: "Op de website staan de openingstijden.", concepts: [tech.website] }] }
+- { concept: tech.password, lemma: "wachtwoord", features: { gender: neuter }, forms: { pl: "wachtwoorden" }, audio: auto, examples: [{ text: "Mijn wachtwoord is veel te kort.", concepts: [tech.password] }] }
+- { concept: tech.username, lemma: "gebruikersnaam", features: { gender: common }, forms: { pl: "gebruikersnamen" }, audio: auto, examples: [{ text: "Wat is je gebruikersnaam?", concepts: [tech.username] }] }
+- { concept: tech.keyboard, lemma: "toetsenbord", features: { gender: neuter }, forms: { pl: "toetsenborden" }, audio: auto, examples: [{ text: "Het toetsenbord is nieuw en stil.", concepts: [tech.keyboard] }] }
+- { concept: tech.screen, lemma: "scherm", features: { gender: neuter }, forms: { pl: "schermen" }, audio: auto, examples: [{ text: "Het scherm van mijn telefoon is gebroken.", concepts: [tech.screen] }] }
+- { concept: tech.charger, lemma: "oplader", features: { gender: common }, forms: { pl: "opladers" }, audio: auto, examples: [{ text: "Ik vergeet mijn oplader thuis.", concepts: [tech.charger] }] }
+- { concept: tech.speaker, lemma: "luidspreker", features: { gender: common }, forms: { pl: "luidsprekers" }, audio: auto, examples: [{ text: "De luidspreker speelt de muziek heel hard.", concepts: [tech.speaker] }] }
+- { concept: tech.message, lemma: "bericht", features: { gender: neuter }, forms: { pl: "berichten" }, audio: auto, examples: [{ text: "Ik heb een bericht van mijn zus.", concepts: [tech.message] }] }
+- { concept: tech.video, lemma: "video", features: { gender: common }, forms: { pl: "video's" }, audio: auto, examples: [{ text: "We bekijken een video op de telefoon.", concepts: [tech.video] }] }
+- { concept: tech.file, lemma: "bestand", features: { gender: neuter }, forms: { pl: "bestanden" }, audio: auto, examples: [{ text: "Het bestand is te groot om te mailen.", concepts: [tech.file] }] }
+- { concept: tech.download, lemma: "download", features: { gender: common }, forms: { pl: "downloads" }, audio: auto, examples: [{ text: "De download duurt maar een minuut.", concepts: [tech.download] }] }
+- { concept: tech.update, lemma: "update", features: { gender: common }, forms: { pl: "updates" }, audio: auto, examples: [{ text: "Er is een update voor de app.", concepts: [tech.update] }] }
+- { concept: tech.signal, lemma: "bereik", features: { gender: neuter }, audio: auto, examples: [{ text: "Ik heb hier geen bereik.", concepts: [tech.signal] }] }
+- { concept: tech.socialnetwork, lemma: "sociaal netwerk", features: { gender: neuter }, forms: { pl: "sociale netwerken" }, audio: auto, examples: [{ text: "Veel mensen gebruiken een sociaal netwerk.", concepts: [tech.socialnetwork] }] }
+- { concept: tech.comment, lemma: "reactie", features: { gender: common }, forms: { pl: "reacties" }, audio: auto, examples: [{ text: "Ze schreef een leuke reactie onder de foto.", concepts: [tech.comment] }] }
+- { concept: tech.newspaper, lemma: "krant", features: { gender: common }, forms: { pl: "kranten" }, audio: auto, examples: [{ text: "Mijn vader leest de krant.", concepts: [tech.newspaper] }] }
+- { concept: tech.magazine, lemma: "tijdschrift", features: { gender: neuter }, forms: { pl: "tijdschriften" }, audio: auto, examples: [{ text: "Dit tijdschrift gaat over koken.", concepts: [tech.magazine] }] }
+- { concept: tech.channel, lemma: "zender", features: { gender: common }, forms: { pl: "zenders" }, audio: auto, examples: [{ text: "Welke zender kijken we vanavond?", concepts: [tech.channel] }] }
+- { concept: tech.podcast, lemma: "podcast", features: { gender: common }, forms: { pl: "podcasts" }, audio: auto, examples: [{ text: "Ik luister in de bus naar een podcast.", concepts: [tech.podcast] }] }
+- { concept: tech.wifi, lemma: "wifi", features: { gender: common }, audio: auto, examples: [{ text: "Wat is het wifi-wachtwoord?", concepts: [tech.wifi] }] }
+- { concept: tech.printer, lemma: "printer", features: { gender: common }, forms: { pl: "printers" }, audio: auto, examples: [{ text: "De printer staat in de gang.", concepts: [tech.printer] }] }

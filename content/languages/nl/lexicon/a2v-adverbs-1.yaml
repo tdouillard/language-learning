@@ -1,0 +1,51 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: little.although, lemma: "hoewel", audio: auto, examples: [{ text: "Hoewel het regent, ga ik wandelen.", concepts: [little.although] }] }
+- { concept: little.while, lemma: "terwijl", audio: auto, examples: [{ text: "Ik lees terwijl ik wacht.", concepts: [little.while] }] }
+- { concept: little.until, lemma: "totdat", audio: auto, examples: [{ text: "Wij wachten totdat de bus komt.", concepts: [little.until] }] }
+- { concept: little.unless, lemma: "tenzij", audio: auto, examples: [{ text: "Ik kom, tenzij het regent.", concepts: [little.unless] }] }
+- { concept: little.since, lemma: "sinds", audio: auto, examples: [{ text: "Ik woon hier sinds 2020.", concepts: [little.since] }] }
+- { concept: little.however, lemma: "echter", audio: auto, examples: [{ text: "Het is duur, echter het is goed.", concepts: [little.however] }] }
+- { concept: little.therefore, lemma: "daarom", audio: auto, examples: [{ text: "Het regent, daarom blijf ik thuis.", concepts: [little.therefore] }] }
+- { concept: little.otherwise, lemma: "anders", audio: auto, examples: [{ text: "Neem een jas mee, anders word je nat.", concepts: [little.otherwise] }] }
+- { concept: little.except, lemma: "behalve", audio: auto, examples: [{ text: "Iedereen is er, behalve Tom.", concepts: [little.except] }] }
+- { concept: little.than, lemma: "dan", audio: auto, examples: [{ text: "Dit boek is groter dan dat.", concepts: [little.than] }] }
+- { concept: little.whether, lemma: "of", audio: auto, examples: [{ text: "Ik weet niet of hij komt.", concepts: [little.whether] }] }
+- { concept: little.both, lemma: "allebei", audio: auto, examples: [{ text: "Allebei mijn ouders werken.", concepts: [little.both] }] }
+- { concept: little.yet, lemma: "nog niet", audio: auto, examples: [{ text: "Ik ben mijn huiswerk nog niet klaar.", concepts: [little.yet] }] }
+- { concept: little.anyway, lemma: "toch", audio: auto, examples: [{ text: "Het regent, maar ik ga toch.", concepts: [little.anyway] }] }
+- { concept: little.actually, lemma: "eigenlijk", audio: auto, examples: [{ text: "Ik ben eigenlijk moe.", concepts: [little.actually] }] }
+- { concept: little.probably, lemma: "waarschijnlijk", audio: auto, examples: [{ text: "Hij komt waarschijnlijk laat.", concepts: [little.probably] }] }
+- { concept: little.almost, lemma: "bijna", audio: auto, examples: [{ text: "Het is bijna tien uur.", concepts: [little.almost] }] }
+- { concept: little.quite, lemma: "nogal", audio: auto, examples: [{ text: "Het eten is nogal duur.", concepts: [little.quite] }] }
+- { concept: little.especially, lemma: "vooral", audio: auto, examples: [{ text: "Ik hou vooral van de zomer.", concepts: [little.especially] }] }
+- { concept: little.atleast, lemma: "minstens", audio: auto, examples: [{ text: "Je moet minstens acht uur slapen.", concepts: [little.atleast] }] }
+- { concept: little.everywhere, lemma: "overal", audio: auto, examples: [{ text: "Er liggen boeken overal.", concepts: [little.everywhere] }] }
+- { concept: little.nowhere, lemma: "nergens", audio: auto, examples: [{ text: "Er is nergens een parkeerplaats.", concepts: [little.nowhere] }] }
+- { concept: little.somewhere, lemma: "ergens", audio: auto, examples: [{ text: "Mijn bril ligt ergens.", concepts: [little.somewhere] }] }
+- { concept: little.nearby, lemma: "in de buurt", audio: auto, examples: [{ text: "Er is een winkel in de buurt.", concepts: [little.nearby] }] }
+- { concept: little.around, lemma: "rond", audio: auto, examples: [{ text: "Er staan stoelen rond de tafel.", concepts: [little.around] }] }
+- { concept: little.across, lemma: "over", audio: auto, examples: [{ text: "Wij lopen over de brug.", concepts: [little.across] }] }
+- { concept: little.opposite, lemma: "tegenover", audio: auto, examples: [{ text: "De bank staat tegenover het station.", concepts: [little.opposite] }] }
+- { concept: little.towards, lemma: "richting", audio: auto, examples: [{ text: "Wij lopen richting het park.", concepts: [little.towards] }] }
+- { concept: little.along, lemma: "langs", audio: auto, examples: [{ text: "Wij wandelen langs de rivier.", concepts: [little.along] }] }
+- { concept: little.during, lemma: "tijdens", audio: auto, examples: [{ text: "Tijdens de les moet je stil zijn.", concepts: [little.during] }] }
+- { concept: little.after, lemma: "na", audio: auto, examples: [{ text: "Na het eten gaan we wandelen.", concepts: [little.after] }] }
+- { concept: little.before, lemma: "voor", audio: auto, examples: [{ text: "Voor het eten wassen wij onze handen.", concepts: [little.before] }] }
+- { concept: little.against, lemma: "tegen", audio: auto, examples: [{ text: "Ik leun tegen de muur.", concepts: [little.against] }] }
+- { concept: little.about, lemma: "over", audio: auto, examples: [{ text: "Wij praten over het weer.", concepts: [little.about] }] }
+- { concept: little.away, lemma: "weg", audio: auto, examples: [{ text: "Hij is een week weg.", concepts: [little.away] }] }
+- { concept: little.back, lemma: "terug", audio: auto, examples: [{ text: "Ik kom morgen terug.", concepts: [little.back] }] }
+- { concept: little.forward, lemma: "vooruit", audio: auto, examples: [{ text: "Ga een stap vooruit, alsjeblieft.", concepts: [little.forward] }] }
+- { concept: little.apart, lemma: "uit elkaar", audio: auto, examples: [{ text: "De twee stoelen staan uit elkaar.", concepts: [little.apart] }] }
+- { concept: little.upstairs, lemma: "boven", audio: auto, examples: [{ text: "De slaapkamer is boven.", concepts: [little.upstairs] }] }
+- { concept: little.exactly, lemma: "precies", audio: auto, examples: [{ text: "Dat is precies wat ik wil.", concepts: [little.exactly] }] }
+- { concept: little.completely, lemma: "helemaal", audio: auto, examples: [{ text: "Ik ben helemaal nat.", concepts: [little.completely] }] }
+- { concept: little.extremely, lemma: "extreem", audio: auto, examples: [{ text: "Het is extreem koud vandaag.", concepts: [little.extremely] }] }
+- { concept: little.hardly, lemma: "nauwelijks", audio: auto, examples: [{ text: "Ik zie hem nauwelijks.", concepts: [little.hardly] }] }
+- { concept: little.well, lemma: "goed", audio: auto, examples: [{ text: "Zij spreekt goed Engels.", concepts: [little.well] }] }
+- { concept: little.badly, lemma: "slecht", audio: auto, examples: [{ text: "Hij slaapt slecht.", concepts: [little.badly] }] }
+- { concept: little.everyone, lemma: "iedereen", audio: auto, examples: [{ text: "Iedereen is hier.", concepts: [little.everyone] }] }
+- { concept: little.nobody, lemma: "niemand", audio: auto, examples: [{ text: "Niemand weet het.", concepts: [little.nobody] }] }
+- { concept: little.nothing, lemma: "niets", audio: auto, examples: [{ text: "Ik heb niets te doen.", concepts: [little.nothing] }] }
+- { concept: little.everything, lemma: "alles", audio: auto, examples: [{ text: "Alles is klaar.", concepts: [little.everything] }] }
+- { concept: little.something, lemma: "iets", audio: auto, examples: [{ text: "Ik wil iets drinken.", concepts: [little.something] }] }

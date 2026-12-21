@@ -1,0 +1,25 @@
+# Machine-written; needs native-speaker review before release.
+- { concept: travel.booking, lemma: "Buchung", features: { gender: f }, forms: { pl: "Buchungen" }, audio: auto, examples: [{ text: "Meine Buchung wurde per E-Mail bestätigt.", concepts: [travel.booking] }] }
+- { concept: travel.reservation, lemma: "Reservierung", features: { gender: f }, forms: { pl: "Reservierungen" }, audio: auto, examples: [{ text: "Ich habe eine Reservierung für zwei Personen.", concepts: [travel.reservation] }] }
+- { concept: travel.hotelroom, lemma: "Hotelzimmer", features: { gender: n }, forms: { pl: "Hotelzimmer" }, audio: auto, examples: [{ text: "Das Hotelzimmer hat einen Blick auf das Meer.", concepts: [travel.hotelroom] }] }
+- { concept: travel.campsite, lemma: "Campingplatz", features: { gender: m }, forms: { pl: "Campingplätze" }, audio: auto, examples: [{ text: "Der Campingplatz liegt direkt am See.", concepts: [travel.campsite] }] }
+- { concept: travel.tent, lemma: "Zelt", features: { gender: n }, forms: { pl: "Zelte" }, audio: auto, examples: [{ text: "Wir schlafen im Wald in einem Zelt.", concepts: [travel.tent] }] }
+- { concept: travel.sleepingbag, lemma: "Schlafsack", features: { gender: m }, forms: { pl: "Schlafsäcke" }, audio: auto, examples: [{ text: "Mein Schlafsack ist warm und leicht.", concepts: [travel.sleepingbag] }] }
+- { concept: travel.souvenir, lemma: "Souvenir", features: { gender: n }, forms: { pl: "Souvenirs" }, audio: auto, examples: [{ text: "Ich kaufe ein Souvenir für meine Schwester.", concepts: [travel.souvenir] }] }
+- { concept: travel.sunscreen, lemma: "Sonnencreme", features: { gender: f }, forms: { pl: "Sonnencremes" }, audio: auto, examples: [{ text: "Vergiss die Sonnencreme nicht.", concepts: [travel.sunscreen] }] }
+- { concept: travel.guide, lemma: "Reiseführer", features: { gender: m }, forms: { pl: "Reiseführer" }, audio: auto, examples: [{ text: "Der Reiseführer erzählt viel über die Stadt.", concepts: [travel.guide] }] }
+- { concept: travel.excursion, lemma: "Ausflug", features: { gender: m }, forms: { pl: "Ausflüge" }, audio: auto, examples: [{ text: "Der Ausflug in die Berge dauert einen ganzen Tag.", concepts: [travel.excursion] }] }
+- { concept: travel.departure, lemma: "Abfahrt", features: { gender: f }, forms: { pl: "Abfahrten" }, audio: auto, examples: [{ text: "Die Abfahrt ist um sieben Uhr.", concepts: [travel.departure] }] }
+- { concept: travel.arrival, lemma: "Ankunft", features: { gender: f }, forms: { pl: "Ankünfte" }, audio: auto, examples: [{ text: "Die Ankunft ist um zehn Uhr abends.", concepts: [travel.arrival] }] }
+- { concept: travel.gate, lemma: "Flugsteig", features: { gender: m }, forms: { pl: "Flugsteige" }, audio: auto, examples: [{ text: "Das Flugzeug fliegt vom Flugsteig zwölf ab.", concepts: [travel.gate] }] }
+- { concept: travel.visa, lemma: "Visum", features: { gender: n }, forms: { pl: "Visa" }, audio: auto, examples: [{ text: "Für dieses Land brauchst du ein Visum.", concepts: [travel.visa] }] }
+- { concept: travel.currency, lemma: "Währung", features: { gender: f }, forms: { pl: "Währungen" }, audio: auto, examples: [{ text: "Die Währung in Japan ist der Yen.", concepts: [travel.currency] }] }
+- { concept: travel.suitcase, lemma: "Koffer", features: { gender: m }, forms: { pl: "Koffer" }, audio: auto, examples: [{ text: "Mein Koffer ist zu schwer.", concepts: [travel.suitcase] }] }
+- { concept: travel.idcard, lemma: "Ausweis", features: { gender: m }, forms: { pl: "Ausweise" }, audio: auto, examples: [{ text: "Nimm deinen Ausweis mit ins Hotel.", concepts: [travel.idcard] }] }
+- { concept: travel.lifejacket, lemma: "Schwimmweste", features: { gender: f }, forms: { pl: "Schwimmwesten" }, audio: auto, examples: [{ text: "Alle tragen auf dem Boot eine Schwimmweste.", concepts: [travel.lifejacket] }] }
+- { concept: travel.campfire, lemma: "Lagerfeuer", features: { gender: n }, forms: { pl: "Lagerfeuer" }, audio: auto, examples: [{ text: "Abends sitzen wir am Lagerfeuer.", concepts: [travel.campfire] }] }
+- { concept: travel.reception, lemma: "Rezeption", features: { gender: f }, forms: { pl: "Rezeptionen" }, audio: auto, examples: [{ text: "Der Schlüssel liegt an der Rezeption.", concepts: [travel.reception] }] }
+- { concept: travel.lift, lemma: "Aufzug", features: { gender: m }, forms: { pl: "Aufzüge" }, audio: auto, examples: [{ text: "Wir nehmen den Aufzug in den zehnten Stock.", concepts: [travel.lift] }] }
+- { concept: travel.tour, lemma: "Rundreise", features: { gender: f }, forms: { pl: "Rundreisen" }, audio: auto, examples: [{ text: "Wir machen eine Rundreise durch Italien.", concepts: [travel.tour] }] }
+- { concept: travel.delay, lemma: "Verspätung", features: { gender: f }, forms: { pl: "Verspätungen" }, audio: auto, examples: [{ text: "Die Verspätung beträgt zwanzig Minuten.", concepts: [travel.delay] }] }
+- { concept: travel.camera, lemma: "Kamera", features: { gender: f }, forms: { pl: "Kameras" }, audio: auto, examples: [{ text: "Ich nehme meine Kamera mit auf die Reise.", concepts: [travel.camera] }] }
