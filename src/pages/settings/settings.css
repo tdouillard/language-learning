@@ -22,3 +22,4 @@
 .settings-explain ul { margin: var(--pb-s2) 0; padding-left: var(--pb-s5); }
 .settings-feedback { min-height: var(--pb-tap); display: flex; flex-wrap: wrap; align-items: center; gap: var(--pb-s2); }
 .settings-feedback .pb-alert { margin: 0; }
+.settings-version { margin: var(--pb-s5) 0 0; text-align: center; }

@@ -20,6 +20,7 @@ Learnings: pixel-art mini-games web app to learn languages. App id: `learnings`.
 ## Conventions
 - Default branch is `dev`: branch from `dev`, open PRs into `dev` (there is no `main`).
 - Conventional Commits, one topic per PR.
+- Every change users can notice adds a version at the top of `CHANGELOG.md` in the same commit or PR (feature = minor, fix = patch; docs, CI and internal changes need none) and sets it in `package.json` and `package-lock.json`.
 - No new dependency without a reason in the PR.
 - *Example first*: before building a new system, show one concrete example (interface / data entry / flow) and wait for approval.
 - *Mockups for anything visual*: one self-contained `mockups/<topic>/index.html`, under ~200 lines, no dependencies, tokens in

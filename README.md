@@ -144,7 +144,7 @@ screenshots/    README screenshots
 One frame (`AppFrame`: top bar with the Hub account menu) wraps every state: signed out, no access, loading, first-run
 onboarding and the full app.
 
-More: rollout and ops in [docs/ops.md](docs/ops.md) · database in [supabase/README.md](supabase/README.md) · licences in
+More: changes and versions in [CHANGELOG.md](CHANGELOG.md) · rollout and ops in [docs/ops.md](docs/ops.md) · database in [supabase/README.md](supabase/README.md) · licences in
 [THIRD_PARTY.md](THIRD_PARTY.md) · art credits in [public/assets/CREDITS.md](public/assets/CREDITS.md).
 
 ## Contributing
