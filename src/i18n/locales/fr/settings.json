@@ -3,7 +3,6 @@
   "nav": "Sections des réglages",
   "saving": "Enregistrement…",
   "saved": "Enregistré",
-  "version": "Version {version}",
   "error": "Impossible d'enregistrer. Ta modification a été annulée, réessaie.",
   "lang": { "en": "English", "fr": "Français", "de": "Deutsch", "nl": "Nederlands" },
   "tab": {

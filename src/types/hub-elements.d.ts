@@ -10,6 +10,7 @@ declare module "react" {
       "hub-profile-menu": HubElementProps & { "no-settings"?: boolean; "settings-label"?: string };
       "hub-no-access": HubElementProps & { "hub-url"?: string; "app-name"?: string };
       "hub-settings": HubElementProps & { "hash-nav"?: boolean };
+      "hub-changelog": HubElementProps & { version?: string; "app-id"?: string; lang?: string };
     }
   }
 }

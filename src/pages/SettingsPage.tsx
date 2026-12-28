@@ -1,8 +1,8 @@
 import { useState } from "react";
-import { version } from "../../package.json";
 import { t, useUiLang, type UiLang } from "../i18n";
 import { auth as hubAuth } from "../services/hub";
 import { AccountSection, type AccountAuth } from "./settings/AccountSection";
+import { ChangelogLine } from "./settings/ChangelogLine";
 import { CoursesSection } from "./settings/CoursesSection";
 import { ModeSection } from "./settings/ModeSection";
 import { PrivacySection } from "./settings/PrivacySection";
@@ -77,7 +77,7 @@ export function SettingsPage({ loader, auth }: SettingsPageProps) {
             <Panel id={section} lang={lang} loader={loader} auth={auth ?? hubAuth} />
           </section>
           <Feedback lang={lang} />
-          <p className="pb-small pb-muted settings-version">{t("settings.version", { version }, lang)}</p>
+          <ChangelogLine />
         </div>
       </div>
     </SaveProvider>

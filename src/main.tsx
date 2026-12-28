@@ -16,6 +16,8 @@ import "shared-style-lib/pebble/src/css/dropdown.css";
 import "shared-style-lib/pebble/src/css/menu.css";
 import "shared-style-lib/pebble/src/css/appbar.css";
 import "shared-style-lib/pebble/src/css/settings.css";
+// The "What's new" panel of <hub-changelog> (the version line of the settings page): the kit's own stylesheet.
+import "hub/kit/elements/changelog.css";
 import "./app.css";
 import { App } from "./App";
 

@@ -7,6 +7,17 @@ in `package.json` and `package-lock.json`; the app shows it at the bottom of the
 Versions before 0.10.0 were numbered afterwards from the commit history: `package.json` said 0.1.0 until then, and the
 app did not show its version.
 
+## 0.11.0 - 2026-12-28
+
+### Minor Changes
+
+- The version at the bottom of the settings page opens a What's new panel with the changes of each version.
+
+### Patch Changes
+
+- You stay signed in when the session is renewed, also with the app open in several tabs.
+- Signing out signs out this browser only, not your other devices.
+
 ## 0.10.0 - 2026-12-27
 
 ### Minor Changes
