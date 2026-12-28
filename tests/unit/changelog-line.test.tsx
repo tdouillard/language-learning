@@ -2,9 +2,11 @@ import { act, createElement } from "react";
 import { createRoot } from "react-dom/client";
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { QueryClient } from "@tanstack/react-query";
-import { changelogSections, changelogTexts, defineHubElements, parseChangelog } from "hub/kit";
+import { changelogSections, changelogTexts, defineHubElements, parseChangelog, translatedSections } from "hub/kit";
 import { version } from "../../package.json";
 import changelog from "../../CHANGELOG.md?raw";
+import frChangelog from "../../CHANGELOG.fr.md?raw";
+import nlChangelog from "../../CHANGELOG.nl.md?raw";
 import { setUiLang } from "../../src/i18n";
 import { changelogLabels } from "../../src/i18n/changelogLabels";
 import { SettingsPage } from "../../src/pages/SettingsPage";
@@ -108,6 +110,38 @@ describe("the version line of the settings page", () => {
     await tick();
     expect(line(host)?.textContent).toBe(`Version ${version} · What's new`);
   });
+});
+
+describe("the panel in the language of the page", () => {
+  const translations = { fr: frChangelog, nl: nlChangelog } as const;
+
+  for (const lang of ["fr", "nl"] as const) {
+    it(`shows the translated top entry in ${lang}, its lists marked "${lang}"`, async () => {
+      // The expected texts come from the files: the English top entry, and the translation of the same version.
+      const top = parseChangelog(changelog)[0];
+      const sections = translatedSections(top, parseChangelog(translations[lang])[0]);
+      expect(sections.every((section) => section.translated)).toBe(true);
+      const englishItem = changelogSections(top)[0].items[0];
+      const translatedItem = sections[0].items[0];
+      expect(translatedItem).not.toBe(englishItem);
+
+      const host = await mount();
+      await act(async () => {
+        setUiLang(lang);
+      });
+      await tick();
+      await act(async () => {
+        line(host)?.click();
+      });
+      await vi.waitFor(() => expect(panel()?.textContent).toContain(translatedItem));
+      expect(panel()?.textContent).toContain(top.version);
+      expect(panel()?.textContent).not.toContain(englishItem);
+      // The first version of the panel is the top one: its lists are the translated ones.
+      const topVersion = panel()?.querySelector(".hub-changelog-version");
+      expect(topVersion?.querySelectorAll(`ul[lang="${lang}"]`)).toHaveLength(sections.length);
+      expect(topVersion?.querySelectorAll('ul[lang="en"]')).toHaveLength(0);
+    });
+  }
 });
 
 describe("Dutch labels of <hub-changelog>", () => {

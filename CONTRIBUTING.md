@@ -21,7 +21,7 @@
   `public/assets/CREDITS.md`). Free and open source only, no Google services.
 - Visual changes start with a mockup (`mockups/<topic>/index.html`, not committed) and an approval.
 - UI text goes in `src/i18n` (en, fr, de, nl).
-- A change users can notice adds a version at the top of `CHANGELOG.md` (feature = minor, fix = patch) and sets it in `package.json` and `package-lock.json`. Docs, CI and internal changes need none. CI checks this.
+- A change users can notice adds a version at the top of `CHANGELOG.md` (feature = minor, fix = patch) and sets it in `package.json` and `package-lock.json`. Docs, CI and internal changes need none. CI checks this. Each new entry is also translated into `CHANGELOG.fr.md`, `CHANGELOG.de.md` and `CHANGELOG.nl.md` in the same commit (the same version, date, sections and item count); CI checks the translations too.
 - Languages are content: add them with `npm run content:new-language <code>`, never with engine code.
 - Database changes go in `supabase/schema.sql`, additive and idempotent (see `supabase/README.md`).
 - Never commit secrets. The env files hold public values only.

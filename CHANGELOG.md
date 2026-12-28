@@ -7,6 +7,12 @@ in `package.json` and `package-lock.json`; the app shows it at the bottom of the
 Versions before 0.10.0 were numbered afterwards from the commit history: `package.json` said 0.1.0 until then, and the
 app did not show its version.
 
+## 0.12.0 - 2026-12-28
+
+### Minor Changes
+
+- The What's new panel shows the changes in the app's language: English, French, German or Dutch.
+
 ## 0.11.0 - 2026-12-28
 
 ### Minor Changes
